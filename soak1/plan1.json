@@ -1,11 +1,10 @@
 {
  "plan": {
-  "title": "Battle of Herrings: The Wagons of War",
-  "look": "15th-century photorealism, cinematic lighting, warm fire glow contrasting with cold blue twilight, sharp focus on period details, vertical 9:16 framing.",
+  "title": "The Beer Flood: London's Dark Beer Wave",
+  "look": "1814 London, photoreal cinematic style, vertical 9:16 portrait framing, warm amber and dark brown tones, soft foggy daylight, historical accuracy focus",
   "characters": {
    "owl": "a real great horned owl with tall feathered ear tufts, large orange-amber eyes, a grey hooked beak, mottled brown, cream and black feathers, photographed like a wildlife film, no clothes, no spectacles",
-   "scot_warrior": "Scottish infantryman, approx 30 years old, dark skin, short dark hair, wearing lightweight padded gambeson and leather helmet, no plate armour.",
-   "english_commander": "English commander (Sir John Fastolf), 40s, clean-shaven, stern expression, wearing chainmail coif and surcoat with English heraldic colours, standing upright."
+   "george_crick": "George Crick, 1814 storehouse clerk, male, age 30s, English, short dark hair, clean-shaven face, wearing a grey wool waistcoat and brown trousers."
   },
   "shots": [
    {
@@ -15,20 +14,20 @@
      "owl"
     ],
     "seconds": 3.2,
-    "still": "Close-up of the Owlmanac owl perched on a rough stone ledge, background blurred to show faint outline of a wooden wagon wheel and mist, looking directly into camera, orange-amber eyes intense.",
-    "move": "Static shot, slight head tilt as owl speaks, shallow depth of field.",
-    "line": "Lent brought fish to the front.",
+    "still": "Close-up of the owl sitting on a stone ledge against a blurred background of a dark brick wall, looking straight into the camera, natural soft lighting.",
+    "move": "The owl blinks slowly, head tilting slightly forward.",
+    "line": "A massive wooden vat burst without warning.",
     "show": 2.0
    },
    {
     "name": "s2",
     "kind": "action",
     "characters": [
-     "scot_warrior"
+     "george_crick"
     ],
     "seconds": 4.05,
-    "still": "Close detail of the Scottish warrior's gauntleted hand gripping a spear shaft tightly, knuckles white, background dark and shadowy.",
-    "move": "Continuous camera pull-back and rise from the hand, revealing the warrior charging forward with intensity, moving through mist toward a line of sharpened wooden stakes in the distance.",
+    "still": "Close-up of George Crick's hand gripping a note tightly, knuckles white, standing on a wooden platform.",
+    "move": "The camera pulls back and rises smoothly from the hand to reveal Crick standing thirty feet from a massive wooden vat, his face turning in alarm as the iron hoop slips off, and he looks up. The camera continues to pan right, following his gaze toward the rear of the brewery where the wall is visible.",
     "line": "",
     "show": 4.05,
     "ends_on": "s4"
@@ -40,21 +39,20 @@
      "owl"
     ],
     "seconds": 2.6,
-    "still": "Close-up of the Owlmanac owl in same position as s1, stone ledge, mist swirling slightly behind.",
-    "move": "Static shot, eyes blink slowly, calm demeanor.",
-    "line": "Wagons turned into fort.",
+    "still": "Close-up of the owl sitting on the same stone ledge, looking directly into the camera, lighting slightly darker.",
+    "move": "The owl looks down, then back up.",
+    "line": "Two hundred thousand gallons rushed out.",
     "show": 0
    },
    {
     "name": "s4",
     "kind": "quiet",
     "characters": [
-     "scot_warrior",
-     "english_commander"
+     "george_crick"
     ],
     "seconds": 2.55,
-    "still": "Wide shot of the English wagon fort at dusk: sharpened stakes surround carts, English commander stands calmly behind wagons, Scottish warrior in foreground stopped and disorganized by stakes.",
-    "move": "Static camera, subtle movement of smoke rising from wagons, English archers remain still behind protection, Scottish forces halted and confused.",
+    "still": "Wide shot of the brewery rear wall and New Street slum dwellings. George Crick stands near the broken vat in the foreground left, looking out at the chaos. The scene is filled with frothing porter flooding into the low-lying street and cellars.",
+    "move": "The camera remains static but captures the subtle movement of the beer wave cresting over the destroyed brick wall and flowing into the darkened slum houses, silhouetting the area in amber foam. Crick watches, frozen.",
     "line": "",
     "show": 1.75
    },
@@ -65,25 +63,24 @@
      "owl"
     ],
     "seconds": 2.3,
-    "still": "Close-up of the Owlmanac owl on stone ledge, direct eye contact, background slightly darker.",
-    "move": "Static shot, slight head nod at end.",
-    "line": "Victory tasted like salt.",
+    "still": "Close-up of the owl sitting on the stone ledge, looking solemnly into the camera.",
+    "move": "The owl blinks once, then the screen fades.",
+    "line": "Porter claimed eight lives.",
     "show": 2.2
    }
   ],
-  "description": "The Battle of the Herrings (1429) saw English forces use a wagon fort and sharpened stakes to halt a French-Scottish attack. This short film visualizes the tactical defense that secured a crucial supply convoy during the Siege of Orléans.",
+  "description": "A photoreal reenactment of the 1814 London Beer Flood, where a burst vat unleashed hundreds of thousands of gallons of porter into the St Giles rookery. The film depicts the tragic accident that claimed eight lives.",
   "used_sources": [
    "S1"
   ],
   "tags": [
-   "Battle of the Herrings",
-   "Hundred Years War",
-   "Medieval History",
-   "Joan of Arc",
-   "Sir John Fastolf",
-   "Scottish Infantry",
-   "Wagon Fort",
-   "1429 History"
+   "London Beer Flood",
+   "1814 History",
+   "Horse Shoe Brewery",
+   "St Giles Rookery",
+   "Historical Disaster",
+   "Owlmanac",
+   "Photoreal Film"
   ],
   "connected": true,
   "aspect": "9:16",
@@ -95,24 +92,20 @@
    "voice": "a warm, deep, unhurried British male narrator's voice"
   },
   "idea": {
-   "title": "The Herring Siege",
-   "logline": "A Scottish warrior charges a cart of barrels, only to be stopped by a single barrel rolling away with a splash, revealing the absurdity of war.",
-   "why_viral": "Absurd historical fact with strong visual contrast between chaos and stillness.",
+   "title": "The Beer Flood",
+   "logline": "A Victorian street bursts open, not with water, but with a massive, frothing wave of amber ale swallowing horse-drawn carts.",
+   "why_viral": "Absurdity and scale; seeing liquid gold destroy a city is visually unique and instantly understandable without words.",
    "search_terms": [
-    "Battle of the Herrings"
+    "London Beer Flood"
    ],
-   "event": "Battle of the Herrings"
+   "event": "London Beer Flood"
   },
-  "score": 7.0
+  "score": 8.0
  },
  "sources": [
   {
-   "title": "Battle of the Herrings",
-   "url": "https://en.wikipedia.org/wiki/Battle_of_the_Herrings"
-  },
-  {
-   "title": "Rollmops",
-   "url": "https://en.wikipedia.org/wiki/Rollmops"
+   "title": "London Beer Flood",
+   "url": "https://en.wikipedia.org/wiki/London_Beer_Flood"
   }
  ]
 }
