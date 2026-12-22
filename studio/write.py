@@ -20,7 +20,7 @@ FILM_RULES = """Rules for shots (learned the hard way, follow exactly):
 """
 
 def ideas(ch, history, n=8):
-    past = "\n".join(f"- {h['title']} ({h.get('views', '?')} views)" for h in history[-25:]) or "none yet"
+    past = "\n".join(f"- {h['title']}{' [' + h['event'] + ']' if h.get('event') else ''} ({h.get('views', '?')} views)" for h in history[-60:]) or "none yet"
     trend = research.youtube_top(ch["niche"][:80])
     trend_txt = "\n".join(f"- {t['title']} ({t['views']} views)" for t in trend[:12]) or "not available"
     real = ("Every idea must be ONE real, well-documented event or legend that has its own English Wikipedia article. Prefer surprising, little-known ones over famous ones. "
@@ -98,13 +98,15 @@ JSON: {{"pass": true or false, "problems": ["the wrong statement and what the so
 
 def plan_video(ch, history):
     """Returns (plan, sources) or (None, reason)."""
-    told = {h["title"].lower() for h in history}
-    for idea in guard(ch, [x for x in ideas(ch, history) if x.get("title") and x.get("logline") and x["title"].lower() not in told]):
+    told = {str(x).lower() for h in history for x in (h["title"], h.get("event")) if x}; event = lambda x: str((x.get("search_terms") or [x.get("title")])[0])
+    for idea in guard(ch, [x for x in ideas(ch, history) if x.get("title") and x.get("logline") and x["title"].lower() not in told and event(x).lower() not in told]):
+        idea["event"] = event(idea)                               # one event is told once, whatever the title
         facts = ch.get("research") == "facts"; sources = research.gather(idea["title"], idea.get("search_terms", [])) if facts else []
         if facts and not sources: log("no source, next idea"); continue
         why = None
         for attempt in range(3):
-            plan = script(ch, idea, sources, why)
+            try: plan = _tidy(script(ch, idea, sources, why))
+            except Exception as e: why = "the answer did not have the asked JSON shape"; log("script unusable:", repr(e)[:150]); continue
             plan["aspect"] = ch.get("aspect", "16:9")
             if ch.get("host"):                                   # fixed brand look and picture, never the LLM's
                 plan.setdefault("characters", {})[ch["host"]["id"]] = ch["host"]["look"]; plan["host"] = ch["host"]
@@ -118,6 +120,17 @@ def plan_video(ch, history):
     return None, "no idea passed the niche guard, research and fact check"
 
 MOVE = 4.05      # seconds of the camera move inside the story: 65 Wan frames (3 s was too rushed for a real move), all of them used so it arrives exactly on the next picture
+
+def _tidy(p):
+    """Models sometimes return a list where an object was asked. Raises if the plan cannot be used."""
+    c = p.get("characters") or {}
+    if isinstance(c, list): c = {str(x.get("id") or x.get("name") or f"p{i}"): " ".join(str(v) for k, v in x.items() if k not in ("id", "name")) for i, x in enumerate(c) if isinstance(x, dict)}
+    p["characters"] = {str(k): v if isinstance(v, str) else str(v) for k, v in c.items()}
+    for s in p["shots"]:
+        s["characters"] = [str(x) for x in (s.get("characters") or [])] if not isinstance(s.get("characters"), str) else [s["characters"]]
+        for k in ("still", "move", "line"): s[k] = str(s.get(k) or "")
+    p["title"] = str(p["title"])[:100]; p["look"] = str(p.get("look") or "35mm film, natural light"); p["tags"] = [str(x) for x in p.get("tags") or []]
+    return p
 
 def _shape(p, length):
     """Owl films: owl, story, owl, story, owl. Code sets the timing, the AI only writes content.
@@ -144,6 +157,8 @@ def _problem(p):
             if not lo <= n <= hi: return f'the line of s{i + 1} has {n} words, it needs {lo} to {hi}'
         chars = p.get("characters") or {}
         if any(c not in chars for s in sh for c in s["characters"]): return "every character id used in a shot must be defined in characters"
+        if p.get("connected") and sh[1]["characters"] and not set(sh[1]["characters"]) <= set(sh[3]["characters"]):
+            return "s4 must show the same people as s2, because the camera travels from s2 to s4 without a cut"
         if any(not s.get("still") or not s.get("move") for s in sh): return "every shot needs a still and a move description"
         return None
     return None if _valid(p) else "use 3-4 shots of 2.0-3.5 s, 7.5-12.5 s in total; lines of at most 10 words, only in speech shots; every character id defined"

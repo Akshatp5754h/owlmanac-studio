@@ -20,7 +20,7 @@ on:
         default: false
 concurrency:
   group: studio
-  cancel-in-progress: false
+  cancel-in-progress: true
 permissions:
   contents: write
 jobs:

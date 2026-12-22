@@ -22,7 +22,7 @@ def to24(src, dst):
 
 def out_size(cfg): return (1080, 1920) if cfg.get("aspect") == "9:16" else (1920, 1080)
 
-def upscale(src, dst, ow=1920, out_h=1080):
+def upscale(src, dst, ow=1920, out_h=1080, need=10**6):
     """Real-ESRGAN realesr-general-x4v3 (BSD-3) on CPU, frame by frame, streamed through ffmpeg. No sound in the output."""
     global _model
     import torch, urllib.request
@@ -42,11 +42,11 @@ def upscale(src, dst, ow=1920, out_h=1080):
     with torch.inference_mode():
         while True:
             b = rd.stdout.read(W0 * H0 * 3)
-            if len(b) < W0 * H0 * 3: break
+            if len(b) < W0 * H0 * 3 or n >= need: break
             x = torch.frombuffer(bytearray(b), dtype=torch.uint8).view(H0, W0, 3).permute(2, 0, 1)[None].float() / 255
             y = torch.nn.functional.interpolate(_model(x), size=(sh, sw), mode="area").clamp(0, 1)[..., y0:y0 + out_h, x0:x0 + ow]
             wr.stdin.write((y[0].permute(1, 2, 0) * 255).round().byte().numpy().tobytes()); n += 1
-    wr.stdin.close(); wr.wait(); return n
+    rd.stdout.close(); rd.kill(); wr.stdin.close(); wr.wait(); return n
 
 def silence(dst, seconds):
     run(["-f", "lavfi", "-i", "anullsrc=r=48000:cl=stereo", "-t", f"{seconds + 1:.2f}", "-c:a", "pcm_s16le", str(dst)])
@@ -65,7 +65,7 @@ def edit(cfg, chosen, work, length):
         if s["kind"] == "action": base = work / f"{s['name']}_24.mp4"; to24(f, base)
         up = work / f"{s['name']}_up.mp4"
         if not (up.exists() and up.stat().st_size > 10000 and not os.environ.get("REUPSCALE")):
-            log("upscale", s["name"], upscale(base, up, *out_size(cfg)), "frames")
+            log("upscale", s["name"], upscale(base, up, *out_size(cfg), need=round((s.get("show", s["seconds"]) + 0.8) * 24)), "frames")
         aud = f if probe(f) else None
         if aud is None: aud = work / f"{s['name']}_sil.wav"; silence(aud, s["seconds"])
         elif bed is None and not s.get("line"): bed = len(clips)   # never a talking shot: its voice would echo under the whole film

@@ -5,8 +5,8 @@ import os, json, re, time, random, subprocess, tarfile, pathlib, urllib.request
 from . import log
 
 LLAMA = os.environ.get("LLAMA_BUILD", "b13604")          # pinned: a new build must not break an unattended run
-REPO = os.environ.get("LLM_REPO") or "ggml-org/gpt-oss-20b-GGUF"
-FILE = os.environ.get("LLM_FILE") or "gpt-oss-20b-MXFP4.gguf"
+REPO = os.environ.get("LLM_REPO") or "unsloth/Qwen3.6-35B-A3B-GGUF"          # best of 4 tested on 2026-12-22: strongest hooks, strictest fact check, fastest
+FILE = os.environ.get("LLM_FILE") or "Qwen3.6-35B-A3B-UD-Q2_K_XL.gguf"
 DIR = pathlib.Path(os.environ.get("LLM_DIR", pathlib.Path.home() / "llm"))
 PORT = 8089
 _srv = None
