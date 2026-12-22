@@ -2,25 +2,58 @@
                total        used        free      shared  buff/cache   available
 Mem:              15           1          12           0           2          14
 Swap:              2           0           2
-[   0.0 min] ERROR in channel owlmanac Traceback (most recent call last):
-  File "/home/runner/work/owlmanac-studio/owlmanac-studio/run.py", line 53, in main
-    for vid, s in youtube.stats(ch, ids).items():          # feedback loop: views go back into the idea prompt
-                  ^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/owlmanac-studio/owlmanac-studio/studio/youtube.py", line 39, in stats
-    c = _creds(ch)
-        ^^^^^^^^^^
-  File "/home/runner/work/owlmanac-studio/owlmanac-studio/studio/youtube.py", line 11, in _creds
-    from google.oauth2.credentials import Credentials
-ModuleNotFoundError: No module named 'google'
-
-[   0.0 min] ERROR in channel owlmanac Traceback (most recent call last):
-  File "/home/runner/work/owlmanac-studio/owlmanac-studio/run.py", line 53, in main
-    for vid, s in youtube.stats(ch, ids).items():          # feedback loop: views go back into the idea prompt
-                  ^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/owlmanac-studio/owlmanac-studio/studio/youtube.py", line 39, in stats
-    c = _creds(ch)
-        ^^^^^^^^^^
-  File "/home/runner/work/owlmanac-studio/owlmanac-studio/studio/youtube.py", line 11, in _creds
-    from google.oauth2.credentials import Credentials
-ModuleNotFoundError: No module named 'google'
+[   0.0 min] === Owlmanac: video 1
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[   1.9 min] writer ready: gpt-oss-20b-MXFP4.gguf (114s)
+[   3.7 min] writer 110s (read 399 new words at 13/s, wrote 557 at 7/s)
+[   4.7 min] writer 61s (read 526 new words at 16/s, wrote 195 at 7/s)
+[   4.7 min] guard The Last Voyage of the Taíno Ship True Historical, non-violent, no modern politics
+[   4.7 min] guard The Secret of the Antikythera Mechanism True Historical artifact, no modern science claims
+[   4.7 min] guard The First Sound of the Great Pyramid's Echo True Ancient setting, no modern content
+[   4.7 min] guard The Hidden Scroll of the Library of Alexandria True Ancient library, no modern politics
+[   4.7 min] guard The Silent Ceremony of the Maya Sun Disc True Ancient Maya ceremony, no gore
+[   4.7 min] guard The First Draft of the Rosetta Stone True Ancient scribe, no modern science
+[   4.7 min] guard The Whisper of the Viking Longboat's Helm True Viking era, no modern politics
+[   4.7 min] guard The Moment the Maya Glyphs Were Decoded True Ancient Maya decoding, no modern politics
+[   4.8 min] research The Last Voyage of the Taíno Ship -> ['Taíno', 'Taíno language', 'Catholic Encyclopedia (1913)/Pope Lando']
+[   9.6 min] writer 287s (read 2793 new words at 16/s, wrote 641 at 6/s)
+[  12.4 min] writer 169s (read 1844 new words at 16/s, wrote 337 at 7/s)
+[  12.4 min] factcheck False ['The title claims a Taíno navigator "first spots Hispaniola", implying discovery by a Taíno sailor. Sources state that the Taíno people were already inhabiting Hispaniola (Ayiti) at the time of European contact, so they did not discover the island; they were the indigenous inhabitants. The film also depicts the navigator using a polished wooden compass, yet Taíno navigation relied on stars and other natural cues, with no evidence of compass use.']
+[  12.4 min] script rejected ['The title claims a Taíno navigator "first spots Hispaniola", implying discovery by a Taíno sailor. Sources state that the Taíno people were already inhabiting Hispaniola (Ayiti) at the time of European contact, so they did not discover the island; they were the indigenous inhabitants. The film also depicts the navigator using a polished wooden compass, yet Taíno navigation relied on stars and other natural cues, with no evidence of compass use.']
+[  15.2 min] writer 167s (read 624 new words at 15/s, wrote 749 at 6/s)
+[  15.2 min] script rejected the line of s5 has 6 words, it needs 2 to 5
+[  17.2 min] writer 122s (read 437 new words at 15/s, wrote 563 at 6/s)
+[  18.6 min] writer 81s (read 534 new words at 15/s, wrote 298 at 7/s)
+[  18.6 min] factcheck False ['The title and description claim that the Taíno were first arriving on Hispaniola and that the island first appeared to the islanders, which contradicts the sources. The Taíno were the indigenous peoples of Hispaniola long before any narrative of arrival; they were already present on the island when the film’s story is set.']
+[  18.6 min] script rejected ['The title and description claim that the Taíno were first arriving on Hispaniola and that the island first appeared to the islanders, which contradicts the sources. The Taíno were the indigenous peoples of Hispaniola long before any narrative of arrival; they were already present on the island when the film’s story is set.']
+[  18.7 min] research The Secret of the Antikythera Mechanism -> ['Antikythera mechanism', 'Antikythera']
+[  23.0 min] writer 257s (read 2684 new words at 16/s, wrote 509 at 6/s)
+[  25.2 min] writer 133s (read 1802 new words at 16/s, wrote 123 at 7/s)
+[  25.2 min] factcheck True []
+[  25.2 min] plan The Last Gear: Antikythera’s Hidden Clockwork ['speech', 'action', 'speech', 'quiet', 'speech']
+[   0.0 min] === Owlmanac: video 1
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[   1.2 min] writer ready: gpt-oss-20b-MXFP4.gguf (73s)
+[   3.6 min] writer 145s (read 399 new words at 13/s, wrote 790 at 7/s)
+[   4.8 min] writer 69s (read 619 new words at 16/s, wrote 213 at 7/s)
+[   4.8 min] guard The Surrender of the Minoan Palace of Phaistos True Historical moment, no disallowed content
+[   4.8 min] guard The Last Ember of the Roman Colosseum True Historical event, no disallowed content
+[   4.8 min] guard The First Flight of the Sumerian Sky-Boat True Historical invention, no disallowed content
+[   4.8 min] guard The Silent Accord of the Maya Star-Map True Historical observation, no disallowed content
+[   4.8 min] guard The Whispered Secret of the Lost Library of Alexandria True Historical setting, no disallowed content
+[   4.8 min] guard The First Stone Bridge of the Inca Empire True Historical construction, no disallowed content
+[   4.8 min] guard The Whispered Farewell of the Viking Berserker True Historical cultural moment, no disallowed content
+[   4.8 min] guard The First Spark of the Black Death Plague True Historical event, no disallowed content
+[   4.9 min] research The Surrender of the Minoan Palace of Phaistos -> ['Modern history of Knossos', 'Crete']
+[   9.7 min] writer 289s (read 2772 new words at 15/s, wrote 641 at 6/s)
+[   9.7 min] ERROR in channel owlmanac Traceback (most recent call last):
+  File "/home/runner/work/owlmanac-studio/owlmanac-studio/run.py", line 60, in main
+    one_video(slug, ch, state, dry)
+  File "/home/runner/work/owlmanac-studio/owlmanac-studio/run.py", line 18, in one_video
+    try: plan, sources = write.plan_video(ch, history)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/owlmanac-studio/owlmanac-studio/studio/write.py", line 110, in plan_video
+    plan.setdefault("characters", {})[ch["host"]["id"]] = ch["host"]["look"]; plan["host"] = ch["host"]
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+TypeError: list indices must be integers or slices, not str
 

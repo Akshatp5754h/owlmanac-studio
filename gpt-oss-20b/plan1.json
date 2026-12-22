@@ -1,0 +1,116 @@
+{
+ "plan": {
+  "title": "The Last Gear: Antikythera’s Hidden Clockwork",
+  "look": "Portrait, 50mm, natural diffused light, warm tones, 9:16 aspect",
+  "characters": {
+   "owl": "a real great horned owl with tall feathered ear tufts, large orange-amber eyes, a grey hooked beak, mottled brown, cream and black feathers, photographed like a wildlife film, no clothes, no spectacles",
+   "engineer": "Ancient Greek engineer, male, 35‑40, olive skin, short dark hair, linen tunic, bronze tools"
+  },
+  "shots": [
+   {
+    "name": "s1",
+    "kind": "speech",
+    "characters": [
+     "owl"
+    ],
+    "seconds": 3.2,
+    "still": "Owl perched on a weathered stone ledge overlooking a dim workshop, morning light filtering through cracks",
+    "move": "None",
+    "Audio": "\"Witness the final turn of history.\"",
+    "line": "Witness the final turn of history.",
+    "show": 2.0
+   },
+   {
+    "name": "s2",
+    "kind": "action",
+    "characters": [
+     "engineer"
+    ],
+    "seconds": 4.05,
+    "still": "Close‑up of engineer’s hand grasping the largest gear, brass teeth gleaming",
+    "move": "Slow upward dolly revealing the full mechanism inside the workshop",
+    "Audio": "",
+    "line": "",
+    "show": 4.05,
+    "ends_on": "s4"
+   },
+   {
+    "name": "s3",
+    "kind": "speech",
+    "characters": [
+     "owl"
+    ],
+    "seconds": 2.6,
+    "still": "Owl again on the ledge, eyes fixed on the scene, head slightly turned",
+    "move": "None",
+    "Audio": "\"The gears will sing.\"",
+    "line": "The gears will sing.",
+    "show": 0
+   },
+   {
+    "name": "s4",
+    "kind": "quiet",
+    "characters": [
+     "engineer"
+    ],
+    "seconds": 2.55,
+    "still": "Wide shot of the workshop, the engineer turning the last gear; the mechanism clicks into motion, light sparks",
+    "move": "None",
+    "Audio": "Clicking gears, faint metallic clink",
+    "line": "",
+    "show": 1.75
+   },
+   {
+    "name": "s5",
+    "kind": "speech",
+    "characters": [
+     "owl"
+    ],
+    "seconds": 2.3,
+    "still": "Owl perched on the same ledge, gaze steady, wings slightly folded",
+    "move": "None",
+    "Audio": "\"History turns.\"",
+    "line": "History turns.",
+    "show": 2.2
+   }
+  ],
+  "connected": true,
+  "description": "In a dim ancient workshop, a Greek engineer turns the final gear of the legendary Antikythera mechanism, guided by the wise Owlmanac. Experience the moment history awakens, captured in photoreal detail.",
+  "used_sources": [
+   "S1"
+  ],
+  "tags": [
+   "Antikythera",
+   "AncientGreek",
+   "Mechanism",
+   "History",
+   "Owlmanac"
+  ],
+  "aspect": "9:16",
+  "host": {
+   "id": "owl",
+   "look": "a real great horned owl with tall feathered ear tufts, large orange-amber eyes, a grey hooked beak, mottled brown, cream and black feathers, photographed like a wildlife film, no clothes, no spectacles",
+   "role": "it sits on an old book, a ship's rail or a stone ledge at the scene of the story and looks straight into the camera",
+   "image": "https://raw.githubusercontent.com/Akshatp5754h/owlmanac-studio/main/brand/owl-host-clean.png",
+   "voice": "a warm, deep, unhurried British male narrator's voice"
+  },
+  "idea": {
+   "title": "The Secret of the Antikythera Mechanism",
+   "logline": "A Greek engineer, in the dim workshop, turns the last gear of the Antikythera mechanism, feeling triumph as the device clicks into life.",
+   "why_viral": "Reveals ancient engineering marvel; triumph inspires curiosity about lost tech.",
+   "search_terms": [
+    "Antikythera"
+   ]
+  }
+ },
+ "sources": [
+  {
+   "title": "Antikythera mechanism",
+   "url": "https://en.wikipedia.org/wiki/Antikythera_mechanism"
+  },
+  {
+   "title": "Antikythera",
+   "url": "https://en.wikipedia.org/wiki/Antikythera"
+  }
+ ]
+}
