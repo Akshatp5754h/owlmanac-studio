@@ -4,149 +4,120 @@ Mem:              15           1          12           0           2          14
 Swap:              2           0           2
 [   0.0 min] === Owlmanac: video 1
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-[   1.2 min] writer ready: Qwen3.6-35B-A3B-UD-Q2_K_XL.gguf (72s)
-[   2.6 min] writer 81s (read 430 new words at 45/s, wrote 725 at 10/s)
-[   3.2 min] writer 39s (read 505 new words at 46/s, wrote 285 at 10/s)
-[   3.2 min] guard The Dancing Plague of 1518 True Fits niche: historical event, cinematic potential, no modern politics or gore.
-[   3.2 min] guard The Great Stink of London True Fits niche: historical event, cinematic potential, no modern politics or gore.
-[   3.2 min] guard The Man Who Saved the Shakespeare First Folio True Fits niche: historical anecdote, cinematic potential, no modern politics or gore.
-[   3.2 min] guard The Exploding Tree of New Jersey False Violates niche: focuses on a bizarre natural phenomenon rather than human history, civilizations, or
-[   3.2 min] guard The Phantom Time Hypothesis Event: The Coronation of Henry VII False Violates niche: promotes pseudoscience (Phantom Time Hypothesis) which contradicts factual historica
-[   3.2 min] guard The Year Without a Summer True Fits niche: historical event, cinematic potential, no modern politics or gore.
-[   3.3 min] research The Dancing Plague of 1518 -> ['Dancing plague of 1518', 'Dancing mania']
-[   4.0 min] writer 43s (read 1965 new words at 48/s, wrote 22 at 10/s)
-[   4.0 min] article True Dancing plague of 1518 in Strasbourg
-[   6.2 min] writer 131s (read 1627 new words at 45/s, wrote 867 at 9/s)
-[   7.2 min] writer 62s (read 923 new words at 46/s, wrote 390 at 9/s)
-[   7.2 min] factcheck {'description': '"This short film explores the terrifying historical event through the lens of the Owlmanac owl, revealing how a single woman\'s convulsive start led to a fatal ep" is invented; the sources say: Frau Troffea had started dancing... baffled physicians and authorities alike', 's5': '"They danced until they died." is contradicted; the sources say: There is controversy concerning the number of deaths, but the total is unknown... There do not appear to be any sources related to the events that make note of any fatalities.'}
-[   7.6 min] writer 27s (read 725 new words at 43/s, wrote 99 at 10/s)
-[   7.6 min] repaired {'description': 'In July 1518, Strasbourg was gripped by a mysterious dancing plague where hundreds danced uncontrollably for days. Historians remain divided over whether this epidemic claimed any lives.', 's5': 'Their fate remains unknown.'}
-[   8.1 min] writer 28s (read 491 new words at 45/s, wrote 164 at 10/s)
-[   8.1 min] factcheck passed
-[   8.9 min] writer 45s (read 572 new words at 42/s, wrote 294 at 9/s)
-[   9.1 min] writer 11s (read 292 new words at 37/s, wrote 37 at 10/s)
-[   9.1 min] lines They danced until their feet bled in 1518. / One woman started it all. / Their fate remains unknown. | editor: Version 5 uses active voice, specific imagery (bleeding feet), and a clear narrative arc in under 10 seconds.
-[   9.3 min] writer 17s (read 438 new words at 43/s, wrote 71 at 10/s)
-[   9.3 min] review 7.2 ok {'fault': "The description explicitly states the owl is the storyteller but provides no visual or auditory cue for the owl's presence, creating a disconnect between the intended narrator and the described footage.", 'one_story': True, 'good_english': True, 'hook': 8, 'clear': 7, 'ending': 6}
-[   9.3 min] story 1 7.2 The Dancing Plague of 1518: Strasbourg's Fatal Rhythm
-[   9.4 min] research The Great Stink of London -> ['Great Stink', 'Joseph Bazalgette']
-[  10.2 min] writer 45s (read 2046 new words at 48/s, wrote 20 at 10/s)
-[  10.2 min] article True Great Stink of 1858
-[  12.4 min] writer 136s (read 1627 new words at 45/s, wrote 890 at 9/s)
-[  12.8 min] writer 20s (read 598 new words at 42/s, wrote 53 at 9/s)
-[  12.8 min] repaired {'s5': 'Bazalgette saved millions.'}
-[  13.6 min] writer 52s (read 785 new words at 43/s, wrote 311 at 9/s)
-[  13.6 min] factcheck {'description': '"In July 1858, the Great Stink forced Parliament to suspend business as the Thames became a sewer." is invented; the sources say: nothing', 's5': '"Bazalgette saved millions." is invented; the sources say: saved more lives than the efforts of any other Victorian official'}
-[  14.0 min] writer 21s (read 295 new words at 37/s, wrote 119 at 9/s)
-[  14.0 min] repaired {'description': "The Thames reeked with untreated waste during the 1858 heatwave. Joseph Bazalgette's sewer system ended the cholera outbreaks.", 's5': 'Bazalgette saved millions.'}
-[  14.4 min] writer 28s (read 329 new words at 39/s, wrote 181 at 9/s)
-[  14.4 min] factcheck {'s5': '"Bazalgette saved millions." is invented; the sources say: his actions are thought to have saved more lives than the efforts of any other Victorian official'}
-[  14.7 min] writer 14s (read 241 new words at 36/s, wrote 68 at 9/s)
-[  14.7 min] repaired {'s5': 'Bazalgette saved the most lives.'}
-[  14.9 min] writer 14s (read 293 new words at 38/s, wrote 56 at 9/s)
-[  14.9 min] factcheck {'s5': '"Bazalgette saved the most lives." is contradicted; the sources say: his actions are thought to have saved more lives than the efforts of any other Victorian official'}
-[  15.1 min] writer 12s (read 246 new words at 36/s, wrote 54 at 9/s)
-[  15.1 min] repaired {'s5': 'Victorian hero indeed'}
-[  15.3 min] writer 14s (read 287 new words at 38/s, wrote 63 at 10/s)
-[  15.3 min] factcheck passed
-[  16.0 min] writer 41s (read 421 new words at 43/s, wrote 290 at 9/s)
-[  16.2 min] writer 10s (read 299 new words at 37/s, wrote 21 at 10/s)
-[  16.2 min] lines Twenty thousand lives depended on it. / Sewers carried effluent away. / The stench stopped. | editor: high stakes, clear cause-effect, strong ending
-[  16.7 min] writer 30s (read 660 new words at 42/s, wrote 131 at 9/s)
-[  16.7 min] factcheck {'s1': '"Twenty thousand lives depended on it." is invented; the sources say: nothing'}
-[  16.9 min] writer 12s (read 275 new words at 36/s, wrote 42 at 10/s)
-[  16.9 min] lines Cesspits leaked poisonous gases upward. / Engineer built interconnecting tubes. / Death retreated. | editor: Version 2 offers the clearest cause-and-effect narrative with strong active verbs and a definitive resolution, making it instantly understandable and compelling
-[  17.3 min] writer 25s (read 515 new words at 45/s, wrote 130 at 9/s)
-[  17.3 min] factcheck {'s3': '"Engineer built interconnecting tubes." is contradicted; the sources say: interconnecting sewers'}
-[  17.6 min] writer 19s (read 434 new words at 42/s, wrote 88 at 10/s)
-[  17.6 min] review 3.8 REJECTED {'fault': "The visual narrative is historically inaccurate and confusing; the 'lime-soaked curtain' in Parliament windows is a specific detail for the Great Stink but does not visually convey the Thames as a sewer or the scale of the crisis, and the '", 'one_story': False, 'good_english': True, 'hook': 4, 'clear': 3, 'ending': 4}
-[  17.6 min] script rejected The visual narrative is historically inaccurate and confusing; the 'lime-soaked curtain' in Parliament windows is a specific detail for the Great Stink but does not visually convey the Thames as a sewer or the scale of the crisis, and the '
-[  20.0 min] writer 139s (read 1334 new words at 43/s, wrote 957 at 9/s)
-[  20.3 min] writer 23s (read 311 new words at 38/s, wrote 135 at 9/s)
-[  20.3 min] repaired {'s1': 'The Thames became an open sewer.', 's5': 'Nine million lives saved today.'}
-[  21.3 min] writer 61s (read 797 new words at 43/s, wrote 379 at 9/s)
-[  21.3 min] factcheck {'s5': '"Nine million lives saved today." is contradicted; the sources say: servicing a city that has grown to a population of over nine million'}
-[  21.6 min] writer 13s (read 253 new words at 36/s, wrote 57 at 9/s)
-[  21.6 min] repaired {'s5': 'Serving nine million people.'}
-[  21.8 min] writer 14s (read 305 new words at 39/s, wrote 56 at 9/s)
-[  21.8 min] factcheck passed
-[  22.6 min] writer 46s (read 501 new words at 45/s, wrote 313 at 9/s)
-[  22.8 min] writer 12s (read 326 new words at 37/s, wrote 33 at 9/s)
-[  22.8 min] lines The Thames became an open sewer. / Engineer Bazalgette built a subterranean miracle. / Serving nine million people. | editor: Strongest narrative arc with clear cause-and-effect; ends on a definitive, satisfying resolution.
-[  23.1 min] writer 20s (read 514 new words at 43/s, wrote 78 at 10/s)
-[  23.1 min] review 4.8 REJECTED {'fault': "The visual metaphor of the lime-soaked curtain is confusing and does not clearly convey the 'open sewer' or 'Great Stink' concept; it feels arbitrary and disconnected from the historical reality of the Thames.", 'one_story': False, 'good_english': True, 'hook': 4, 'clear': 6, 'ending': 5}
-[  23.1 min] script rejected The visual metaphor of the lime-soaked curtain is confusing and does not clearly convey the 'open sewer' or 'Great Stink' concept; it feels arbitrary and disconnected from the historical reality of the Thames.
-[  23.2 min] research The Man Who Saved the Shakespeare First Folio -> ['John Heminges and Henry Condell Memorial']
-[  23.5 min] writer 15s (read 555 new words at 43/s, wrote 23 at 9/s)
-[  23.5 min] article False Memorial to Heminges and Condell
-[  24.1 min] research The Year Without a Summer -> ['Year Without a Summer', '1815 eruption of Mount Tambora']
-[  24.9 min] writer 45s (read 2006 new words at 48/s, wrote 24 at 9/s)
-[  24.9 min] article True Year Without a Summer 1816
-[  27.1 min] writer 133s (read 1627 new words at 43/s, wrote 828 at 9/s)
-[  27.4 min] writer 20s (read 590 new words at 40/s, wrote 42 at 9/s)
-[  27.4 min] repaired {'s5': 'A frozen world.'}
-[  28.5 min] writer 65s (read 766 new words at 42/s, wrote 419 at 9/s)
-[  28.5 min] factcheck {'description': '"In 1816, a volcanic winter brought snow to New England in July." is contradicted; the sources say: Summer temperatures in Europe that year were the coldest... In the eastern United States... unusual cold and frost throughout the summer months. Crops failed in regions such as New England', 's1': '"Snow fell in July across the land" is contradicted; the sources say: nothing'}
-[  28.9 min] writer 21s (read 340 new words at 38/s, wrote 111 at 9/s)
-[  28.9 min] repaired {'description': 'The 1815 eruption of Mount Tambora triggered a global volcanic winter in 1816. Unprecedented cold and frost devastated crops across Europe and North America.', 's1': 'Frost covered fields during midsummer days'}
-[  29.4 min] writer 30s (read 369 new words at 39/s, wrote 182 at 9/s)
-[  29.4 min] factcheck passed
-[  30.1 min] writer 41s (read 428 new words at 42/s, wrote 280 at 9/s)
-[  30.2 min] writer 10s (read 268 new words at 34/s, wrote 18 at 10/s)
-[  30.2 min] lines Snow fell on green leaves in July / Tambora swallowed the sun / Winter never left | editor: Strongest imagery and narrative arc
-[  30.8 min] writer 36s (read 665 new words at 41/s, wrote 179 at 9/s)
-[  30.8 min] factcheck {'s1': '"Snow fell on green leaves in July" is contradicted; the sources say: Summer snowfall or otherwise mixed precipitation was reported in various locations in Jiangxi and Anhui. In Taiwan, snow was reported in Hsinchu and Miaoli', 's5': '"Winter never left" is contradicted; the sources say: Summer temperatures in Europe that year were the coldest of any on record between 1766 and 2000'}
-[  31.0 min] writer 11s (read 199 new words at 38/s, wrote 50 at 9/s)
-[  31.0 min] lines New England buried in snow / Eruption stole the heat / Ice held fast | editor: Version 2 uses strong active verbs ('buried', 'stole') and clear imagery ('New England buried in snow') that immediately conveys the scale and impact of the 181
-[  31.5 min] writer 29s (read 514 new words at 44/s, wrote 158 at 9/s)
-[  31.5 min] factcheck {'s1': '"New England buried in snow" is invented; the sources say: Summer snowfall or otherwise mixed precipitation was reported in various locations in Jiangxi and Anhui. In Taiwan, snow was reported in Hsinchu and Miaoli'}
-[  31.8 min] writer 18s (read 407 new words at 39/s, wrote 68 at 9/s)
-[  31.8 min] review 6.0 ok {'fault': 'The prompt specifies an owl as the storyteller but provides no visual or audio cue for the owl, creating a disconnect between the intended narrator and the described visuals.', 'one_story': True, 'good_english': True, 'hook': 6, 'clear': 7, 'ending': 5}
-[  31.8 min] story 2 6.0 Snow in July: The Year Without a Summer
-[  33.0 min] writer 71s (read 388 new words at 43/s, wrote 565 at 9/s)
-[  33.4 min] writer 28s (read 393 new words at 39/s, wrote 169 at 10/s)
-[  33.4 min] guard The Dog That Saved Antarctica True Fits niche of historic moments and fits constraints
-[  33.4 min] guard The Messenger of the Champa True Fits niche of lost civilizations and historic legends
-[  33.4 min] guard The Lost City of the Jungle True Fits niche of lost civilisations and exploration
-[  33.4 min] guard The Caribbean Rescue True Fits niche of historic voyages and survival stories
-[  33.4 min] guard The Ghost Ship of Japan True Fits niche of historic legends and mysterious events
-[  33.4 min] guard The Prague Disaster True Fits niche of historic inventions and engineering moments
-[  33.5 min] research The Dog That Saved Antarctica -> ['Balto', 'Balto-Slavic languages']
-[  34.3 min] writer 48s (read 2055 new words at 46/s, wrote 32 at 9/s)
-[  34.3 min] article False Balto's role in the 1925 serum run to Nome, Alaska
-[  34.4 min] research The Messenger of the Champa -> ['Champa', 'Chams']
-[  35.2 min] writer 47s (read 2065 new words at 47/s, wrote 21 at 9/s)
-[  35.2 min] article False Champa kingdom history and culture
-[  35.2 min] research The Lost City of the Jungle -> ['Angkor Wat', 'Angkor']
-[  36.2 min] writer 60s (read 2115 new words at 38/s, wrote 20 at 6/s)
-[  36.2 min] article True Angkor Wat temple complex
-[  38.6 min] writer 142s (read 1627 new words at 41/s, wrote 762 at 7/s)
-[  38.9 min] writer 22s (read 609 new words at 38/s, wrote 49 at 9/s)
-[  38.9 min] repaired {'s5': 'His mausoleum stands eternal.'}
-[  40.0 min] writer 62s (read 777 new words at 40/s, wrote 334 at 8/s)
-[  40.0 min] factcheck {'s3': '"Suryavarman II chose the direction of death." is invented; the sources say: nothing'}
-[  40.2 min] writer 16s (read 254 new words at 34/s, wrote 71 at 8/s)
-[  40.2 min] repaired {'s3': 'Westward orientation signals his mausoleum.'}
-[  40.5 min] writer 16s (read 315 new words at 35/s, wrote 52 at 7/s)
-[  40.5 min] factcheck {'s3': '"Westward orientation signals his mausoleum." is contradicted; the sources say: Unlike most Angkorian temples, it is oriented toward the west.'}
-[  40.8 min] writer 16s (read 266 new words at 33/s, wrote 64 at 8/s)
-[  40.8 min] repaired {'s3': 'A westward orientation honors his memory.'}
-[  41.0 min] writer 15s (read 313 new words at 37/s, wrote 50 at 8/s)
-[  41.0 min] factcheck passed
-[  41.9 min] writer 50s (read 433 new words at 41/s, wrote 320 at 8/s)
-[  42.1 min] writer 17s (read 302 new words at 30/s, wrote 47 at 7/s)
-[  42.1 min] lines Most temples face east, but this one faces west. / A westward orientation honors his memory. / His mausoleum stands eternal. | editor: Version 3 offers the clearest hook with a direct contrast (east vs west), maintains perfect clarity for novices, avoids repetition, and ends with a strong, evoc
-[  42.6 min] writer 26s (read 432 new words at 33/s, wrote 76 at 6/s)
-[  42.6 min] review 5.2 REJECTED {'fault': 'The visual of a living King standing on the roof contradicts the premise that the temple is his mausoleum (a place for the dead), creating a logical inconsistency rather than a symbolic representation.', 'one_story': False, 'good_english': True, 'hook': 6, 'clear': 4, 'ending': 5}
-[  42.6 min] script rejected The visual of a living King standing on the roof contradicts the premise that the temple is his mausoleum (a place for the dead), creating a logical inconsistency rather than a symbolic representation.
-[  45.4 min] writer 168s (read 1323 new words at 36/s, wrote 838 at 6/s)
-[  46.7 min] writer 78s (read 529 new words at 29/s, wrote 338 at 6/s)
-[  46.7 min] factcheck passed
-[  47.6 min] writer 59s (read 438 new words at 28/s, wrote 300 at 7/s)
-[  48.0 min] writer 22s (read 314 new words at 20/s, wrote 32 at 5/s)
-[  48.0 min] lines A king built this for his dead body. / He never expected to live here. / Stone outlived the empire. | editor: Strongest hook, clear imagery, perfect grammar, cohesive narrative arc, powerful ending.
-[  48.7 min] writer 41s (read 450 new words at 26/s, wrote 89 at 4/s)
-[  48.7 min] review 4.8 REJECTED {'fault': "The voiceover 'A king built this for his dead body' is historically inaccurate and misleading; Suryavarman II commissioned Angkor Wat as a Hindu temple dedicated to Vishnu and as his mausoleum, but the phrasing reduces a complex religious, ", 'one_story': False, 'good_english': True, 'hook': 4, 'clear': 6, 'ending': 5}
-[  48.7 min] script rejected The voiceover 'A king built this for his dead body' is historically inaccurate and misleading; Suryavarman II commissioned Angkor Wat as a Hindu temple dedicated to Vishnu and as his mausoleum, but the phrasing reduces a complex religious, 
-[  48.7 min] best of 2 stories: 7.2 The Dancing Plague of 1518: Strasbourg's Fatal Rhythm
-[  48.7 min] plan The Dancing Plague of 1518: Strasbourg's Fatal Rhythm ['speech', 'action', 'speech', 'quiet', 'speech']
+[   0.6 min] writer ready: Qwen3.6-35B-A3B-UD-Q2_K_XL.gguf (37s)
+[   2.1 min] writer 92s (read 431 new words at 25/s, wrote 610 at 8/s)
+[   2.9 min] writer 46s (read 372 new words at 25/s, wrote 248 at 8/s)
+[   2.9 min] guard The Man Who Saved Chicago From Fire True Fits niche of historical legend and cinematic storytelling
+[   2.9 min] guard The Dog Who Saved an Army False Unverified anecdote lacks historical basis for factual niche
+[   2.9 min] guard The Man Who Stopped WWI True Represents a known historical legend fitting the theme
+[   2.9 min] guard The Great Emu War Defeat False Violates strictness by presenting debunked myth as fact
+[   2.9 min] guard The Astronaut Who Swallowed His Medal False Physically impossible and lacks historical basis
+[   2.9 min] guard The Woman Who Led the Navy True Fits niche of lost civilizations or historic legends if based on a specific figure like Boudica
+[   2.9 min] research The Man Who Saved Chicago From Fire -> []
+[   2.9 min] no article of its own, next idea
+[   3.1 min] research The Man Who Stopped WWI -> ['Christmas truce', '2023 Russian Christmas truce proposal']
+[   4.3 min] writer 71s (read 1903 new words at 28/s, wrote 20 at 8/s)
+[   4.3 min] article True Christmas truce of 1914
+[   7.5 min] writer 192s (read 1670 new words at 26/s, wrote 939 at 7/s)
+[   8.8 min] writer 81s (read 910 new words at 26/s, wrote 358 at 8/s)
+[   8.8 min] factcheck {'s1': '"Soldiers laid down their guns." is invented; the sources say: unofficial ceasefires... Hostilities continued in some sectors'}
+[   9.1 min] writer 19s (read 217 new words at 20/s, wrote 63 at 8/s)
+[   9.1 min] repaired {'s1': 'Unofficial truces spread along the front.'}
+[   9.5 min] writer 21s (read 283 new words at 24/s, wrote 67 at 8/s)
+[   9.5 min] factcheck passed
+[  10.5 min] writer 59s (read 472 new words at 27/s, wrote 308 at 7/s)
+[  10.7 min] writer 17s (read 310 new words at 23/s, wrote 31 at 8/s)
+[  10.7 min] lines German soldiers placed lit candles on their trenches / British troops answered with their own carols / Silence fell completely | editor: Strongest visual hook with candles, clear narrative arc, natural phrasing, and powerful emotional ending
+[  11.5 min] writer 44s (read 693 new words at 25/s, wrote 131 at 8/s)
+[  11.5 min] factcheck {'s5': '"Silence fell completely" is contradicted; the sources say: Hostilities continued in some sectors'}
+[  11.8 min] writer 18s (read 286 new words at 23/s, wrote 45 at 8/s)
+[  11.8 min] lines German carolers sang Silent Night across the lines / British soldiers joined in harmony / Hate vanished instantly | editor: Version 4 uses specific sensory details (carolers, Silent Night) to instantly hook the viewer, clearly explains the event without prior knowledge, flows with a 
+[  12.4 min] writer 39s (read 515 new words at 26/s, wrote 152 at 8/s)
+[  12.4 min] factcheck {'s1': '"German carolers sang Silent Night across the lines" is invented; the sources say: The Germans placed candles on their trenches and on Christmas trees, then continued the celebration by singing Christmas carols. The British responded by singing carols of their own.'}
+[  13.0 min] writer 32s (read 521 new words at 26/s, wrote 81 at 7/s)
+[  13.0 min] review 4.8 REJECTED {'fault': "The narrative structure is disjointed and lacks a clear chronological or thematic arc; the owl's opening statement about truces spreading is immediately followed by a specific visual of a single encounter without establishing context, and '", 'one_story': True, 'good_english': True, 'hook': 4, 'clear': 6, 'ending': 5}
+[  13.0 min] script rejected The narrative structure is disjointed and lacks a clear chronological or thematic arc; the owl's opening statement about truces spreading is immediately followed by a specific visual of a single encounter without establishing context, and '
+[  15.5 min] writer 152s (read 1327 new words at 26/s, wrote 715 at 7/s)
+[  16.7 min] writer 72s (read 628 new words at 25/s, wrote 352 at 8/s)
+[  16.7 min] factcheck {'s1': '"Men traded cigarettes, not bullets." is invented; the sources say: nothing'}
+[  17.0 min] writer 22s (read 306 new words at 22/s, wrote 62 at 8/s)
+[  17.0 min] repaired {'s1': 'Soldiers crossed trenches to exchange seasonal greetings'}
+[  17.4 min] writer 23s (read 375 new words at 25/s, wrote 63 at 8/s)
+[  17.4 min] factcheck passed
+[  18.4 min] writer 57s (read 482 new words at 27/s, wrote 289 at 7/s)
+[  18.7 min] writer 16s (read 309 new words at 24/s, wrote 26 at 8/s)
+[  18.7 min] lines One hundred thousand men laid down their rifles. / They played football in the mud. / War stopped for an hour. | editor: Specific numbers and action create instant visual clarity and emotional impact without jargon
+[  19.2 min] writer 32s (read 291 new words at 24/s, wrote 140 at 7/s)
+[  19.2 min] factcheck {'s3': '"They played football in the mud." is invented; the sources say: They also played football against each other.', 's5': '"War stopped for an hour." is invented; the sources say: nothing'}
+[  19.5 min] writer 16s (read 282 new words at 22/s, wrote 28 at 8/s)
+[  19.5 min] lines Men crawled into no man's land together. / Strangers became friends. / The truce ended. | editor: Version 3 offers the clearest narrative arc with active verbs and a definitive ending.
+[  20.0 min] writer 30s (read 288 new words at 24/s, wrote 125 at 7/s)
+[  20.0 min] factcheck passed
+[  20.4 min] writer 27s (read 420 new words at 25/s, wrote 81 at 8/s)
+[  20.4 min] review 3.0 REJECTED {'fault': "The visual narrative contradicts the voiceover by showing a single soldier alone in no-man's land while the text claims men crawled together and strangers became friends.", 'one_story': False, 'good_english': True, 'hook': 3, 'clear': 2, 'ending': 4}
+[  20.4 min] script rejected The visual narrative contradicts the voiceover by showing a single soldier alone in no-man's land while the text claims men crawled together and strangers became friends.
+[  20.4 min] research The Woman Who Led the Navy -> []
+[  20.4 min] no article of its own, next idea
+[  22.1 min] writer 98s (read 394 new words at 27/s, wrote 638 at 8/s)
+[  22.9 min] writer 49s (read 456 new words at 26/s, wrote 247 at 8/s)
+[  22.9 min] guard The Battle of the Ships True Fits niche of little-known historical moments and fits all constraints.
+[  22.9 min] guard The Dancing Plague of 1518 True Classic historical mystery fitting the niche and constraints.
+[  22.9 min] guard The Great Emu War True Well-known but obscure historical event fitting the niche and constraints.
+[  22.9 min] guard The Year Without a Summer True Historical event illustrating nature's impact, fits niche and constraints.
+[  22.9 min] guard The Holloway Going-Up False Unexplained disappearance lacks the historical context or resolution typical of the niche.
+[  22.9 min] guard The Tanganyika Laughter Epidemic True Historical mystery fitting the niche and constraints.
+[  22.9 min] research The Battle of the Ships -> []
+[  22.9 min] no article of its own, next idea
+[  23.0 min] research The Dancing Plague of 1518 -> ['Dancing plague of 1518', 'Dancing mania']
+[  24.2 min] writer 76s (read 1961 new words at 27/s, wrote 22 at 7/s)
+[  24.2 min] article True Dancing plague of 1518 in Strasbourg
+[  27.6 min] writer 199s (read 1670 new words at 26/s, wrote 930 at 7/s)
+[  28.1 min] writer 32s (read 615 new words at 24/s, wrote 46 at 7/s)
+[  28.1 min] repaired {'s5': 'Still a mystery.'}
+[  29.6 min] writer 89s (read 793 new words at 26/s, wrote 420 at 7/s)
+[  29.6 min] factcheck {'s1': '"Hundreds danced until they died in 1518 Strasbourg." is contradicted; the sources say: There is controversy concerning the number of deaths, but the total is unknown... There do not appear to be any sources related to the events that make note of any fatalities.'}
+[  30.0 min] writer 24s (read 270 new words at 22/s, wrote 75 at 6/s)
+[  30.0 min] repaired {'s1': 'Hundreds danced uncontrollably for weeks.'}
+[  30.3 min] writer 20s (read 299 new words at 23/s, wrote 54 at 7/s)
+[  30.3 min] factcheck passed
+[  31.3 min] writer 58s (read 452 new words at 26/s, wrote 291 at 7/s)
+[  31.6 min] writer 21s (read 310 new words at 22/s, wrote 48 at 8/s)
+[  31.6 min] lines Hundreds danced uncontrollably for weeks. / Stress caused this collective madness. / Still a mystery. | editor: Version 3 offers the clearest context ('hundreds', 'weeks') and a compelling modern explanation ('stress') while maintaining a strong, intriguing closing ('myst
+[  32.2 min] writer 33s (read 496 new words at 24/s, wrote 98 at 8/s)
+[  32.2 min] review 6.0 ok {'fault': "The owl's opening statement 'Hundreds danced uncontrollably for weeks' is factually inaccurate regarding the duration (the event lasted only about four to seven days) and misrepresents the scale as an immediate static fact rather than a nas", 'one_story': True, 'good_english': True, 'hook': 6, 'clear': 7, 'ending': 5}
+[  32.2 min] story 1 6.0 The Dancing Plague of 1518: Strasbourg
+[  32.3 min] research The Great Emu War -> ['Emu War']
+[  33.3 min] writer 62s (read 1606 new words at 27/s, wrote 15 at 7/s)
+[  33.3 min] article True Great Emu War
+[  36.7 min] writer 203s (read 1670 new words at 26/s, wrote 956 at 7/s)
+[  37.2 min] writer 32s (read 603 new words at 24/s, wrote 52 at 7/s)
+[  37.2 min] repaired {'s5': 'Emus proved too tough.'}
+[  38.6 min] writer 85s (read 818 new words at 25/s, wrote 368 at 7/s)
+[  38.6 min] factcheck passed
+[  39.8 min] writer 70s (read 765 new words at 25/s, wrote 291 at 7/s)
+[  40.1 min] writer 20s (read 311 new words at 20/s, wrote 38 at 8/s)
+[  40.1 min] lines Veterans begged the army for guns. / The birds split and scattered. / The gunners lost their dignity. | editor: Strongest hook with 'begged' and 'guns', clear narrative arc, natural phrasing, ends on punchy emotional note
+[  40.9 min] writer 50s (read 685 new words at 25/s, wrote 154 at 7/s)
+[  40.9 min] factcheck {'s5': '"The gunners lost their dignity." is contradicted; the sources say: Meredith\'s official report noted that his men had suffered no casualties, except for their dignity.'}
+[  41.2 min] writer 18s (read 286 new words at 22/s, wrote 36 at 8/s)
+[  41.2 min] lines Soldiers hunted emus with Lewis guns. / The birds outsmarted them. / The army gave up. | editor: Strongest hook with 'soldiers vs emus', clear narrative arc, natural phrasing, no repetition, powerful ending
+[  41.9 min] writer 37s (read 516 new words at 26/s, wrote 130 at 7/s)
+[  41.9 min] factcheck passed
+[  42.4 min] writer 34s (read 520 new words at 24/s, wrote 98 at 8/s)
+[  42.4 min] review 4.8 REJECTED {'fault': "The visual narrative contradicts the historical premise of a military campaign by depicting a single soldier in mud with binoculars and an emu 'dismissing' him, reducing a complex logistical failure to a cartoonish duel rather than showing ", 'one_story': True, 'good_english': True, 'hook': 6, 'clear': 4, 'ending': 3}
+[  42.4 min] script rejected The visual narrative contradicts the historical premise of a military campaign by depicting a single soldier in mud with binoculars and an emu 'dismissing' him, reducing a complex logistical failure to a cartoonish duel rather than showing 
+[  45.8 min] writer 204s (read 1390 new words at 25/s, wrote 1000 at 7/s)
+[  47.1 min] writer 74s (read 751 new words at 25/s, wrote 301 at 7/s)
+[  47.1 min] factcheck {'s2': '"Picture: Extreme close-up of Sergeant McMurray\'s hand gripping the trigger of a Lewis gun, dusty khaki sleeve visible. Slow pull back and rise from the gun barr" is invented; the sources say: nothing', 's4': '"Picture: Wide vertical shot of Campion district wheatfield, Sergeant McMurray and Gunner O\'Halloran standing apart looking frustrated, emus scattered in small a" is invented; the sources say: nothing'}
+[  47.8 min] writer 44s (read 728 new words at 25/s, wrote 112 at 7/s)
+[  47.8 min] repaired {'s2': 'picture', 's4': 'picture'}
+[  48.3 min] writer 27s (read 336 new words at 23/s, wrote 88 at 7/s)
+[  48.3 min] factcheck passed
+[  49.2 min] writer 59s (read 381 new words at 25/s, wrote 308 at 7/s)
+[  49.5 min] writer 17s (read 328 new words at 22/s, wrote 19 at 8/s)
+[  49.5 min] lines The army lost a war to birds. / Guerrilla tactics defeated the guns. / War concluded with fences. | editor: Strongest hook and clear narrative arc
+[  50.0 min] writer 31s (read 431 new words at 24/s, wrote 87 at 7/s)
+[  50.0 min] review 4.8 REJECTED {'fault': "The visual of emus moving away contradicts the voiceover claiming 'guerrilla tactics defeated the guns', as fleeing is not a tactic that defeats weaponry; furthermore, the claim that the war concluded with fences is historically inaccurate,", 'one_story': False, 'good_english': True, 'hook': 6, 'clear': 4, 'ending': 3}
+[  50.0 min] script rejected The visual of emus moving away contradicts the voiceover claiming 'guerrilla tactics defeated the guns', as fleeing is not a tactic that defeats weaponry; furthermore, the claim that the war concluded with fences is historically inaccurate,
+[  50.0 min] best of 1 stories: 6.0 The Dancing Plague of 1518: Strasbourg
+[  50.1 min] plan The Dancing Plague of 1518: Strasbourg ['speech', 'action', 'speech', 'quiet', 'speech']
