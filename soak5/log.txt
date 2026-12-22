@@ -1,3 +1,4 @@
+bench run 8
 4
                total        used        free      shared  buff/cache   available
 Mem:              15           1          12           0           2          14
@@ -5,127 +6,74 @@ Swap:              2           0           2
 [   0.0 min] === Owlmanac: video 1
 [   0.0 min] unusual articles: 323 in the list, 323 not told yet
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-[   1.2 min] writer ready: Qwen3.6-35B-A3B-UD-Q2_K_XL.gguf (70s)
-[   2.7 min] writer 92s (read 1199 new words at 49/s, wrote 448 at 7/s)
-[   3.3 min] writer 32s (read 350 new words at 43/s, wrote 160 at 7/s)
-[   3.3 min] guard The Pope Who Quit True Fits niche of little-known historical moments
-[   3.3 min] guard The Boy Who Stayed False Unclear historical reference and lacks specific context
-[   3.3 min] guard The Welsh Surrender False Historically inaccurate and vague
-[   3.3 min] guard The Pastry War False Anachronistic and comedic rather than serious history
-[   3.3 min] guard The One Word False Abstract concept not a specific historical event
-[   3.3 min] guard The King's Distance False Vague and lacks clear historical narrative
-[   3.3 min] research The Pope Who Quit -> ['Pope Celestine V', 'Pope Celestine III']
-[   4.1 min] writer 46s (read 2175 new words at 50/s, wrote 21 at 6/s)
-[   4.1 min] article True Pope Celestine V abdication and imprisonment
-[   7.3 min] writer 192s (read 1670 new words at 46/s, wrote 913 at 6/s)
-[   8.8 min] writer 87s (read 895 new words at 47/s, wrote 425 at 6/s)
-[   8.8 min] factcheck {'description': '"Pope Celestine V was the only pontiff in history to abdicate." is contradicted; the sources say: No subsequent pope has taken the name Celestine. "This short film depicts his final walk from the Papal States into solitude at Fumone Castle, a moment of humility lost to time." is contradicted; the sources say: He was subsequently imprisoned by Boniface in the castle of Fumone... He died in prison on 19 May 1296.', 's1': '"He ruled for five months then vanished forever." is contradicted; the sources say: He died in prison on 19 May 1296.'}
-[   9.2 min] writer 28s (read 366 new words at 41/s, wrote 121 at 6/s)
-[   9.2 min] repaired {'description': 'Pope Celestine V abdicated after five months to return to his hermit life. He was imprisoned by his successor and died in captivity at Fumone Castle.', 's1': 'He abdicated the throne to return to solitude.'}
-[   9.9 min] writer 40s (read 331 new words at 40/s, wrote 204 at 6/s)
-[   9.9 min] factcheck passed
-[  10.9 min] writer 58s (read 457 new words at 46/s, wrote 304 at 6/s)
-[  11.1 min] writer 14s (read 300 new words at 39/s, wrote 42 at 7/s)
-[  11.1 min] lines He abdicated the throne to return to solitude. / He chose solitude over the throne. / History remembers only his silence. | editor: Version 2 is the only one that clearly explains the historical event (abdication) while maintaining a strong narrative arc from choice to consequence. It avoids
-[  11.5 min] writer 22s (read 491 new words at 47/s, wrote 83 at 7/s)
-[  11.5 min] review 4.8 REJECTED {'fault': 'The narrative ignores the historical tragedy of his imprisonment and death, presenting only a romanticized exit that contradicts the provided description and misleads the audience about the outcome.', 'one_story': True, 'good_english': True, 'hook': 6, 'clear': 4, 'ending': 3}
-[  11.5 min] script rejected The narrative ignores the historical tragedy of his imprisonment and death, presenting only a romanticized exit that contradicts the provided description and misleads the audience about the outcome.
-[  13.9 min] writer 145s (read 559 new words at 42/s, wrote 773 at 6/s)
-[  14.2 min] writer 22s (read 615 new words at 44/s, wrote 49 at 6/s)
-[  14.2 min] repaired {'s5': 'Two years later he died.'}
-[  15.6 min] writer 79s (read 775 new words at 46/s, wrote 388 at 6/s)
-[  15.6 min] factcheck {'description': '"Pope Celestine V was the only pope in history to voluntarily abdicate." is contradicted; the sources say: No subsequent pope has taken the name Celestine.', 's5': '"Two years later he died." is contradicted; the sources say: five months from 5 July to 13 December 1294... died in prison on 19 May 1296.'}
-[  16.0 min] writer 26s (read 334 new words at 43/s, wrote 118 at 6/s)
-[  16.0 min] repaired {'description': 'Pope Celestine V served for just five months before abdicating to return to his hermit life. He was imprisoned by Boniface VIII and died in captivity at the Castle of Fumone.', 's5': 'Five months later he died.'}
-[  16.6 min] writer 36s (read 360 new words at 42/s, wrote 170 at 6/s)
-[  16.6 min] factcheck {'s5': '"Five months later he died." is contradicted; the sources say: He died in prison on 19 May 1296'}
-[  16.8 min] writer 16s (read 259 new words at 35/s, wrote 56 at 6/s)
-[  16.8 min] repaired {'s5': 'Two years later he died.'}
-[  17.1 min] writer 17s (read 313 new words at 42/s, wrote 58 at 6/s)
-[  17.1 min] factcheck passed
-[  18.1 min] writer 57s (read 463 new words at 47/s, wrote 294 at 6/s)
-[  18.3 min] writer 11s (read 291 new words at 38/s, wrote 27 at 7/s)
-[  18.3 min] lines His papal reign lasted only five months. / He chose prison over power. / The cell waited. | editor: Strongest hook with specific number, clear cause-and-effect, dramatic finality
-[  18.8 min] writer 35s (read 311 new words at 42/s, wrote 172 at 6/s)
-[  18.8 min] factcheck {'s3': '"He chose prison over power." is contradicted; the sources say: Celestine resigned, stating his desire to return to his humble, pre-papal life. He was subsequently imprisoned by Boniface in the castle of Fumone'}
-[  19.1 min] writer 13s (read 267 new words at 38/s, wrote 43 at 7/s)
-[  19.1 min] lines He was the last non-conclave pope. / He abdicated, then was imprisoned forever. / Two years later he died. | editor: Version 5 is the only one that provides complete factual clarity without ambiguity or poetic vagueness. It explicitly states he was the last non-conclave pope, 
-[  19.4 min] writer 23s (read 476 new words at 46/s, wrote 87 at 7/s)
-[  19.4 min] review 2.8 REJECTED {'fault': "The narrative structure is disjointed and chronologically confusing; the owl's first statement about being the 'last non-conclave pope' is a dry trivia fact that fails to hook the viewer, while the subsequent voiceover jumps abruptly to his", 'one_story': False, 'good_english': True, 'hook': 2, 'clear': 4, 'ending': 3}
-[  19.4 min] script rejected The narrative structure is disjointed and chronologically confusing; the owl's first statement about being the 'last non-conclave pope' is a dry trivia fact that fails to hook the viewer, while the subsequent voiceover jumps abruptly to his
-[  19.4 min] unusual articles: 323 in the list, 322 not told yet
-[  21.2 min] writer 107s (read 1188 new words at 49/s, wrote 547 at 7/s)
-[  21.9 min] writer 42s (read 342 new words at 49/s, wrote 234 at 7/s)
-[  21.9 min] guard The Pig That Started a War True Historical event (Pig War) fits niche
-[  21.9 min] guard The Snowmen Protest False Snowmen protest is not a known historical event
-[  21.9 min] guard The Recluse's Maze False Generic scene lacks specific historical narrative
-[  21.9 min] guard The Glider Tank True Historical invention (Glider Tank) fits niche
-[  21.9 min] guard The Last Emperor True Historical figure (Last Emperor) fits niche
-[  21.9 min] guard The Volcano King False No specific historical legend or event identified
-[  22.0 min] research The Pig That Started a War -> ['Pig War (1859)']
-[  22.6 min] writer 36s (read 1610 new words at 50/s, wrote 23 at 6/s)
-[  22.6 min] article True Pig War (1859)
-[  25.7 min] writer 185s (read 1670 new words at 48/s, wrote 895 at 6/s)
-[  26.9 min] writer 70s (read 884 new words at 48/s, wrote 325 at 6/s)
-[  26.9 min] factcheck passed
-[  27.9 min] writer 59s (read 469 new words at 49/s, wrote 312 at 6/s)
-[  28.0 min] writer 11s (read 315 new words at 39/s, wrote 20 at 7/s)
-[  28.0 min] lines Two generals nearly started a war over a border / One pig changed everything / Only livestock died here | editor: strongest narrative arc and punchiest ending
-[  28.7 min] writer 42s (read 683 new words at 45/s, wrote 174 at 6/s)
-[  28.7 min] factcheck {'s5': '"Only livestock died here" is contradicted; the sources say: there were no human casualties on either side, only a pig'}
-[  29.0 min] writer 15s (read 293 new words at 36/s, wrote 46 at 6/s)
-[  29.0 min] lines British troops faced American soldiers over a strait map / A pig caused the standoff / No human lives were lost | editor: Version 2 is instantly clear, uses strong active verbs, avoids cliché phrasing, and ends with a surprising, punchy fact that resolves the tension without being啰
-[  29.6 min] writer 35s (read 519 new words at 49/s, wrote 155 at 6/s)
-[  29.6 min] factcheck passed
-[  30.0 min] writer 26s (read 503 new words at 47/s, wrote 104 at 7/s)
-[  30.0 min] review 3.8 REJECTED {'fault': "The opening line 'British troops faced American soldiers over a strait map' is nonsensical and factually misleading; they faced each other on an island, not 'over a map', and the visual of a single soldier pair does not represent 'troops'.", 'one_story': True, 'good_english': True, 'hook': 3, 'clear': 4, 'ending': 5}
-[  30.0 min] script rejected The opening line 'British troops faced American soldiers over a strait map' is nonsensical and factually misleading; they faced each other on an island, not 'over a map', and the visual of a single soldier pair does not represent 'troops'.
-[  33.0 min] writer 178s (read 1365 new words at 46/s, wrote 882 at 6/s)
-[  34.2 min] writer 72s (read 703 new words at 47/s, wrote 359 at 6/s)
-[  34.2 min] factcheck passed
-[  35.2 min] writer 59s (read 465 new words at 47/s, wrote 310 at 6/s)
-[  35.4 min] writer 14s (read 338 new words at 40/s, wrote 36 at 7/s)
-[  35.4 min] lines A single pig nearly started a war. / Zero casualties, only one dead pig. / History hinges on a slurp. | editor: Strongest hook with 'single pig nearly started a war', clear narrative arc, natural phrasing, and punchiest ending
-[  35.8 min] writer 24s (read 484 new words at 44/s, wrote 85 at 6/s)
-[  35.8 min] review 4.8 REJECTED {'fault': "The visual sequence is logically incoherent and contradicts the narrative flow; specifically, the first image shows a soldier standing firm while pulling back to reveal a standoff, but the second image describes a static wide shot with no '", 'one_story': False, 'good_english': True, 'hook': 6, 'clear': 4, 'ending': 3}
-[  35.8 min] script rejected The visual sequence is logically incoherent and contradicts the narrative flow; specifically, the first image shows a soldier standing firm while pulling back to reveal a standoff, but the second image describes a static wide shot with no '
-[  35.8 min] research The Glider Tank -> ['Baynes Bat', 'Slingsby Aviation']
-[  36.4 min] writer 32s (read 1425 new words at 49/s, wrote 18 at 7/s)
-[  36.4 min] article False Baynes Bat experimental glider prototype
-[  36.4 min] research The Last Emperor -> ['Puyi', 'Family of Puyi']
-[  37.3 min] writer 52s (read 2329 new words at 48/s, wrote 23 at 6/s)
-[  37.3 min] article True Puyi, last emperor of China
-[  40.5 min] writer 193s (read 1670 new words at 45/s, wrote 885 at 6/s)
-[  42.1 min] writer 93s (read 881 new words at 46/s, wrote 447 at 6/s)
-[  42.1 min] factcheck {'s3': '"He cried until Cixi died." is contradicted; the sources say: Cixi died on 15 November, less than two days after the meeting. Puyi later wrote: I remember suddenly finding myself surrounded by strangers... Cixi told someone to give me some sweets, but I threw on'}
-[  42.3 min] writer 16s (read 291 new words at 40/s, wrote 56 at 6/s)
-[  42.3 min] repaired {'s3': 'His cries echoed in her absence.'}
-[  42.6 min] writer 14s (read 310 new words at 40/s, wrote 40 at 6/s)
-[  42.6 min] factcheck passed
-[  43.6 min] writer 60s (read 466 new words at 46/s, wrote 304 at 6/s)
-[  43.8 min] writer 14s (read 321 new words at 40/s, wrote 41 at 7/s)
-[  43.8 min] lines He was two years old when they took him. / His cries echoed in her absence. / The last emperor, alone. | editor: Version 2 is instantly clear, emotionally resonant, and grammatically perfect. It establishes age, action, and consequence without jargon or ambiguity.
-[  44.2 min] writer 26s (read 487 new words at 45/s, wrote 96 at 6/s)
-[  44.2 min] review 5.2 REJECTED {'fault': "The narrative claims Cixi's death was immediate and central to the abduction, but visually places her present behind a curtain during the throne ceremony, creating a direct contradiction between the voiceover ('cries echoed in her absence')", 'one_story': False, 'good_english': True, 'hook': 6, 'clear': 4, 'ending': 5}
-[  44.2 min] script rejected The narrative claims Cixi's death was immediate and central to the abduction, but visually places her present behind a curtain during the throne ceremony, creating a direct contradiction between the voiceover ('cries echoed in her absence')
-[  47.5 min] writer 198s (read 1360 new words at 43/s, wrote 923 at 6/s)
-[  47.8 min] writer 14s (read 265 new words at 38/s, wrote 41 at 6/s)
-[  47.8 min] repaired {'s5': 'Emperor of nothing.'}
-[  49.3 min] writer 92s (read 567 new words at 41/s, wrote 457 at 6/s)
-[  49.3 min] factcheck {'description': '"This short film captures his terror and the ominous presence of Empress Dowager Cixi, who died just days after his coronation, leaving him alone in the Forbidde" is contradicted; the sources say: Cixi died on 15 November, less than two days after the meeting... Puyi did not see his biological mother... for the next seven years', 's2': '"Picture: Extreme close-up of small hands in silk sleeves gripping the fabric tightly, fingers trembling. Camera pulls back and rises smoothly from the hands to " is invented; the sources say: The toddler Puyi screamed and resisted as the officials ordered the eunuch attendants to pick him up... forced into a palanquin', 's4': '"Picture: Wide shot inside the Forbidden City anteroom: Puyi stands frozen in crimson robes, dwarfed by the scale of the empty hall; Cixi sits behind a drab curt" is invented; the sources say: Before me was hung a drab curtain through which I could see an emaciated and terrifying, hideous face... Puyi was taken to see Cixi'}
-[  50.2 min] writer 54s (read 661 new words at 40/s, wrote 217 at 6/s)
-[  50.2 min] repaired {'description': "In 1908, two-year-old Puyi was taken from his parents to become China's last emperor. This short film captures his terror and the ominous presence of Empress Dowager Cixi, who died just days after their meeting.", 's2': 'picture', 's4': 'picture'}
-[  50.9 min] writer 42s (read 488 new words at 44/s, wrote 187 at 6/s)
-[  50.9 min] factcheck passed
-[  51.9 min] writer 60s (read 477 new words at 44/s, wrote 295 at 6/s)
-[  52.1 min] writer 12s (read 298 new words at 38/s, wrote 27 at 6/s)
-[  52.1 min] lines Eunuchs seized the toddler at night / She died two days later / Empty throne remains | editor: Version 6 uses active verbs, specific details, and a strong final image.
-[  52.7 min] writer 38s (read 333 new words at 41/s, wrote 174 at 6/s)
-[  52.7 min] factcheck {'s5': '"Empty throne remains" is invented; the sources say: nothing'}
-[  53.0 min] writer 18s (read 278 new words at 36/s, wrote 59 at 6/s)
-[  53.0 min] lines They took the two-year-old boy at night. / She died two days after his arrival. / Emperor of nothing. | editor: Version 6 is the only one that correctly identifies the subject as a 'two-year-old boy' (Puyi was ~2, not just 'boy' or 'child'), uses active voice for the hook
-[  53.5 min] writer 26s (read 499 new words at 43/s, wrote 89 at 6/s)
-[  53.5 min] review 7.0 ok {'fault': "The visual description of the toddler screaming and resisting contradicts historical accounts and the film's own narrative tone; Puyi was reportedly silent and terrified, not actively fighting, making the 'screaming' detail a melodramatic,史", 'one_story': True, 'good_english': True, 'hook': 7, 'clear': 8, 'ending': 6}
-[  53.5 min] story 1 7.0 The Boy Emperor's Abduction: 1908
-[  53.5 min] best of 1 stories: 7.0 The Boy Emperor's Abduction: 1908
-[  53.5 min] plan The Boy Emperor's Abduction: 1908 ['speech', 'action', 'speech', 'quiet', 'speech']
+[   1.2 min] writer ready: Qwen3.6-35B-A3B-UD-Q2_K_XL.gguf (69s)
+[   2.2 min] writer 61s (read 1210 new words at 74/s, wrote 585 at 13/s)
+[   2.7 min] writer 29s (read 414 new words at 67/s, wrote 299 at 13/s)
+[   2.7 min] guard The Bat Bomb True Fits niche: real historical event (WWII Bat Bomb), no gore, no modern politics.
+[   2.7 min] guard Eclipse of Thales True Fits niche: real historical legend/event (Eclipse of Thales), no gore, no modern politics.
+[   2.7 min] guard Glass Delusion True Fits niche: real historical phenomenon (Glass Delusion), no gore, no modern politics.
+[   2.7 min] guard Operation Mincuneat True Fits niche: real historical event (Operation Mincemeat), no gore, no modern politics.
+[   2.7 min] guard Onfim's Tablet True Fits niche: real historical artifact/event (Onfim's Tablet), no gore, no modern politics.
+[   2.7 min] guard Battle of the Herrings True Fits niche: real historical event (Battle of the Herrings), no gore, no modern politics.
+[   2.8 min] research The Bat Bomb -> ['Bat bomb', 'Animal-borne bomb attacks']
+[   3.3 min] writer 29s (read 2005 new words at 72/s, wrote 20 at 12/s)
+[   3.3 min] article True WWII bat bomb project
+[   4.8 min] writer 91s (read 1670 new words at 68/s, wrote 761 at 11/s)
+[   5.5 min] writer 40s (read 869 new words at 70/s, wrote 331 at 12/s)
+[   5.5 min] factcheck {'s1': '"Bats carrying bombs burned Tokyo." is invented; the sources say: The incendiaries... would then ignite and start fires... intended target... Japanese cities', 's2': '"Picture: Extreme close-up of a scientist\'s hand gripping the small body of a hibernating Mexican free-tailed bat wrapped in clay. Camera pulls back and rises sm" is invented; the sources say: nothing', 's4': '"Picture: Medium shot of the scientist standing in a dim laboratory, holding the bat close to his chest, surrounded by metal trays and equipment. Static shot, sc" is invented; the sources say: nothing'}
+[   5.9 min] writer 26s (read 506 new words at 69/s, wrote 216 at 12/s)
+[   5.9 min] repaired {'s1': 'Project X-Ray aimed to burn Japanese cities with bats.', 's2': 'picture', 's4': 'picture'}
+[   6.2 min] writer 19s (read 480 new words at 67/s, wrote 133 at 11/s)
+[   6.2 min] factcheck passed
+[   6.8 min] writer 38s (read 512 new words at 67/s, wrote 320 at 11/s)
+[   7.3 min] writer 26s (read 338 new words at 56/s, wrote 223 at 11/s)
+[   7.4 min] writer 9s (read 325 new words at 57/s, wrote 43 at 12/s)
+[   7.4 min] lines One thousand bats carried tiny fire containers aloft. / The Navy tested this wild plan. / Inaccessible attics held the flames. | editor: Version 2 uses active voice and concrete imagery ('One thousand bats', 'tiny fire containers') that creates a vivid mental picture instantly. It avoids the jarg
+[   7.7 min] writer 19s (read 364 new words at 64/s, wrote 166 at 12/s)
+[   7.7 min] factcheck passed
+[   8.0 min] writer 16s (read 635 new words at 67/s, wrote 86 at 13/s)
+[   8.0 min] review 6.0 ok {'retell': 'A narrator explains that the US Navy tested a plan involving bats carrying fire containers to burn Japanese cities, illustrated by images of the container and a military uniform.', 'clash': 'none', 'clash_in': 'none', 'broken_line': 'none', 'hook': 6, 'clear': 7, 'ending': 5}
+[   8.0 min] story 6.0 WWII's Bizarre Bat Bomb Secret
+[   8.1 min] research Eclipse of Thales -> ['Eclipse of Thales', "Patricia O'Grady"]
+[   8.6 min] writer 29s (read 2093 new words at 76/s, wrote 20 at 11/s)
+[   8.6 min] article True Eclipse of Thales
+[  10.6 min] writer 125s (read 1670 new words at 68/s, wrote 1024 at 10/s)
+[  11.4 min] writer 43s (read 944 new words at 69/s, wrote 341 at 12/s)
+[  11.4 min] factcheck {'s2': '"Picture: Extreme close-up of two spears crossing in mid-air, bronze tips glinting, hands gripping wooden shafts tightly with tension. Camera slowly pulls back a" is invented; the sources say: nothing', 's4': '"Picture: Wide shot of the battlefield at twilight, the Lydian and Mede soldiers stand apart, lowering their weapons in silence, Thales stands calmly between the" is invented; the sources say: nothing'}
+[  11.8 min] writer 25s (read 859 new words at 67/s, wrote 142 at 12/s)
+[  11.8 min] repaired {'s2': 'picture', 's4': 'picture'}
+[  12.1 min] writer 16s (read 461 new words at 68/s, wrote 109 at 12/s)
+[  12.1 min] factcheck passed
+[  12.6 min] writer 33s (read 503 new words at 70/s, wrote 291 at 11/s)
+[  12.9 min] writer 16s (read 289 new words at 56/s, wrote 138 at 13/s)
+[  13.1 min] writer 16s (read 612 new words at 66/s, wrote 79 at 12/s)
+[  13.1 min] review 8.0 ok {'retell': 'Thales predicted an eclipse that stopped a battle between Medes and Lydians.', 'clash': 'none', 'clash_in': 'none', 'broken_line': 'none', 'hook': 8, 'clear': 9, 'ending': 7}
+[  13.1 min] story 8.0 Thales: The Day He Stopped a War
+[  13.2 min] research Glass Delusion -> ['Glass delusion', 'Disability in the Middle Ages']
+[  13.6 min] writer 28s (read 1928 new words at 73/s, wrote 20 at 12/s)
+[  13.6 min] article False Glass delusion historical cases
+[  13.7 min] research Operation Mincuneat -> ['Operation Mincemeat', 'Felix Hagan']
+[  14.2 min] writer 27s (read 1940 new words at 75/s, wrote 20 at 12/s)
+[  14.2 min] article True Operation Mincemeat
+[  16.0 min] writer 109s (read 1670 new words at 69/s, wrote 962 at 11/s)
+[  16.8 min] writer 50s (read 958 new words at 72/s, wrote 431 at 12/s)
+[  16.8 min] factcheck {'s1': '"A dead man saved thousands of lives." is invented; the sources say: Sicily was liberated more quickly than anticipated and losses were lower than predicted.', 's3': '"The ruse deceived Hitler completely." is contradicted; the sources say: The full effect of Operation Mincemeat is not known... Ultra decrypts of German messages showed that the Germans fell for the ruse.'}
+[  17.2 min] writer 21s (read 681 new words at 67/s, wrote 136 at 12/s)
+[  17.2 min] repaired {'s1': "Sicily's liberation was faster than planned.", 's3': 'The Germans fell for the ruse.'}
+[  17.5 min] writer 15s (read 547 new words at 67/s, wrote 89 at 12/s)
+[  17.5 min] factcheck passed
+[  18.0 min] writer 34s (read 721 new words at 65/s, wrote 271 at 12/s)
+[  18.5 min] writer 29s (read 285 new words at 55/s, wrote 301 at 13/s)
+[  18.7 min] writer 11s (read 441 new words at 65/s, wrote 53 at 13/s)
+[  18.7 min] lines A dummy fooled Germany. / Troops moved south. / The trap snapped shut. | editor: Version 2 uses active verbs and clear imagery ('dummy', 'fooled', 'snapped shut') that hook instantly, sounds natural when spoken, tells a complete cause-and-e-
+[  19.1 min] writer 23s (read 517 new words at 71/s, wrote 189 at 12/s)
+[  19.1 min] factcheck {'s3': '"Troops moved south." is contradicted; the sources say: German reinforcements were shifted to Greece and Sardinia before and during the invasion of Sicily; Sicily received none.'}
+[  19.2 min] writer 10s (read 402 new words at 64/s, wrote 48 at 13/s)
+[  19.2 min] lines A corpse landed on Spain. / The enemy believed it. / History held its breath. | editor: Version 3 uses visceral imagery ('corpse', 'landed') and a powerful, cinematic closing ('History held its breath') that creates intrigue without the confusing '
+[  19.6 min] writer 21s (read 517 new words at 70/s, wrote 162 at 12/s)
+[  19.6 min] factcheck passed
+[  19.9 min] writer 16s (read 680 new words at 66/s, wrote 74 at 13/s)
+[  19.9 min] review 8.0 ok {'retell': 'A British intelligence agent disguises a corpse as an officer on a beach to deceive the Nazis.', 'clash': 'none', 'clash_in': 'none', 'broken_line': 'none', 'hook': 8, 'clear': 9, 'ending': 7}
+[  19.9 min] story 8.0 The Corpse That Fooled Hitler: Operation Mincemeat
+[  19.9 min] best of 3 stories: 8.0 Thales: The Day He Stopped a War
+[  19.9 min] plan Thales: The Day He Stopped a War ['speech', 'action', 'speech', 'quiet', 'speech']

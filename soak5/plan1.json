@@ -1,11 +1,12 @@
 {
  "plan": {
-  "title": "The Boy Emperor's Abduction: 1908",
-  "look": "Photorealistic cinematic, 9:16 vertical portrait, moody candlelight and dust motes, 35mm lens, historical drama style, muted gold and crimson palette.",
+  "title": "Thales: The Day He Stopped a War",
+  "look": "Cinematic 9:16 vertical portrait, photorealistic historical drama, warm golden hour lighting transitioning to deep twilight, 85mm lens bokeh, rich earth tones and bronze.",
   "characters": {
    "owl": "a real great horned owl with tall feathered ear tufts, large orange-amber eyes, a grey hooked beak, mottled brown, cream and black feathers, photographed like a wildlife film, no clothes, no spectacles",
-   "pu yi": "2-year-old Manchu boy, wide terrified eyes, short black hair, wearing elaborate crimson and yellow silk imperial robes with dragon motifs, small hands gripping the fabric.",
-   "cixi": "Empress Dowager Cixi, aged face, emaciated features, severe black hair in complex updo, wearing dark jade green and purple layered silks, seated behind sheer drab curtain."
+   "soldier_lydian": "Middle-aged man, tan skin, short dark hair, wearing a bronze helmet and linen cuirass, holding a spear with a bronze tip.",
+   "soldier_mede": "Middle-aged man, darker tan skin, short beard, wearing a scale armor tunic and holding a tall ash spear.",
+   "thales": "Elderly Greek philosopher, bald head, grey beard, wearing a simple white chiton and himation, calm expression."
   },
   "shots": [
    {
@@ -15,22 +16,24 @@
      "owl"
     ],
     "seconds": 3.2,
-    "still": "Close-up of the owl perched on a rough stone ledge in a dim, dusty Forbidden City corridor, looking straight into the camera with intense orange-amber eyes.",
-    "move": "Static shot, slight camera micro-shake for handheld realism.",
-    "line": "They took the two-year-old boy at night.",
-    "show": 1.9
+    "still": "Close-up of the owl perched on a weathered stone ledge at dusk, sharp focus on its orange-amber eyes, shallow depth of field blurring a distant battle camp.",
+    "move": "Static camera, subtle wind rustles the owl's feathers, head tilts slightly forward engaging the viewer.",
+    "line": "He predicted the sky would turn to night.",
+    "show": 2.0
    },
    {
     "name": "s2",
     "kind": "action",
     "characters": [
-     "pu yi"
+     "soldier_lydian",
+     "soldier_mede"
     ],
-    "seconds": 3.0,
-    "still": "Still: Night scene at the Northern Mansion residence, shadowy figures of eunuchs and guardsmen approaching a small figure.",
-    "move": "Camera captures the toddler Puyi screaming and resisting as officials order eunuch attendants to pick him up and force him into a palanquin.",
+    "seconds": 4.05,
+    "still": "Close-up of soldiers from opposing armies frozen in combat stances, eyes wide with shock, bronze armor catching the fading light.",
+    "move": "Slow push-in on a Mede soldier's face as the ambient daylight rapidly dims to twilight, highlighting his stunned expression.",
     "line": "",
-    "show": 2.2
+    "show": 4.05,
+    "ends_on": "s4"
    },
    {
     "name": "s3",
@@ -39,23 +42,24 @@
      "owl"
     ],
     "seconds": 2.6,
-    "still": "Close-up of the owl on the same stone ledge, head tilted slightly, eyes blinking slowly.",
-    "move": "Static shot.",
-    "line": "She died two days after his arrival.",
-    "show": 1.6
+    "still": "Close-up of the owl on the stone ledge, same lighting as s1 but slightly darker, eyes wide and intense.",
+    "move": "Static camera, owl blinks slowly, voiceover continues over the visual transition.",
+    "line": "The battle stopped instantly.",
+    "show": 0
    },
    {
     "name": "s4",
     "kind": "quiet",
     "characters": [
-     "pu yi",
-     "cixi"
+     "soldier_lydian",
+     "soldier_mede",
+     "thales"
     ],
-    "seconds": 3.0,
-    "still": "Still: Interior of Forbidden City, drab curtain hung before an emaciated face visible through the fabric.",
-    "move": "Static shot focusing on Puyi's reaction as he bursts into loud howls and trembles uncontrollably at the sight of Cixi behind the curtain.",
+    "seconds": 2.55,
+    "still": "Mede and Lydian soldiers standing apart in silence, weapons lowered, looking toward each other with uncertainty.",
+    "move": "Static shot of the halted battle lines, subtle camera drift emphasizing the stillness and the sudden peace between the former enemies.",
     "line": "",
-    "show": 2.2
+    "show": 1.75
    },
    {
     "name": "s5",
@@ -64,26 +68,26 @@
      "owl"
     ],
     "seconds": 2.3,
-    "still": "Close-up of the owl on the stone ledge, gaze steady and solemn.",
-    "move": "Static shot.",
-    "line": "Emperor of nothing.",
-    "show": 2.1
+    "still": "Close-up of the owl on the stone ledge, same lighting as s3, looking directly into the camera.",
+    "move": "Static camera, owl remains still, final delivery of the line.",
+    "line": "Science began with one prediction.",
+    "show": 2.2
    }
   ],
-  "description": "In 1908, two-year-old Puyi was taken from his parents to become China's last emperor. This short film captures his terror and the ominous presence of Empress Dowager Cixi, who died just days after their meeting.",
+  "description": "In 585 BC, Thales of Miletus predicted a solar eclipse that halted a battle between Medes and Lydians. This short film explores the historical moment where astronomical knowledge changed the course of war.",
   "used_sources": [
    "S1"
   ],
   "tags": [
-   "Puyi",
-   "Last Emperor",
-   "Qing Dynasty",
-   "History",
-   "Forbidden City",
-   "Cixi",
-   "Chinese History"
+   "Thales of Miletus",
+   "Eclipse of Thales",
+   "Ancient History",
+   "Solar Eclipse 585 BC",
+   "Medes vs Lydians",
+   "Ancient Science",
+   "Herodotus"
   ],
-  "connected": false,
+  "connected": true,
   "aspect": "9:16",
   "host": {
    "id": "owl",
@@ -93,24 +97,24 @@
    "voice": "a warm, deep, unhurried British male narrator's voice"
   },
   "idea": {
-   "title": "The Last Emperor",
-   "logline": "A young boy in elaborate imperial robes stands frozen in a massive, empty throne room, dwarfed by the scale of history.",
-   "why_viral": "Emotional weight of a child bearing immense power; visually rich costume and setting.",
+   "title": "Eclipse of Thales",
+   "logline": "Two ancient soldiers stand in tense silence during battle when the sky suddenly goes black, their spears lowering in awe.",
+   "why_viral": "Dramatic lighting shift from golden hour to total eclipse provides immediate visual spectacle and mystery.",
    "search_terms": [
-    "Puyi"
+    "Eclipse of Thales"
    ],
-   "event": "Puyi"
+   "event": "Eclipse of Thales"
   },
-  "score": 7.0
+  "score": 8.0
  },
  "sources": [
   {
-   "title": "Puyi",
-   "url": "https://en.wikipedia.org/wiki/Puyi"
+   "title": "Eclipse of Thales",
+   "url": "https://en.wikipedia.org/wiki/Eclipse_of_Thales"
   },
   {
-   "title": "Family of Puyi",
-   "url": "https://en.wikipedia.org/wiki/Family_of_Puyi"
+   "title": "Patricia O'Grady",
+   "url": "https://en.wikipedia.org/wiki/Patricia_O%27Grady"
   }
  ]
 }
