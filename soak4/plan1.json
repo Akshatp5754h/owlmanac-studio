@@ -1,0 +1,111 @@
+{
+ "plan": {
+  "title": "The Mary Celeste Mystery: Crew Vanished",
+  "look": "Cinematic photorealism, vertical 9:16 framing, atmospheric oceanic lighting, deep blues and greys, 50mm lens aesthetic.",
+  "characters": {
+   "owl": "a real great horned owl with tall feathered ear tufts, large orange-amber eyes, a grey hooked beak, mottled brown, cream and black feathers, photographed like a wildlife film, no clothes, no spectacles",
+   "briggs": "Benjamin Briggs, mid-30s, clean-shaven, blue eyes, dark brown hair, 5'10\", wearing a dark navy captain's coat with brass buttons, white shirt, black tie.",
+   "crew_member": "Generic male sailor, 20s, weathered face, short brown hair, wearing a striped wool sweater and dark trousers."
+  },
+  "shots": [
+   {
+    "name": "s1",
+    "kind": "speech",
+    "characters": [
+     "owl"
+    ],
+    "seconds": 3.2,
+    "still": "Close-up of the Owlmanac owl perched on a weathered stone ledge beside a rusted ship's rail, looking straight into the camera. Soft, diffused daylight highlights its orange-amber eyes and mottled feathers. The background is a blurred, foggy Atlantic horizon.",
+    "move": "Static shot, slight natural breathing movement of the owl's chest. Camera holds steady.",
+    "line": "The Mary Celeste drifted alone.",
+    "show": 2.0
+   },
+   {
+    "name": "s2",
+    "kind": "action",
+    "characters": [
+     "briggs",
+     "crew_member"
+    ],
+    "seconds": 4.05,
+    "still": "Extreme close-up of a hand gripping a rough rope tightly, knuckles white with tension. The rope is part of the ship's rigging, glistening with sea spray. The lighting is overcast and dramatic.",
+    "move": "The camera pulls back slowly and rises, revealing Benjamin Briggs shouting orders while the crew member scrambles up the deck. The movement is continuous, transitioning from the tight detail to a wider view of the deck chaos.",
+    "line": "",
+    "show": 4.05,
+    "ends_on": "s4"
+   },
+   {
+    "name": "s3",
+    "kind": "speech",
+    "characters": [
+     "owl"
+    ],
+    "seconds": 2.6,
+    "still": "Close-up of the Owlmanac owl perched on the same stone ledge, head slightly tilted, eyes intense and focused. The background remains the blurred ocean.",
+    "move": "Static shot. Only the owl's head moves slightly.",
+    "line": "\"No signs of fight or fear.\"",
+    "show": 0
+   },
+   {
+    "name": "s4",
+    "kind": "quiet",
+    "characters": [
+     "briggs",
+     "crew_member"
+    ],
+    "seconds": 2.55,
+    "still": "Wide shot of the deck of the Mary Celeste. It is calm but eerie. Benjamin Briggs stands frozen on the main deck, looking out at the horizon with a confused, terrified expression. The crew member is gone. The table below has plates set for dinner, untouched. The lifeboat is missing.",
+    "move": "Slow pan across the empty deck, emphasizing the silence and the intact cargo. The camera lingers on the captain's bewildered face as he looks around at the deserted ship.",
+    "line": "",
+    "show": 1.75
+   },
+   {
+    "name": "s5",
+    "kind": "speech",
+    "characters": [
+     "owl"
+    ],
+    "seconds": 2.3,
+    "still": "Close-up of the Owlmanac owl on the stone ledge, staring directly at the viewer with an enigmatic look. The lighting is slightly darker than in s1, suggesting dusk.",
+    "move": "Static shot. The owl blinks slowly.",
+    "line": "\"The sea kept their secrets.\"",
+    "show": 2.2
+   }
+  ],
+  "description": "The Mary Celeste was found drifting in the Atlantic, fully provisioned but completely deserted. Explore the enduring mystery of Captain Briggs and his crew's unexplained disappearance in 1872.",
+  "used_sources": [
+   "S1"
+  ],
+  "tags": [
+   "Mary Celeste",
+   "Historical Mystery",
+   "Sailing",
+   "Ocean",
+   "True Story"
+  ],
+  "connected": true,
+  "aspect": "9:16",
+  "host": {
+   "id": "owl",
+   "look": "a real great horned owl with tall feathered ear tufts, large orange-amber eyes, a grey hooked beak, mottled brown, cream and black feathers, photographed like a wildlife film, no clothes, no spectacles",
+   "role": "it sits on an old book, a ship's rail or a stone ledge at the scene of the story and looks straight into the camera",
+   "image": "https://raw.githubusercontent.com/Akshatp5754h/owlmanac-studio/main/brand/owl-host-clean.png",
+   "voice": "a warm, deep, unhurried British male narrator's voice"
+  },
+  "idea": {
+   "title": "The Mystery of the Mary Celeste",
+   "logline": "A pristine ship found drifting empty in the Atlantic, with meals still on the table and logs intact, implying a vanished crew.",
+   "why_viral": "Classic unsolved mystery with high visual drama of an abandoned vessel.",
+   "search_terms": [
+    "Mary Celeste"
+   ],
+   "event": "Mary Celeste"
+  }
+ },
+ "sources": [
+  {
+   "title": "Mary Celeste",
+   "url": "https://en.wikipedia.org/wiki/Mary_Celeste"
+  }
+ ]
+}

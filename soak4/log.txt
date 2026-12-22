@@ -1,94 +1,44 @@
 4
                total        used        free      shared  buff/cache   available
-Mem:              15           1          11           0           2          14
+Mem:              15           1          12           0           2          14
 Swap:              2           0           2
 [   0.0 min] === Owlmanac: video 1
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-[   1.0 min] writer ready: Qwen3.6-35B-A3B-UD-Q2_K_XL.gguf (62s)
-[   2.9 min] writer 111s (read 345 new words at 40/s, wrote 750 at 7/s)
-[   3.9 min] writer 62s (read 449 new words at 45/s, wrote 384 at 7/s)
-[   3.9 min] guard The Dancing Plague of 1518 True Fits niche: historical event, photoreal cinematic style, no modern politics or gore.
-[   3.9 min] guard The Year Without a Summer True Fits niche: historical event (1816), cinematic description, no modern science claims.
-[   3.9 min] guard The Great Moon Hoax False Violates policy: depicts 'winged humanoid creatures' which falls under copying existing characters/f
-[   3.9 min] guard The Emu War True Fits niche: historical event (1932), cinematic description, no gore or modern politics.
-[   3.9 min] guard The Dancing Plague False Duplicate of Idea 1; redundant content not suitable for distinct video ideas.
-[   3.9 min] guard The Bronze Age Collapse True Fits niche: historical event (Bronze Age Collapse), cinematic description, no gore.
-[   3.9 min] guard The Voynich Manuscript True Fits niche: historical mystery/artifact, cinematic description, no modern science claims.
-[   3.9 min] guard The Carrington Event True Fits niche: historical event (1859), cinematic description, no modern science claims.
-[   4.0 min] research The Dancing Plague of 1518 -> ['Dancing plague of 1518', 'Dancing mania']
-[   7.1 min] writer 183s (read 2702 new words at 52/s, wrote 872 at 7/s)
-[   7.1 min] script rejected the line of s5 has 6 words, it needs 2 to 5
-[   9.7 min] writer 160s (read 543 new words at 45/s, wrote 989 at 7/s)
-[   9.7 min] script rejected the line of s5 has 6 words, it needs 2 to 5
-[  12.2 min] writer 146s (read 4 new words at 12/s, wrote 967 at 7/s)
-[  12.2 min] script rejected the line of s5 has 9 words, it needs 2 to 5
-[  12.3 min] research The Year Without a Summer -> ['Year Without a Summer', 'American Murder Song']
-[  15.4 min] writer 186s (read 2685 new words at 51/s, wrote 879 at 7/s)
-[  16.3 min] writer 55s (read 1903 new words at 54/s, wrote 138 at 7/s)
-[  16.3 min] factcheck False ["The narration states 'Volcano dust blocked the sun.' The sources clarify that the cooling was caused by 'volcanic ash and gases' (specifically sulfur dioxide forming aerosols) released into the atmosphere, not just dust.", "The description mentions 'ash-gray sky caused by the Tambora eruption.' While Tambora is the main cause, the sources state the effect may have been exacerbated by the 1814 eruption of Mayon and other eruptions (La Soufrière, Awu, Suwanosejima) which built up a"]
-[  16.3 min] script rejected ["The narration states 'Volcano dust blocked the sun.' The sources clarify that the cooling was caused by 'volcanic ash and gases' (specifically sulfur dioxide forming aerosols) released into the atmosphere, not just dust.", "The description mentions 'ash-gray sky caused by the Tambora eruption.' While Tambora is the main cause, the sources state the effect may have been exacerbated by the 1814 eruption of Mayon and other eruptions (La Soufrière, Awu, Suwanosejima) which built up a"]
-[  18.7 min] writer 143s (read 1422 new words at 50/s, wrote 757 at 7/s)
-[  19.1 min] writer 28s (read 448 new words at 49/s, wrote 133 at 7/s)
-[  19.1 min] factcheck False ["The description states 'volcanic gases from Mount Tambora blocked the sun'. The sources state that 'volcanic ash and gases released into the atmosphere blocked sunlight', but explicitly identify the blocking material as 'ash' (and dust) ejected by the eruption", "The narration says 'The world forgot the sun'. The sources do not support this poetic phrasing as a factual statement about the event; they describe it as a 'volcanic winter' and 'dimmed the sunlight', not that the world 'forgot' it"]
-[  19.1 min] script rejected ["The description states 'volcanic gases from Mount Tambora blocked the sun'. The sources state that 'volcanic ash and gases released into the atmosphere blocked sunlight', but explicitly identify the blocking material as 'ash' (and dust) ejected by the eruption", "The narration says 'The world forgot the sun'. The sources do not support this poetic phrasing as a factual statement about the event; they describe it as a 'volcanic winter' and 'dimmed the sunlight', not that the world 'forgot' it"]
-[  21.9 min] writer 168s (read 1417 new words at 50/s, wrote 916 at 7/s)
-[  21.9 min] script rejected s4 must show the same people as s2, because the camera travels from s2 to s4 without a cut
-[  22.0 min] research The Emu War -> ['Emu War', 'Emu']
-[  25.8 min] writer 224s (read 2629 new words at 52/s, wrote 1118 at 6/s)
-[  26.7 min] writer 56s (read 1964 new words at 52/s, wrote 120 at 7/s)
-[  26.7 min] factcheck False ["The narration states 'The birds simply refused to die.' The sources indicate that individual emus were 'surprisingly hard to kill' and compared to 'tanks', but the operation was abandoned because the emus 'split into small, alert and highly mobile groups' and,", "making the operation 'uneconomic'. The sources do not support the claim that the birds refused to die as a primary reason for failure; rather, their mobility and the resulting inefficiency were the key factors."]
-[  26.7 min] script rejected ["The narration states 'The birds simply refused to die.' The sources indicate that individual emus were 'surprisingly hard to kill' and compared to 'tanks', but the operation was abandoned because the emus 'split into small, alert and highly mobile groups' and,", "making the operation 'uneconomic'. The sources do not support the claim that the birds refused to die as a primary reason for failure; rather, their mobility and the resulting inefficiency were the key factors."]
-[  29.8 min] writer 188s (read 2737 new words at 51/s, wrote 877 at 6/s)
-[  29.8 min] script rejected s4 must show the same people as s2, because the camera travels from s2 to s4 without a cut
-[  32.2 min] writer 144s (read 442 new words at 37/s, wrote 875 at 7/s)
-[  33.1 min] writer 53s (read 1855 new words at 52/s, wrote 103 at 6/s)
-[  33.1 min] factcheck False ["The description states the operation failed as the birds proved 'too fast'. The sources state the operation was ineffective because 'the emus split into small, alert and highly mobile groups', not primarily due to speed.", "The narration includes the line 'They thought they were tanks.' The sources state that individual emus were 'compared to "]
-[  33.1 min] script rejected ["The description states the operation failed as the birds proved 'too fast'. The sources state the operation was ineffective because 'the emus split into small, alert and highly mobile groups', not primarily due to speed.", "The narration includes the line 'They thought they were tanks.' The sources state that individual emus were 'compared to "]
-[  33.2 min] research The Bronze Age Collapse -> ['Late Bronze Age collapse', 'Bronze Age']
+[   1.2 min] writer ready: Qwen3.6-35B-A3B-UD-Q2_K_XL.gguf (73s)
+[   2.1 min] writer 53s (read 425 new words at 66/s, wrote 588 at 13/s)
+[   2.5 min] writer 21s (read 323 new words at 59/s, wrote 205 at 13/s)
+[   2.5 min] guard The Dancing Plague of 1518 True Fits niche: historical event, little-known moment, no modern politics or gore.
+[   2.5 min] guard The Yutian Horsehead Bridge True Fits niche: lost civilization/mystery, historical engineering, no science claims about today.
+[   2.5 min] guard The Great Stink of 1858 True Fits niche: historical event, cinematic potential, no gore or modern politics.
+[   2.5 min] guard The Emu War False Violates rule: Emu War is widely known and often treated as a meme/joke rather than a hidden story; 
+[   2.5 min] research The Dancing Plague of 1518 -> ['Dancing mania', 'The Dancing Mania, an epidemic of the Middle Ages']
+[   4.6 min] writer 124s (read 3157 new words at 74/s, wrote 925 at 11/s)
+[   5.6 min] writer 64s (read 2412 new words at 74/s, wrote 368 at 12/s)
+[   5.6 min] factcheck {'s1': '"She danced until her soul left her body." is invented; the sources say: dancers seemed to be in a state of unconsciousness and unable to control themselves ... collapsed from exhaustion and injuries, and sometimes died'}
+[   6.2 min] writer 35s (read 2131 new words at 75/s, wrote 82 at 12/s)
+[   6.2 min] repaired {'s1': 'She danced until her body collapsed from exhaustion.'}
+[   6.5 min] writer 14s (read 563 new words at 64/s, wrote 60 at 12/s)
+[   6.5 min] factcheck passed
+[   6.5 min] plan Strasbourg Dancing Plague 1518: The Ecstatic Horror ['speech', 'action', 'speech', 'quiet', 'speech']
 [   0.0 min] === Owlmanac: video 1
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-[   0.1 min] writer failed: RuntimeError("the text AI did not start: 0.00.007.563 I srv  llama_server: initializing ...\n0.00.032.025 I cmn  common_param: common_params_print_info: verbosity = 3 (adjust with the `-lv N` CLI arg)\n0.00.035.650 W srv  server_setup: security: no API key is set and CORS allows all origins (see https://github.com/ggml-org/llama.cpp/pull/25655)\n0.00.035.758 E srv         start: couldn't bind HTTP server socket, hostname: 127.0.0.1, port: 8089\n0.00.035.763 I srv    operator(): operator(): cleaning up before exit...\n0.00.038.236 E srv  server_run_i: exiting due to HTTP server e
-[   0.2 min] writer failed: RuntimeError("the text AI did not start: 0.00.003.020 I srv  llama_server: initializing ...\n0.00.017.102 I cmn  common_param: common_params_print_info: verbosity = 3 (adjust with the `-lv N` CLI arg)\n0.00.020.475 W srv  server_setup: security: no API key is set and CORS allows all origins (see https://github.com/ggml-org/llama.cpp/pull/25655)\n0.00.020.574 E srv         start: couldn't bind HTTP server socket, hostname: 127.0.0.1, port: 8089\n0.00.020.576 I srv    operator(): operator(): cleaning up before exit...\n0.00.021.867 E srv  server_run_i: exiting due to HTTP server e
-[   0.3 min] writer failed: RuntimeError("the text AI did not start: 0.00.002.668 I srv  llama_server: initializing ...\n0.00.015.502 I cmn  common_param: common_params_print_info: verbosity = 3 (adjust with the `-lv N` CLI arg)\n0.00.020.634 W srv  server_setup: security: no API key is set and CORS allows all origins (see https://github.com/ggml-org/llama.cpp/pull/25655)\n0.00.022.418 E srv         start: couldn't bind HTTP server socket, hostname: 127.0.0.1, port: 8089\n0.00.022.431 I srv    operator(): operator(): cleaning up before exit...\n0.00.022.509 E srv  server_run_i: exiting due to HTTP server e
-[   0.4 min] no usable ideas: RuntimeError('no text AI available')
-[   0.4 min] writer failed: RuntimeError("the text AI did not start: 0.00.001.768 I srv  llama_server: initializing ...\n0.00.016.549 I cmn  common_param: common_params_print_info: verbosity = 3 (adjust with the `-lv N` CLI arg)\n0.00.024.066 W srv  server_setup: security: no API key is set and CORS allows all origins (see https://github.com/ggml-org/llama.cpp/pull/25655)\n0.00.027.769 E srv         start: couldn't bind HTTP server socket, hostname: 127.0.0.1, port: 8089\n0.00.027.775 I srv    operator(): operator(): cleaning up before exit...\n0.00.027.915 E srv  server_run_i: exiting due to HTTP server e
-[   0.5 min] writer failed: RuntimeError("the text AI did not start: 0.00.003.593 I srv  llama_server: initializing ...\n0.00.020.568 I cmn  common_param: common_params_print_info: verbosity = 3 (adjust with the `-lv N` CLI arg)\n0.00.025.191 W srv  server_setup: security: no API key is set and CORS allows all origins (see https://github.com/ggml-org/llama.cpp/pull/25655)\n0.00.025.287 E srv         start: couldn't bind HTTP server socket, hostname: 127.0.0.1, port: 8089\n0.00.025.289 I srv    operator(): operator(): cleaning up before exit...\n0.00.025.358 E srv  server_run_i: exiting due to HTTP server e
-[   0.7 min] writer ready: Qwen3.6-35B-A3B-UD-Q2_K_XL.gguf (4s)
-[   2.8 min] writer 125s (read 345 new words at 44/s, wrote 844 at 7/s)
-[   3.6 min] writer 50s (read 477 new words at 48/s, wrote 292 at 7/s)
-[   3.6 min] guard The Dancing Plague of 1518 True Fits niche perfectly: historical event, cinematic potential, no modern issues
-[   3.6 min] guard The Year Without a Summer True Fits niche: historical climate anomaly, dramatic visual, no modern science claims
-[   3.6 min] guard The Great Stink True Fits niche: historical event, sensory detail, no gore or modern politics
-[   3.6 min] guard The Emu War False Too comedic/meme-focused; lacks the serious 'hidden story' tone and photoreal cinematic gravity requ
-[   3.6 min] guard The Bronze Horseman's Curse True Fits niche: historical legend/event, dramatic tension, no gore or modern issues
-[   3.6 min] guard The Voynich Manuscript True Fits niche: mystery/lost knowledge, visual intrigue, fits 'little-known moments'
-[   3.6 min] guard The Tangshan Earthquake False Too recent (1976) and potentially graphic/violent; risks violating 'gore' or 'modern' boundaries dep
-[   3.6 min] guard The Roaring Twenties Stock Crash True Fits niche: historical event, dramatic narrative, no modern politics or living people
-[   3.7 min] research The Dancing Plague of 1518 -> ['Dancing plague of 1518', 'Dancing mania']
-[   7.1 min] writer 203s (read 2700 new words at 52/s, wrote 999 at 7/s)
-[   7.1 min] script rejected the line of s5 has 7 words, it needs 2 to 5
-[   9.3 min] writer 135s (read 543 new words at 46/s, wrote 820 at 7/s)
-[   9.3 min] script rejected the line of s5 has 6 words, it needs 2 to 5
-[  11.6 min] writer 136s (read 516 new words at 50/s, wrote 836 at 7/s)
-[  11.6 min] script rejected the line of s5 has 6 words, it needs 2 to 5
-[  11.7 min] research The Year Without a Summer -> ['Year Without a Summer', 'A Year Without Rain']
-[  15.0 min] writer 198s (read 2677 new words at 53/s, wrote 963 at 7/s)
-[  15.0 min] script rejected the line of s5 has 7 words, it needs 2 to 5
-[  17.2 min] writer 132s (read 543 new words at 46/s, wrote 788 at 7/s)
-[  18.0 min] writer 46s (read 1841 new words at 52/s, wrote 75 at 7/s)
-[  18.0 min] factcheck False ["The description states 'Mount Tambora's eruption caused snow in July', but the sources indicate that the eruption occurred in April 1815 and the severe climate anomalies (including snow/frost) occurred during the summer of 1816. The description incorrectly im-"]
-[  18.0 min] script rejected ["The description states 'Mount Tambora's eruption caused snow in July', but the sources indicate that the eruption occurred in April 1815 and the severe climate anomalies (including snow/frost) occurred during the summer of 1816. The description incorrectly im-"]
-[  20.1 min] writer 126s (read 1420 new words at 50/s, wrote 642 at 7/s)
-[  20.1 min] script rejected the line of s5 has 7 words, it needs 2 to 5
-[  20.2 min] research The Great Stink -> ['Great Stink', 'Gilmore Girls season 7']
-[  23.5 min] writer 198s (read 2673 new words at 52/s, wrote 947 at 6/s)
-[  23.5 min] script rejected the line of s5 has 7 words, it needs 2 to 5
-[  25.7 min] writer 134s (read 543 new words at 45/s, wrote 797 at 7/s)
-[  25.7 min] script rejected s4 must show the same people as s2, because the camera travels from s2 to s4 without a cut
-[  28.0 min] writer 136s (read 523 new words at 48/s, wrote 829 at 7/s)
-[  28.0 min] script rejected the line of s5 has 6 words, it needs 2 to 5
-[  28.1 min] research The Bronze Horseman's Curse -> ['Bronze Horseman', 'The Bronze Horseman (poem)', 'The Night Horseman/Chapter 5']
-[  30.9 min] writer 171s (read 3052 new words at 53/s, wrote 752 at 7/s)
-[  31.8 min] writer 53s (read 2232 new words at 52/s, wrote 68 at 7/s)
-[  31.8 min] factcheck False ["The narration states 'Catherine built it to last.' The sources indicate that Catherine the Great commissioned the statue but the sculptor Étienne Maurice Falconet was forced to leave Russia four years before completion due to a conflict, and Catherine largely "]
-[  31.8 min] script rejected ["The narration states 'Catherine built it to last.' The sources indicate that Catherine the Great commissioned the statue but the sculptor Étienne Maurice Falconet was forced to leave Russia four years before completion due to a conflict, and Catherine largely "]
+[   0.0 min] writer ready: Qwen3.6-35B-A3B-UD-Q2_K_XL.gguf (2s)
+[   0.8 min] writer 48s (read 430 new words at 68/s, wrote 536 at 13/s)
+[   1.3 min] writer 25s (read 380 new words at 64/s, wrote 260 at 13/s)
+[   1.3 min] guard The Ghost Ship of the Pacific False SS Central City is a museum ship on land, not a ghost ship mystery; factual error.
+[   1.3 min] guard The Lost City of the Jaguar True Fits lost civilizations and historical discovery niche perfectly.
+[   1.3 min] guard The Volcanologist Who Survived Lava False Harry Glicken is a real living person (or recently deceased) and involves gore/violence.
+[   1.3 min] guard The Mystery of the Mary Celeste True Classic historic legend and mystery fitting the niche.
+[   1.3 min] guard The Dancing Plague of 1518 True Little-known historical moment fitting the storytelling style.
+[   1.3 min] guard The Man Who Saved the Ballet False Sergei Diaghilev is a real living person; violates restriction.
+[   1.3 min] research The Lost City of the Jaguar -> []
+[   1.3 min] no article of its own, next idea
+[   1.4 min] research The Mystery of the Mary Celeste -> ['Mary Celeste']
+[   3.5 min] writer 127s (read 2847 new words at 74/s, wrote 1029 at 12/s)
+[   4.5 min] writer 58s (read 2119 new words at 73/s, wrote 334 at 12/s)
+[   4.5 min] factcheck {'s1': '""A whole crew vanished in seconds."" is invented; the sources say: nothing'}
+[   5.0 min] writer 30s (read 1779 new words at 73/s, wrote 65 at 12/s)
+[   5.0 min] repaired {'s1': 'The Mary Celeste drifted alone.'}
+[   5.2 min] writer 14s (read 586 new words at 62/s, wrote 50 at 12/s)
+[   5.2 min] factcheck passed
+[   5.2 min] plan The Mary Celeste Mystery: Crew Vanished ['speech', 'action', 'speech', 'quiet', 'speech']
