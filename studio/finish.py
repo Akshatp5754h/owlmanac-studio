@@ -1,6 +1,6 @@
 """CPU part after filming: frame rate (Wan 16 -> 24 fps), upscale (Real-ESRGAN x4v3 on CPU), edit (actors/cut.py),
 burned-in captions (faster-whisper word timings), thumbnail (best frame + title)."""
-import sys, json, subprocess, pathlib, textwrap
+import os, sys, json, subprocess, pathlib, textwrap
 import numpy as np
 from . import ROOT, log, save_json
 import imageio_ffmpeg
@@ -31,7 +31,8 @@ def upscale(src, dst, out_h=1080):
         _model = ModelLoader().load_from_file(str(p)).model.eval(); torch.set_num_threads(max(1, __import__("os").cpu_count()))
     info = subprocess.run([FF, "-i", str(src)], capture_output=True, text=True).stderr
     import re; W0, H0 = map(int, re.search(r", (\d{3,4})x(\d{3,4})", info).groups())
-    ow = round(W0 * out_h / H0 / 2) * 2
+    ow = round(out_h * 16 / 9 / 2) * 2                       # every clip exactly 16:9 so LTX and Wan shots join
+    sw = max(ow, round(W0 * out_h / H0)); x0 = (sw - ow) // 2  # scale to cover, then centre-crop
     rd = subprocess.Popen([FF, "-v", "error", "-i", str(src), "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE)
     wr = subprocess.Popen([FF, "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{ow}x{out_h}", "-r", "24", "-i", "-",
                            "-c:v", "libx264", "-preset", "medium", "-crf", "15", "-pix_fmt", "yuv420p", str(dst)], stdin=subprocess.PIPE)
@@ -41,7 +42,7 @@ def upscale(src, dst, out_h=1080):
             b = rd.stdout.read(W0 * H0 * 3)
             if len(b) < W0 * H0 * 3: break
             x = torch.frombuffer(bytearray(b), dtype=torch.uint8).view(H0, W0, 3).permute(2, 0, 1)[None].float() / 255
-            y = torch.nn.functional.interpolate(_model(x), size=(out_h, ow), mode="area").clamp(0, 1)
+            y = torch.nn.functional.interpolate(_model(x), size=(out_h, sw), mode="area").clamp(0, 1)[..., x0:x0 + ow]
             wr.stdin.write((y[0].permute(1, 2, 0) * 255).round().byte().numpy().tobytes()); n += 1
     wr.stdin.close(); wr.wait(); return n
 
@@ -54,7 +55,9 @@ def edit(cfg, chosen, work, length):
     for s in cfg["shots"]:
         f, _ = chosen[s["name"]]; base = f
         if s["kind"] == "action": base = work / f"{s['name']}_24.mp4"; to24(f, base)
-        up = work / f"{s['name']}_up.mp4"; log("upscale", s["name"], upscale(base, up), "frames")
+        up = work / f"{s['name']}_up.mp4"
+        if not (up.exists() and up.stat().st_size > 10000 and not os.environ.get("REUPSCALE")):
+            log("upscale", s["name"], upscale(base, up), "frames")
         aud = f if probe(f) else None
         if aud is None: aud = work / f"{s['name']}_sil.wav"; silence(aud, s["seconds"])
         elif bed is None: bed = len(clips)
