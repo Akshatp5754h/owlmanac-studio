@@ -69,6 +69,10 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: work
-          path: work/**/*.json
+          path: |
+            work/**/*.json
+            work/**/final.mp4
+            work/**/thumb.jpg
+            work/**/stills/*.png
           retention-days: 3
           if-no-files-found: ignore
