@@ -11,6 +11,17 @@ def _face_feat(img):
     if F is None or not len(F): return []
     return [fc.REC.feature(fc.REC.alignCrop(img, f)) for f in F if f[2] >= 40]
 
+def people(img):
+    """How many people are clearly in the picture (torchvision detector, BSD, CPU). Small ones far behind the main person are not counted."""
+    global _pd
+    import torch
+    from torchvision.models.detection import fasterrcnn_mobilenet_v3_large_fpn as net, FasterRCNN_MobileNet_V3_Large_FPN_Weights as W
+    if "_pd" not in globals(): _pd = net(weights=W.DEFAULT).eval()
+    x = torch.from_numpy(cv2.cvtColor(img, cv2.COLOR_BGR2RGB).copy()).permute(2, 0, 1).float() / 255
+    with torch.no_grad(): r = _pd([x])[0]
+    h = [float(b[3] - b[1]) for b, l, s in zip(r["boxes"], r["labels"], r["scores"]) if int(l) == 1 and s > 0.7]
+    return sum(x > 0.5 * max(h) for x in h) if h else 0
+
 def _still_scores(folder, shot, chars):
     folder = pathlib.Path(folder); cands = sorted(folder.glob(f"still_{shot}_*.png"))
     if not cands: raise RuntimeError(f"no stills for {shot}")
@@ -21,6 +32,10 @@ def _still_scores(folder, shot, chars):
             faces = _face_feat(img)
             if not faces: s -= 0.5                           # a character shot whose face is missing or tiny
             else: s += np.mean([max(fc.REC.match(r, f, cv2.FaceRecognizerSF_FR_COSINE) for f in faces) for r in refs])
+        if len(chars) == 1:                                      # run #8: one soldier in the script, two in the chosen picture
+            try:
+                if people(img) > 1: s -= 0.4
+            except Exception as e: log("people count skipped", repr(e)[:120])
         out[p.name] = float(s)
     return out
 
