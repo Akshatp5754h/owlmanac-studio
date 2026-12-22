@@ -1,10 +1,10 @@
 {
  "plan": {
-  "title": "The Man Who Survived Two Atomic Bombs",
-  "look": "Photorealistic 9:16 vertical portrait, 1945 Hiroshima and Nagasaki, grainy film stock aesthetic, natural daylight, high contrast.",
+  "title": "Boston Molasses Flood: 1919 Disaster",
+  "look": "1919 Boston North End, photorealistic film still, 50mm lens, natural winter daylight, muted browns and greys, high contrast textures.",
   "characters": {
    "owl": "a real great horned owl with tall feathered ear tufts, large orange-amber eyes, a grey hooked beak, mottled brown, cream and black feathers, photographed like a wildlife film, no clothes, no spectacles",
-   "yamaguchi": "Tsutomu Yamaguchi, Japanese male, 29 years old, clean-shaven, short dark hair, wearing a beige 1940s military-style uniform shirt with rolled sleeves, no visible injuries or markings."
+   "worker1": "Boston worker, male, 30s, fair skin, short dark hair, wearing a heavy woolen coat and flat cap, no scars or markings."
   },
   "shots": [
    {
@@ -14,20 +14,20 @@
      "owl"
     ],
     "seconds": 3.2,
-    "still": "Close-up of the owl sitting on a stone ledge in Nagasaki, looking straight into the camera, soft morning light.",
-    "move": "Static close-up, slight head tilt.",
-    "line": "He survived two atomic bombs.",
+    "still": "Close-up of the Owlmanac owl sitting on a weathered stone ledge in the Boston North End, looking straight into the camera, soft winter diffused light.",
+    "move": "Static shot, slight head turn to engage audience.",
+    "line": "Twenty-one lives were swallowed whole.",
     "show": 2.0
    },
    {
     "name": "s2",
     "kind": "action",
     "characters": [
-     "yamaguchi"
+     "worker1"
     ],
     "seconds": 4.05,
-    "still": "Close detail of Tsutomu Yamaguchi's face in Hiroshima, eyes wide with shock, sweat on forehead.",
-    "move": "Camera pulls back rapidly as Yamaguchi stands, disoriented by the blast, and begins to crawl toward a shelter.",
+    "still": "Close detail of a worker's hand gripping a wet cobblestone street edge, molasses pooling around boots.",
+    "move": "Continuous camera pull-back and rise from the ground-level hand detail to reveal the wider street scene where the worker is engulfed by the wave.",
     "line": "",
     "show": 4.05,
     "ends_on": "s4"
@@ -39,20 +39,20 @@
      "owl"
     ],
     "seconds": 2.6,
-    "still": "Close-up of the owl sitting on a ship's rail in Nagasaki, looking straight into the camera.",
-    "move": "Static close-up.",
-    "line": "Back at work by September ninth.",
+    "still": "Close-up of the Owlmanac owl on the same stone ledge, intense amber eyes fixed on camera.",
+    "move": "Static shot.",
+    "line": "Horses drowned like flies.",
     "show": 0
    },
    {
     "name": "s4",
     "kind": "quiet",
     "characters": [
-     "yamaguchi"
+     "worker1"
     ],
     "seconds": 2.55,
-    "still": "Wide shot of Tsutomu Yamaguchi in his Nagasaki office, standing and talking to his supervisor.",
-    "move": "Static wide shot as the flash of the second bomb illuminates the room, Yamaguchi looks up in shock.",
+    "still": "Wide view of the Boston North End street, same worker visible in the lower frame, waist-deep molasses swirling around buildings and debris.",
+    "move": "Slow pan across the devastation, showing the sheer volume of syrup and trapped figures.",
     "line": "",
     "show": 1.75
    },
@@ -63,25 +63,22 @@
      "owl"
     ],
     "seconds": 2.3,
-    "still": "Close-up of the owl sitting on a stone ledge in Nagasaki, looking straight into the camera.",
-    "move": "Static close-up.",
-    "line": "One man, two worlds.",
+    "still": "Close-up of the Owlmanac owl on the stone ledge, head tilted slightly, solemn expression.",
+    "move": "Static shot.",
+    "line": "Sticky ghost lingered on breeze.",
     "show": 2.2
    }
   ],
-  "description": "Tsutomu Yamaguchi is the only person officially recognized by Japan as surviving both Hiroshima and Nagasaki. He returned to work just days after the first blast when the second fell.",
+  "description": "In 1919, a massive molasses tank burst in Boston's North End, sending a 35 mph wave of syrup through the streets. This photorealistic short recreates that historic disaster and its lingering smell.",
   "used_sources": [
    "S1"
   ],
   "tags": [
-   "Tsutomu Yamaguchi",
-   "Hiroshima",
-   "Nagasaki",
-   "Double Survivor",
-   "History",
-   "WWII",
-   "Atomic Bomb",
-   "Owlmanac"
+   "Great Molasses Flood",
+   "Boston History",
+   "1919 Disaster",
+   "Photoreal Film",
+   "Historical Fact"
   ],
   "connected": true,
   "aspect": "9:16",
@@ -93,23 +90,20 @@
    "voice": "a warm, deep, unhurried British male narrator's voice"
   },
   "idea": {
-   "title": "The Man Who Survived Two Atomic Bombs",
-   "logline": "Tsutomu Yamaguchi’s surreal journey from surviving the Hiroshima blast to boarding a train into Nagasaki just as the second bomb explodes.",
-   "why_viral": "Extreme coincidence and historical gravity; intense visual spectacle of dual explosions without gore.",
+   "title": "The Boston Molasses Flood",
+   "logline": "In 1919, a massive tank bursts, sending a wave of sticky brown syrup crashing through the city. Workers and cars are engulfed in a sweet, crushing tidal wave.",
+   "why_viral": "Unique visual spectacle. The slow-motion chaos of molasses flooding streets is visually distinct from typical disaster",
    "search_terms": [
-    "Tsutomu Yamaguchi"
+    "Great Molasses Flood"
    ],
-   "event": "Tsutomu Yamaguchi"
-  }
+   "event": "Great Molasses Flood"
+  },
+  "score": 8.0
  },
  "sources": [
   {
-   "title": "Tsutomu Yamaguchi",
-   "url": "https://en.wikipedia.org/wiki/Tsutomu_Yamaguchi"
-  },
-  {
-   "title": "Tsutomu",
-   "url": "https://en.wikipedia.org/wiki/Tsutomu"
+   "title": "Great Molasses Flood",
+   "url": "https://en.wikipedia.org/wiki/Great_Molasses_Flood"
   }
  ]
 }

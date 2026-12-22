@@ -3,75 +3,127 @@
 Mem:              15           1          12           0           2          14
 Swap:              2           0           2
 [   0.0 min] === Owlmanac: video 1
-Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-[   1.4 min] writer ready: Qwen3.6-35B-A3B-UD-Q2_K_XL.gguf (81s)
-[   3.1 min] writer 103s (read 423 new words at 36/s, wrote 639 at 7/s)
-[   3.7 min] writer 38s (read 415 new words at 35/s, wrote 188 at 7/s)
-[   3.7 min] guard The Ghost Ship of the Andes True Fits niche of little-known historical moments and aviation history
-[   3.7 min] guard The Man Who Survived Two Atomic Bombs True Fits niche of historic legends and real historical events
-[   3.7 min] guard The Island of the Dolls False Involves a real living person (Julian Santana Barrera) and modern folklore rather than ancient histo
-[   3.7 min] guard The Unexploded Bomb on the White House Lawn True Fits niche of little-known WWII moments and historical anomalies
-[   3.7 min] guard The Great Emu War True Fits niche of historic legends and unusual historical events
-[   3.7 min] guard The Dancing Plague of 1518 True Fits niche of historic legends and mysterious past events
-[   3.8 min] research The Ghost Ship of the Andes -> []
-[   3.8 min] no article of its own, next idea
-[   3.8 min] research The Man Who Survived Two Atomic Bombs -> ['Tsutomu Yamaguchi', 'Tsutomu']
-[   7.6 min] writer 225s (read 3440 new words at 38/s, wrote 813 at 6/s)
-[   8.7 min] writer 69s (read 2389 new words at 39/s, wrote 56 at 6/s)
-[   8.7 min] repaired {'s3': 'Back at work within a single day'}
-[  10.0 min] writer 80s (read 807 new words at 36/s, wrote 364 at 6/s)
-[  10.0 min] factcheck {'s2': '"Picture: Close detail of Yamaguchi\'s hand gripping a train ticket tightly, knuckles white. Camera pulls back and rises steadily, revealing his face as he looks " is invented; the sources say: nothing', 's3': '"Back at work within a single day" is contradicted; the sources say: he reported for work on 9 August', 's4': '"Picture: Medium-wide shot of Yamaguchi standing in his Nagasaki office at Mitsubishi Heavy Industries, wearing bandages around his head and arm, talking to a su" is invented; the sources say: nothing'}
-[  10.9 min] writer 49s (read 517 new words at 36/s, wrote 223 at 6/s)
-[  10.9 min] repaired {'s2': 'picture', 's3': 'He returned to work on September ninth.', 's4': 'picture'}
-[  11.4 min] writer 30s (read 401 new words at 34/s, wrote 119 at 6/s)
-[  11.4 min] factcheck {'s3': '"He returned to work on September ninth." is contradicted; the sources say: returned to work on 9 August'}
-[  11.7 min] writer 17s (read 224 new words at 29/s, wrote 61 at 7/s)
-[  11.7 min] repaired {'s3': 'He worked again on September ninth.'}
-[  11.9 min] writer 17s (read 281 new words at 31/s, wrote 53 at 7/s)
-[  11.9 min] factcheck {'s3': '"He worked again on September ninth." is contradicted; the sources say: returned to work on 9 August'}
-[  12.2 min] writer 17s (read 222 new words at 29/s, wrote 60 at 7/s)
-[  12.2 min] repaired {'s3': 'Back at work by September ninth.'}
-[  12.5 min] writer 17s (read 281 new words at 31/s, wrote 51 at 6/s)
-[  12.5 min] factcheck {'s3': '"Back at work by September ninth." is contradicted; the sources say: returned to work on 9 August'}
-[  12.5 min] script rejected s3: "Back at work by September ninth." is contradicted; the sources say: returned to work on 9 August
-[  15.3 min] writer 171s (read 1266 new words at 36/s, wrote 816 at 6/s)
-[  16.4 min] writer 64s (read 444 new words at 35/s, wrote 326 at 6/s)
-[  16.4 min] factcheck {'s2': '"Picture: Close detail of Tsutomu Yamaguchi\'s face in Hiroshima, eyes wide, sweat on forehead. Camera pulls back rapidly as Yamaguchi stands and runs toward the " is invented; the sources say: nothing', 's4': '"Picture: Wide shot of Tsutomu Yamaguchi in his Nagasaki office, standing and talking to a supervisor. Static wide shot as the flash of the second bomb illuminat" is invented; the sources say: nothing'}
-[  17.0 min] writer 34s (read 410 new words at 35/s, wrote 141 at 6/s)
-[  17.0 min] repaired {'s2': 'picture', 's4': 'picture'}
-[  17.6 min] writer 37s (read 363 new words at 33/s, wrote 172 at 6/s)
-[  17.6 min] factcheck passed
-[  17.6 min] plan The Man Who Survived Two Atomic Bombs ['speech', 'action', 'speech', 'quiet', 'speech']
-[   0.0 min] === Owlmanac: video 1
-Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-[   0.0 min] writer ready: Qwen3.6-35B-A3B-UD-Q2_K_XL.gguf (2s)
-[   2.0 min] writer 117s (read 420 new words at 36/s, wrote 746 at 7/s)
-[   2.6 min] writer 35s (read 403 new words at 35/s, wrote 169 at 7/s)
-[   2.6 min] guard The Inca Iron Lung False Historical inaccuracy regarding Inca rubber usage
-[   2.6 min] guard The False Prophet's Last Stand True Fits niche of lost civilizations and historical legends
-[   2.6 min] guard The Lake of Fire False Violates no-history rule by implying modern scientific discovery
-[   2.6 min] guard The Tsunami That Saved Japan True Fits niche of historic legends and real moments
-[   2.6 min] guard The Persian Night Flight True Fits niche of historical voyages and legends
-[   2.6 min] guard The Last Man of the Rouran True Fits niche of lost civilizations and historic artifacts
-[   2.7 min] research The False Prophet's Last Stand -> []
-[   2.7 min] no article of its own, next idea
-[   3.3 min] research The Tsunami That Saved Japan -> []
-[   3.3 min] no article of its own, next idea
-[   3.5 min] wiki search failed en.wikipedia.org KeyError('query')
-[   3.5 min] research The Persian Night Flight -> []
-[   3.5 min] no article of its own, next idea
-[   4.7 min] research The Last Man of the Rouran -> []
-[   4.7 min] no article of its own, next idea
-[   6.3 min] writer 100s (read 382 new words at 40/s, wrote 639 at 7/s)
-[   7.1 min] writer 44s (read 396 new words at 35/s, wrote 233 at 7/s)
-[   7.1 min] guard The Lion Hunt of King Merykare True Fits niche of little-known historical moments and photoreal cinematic potential
-[   7.1 min] guard The Iron Woman of Kyoto False Contains gore (molten iron poured into armor) which violates strict safety guidelines
-[   7.1 min] guard The Dog That Saved the Titanic False Titanic is a well-known event, not 'little-known', and the story is likely apocryphal/fabricated
-[   7.1 min] guard The Lost Colony's Corn False Roanoke is a famous mystery, not little-known, and the corn preservation detail lacks historical bas
-[   7.1 min] guard The Volcano That Ate a City False Antigua's destruction by earthquake (not volcano) is well-documented; factual error regarding cause 
-[   7.1 min] guard The Ghost Ship of Antarctica True Fits niche of historic legends and voyages, though the specific 'Captain Shaw' story may be legendar
-[   7.1 min] research The Lion Hunt of King Merykare -> []
-[   7.1 min] no article of its own, next idea
-[   7.1 min] research The Ghost Ship of Antarctica -> []
-[   7.1 min] no article of its own, next idea
-[   7.1 min] no video: no idea passed the niche guard, research and fact check
+[   1.3 min] writer ready: Qwen3.6-35B-A3B-UD-Q2_K_XL.gguf (76s)
+[   2.5 min] writer 76s (read 435 new words at 44/s, wrote 666 at 10/s)
+[   3.2 min] writer 38s (read 482 new words at 45/s, wrote 283 at 10/s)
+[   3.2 min] guard The Dancing Plague of 1518 True Fits niche: historical mystery, photoreal cinematic potential, no modern politics or gore.
+[   3.2 min] guard The Great Stork Derby True Fits niche: obscure historical legend, cinematic storytelling, no living people or gore.
+[   3.2 min] guard The Cadaver Synod False Violates policy: involves exhumation and graphic violence/gore (corpse trial).
+[   3.2 min] guard The Year Without a Summer True Fits niche: historical event with cinematic visual potential, no gore or modern issues.
+[   3.2 min] guard The Emu War True Fits niche: obscure historical anecdote, cinematic potential, no gore or living people.
+[   3.2 min] guard The Boston Molasses Flood True Fits niche: unique historical event, cinematic disaster visuals, no gore or living people.
+[   3.2 min] research The Dancing Plague of 1518 -> ['Dancing plague of 1518', 'Dancing mania']
+[   3.9 min] writer 43s (read 1966 new words at 48/s, wrote 22 at 10/s)
+[   3.9 min] article True Dancing plague of 1518 in Strasbourg
+[   6.2 min] writer 138s (read 1627 new words at 45/s, wrote 925 at 9/s)
+[   7.4 min] writer 67s (read 911 new words at 45/s, wrote 446 at 9/s)
+[   7.4 min] factcheck {'description': '"One woman started, and hundreds joined, dancing until collapse or death." is contradicted; the sources say: Somewhere between 50 and 400 people... Dancers were beginning to collapse... Historians disagree over whether and how many deaths occurred', 's1': '"A woman danced until her heart burst." is contradicted; the sources say: If the victims did not succumb to a heart attack, they would collapse from extreme exhaustion... Disagreement exists over whether people ultimately danced to death'}
+[   7.8 min] writer 28s (read 695 new words at 43/s, wrote 111 at 10/s)
+[   7.8 min] repaired {'description': 'In July 1518, Strasbourg was gripped by an uncontrollable dancing mania. Between 50 and 400 people danced for weeks until exhaustion, though death counts remain disputed.', 's1': 'A woman began to dance uncontrollably.'}
+[   8.4 min] writer 33s (read 531 new words at 44/s, wrote 205 at 10/s)
+[   8.4 min] factcheck passed
+[   9.2 min] writer 49s (read 619 new words at 42/s, wrote 328 at 9/s)
+[   9.4 min] writer 10s (read 344 new words at 40/s, wrote 18 at 10/s)
+[   9.4 min] lines A single woman started dancing on cobblestones. / Hundreds joined the frantic, violent rhythm. / Exhaustion claimed them all. | editor: strongest imagery and narrative arc
+[  10.0 min] writer 35s (read 683 new words at 42/s, wrote 182 at 10/s)
+[  10.0 min] factcheck {'s5': '"Exhaustion claimed them all." is contradicted; the sources say: Disagreement exists over whether people ultimately danced to death. ... There do not appear to be any sources related to the events that make note of any fatalities.'}
+[  10.2 min] writer 12s (read 315 new words at 38/s, wrote 38 at 10/s)
+[  10.2 min] lines Fifty to four hundred people danced without music. / Physicians ordered more dancing to cure it. / The plague left no survivors. | editor: Version 3 offers the clearest narrative arc with specific numbers, a bizarre medical twist, and a definitive ending.
+[  10.7 min] writer 30s (read 515 new words at 46/s, wrote 177 at 9/s)
+[  10.7 min] factcheck {'s1': '"Fifty to four hundred people danced without music." is contradicted; the sources say: As far as we can tell she had no musical accompaniment but simply \'began to dance\'', 's5': '"The plague left no survivors." is contradicted; the sources say: There is controversy concerning the number of deaths, but the total is unknown. ... Historians disagree over whether and how many deaths occurred'}
+[  11.0 min] writer 21s (read 471 new words at 42/s, wrote 95 at 10/s)
+[  11.0 min] review 5.8 REJECTED {'fault': "The description contradicts the 'owl storyteller' premise by providing no visual cue or narrative device linking the owl to the narration, and the historical claim of 'freeing themselves' is a speculative interpretation not supported by the", 'one_story': False, 'good_english': True, 'hook': 6, 'clear': 7, 'ending': 4}
+[  11.0 min] script rejected The description contradicts the 'owl storyteller' premise by providing no visual cue or narrative device linking the owl to the narration, and the historical claim of 'freeing themselves' is a speculative interpretation not supported by the
+[  12.9 min] writer 115s (read 1384 new words at 45/s, wrote 763 at 9/s)
+[  13.9 min] writer 59s (read 704 new words at 42/s, wrote 392 at 9/s)
+[  13.9 min] factcheck {'s1': '"A woman danced until she died in 1518 Strasbourg." is contradicted; the sources say: Disagreement exists over whether people ultimately danced to death ... There do not appear to be any sources related to the events that make note of any fatalities'}
+[  14.2 min] writer 19s (read 274 new words at 37/s, wrote 110 at 10/s)
+[  14.2 min] repaired {'s1': 'In 1518, a woman began dancing uncontrollably in Strasbourg.'}
+[  14.5 min] writer 16s (read 310 new words at 40/s, wrote 75 at 9/s)
+[  14.5 min] factcheck passed
+[  15.2 min] writer 41s (read 437 new words at 44/s, wrote 294 at 9/s)
+[  15.3 min] writer 10s (read 314 new words at 38/s, wrote 22 at 10/s)
+[  15.3 min] lines Hundreds danced until blood pooled in shoes. / Physicians prescribed more dancing. / Death claimed them. | editor: Strongest hook with visceral imagery and clear narrative arc
+[  15.8 min] writer 28s (read 374 new words at 42/s, wrote 178 at 9/s)
+[  15.8 min] factcheck {'s5': '"Death claimed them." is contradicted; the sources say: There is controversy concerning the number of deaths, but the total is unknown. ... There do not appear to be any sources related to the events that make note of any fatalities.'}
+[  16.0 min] writer 13s (read 292 new words at 37/s, wrote 47 at 10/s)
+[  16.0 min] lines A woman spun on cobblestones for weeks. / Music only worsened the frenzy. / Silence followed. | editor: Version 2 offers the strongest visual hook with 'spun on cobblestones', clearly establishes the bizarre premise immediately, maintains perfect grammar, tells a 
+[  16.5 min] writer 29s (read 377 new words at 42/s, wrote 191 at 9/s)
+[  16.5 min] factcheck {'s5': '"Silence followed." is contradicted; the sources say: The Dancing Plague ultimately ceased in September'}
+[  16.8 min] writer 20s (read 450 new words at 42/s, wrote 92 at 10/s)
+[  16.8 min] review 5.8 REJECTED {'fault': "The narrative arc is incomplete and lacks a resolution; it ends on 'No cure' without explaining the outcome or the historical mystery's conclusion, failing to justify the 'terrifying mystery' claim in the description.", 'one_story': True, 'good_english': True, 'hook': 6, 'clear': 7, 'ending': 4}
+[  16.8 min] script rejected The narrative arc is incomplete and lacks a resolution; it ends on 'No cure' without explaining the outcome or the historical mystery's conclusion, failing to justify the 'terrifying mystery' claim in the description.
+[  16.9 min] research The Great Stork Derby -> ['Great Stork Derby', 'Charles Vance Millar']
+[  17.4 min] writer 28s (read 1144 new words at 45/s, wrote 20 at 9/s)
+[  17.4 min] article False Great Stork Derby contest
+[  17.5 min] research The Year Without a Summer -> ['Year Without a Summer', '1808 mystery eruption']
+[  18.2 min] writer 45s (read 1971 new words at 48/s, wrote 24 at 8/s)
+[  18.2 min] article True Year Without a Summer (1816)
+[  20.4 min] writer 135s (read 1627 new words at 43/s, wrote 855 at 9/s)
+[  21.5 min] writer 65s (read 845 new words at 41/s, wrote 393 at 9/s)
+[  21.5 min] factcheck {'description': '"In 1816, Mount Tambora\'s eruption caused snow to fall in July across New England." is contradicted; the sources say: Summer temperatures in Europe that year were the coldest of any on record... In the eastern United States, a persistent \'dry fog\' dimmed the sunlight, causing unusual cold and frost throughout the the', 's1': '"July snow froze New England\'s crops dead." is invented; the sources say: nothing', 's5': '"The coldest summer ever recorded." is contradicted; the sources say: Summer temperatures in Europe that year were the coldest of any on record between 1766 and 2000'}
+[  22.0 min] writer 29s (read 414 new words at 42/s, wrote 176 at 9/s)
+[  22.0 min] repaired {'description': 'Volcanic ash from Mount Tambora dimmed sunlight across the Northern Hemisphere. Farmers faced crop failures and severe food shortages during this climatic anomaly.', 's1': 'Summer temperatures dropped globally in 1816.', 's5': 'Coldest European summer recorded.'}
+[  22.6 min] writer 35s (read 358 new words at 40/s, wrote 244 at 9/s)
+[  22.6 min] factcheck {'s5': '"Coldest European summer recorded." is contradicted; the sources say: Summer temperatures in Europe that year were the coldest of any on record between 1766 and 2000'}
+[  22.8 min] writer 13s (read 267 new words at 36/s, wrote 55 at 9/s)
+[  22.8 min] repaired {'s5': "Europe's coldest summer ever."}
+[  23.1 min] writer 15s (read 309 new words at 39/s, wrote 65 at 9/s)
+[  23.1 min] factcheck {'s5': '"Europe\'s coldest summer ever." is contradicted; the sources say: Summer temperatures in Europe that year were the coldest of any on record between 1766 and 2000'}
+[  23.3 min] writer 12s (read 269 new words at 37/s, wrote 49 at 9/s)
+[  23.3 min] repaired {'s5': 'Europe saw its coldest summer.'}
+[  23.5 min] writer 15s (read 309 new words at 39/s, wrote 63 at 9/s)
+[  23.5 min] factcheck passed
+[  24.2 min] writer 41s (read 422 new words at 42/s, wrote 290 at 9/s)
+[  24.4 min] writer 14s (read 287 new words at 35/s, wrote 51 at 10/s)
+[  24.4 min] lines Summer temperatures dropped globally in 1816. / Indonesia's volcano stole their summer light. / Europe saw its coldest summer. | editor: Version 4 provides specific context (1816, Indonesia) making it instantly clear and credible, avoids vague poetic fluff, and ends with a strong, concrete image.
+[  24.8 min] writer 21s (read 413 new words at 39/s, wrote 99 at 9/s)
+[  24.8 min] review 7.0 ok {'fault': "The visual description of 'frost-covered wheat' contradicts the historical reality of 1816 where crops failed before harvest; wheat would not be present in a field during the coldest summer, making the imagery historically inaccurate and il", 'one_story': True, 'good_english': True, 'hook': 7, 'clear': 8, 'ending': 6}
+[  24.8 min] story 1 7.0 Snow in July: The Year Without a Summer
+[  24.9 min] research The Emu War -> ['Emu War']
+[  25.5 min] writer 38s (read 1613 new words at 45/s, wrote 18 at 10/s)
+[  25.5 min] article True Emu War
+[  27.6 min] writer 127s (read 1627 new words at 43/s, wrote 789 at 9/s)
+[  28.0 min] writer 20s (read 608 new words at 42/s, wrote 46 at 9/s)
+[  28.0 min] repaired {'s5': 'The emus won outright.'}
+[  28.9 min] writer 55s (read 790 new words at 44/s, wrote 340 at 9/s)
+[  28.9 min] factcheck passed
+[  29.6 min] writer 42s (read 421 new words at 43/s, wrote 300 at 9/s)
+[  29.8 min] writer 14s (read 315 new words at 35/s, wrote 45 at 9/s)
+[  29.8 min] lines Armies fought birds in Australia's Great Emu War. / Guerrilla tactics baffled the machine guns. / The emus won outright. | editor: Version 2 provides immediate context (Australia, Great Emu War), establishes the absurd conflict clearly, and ends with a punchy, surprising resolution that is 
+[  30.1 min] writer 18s (read 448 new words at 41/s, wrote 73 at 10/s)
+[  30.1 min] review 5.8 REJECTED {'fault': "The visual sequence lacks the chaotic action required to justify the 'guerrilla tactics' claim; showing soldiers standing idle contradicts the premise of an active, albeit failed, military engagement.", 'one_story': True, 'good_english': True, 'hook': 6, 'clear': 7, 'ending': 4}
+[  30.1 min] script rejected The visual sequence lacks the chaotic action required to justify the 'guerrilla tactics' claim; showing soldiers standing idle contradicts the premise of an active, albeit failed, military engagement.
+[  32.3 min] writer 129s (read 563 new words at 40/s, wrote 995 at 9/s)
+[  33.2 min] writer 56s (read 896 new words at 45/s, wrote 322 at 9/s)
+[  33.2 min] factcheck {'s2': '"Picture: Extreme close-up of Sergeant S. McMurray\'s hand gripping the curved magazine of a Lewis gun, knuckles white, khaki sleeve visible. The camera pulls bac" is invented; the sources say: nothing', 's4': '"Picture: Wide shot of the Campion dam area, same lighting as s2. Gunner O\'Halloran stands frozen by the Lewis gun, looking frustrated. The camera pans slowly to" is invented; the sources say: nothing'}
+[  33.7 min] writer 27s (read 471 new words at 44/s, wrote 146 at 9/s)
+[  33.7 min] repaired {'s2': 'picture', 's4': 'picture'}
+[  34.1 min] writer 23s (read 377 new words at 42/s, wrote 133 at 9/s)
+[  34.1 min] factcheck passed
+[  34.8 min] writer 41s (read 387 new words at 43/s, wrote 295 at 9/s)
+[  35.0 min] writer 13s (read 305 new words at 35/s, wrote 39 at 10/s)
+[  35.0 min] lines Australia lost a war to birds, you see? / They scattered like guerrilla fighters. / Guerrilla tactics indeed. | editor: Strongest hook with 'lost a war', clear narrative arc, no repetition, perfect grammar, and punchiest ending.
+[  35.3 min] writer 18s (read 428 new words at 40/s, wrote 75 at 10/s)
+[  35.3 min] review 6.5 REJECTED {'fault': 'The script fails to mention the actual outcome where the military withdrew and the emus won, leaving the narrative incomplete and misleading.', 'one_story': True, 'good_english': True, 'hook': 8, 'clear': 6, 'ending': 4}
+[  35.3 min] script rejected The script fails to mention the actual outcome where the military withdrew and the emus won, leaving the narrative incomplete and misleading.
+[  35.4 min] research The Boston Molasses Flood -> ['Great Molasses Flood']
+[  36.1 min] writer 40s (read 1676 new words at 45/s, wrote 15 at 5/s)
+[  36.1 min] article True Great Molasses Flood
+[  38.1 min] writer 125s (read 1627 new words at 44/s, wrote 735 at 8/s)
+[  39.3 min] writer 69s (read 856 new words at 39/s, wrote 335 at 7/s)
+[  39.3 min] factcheck {'s2': '"Picture: Close detail of a worker\'s hand gripping a wet cobblestone street edge, molasses pooling around boots. Continuous camera pull-back and rise from the gr" is invented; the sources say: nothing', 's3': '"Two million gallons crushed the city." is contradicted; the sources say: filled with 2.3 million U.S. gallons', 's4': '"Picture: Wide view of the Boston North End street, same worker visible in the lower frame, waist-deep molasses swirling around buildings and debris. Slow pan ac" is invented; the sources say: nothing'}
+[  40.1 min] writer 47s (read 519 new words at 36/s, wrote 223 at 7/s)
+[  40.1 min] repaired {'s2': 'picture', 's3': '8.7 thousand cubic meters crushed the city.', 's4': 'picture'}
+[  40.5 min] writer 28s (read 428 new words at 40/s, wrote 117 at 7/s)
+[  40.5 min] factcheck passed
+[  41.4 min] writer 53s (read 427 new words at 34/s, wrote 300 at 7/s)
+[  41.7 min] writer 17s (read 316 new words at 26/s, wrote 30 at 6/s)
+[  41.7 min] lines Twenty-one lives were swallowed whole. / Horses drowned like flies. / Sticky ghost lingered on breeze. | editor: Strongest imagery, clear stakes, perfect rhythm for 10s
+[  42.6 min] writer 53s (read 682 new words at 27/s, wrote 136 at 5/s)
+[  42.6 min] factcheck passed
+[  43.2 min] writer 37s (read 421 new words at 24/s, wrote 83 at 4/s)
+[  43.2 min] review 8.0 ok {'fault': "The visual description of a worker being 'engulfed' and 'waist-deep' contradicts the historical reality where victims were typically crushed by the tank or swept away instantly, making the prolonged struggle depicted inaccurate and melodram", 'one_story': True, 'good_english': True, 'hook': 8, 'clear': 9, 'ending': 7}
+[  43.2 min] story 2 8.0 Boston Molasses Flood: 1919 Disaster
+[  43.2 min] best of 2 stories: 8.0 Boston Molasses Flood: 1919 Disaster
+[  43.2 min] plan Boston Molasses Flood: 1919 Disaster ['speech', 'action', 'speech', 'quiet', 'speech']
