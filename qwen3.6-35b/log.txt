@@ -1,0 +1,26 @@
+4
+               total        used        free      shared  buff/cache   available
+Mem:              15           1          12           0           2          14
+Swap:              2           0           2
+[   0.0 min] ERROR in channel owlmanac Traceback (most recent call last):
+  File "/home/runner/work/owlmanac-studio/owlmanac-studio/run.py", line 53, in main
+    for vid, s in youtube.stats(ch, ids).items():          # feedback loop: views go back into the idea prompt
+                  ^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/owlmanac-studio/owlmanac-studio/studio/youtube.py", line 39, in stats
+    c = _creds(ch)
+        ^^^^^^^^^^
+  File "/home/runner/work/owlmanac-studio/owlmanac-studio/studio/youtube.py", line 11, in _creds
+    from google.oauth2.credentials import Credentials
+ModuleNotFoundError: No module named 'google'
+
+[   0.0 min] ERROR in channel owlmanac Traceback (most recent call last):
+  File "/home/runner/work/owlmanac-studio/owlmanac-studio/run.py", line 53, in main
+    for vid, s in youtube.stats(ch, ids).items():          # feedback loop: views go back into the idea prompt
+                  ^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/owlmanac-studio/owlmanac-studio/studio/youtube.py", line 39, in stats
+    c = _creds(ch)
+        ^^^^^^^^^^
+  File "/home/runner/work/owlmanac-studio/owlmanac-studio/studio/youtube.py", line 11, in _creds
+    from google.oauth2.credentials import Credentials
+ModuleNotFoundError: No module named 'google'
+
