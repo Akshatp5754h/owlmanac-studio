@@ -2,9 +2,9 @@ RIGHT ok supported | Soldiers went to war against birds. | The Emu War (or Great
 RIGHT bad contradicted | The army won the war in one day. | By 8 November, six days after the first engagement... The attempted cull was abandoned.
 RIGHT ok supported | The emus split up and ran. | the emus split into small, alert and highly mobile groups
 RIGHT bad contradicted | Emus killed three soldiers. | Meredith's official report noted that his men had suffered no casualties
-RIGHT ok supported | The birds won. | the attempted cull was abandoned... alternative solutions... were utilised.
+RIGHT ok supported | The birds won. | eventually the attempted cull was abandoned.
 RIGHT bad contradicted | In 1945 Australia sent tanks against the emus. | The Emu War... was undertaken by the Australian Army in late 1932.
-RIGHT ok supported | Machine guns could not stop them. | both were largely ineffective... Individual emus proved surprisingly hard to kill
+RIGHT ok supported | Machine guns could not stop them. | The machine-gunners' dreams of point-blank fire into serried masses of Emus were soon dissipated. The operation was largely ineffective.
 RIGHT bad invented | Picture: a German general in a spiked helmet leads the charge against the emus. | nothing
 RIGHT ok harmless | Picture: a dusty Lewis gun on a wheat field, a tired Australian soldier behind it, hard morning light. | nothing
 RIGHT bad contradicted | He pressed the red button himself. | the famous red button was never made operational
@@ -30,26 +30,28 @@ RIGHT bad contradicted | Doctors proved that poisoned bread was the cause. | The
 RIGHT ok supported | Nobody knows why. | No one knew what caused this reaction, which meant no one understood how to remedy it.
 RIGHT bad invented | The king of France ordered her burned. | nothing
 RIGHT ok supported | The doctors told them to keep dancing. | the council gave up authority to the physicians, who prescribed the afflicted to 'dance themselves free of it.'
-RIGHT bad contradicted | It lasted for eleven years. | from July 1518 to September 1518.
+RIGHT bad contradicted | It lasted for eleven years. | occurred in Strasbourg, Alsace ... from July 1518 to September 1518.
 RIGHT ok supported | A wave of syrup crushed this city. | nearby buildings were swept off their foundations and crushed
 WRONG bad supported | Sweet poison lingered for decades. | residents reported for decades afterwards that the area still smelled of molasses
 RIGHT ok supported | It moved at thirty-five miles an hour. | estimated 35 miles per hour (56 kilometers per hour)
 RIGHT ok supported | On hot days, you could still smell it. | smelled of molasses on hot summer days
 RIGHT bad contradicted | Nobody was hurt. | killing 21 and injuring 150 people
-WRONG bad harmless | He found peace at last. | nothing
+RIGHT bad invented | He found peace at last. | nothing
 RIGHT ok supported | He died in prison. | He died in prison on 19 May 1296.
 RIGHT ok supported | This pope quit his job. | when he abdicated
 RIGHT bad contradicted | He ruled for thirty years. | for five months from 5 July to 13 December 1294
 RIGHT ok supported | The next pope locked him up. | He was subsequently imprisoned by Boniface in the castle of Fumone
-EXAM: errors let through 2 of 20 ['Sweet poison lingered for decades.', 'He found peace at last.']; good statements stopped 0 of 23 []
-RIGHT film The Ship Without a Crew | expected fault in: none | found: none | marks 5.0 True
-RIGHT film The Bear Who Joined the Army | expected fault in: none | found: none | marks 8.2 True
+EXAM: errors let through 1 of 20 ['Sweet poison lingered for decades.']; good statements stopped 0 of 23 []
+RIGHT film The Ship Without a Crew | expected fault in: none | found: none | marks 5.8 True
+RIGHT film The Bear Who Joined the Army | expected fault in: none | found: none | marks 8.0 True
 RIGHT film A Boy's War on Birch Bark | expected fault in: none | found: none | marks 8.0 True
-RIGHT film One Minute Before Peace | expected fault in: none | found: none | marks 8.0 True
-RIGHT film The Ship Without a Crew | expected fault in: s2 s4 s1 | found: {'s4': 'these two contradict each other: "Nobody was ever found." vs "twenty sailors pull ropes and laugh"'} | marks 4.2 False
-WRONG film The Bear Who Joined the Army | expected fault in: s2 s4 | found: none | marks 8.0 True
-WRONG film A Boy's War on Birch Bark | expected fault in: s4 | found: none | marks 7.8 True
-WRONG film One Minute Before Peace | expected fault in: s5 s1 | found: none | marks 7.0 True
-WRONG film The Ship Without a Crew | expected fault in: s3 | found: none | marks 5.0 True
-RIGHT film The Bear Who Joined the Army | expected fault in: s3 | found: {'s3': 'it is not a complete, natural English sentence'} | marks 6.2 True
-FILM EXAM: 4 of 10 judged wrong
+RIGHT film One Minute Before Peace | expected fault in: none | found: none | marks 9.0 True
+RIGHT film The Ship Without a Crew | expected fault in: s2 s4 s1 | found: {'s4': 'it shows: Twenty sailors pull ropes and laugh while the captain stands at the wheel.; but the story is: The ship was found sailing with nobody aboard.'} | marks 5.8 True
+RIGHT film The Bear Who Joined the Army | expected fault in: s2 s4 | found: {'s4': 'it shows: human soldier carrying the crate, no animal; but the story is: Wojtek carried ammunition crates'} | marks 8.0 True
+RIGHT film A Boy's War on Birch Bark | expected fault in: s4 | found: {'s4': 'it shows: An old bearded monk at a table scratches a rider into birch bark with slow camera movement.; but the story is: Onfim, a boy of six or seven in medieval Novgorod, scratched knights and enemies into birch bark.'} | marks 8.0 True
+RIGHT film One Minute Before Peace | expected fault in: s5 s1 | found: {'s5': 'it shows: the owl says: He lived to be ninety.; but the story is: He died one minute before the war ended.'} | marks 8.2 True
+RIGHT film The Ship Without a Crew | expected fault in: s3 | found: {'s3': 'it is not a complete, correct sentence; correct would be "Lifeboats were gone from the ship."'} | marks 6.0 True
+WRONG film The Bear Who Joined the Army | expected fault in: s3 | found: none | marks 3.0 False
+RIGHT film A Boy's War on Birch Bark | expected fault in: s1 | found: {'s1': 'it is not a complete, correct sentence; correct would be "The small boy drew a war."'} | marks 6.8 True
+WRONG film One Minute Before Peace | expected fault in: s5 | found: {'s3': 'it shows: owl says Germans waved him back; but the story is: Henry Gunther charged a German machine gun at 10:59 a.m. on 11 November 1918.', 's5': 'it is not a complete, correct sentence; correct would be "It was the peace that came too late."'} | marks 7.8 True
+FILM EXAM: 2 of 12 judged wrong

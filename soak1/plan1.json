@@ -1,10 +1,11 @@
 {
  "plan": {
-  "title": "The Beer Flood: London's Dark Beer Wave",
-  "look": "1814 London, photoreal cinematic style, vertical 9:16 portrait framing, warm amber and dark brown tones, soft foggy daylight, historical accuracy focus",
+  "title": "Darwin's Pitch Black Baptism: The Line Crossing",
+  "look": "Cinematic photoreal, 9:16 vertical, dramatic low-key lighting with high contrast, cool blue moonlight mixed with warm lantern glow, 1830s maritime atmosphere, shallow depth of field on faces, sharp focus on textures.",
   "characters": {
    "owl": "a real great horned owl with tall feathered ear tufts, large orange-amber eyes, a grey hooked beak, mottled brown, cream and black feathers, photographed like a wildlife film, no clothes, no spectacles",
-   "george_crick": "George Crick, 1814 storehouse clerk, male, age 30s, English, short dark hair, clean-shaven face, wearing a grey wool waistcoat and brown trousers."
+   "sailor_griffin": "Young male sailor, early 20s, pale skin, wet dark hair plastered to forehead, wearing a rough spun white linen shirt and dark trousers, expression of shock and anticipation.",
+   "captain_fitzroy": "Male captain, late 30s, sharp features, clean-shaven, wearing a formal navy blue coat with gold epaulettes, holding a speaking trumpet, stern and authoritative."
   },
   "shots": [
    {
@@ -14,20 +15,21 @@
      "owl"
     ],
     "seconds": 3.2,
-    "still": "Close-up of the owl sitting on a stone ledge against a blurred background of a dark brick wall, looking straight into the camera, natural soft lighting.",
-    "move": "The owl blinks slowly, head tilting slightly forward.",
-    "line": "A massive wooden vat burst without warning.",
+    "still": "Close-up of the owl perched on the ship's rail at night, feathers ruffled by wind, eyes fixed intensely on the camera, background blurred rigging.",
+    "move": "Static shot, slight wind movement on feathers, eye blink at end.",
+    "line": "Darwin was tilted head over heels.",
     "show": 2.0
    },
    {
     "name": "s2",
     "kind": "action",
     "characters": [
-     "george_crick"
+     "sailor_griffin",
+     "captain_fitzroy"
     ],
     "seconds": 4.05,
-    "still": "Close-up of George Crick's hand gripping a note tightly, knuckles white, standing on a wooden platform.",
-    "move": "The camera pulls back and rises smoothly from the hand to reveal Crick standing thirty feet from a massive wooden vat, his face turning in alarm as the iron hoop slips off, and he looks up. The camera continues to pan right, following his gaze toward the rear of the brewery where the wall is visible.",
+    "still": "Close-up of Charles Darwin's face being lathered with pitch and paint, then scraped with a roughened iron hoop.",
+    "move": "Camera holds steady on the action, then tilts slightly as a signal is given and Darwin is tilted head over heels into the water.",
     "line": "",
     "show": 4.05,
     "ends_on": "s4"
@@ -39,20 +41,21 @@
      "owl"
     ],
     "seconds": 2.6,
-    "still": "Close-up of the owl sitting on the same stone ledge, looking directly into the camera, lighting slightly darker.",
-    "move": "The owl looks down, then back up.",
-    "line": "Two hundred thousand gallons rushed out.",
+    "still": "Close-up of the owl on the same rail, head turned slightly, watching intently.",
+    "move": "Static shot, head tilt.",
+    "line": "He was drenched in water.",
     "show": 0
    },
    {
     "name": "s4",
     "kind": "quiet",
     "characters": [
-     "george_crick"
+     "sailor_griffin",
+     "captain_fitzroy"
     ],
     "seconds": 2.55,
-    "still": "Wide shot of the brewery rear wall and New Street slum dwellings. George Crick stands near the broken vat in the foreground left, looking out at the chaos. The scene is filled with frothing porter flooding into the low-lying street and cellars.",
-    "move": "The camera remains static but captures the subtle movement of the beer wave cresting over the destroyed brick wall and flowing into the darkened slum houses, silhouetting the area in amber foam. Crick watches, frozen.",
+    "still": "Wide shot on the lower deck in darkness and heat, novices ('griffins') assembled one at a time, blindfolded, surrounded by sailors with buckets thundering water. In the middle of the picture, seen full length: Male captain, late 30s, sharp features, clean-shaven, wearing a formal navy blue coat with gold epaulettes, holding a speaking trumpet, stern and authoritative.",
+    "move": "Static wide shot capturing the chaos of water flying about in every direction, drenching everyone including those being ducked.",
     "line": "",
     "show": 1.75
    },
@@ -63,24 +66,24 @@
      "owl"
     ],
     "seconds": 2.3,
-    "still": "Close-up of the owl sitting on the stone ledge, looking solemnly into the camera.",
-    "move": "The owl blinks once, then the screen fades.",
-    "line": "Porter claimed eight lives.",
+    "still": "Close-up of the owl on the rail, blinking slowly, background dark.",
+    "move": "Static shot.",
+    "line": "History remembers the wetness.",
     "show": 2.2
    }
   ],
-  "description": "A photoreal reenactment of the 1814 London Beer Flood, where a burst vat unleashed hundreds of thousands of gallons of porter into the St Giles rookery. The film depicts the tragic accident that claimed eight lives.",
+  "description": "Charles Darwin's first equator crossing involved pitch and water. This photoreal film recreates the brutal 1832 HMS Beagle ceremony where novices were tilted into dark baths.",
   "used_sources": [
    "S1"
   ],
   "tags": [
-   "London Beer Flood",
-   "1814 History",
-   "Horse Shoe Brewery",
-   "St Giles Rookery",
-   "Historical Disaster",
-   "Owlmanac",
-   "Photoreal Film"
+   "HMS Beagle",
+   "Charles Darwin",
+   "Line Crossing Ceremony",
+   "Naval History",
+   "Equator Crossing",
+   "1832",
+   "Photoreal AI"
   ],
   "connected": true,
   "aspect": "9:16",
@@ -92,20 +95,20 @@
    "voice": "a warm, deep, unhurried British male narrator's voice"
   },
   "idea": {
-   "title": "The Beer Flood",
-   "logline": "A Victorian street bursts open, not with water, but with a massive, frothing wave of amber ale swallowing horse-drawn carts.",
-   "why_viral": "Absurdity and scale; seeing liquid gold destroy a city is visually unique and instantly understandable without words.",
+   "title": "The Equator Line",
+   "logline": "Naval crew in white uniforms stand frozen as the King Neptune emerges from a giant fish tank, holding a net.",
+   "why_viral": "Surreal, theatrical imagery; universal recognition of naval traditions with a cinematic twist.",
    "search_terms": [
-    "London Beer Flood"
+    "Line-crossing ceremony"
    ],
-   "event": "London Beer Flood"
+   "event": "Line-crossing ceremony"
   },
-  "score": 8.0
+  "score": 6.0
  },
  "sources": [
   {
-   "title": "London Beer Flood",
-   "url": "https://en.wikipedia.org/wiki/London_Beer_Flood"
+   "title": "Line-crossing ceremony",
+   "url": "https://en.wikipedia.org/wiki/Line-crossing_ceremony"
   }
  ]
 }

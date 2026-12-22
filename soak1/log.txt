@@ -1,80 +1,102 @@
-bench run 8
+bench run 9
 4
                total        used        free      shared  buff/cache   available
 Mem:              15           1          12           0           2          14
 Swap:              2           0           2
 [   0.0 min] === Owlmanac: video 1
-[   0.0 min] unusual articles: 323 in the list, 323 not told yet
+[   0.1 min] unusual articles: 323 in the list, 322 not told yet
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
 [   0.1 min] writer ready: Qwen3.6-35B-A3B-UD-Q2_K_XL.gguf (2s)
-[   1.9 min] writer 109s (read 1255 new words at 48/s, wrote 587 at 7/s)
-[   2.8 min] writer 53s (read 435 new words at 45/s, wrote 318 at 7/s)
-[   2.8 min] guard The Last Stand at 11:01 True Fits niche: real historical event (last WWI death) with cinematic potential.
-[   2.8 min] guard The Beer Flood True Fits niche: real historical event (1857 London beer flood) with cinematic potential.
-[   2.8 min] guard The Invisible War False Violates rule: 'Copying existing films' (resembles scene from 'The Invisible Man' or similar fiction
-[   2.8 min] guard The Stench Weapon False Violates rule: 'Real living people' (implies modern WWII era, but more importantly, likely fictional
-[   2.8 min] guard The Boy Emperor True Fits niche: real historical figure/event (child emperors like Puyi or infant rulers) with cinematic 
-[   2.8 min] guard The Sky Pirate False Violates rule: 'Copying existing films' (resembles scene from 'The League of Extraordinary Gentlemen
-[   2.9 min] research The Last Stand at 11:01 -> ['Henry Gunther']
-[   3.4 min] writer 32s (read 1458 new words at 49/s, wrote 20 at 7/s)
-[   3.4 min] article True Henry Gunther's death
-[   6.3 min] writer 172s (read 1670 new words at 47/s, wrote 905 at 7/s)
-[   7.5 min] writer 75s (read 998 new words at 48/s, wrote 371 at 7/s)
-[   7.5 min] factcheck {'s2': '"Picture: Close detail: Gunther\'s hand gripping the wooden stock of the Browning automatic rifle, knuckles white, dirt smudged on forearm. Camera pulls back and " is invented; the sources say: nothing', 's4': '"Picture: Wide shot of the road in Chaumont-devant-Damvillers: Gunther stands center-left advancing toward two German machine gun positions on the right; German " is invented; the sources say: nothing'}
-[   8.4 min] writer 50s (read 897 new words at 47/s, wrote 219 at 7/s)
-[   8.4 min] repaired {'s2': 'picture', 's4': 'picture'}
-[   8.8 min] writer 27s (read 502 new words at 48/s, wrote 119 at 7/s)
-[   8.8 min] factcheck {'s4': '"Picture: Wide shot of the road in Chaumont-devant-Damvillers: Gunther stands center-left advancing toward two German machine gun positions on the right; German " is contradicted; the sources say: Gunther got up, against the orders of his close friend and sergeant Ernest Powell, and charged the position... The German soldiers, already aware of the armistice that would take effect in one minute,'}
-[   9.2 min] writer 22s (read 394 new words at 45/s, wrote 94 at 7/s)
-[   9.2 min] repaired {'s4': 'picture'}
-[   9.5 min] writer 20s (read 394 new words at 45/s, wrote 83 at 7/s)
-[   9.5 min] factcheck passed
-[  10.4 min] writer 52s (read 524 new words at 46/s, wrote 283 at 7/s)
-[  11.0 min] writer 38s (read 303 new words at 39/s, wrote 223 at 7/s)
-[  11.3 min] writer 15s (read 395 new words at 43/s, wrote 43 at 7/s)
-[  11.3 min] lines The German soldiers waved their arms. / He did not stop moving. / Time ran out. | editor: Version 6 uses concrete visual actions (waving arms, not stopping) that instantly convey the tragedy and irony of the final minute without needing context, ends
-[  11.7 min] writer 24s (read 347 new words at 44/s, wrote 117 at 7/s)
-[  11.7 min] factcheck passed
-[  12.1 min] writer 28s (read 684 new words at 44/s, wrote 93 at 7/s)
-[  12.1 min] review 6.0 ok {'retell': 'An owl narrates how Henry Gunther ignored orders and waved soldiers to stop him as he charged a machine gun nest, only to be killed by automatic fire just before the armistice.', 'clash': 'none', 'clash_in': 'none', 'broken_line': 'none', 'hook': 6, 'clear': 5, 'ending': 7}
-[  12.1 min] story 6.0 Last Soldier Killed WWI: 10:59 AM
-[  12.2 min] research The Beer Flood -> ['London Beer Flood']
-[  12.9 min] writer 39s (read 1766 new words at 48/s, wrote 20 at 7/s)
-[  12.9 min] article True London Beer Flood of 1814
-[  15.7 min] writer 172s (read 1670 new words at 47/s, wrote 889 at 7/s)
-[  16.1 min] writer 23s (read 615 new words at 44/s, wrote 63 at 7/s)
-[  16.1 min] repaired {'s5': 'Porter claimed eight lives.'}
-[  17.3 min] writer 72s (read 899 new words at 47/s, wrote 364 at 7/s)
-[  17.3 min] factcheck {'description': '"The Owlmanac owl narrates this tragic historical event." is invented; the sources say: nothing', 's1': '"Amber death burst from the dark vat." is contradicted; the sources say: nothing'}
-[  17.8 min] writer 29s (read 552 new words at 45/s, wrote 121 at 7/s)
-[  17.8 min] repaired {'description': 'A photoreal reenactment of the 1814 London Beer Flood, where a burst vat unleashed hundreds of thousands of gallons of porter into the St Giles rookery. The film depicts the tragic accident that claimed eight lives.', 's1': 'Porter burst from the dark vat.'}
-[  18.6 min] writer 48s (read 629 new words at 44/s, wrote 234 at 7/s)
-[  18.6 min] factcheck {'s1': '"Porter burst from the dark vat." is contradicted; the sources say: The vessel, with no indication, burst... The force of the liquid\'s release knocked the stopcock from a neighbouring vat, which also began discharging its contents'}
-[  18.9 min] writer 19s (read 389 new words at 43/s, wrote 73 at 7/s)
-[  18.9 min] repaired {'s1': 'A massive wooden vat burst without warning.'}
-[  19.2 min] writer 17s (read 463 new words at 47/s, wrote 50 at 7/s)
-[  19.2 min] factcheck passed
-[  20.2 min] writer 59s (read 688 new words at 45/s, wrote 296 at 7/s)
-[  20.8 min] writer 39s (read 293 new words at 37/s, wrote 231 at 7/s)
-[  21.3 min] writer 27s (read 705 new words at 45/s, wrote 84 at 7/s)
-[  21.3 min] review 8.0 ok {'retell': 'A massive wooden vat bursts in a brewery, releasing hundreds of thousands of gallons of porter that flood the surrounding slum area and claim eight lives.', 'clash': 'none', 'clash_in': 'none', 'broken_line': 'none', 'hook': 8, 'clear': 9, 'ending': 7}
-[  21.3 min] story 8.0 The Beer Flood: London's Dark Beer Wave
-[  21.3 min] research The Boy Emperor -> ['Puyi', 'Family of Puyi']
-[  22.2 min] writer 52s (read 2379 new words at 49/s, wrote 23 at 7/s)
-[  22.2 min] article True Puyi, last emperor of China
-[  24.9 min] writer 161s (read 1670 new words at 45/s, wrote 784 at 6/s)
-[  26.1 min] writer 70s (read 916 new words at 47/s, wrote 339 at 7/s)
-[  26.1 min] factcheck {'s2': '"Picture: Extreme close-up of Puyi\'s small hands gripping the sides of a wooden palanquin, fingers white from tension. Camera slowly pulls back and rises, reveal" is invented; the sources say: nothing', 's4': '"Picture: Puyi stands before a drab curtain, small and overwhelmed, while Cixi sits behind it only visible as a shadowy silhouette with a terrifying face. Static" is invented; the sources say: nothing'}
-[  26.8 min] writer 43s (read 837 new words at 46/s, wrote 170 at 7/s)
-[  26.8 min] repaired {'s2': 'picture', 's4': 'picture'}
-[  27.3 min] writer 32s (read 506 new words at 46/s, wrote 147 at 7/s)
-[  27.3 min] factcheck passed
-[  28.3 min] writer 57s (read 552 new words at 43/s, wrote 303 at 7/s)
-[  28.9 min] writer 38s (read 320 new words at 40/s, wrote 223 at 7/s)
-[  29.2 min] writer 16s (read 397 new words at 44/s, wrote 51 at 7/s)
-[  29.2 min] lines A toddler screamed at the Empress Dowager. / She gave him sweets, but he refused. / History remembers the cry. | editor: Version 3 is the only one that clearly identifies the subject (toddler), the action (screamed/refused candy), and the consequence (history remembers). It avoids
-[  29.6 min] writer 26s (read 645 new words at 45/s, wrote 84 at 7/s)
-[  29.6 min] review 8.0 ok {'retell': 'A toddler screams in terror at the Empress Dowager and throws sweets on the floor while demanding his nanny.', 'clash': 'none', 'clash_in': 'none', 'broken_line': 'none', 'hook': 8, 'clear': 9, 'ending': 7}
-[  29.6 min] story 8.0 The Two-Year-Old Emperor Who Cried
-[  29.6 min] best of 3 stories: 8.0 The Beer Flood: London's Dark Beer Wave
-[  29.6 min] plan The Beer Flood: London's Dark Beer Wave ['speech', 'action', 'speech', 'quiet', 'speech']
+[   2.0 min] writer 114s (read 1202 new words at 27/s, wrote 563 at 8/s)
+[   2.9 min] writer 54s (read 422 new words at 25/s, wrote 320 at 9/s)
+[   2.9 min] guard The Pope Who Quit True Fits niche: real historical event (Pope Celestine V) with cinematic potential.
+[   2.9 min] guard The Emperor at Two False Violates rule: features a real living person (Puyi died in 1967, but the prompt implies contemporary
+[   2.9 min] guard The Silent Soldier False Violates rule: features a real living person (Hiroo Onoda died in 2014, but often categorized with m
+[   2.9 min] guard The Flying Tank True Fits niche: real historical invention/event (Antonov A-40) with cinematic potential.
+[   2.9 min] guard The Equator Line True Fits niche: real historical tradition/ritual (Crossing the Line ceremony) with cinematic potential.
+[   2.9 min] guard The Ghost House False Violates niche: not a specific real historical event/moment; too generic/fictional horror trope.
+[   3.0 min] research The Pope Who Quit -> ['Pope Celestine V', 'Pope Celestine III']
+[   4.3 min] writer 81s (read 2184 new words at 28/s, wrote 23 at 8/s)
+[   4.3 min] article True Pope Celestine V abdication
+[   7.2 min] writer 172s (read 1685 new words at 26/s, wrote 783 at 7/s)
+[   8.7 min] writer 91s (read 901 new words at 27/s, wrote 428 at 7/s)
+[   8.7 min] factcheck {'description': '"Pope Celestine V was the only pope to abdicate in modern history." is contradicted; the sources say: No subsequent pope has taken the name Celestine.', 's4': '"Picture: Wide shot showing Celestine in his simple white monk\'s habit standing beside Cardinal Boniface in red robes inside the castle hall. Static shot. Celest" is contradicted; the sources say: He was subsequently imprisoned by Boniface in the castle of Fumone'}
+[   9.3 min] writer 33s (read 373 new words at 25/s, wrote 130 at 7/s)
+[   9.3 min] repaired {'description': 'Pope Celestine V abdicated after five months, becoming the only pontiff to voluntarily resign his office. He was imprisoned by his successor and died in captivity.', 's4': 'picture'}
+[   9.8 min] writer 35s (read 402 new words at 25/s, wrote 148 at 8/s)
+[   9.8 min] factcheck {'description': '"Pope Celestine V abdicated after five months, becoming the only pontiff to voluntarily resign his office." is contradicted; the sources say: No subsequent pope has taken the name Celestine.'}
+[  10.1 min] writer 18s (read 216 new words at 22/s, wrote 56 at 6/s)
+[  10.1 min] repaired {'description': 'Elected after a two-year impasse, the hermit Pietro da Morrone wore the papal crown for only five months. He abdicated to return to his ascetic life, becoming the last pontiff to voluntarily resign.'}
+[  10.6 min] writer 29s (read 359 new words at 24/s, wrote 114 at 8/s)
+[  10.6 min] factcheck {'description': '"He abdicated to return to his ascetic life, becoming the last pontiff to voluntarily resign." is contradicted; the sources say: No subsequent pope has taken the name Celestine.'}
+[  10.9 min] writer 17s (read 226 new words at 23/s, wrote 58 at 8/s)
+[  10.9 min] repaired {'description': 'Elected after a two-year impasse, the hermit Pietro da Morrone wore the papal crown for only five months. He abdicated to return to his ascetic life, ending the line of popes named Celestine.'}
+[  11.4 min] writer 30s (read 363 new words at 23/s, wrote 112 at 8/s)
+[  11.4 min] factcheck passed
+[  12.4 min] writer 58s (read 478 new words at 27/s, wrote 296 at 7/s)
+[  13.0 min] writer 39s (read 314 new words at 23/s, wrote 223 at 9/s)
+[  13.4 min] writer 20s (read 393 new words at 24/s, wrote 31 at 9/s)
+[  13.4 min] lines He wore the crown but hated it all. / Five months later, he abdicated. / He chose freedom over power. | editor: Version 4 is clear, natural, and ends with a strong thematic hook.
+[  14.4 min] writer 65s (read 494 new words at 27/s, wrote 380 at 8/s)
+[  14.7 min] writer 16s (read 170 new words at 21/s, wrote 64 at 9/s)
+[  14.9 min] writer 13s (read 226 new words at 21/s, wrote 19 at 9/s)
+[  14.9 min] review 4.0 {'s2': 'it shows: Celestine frantically tries to force the papal tiara onto a wooden stool instead of his own head.; but the story is: Pietro da Morrone wore the papal crown for five months and then abdicated.'} {'hook': 3, 'clear': 4, 'ending': 6}
+[  16.5 min] writer 94s (read 2359 new words at 28/s, wrote 72 at 8/s)
+[  16.5 min] repaired {'s2': 'picture'}
+[  16.9 min] writer 28s (read 570 new words at 25/s, wrote 45 at 8/s)
+[  16.9 min] factcheck passed
+[  18.0 min] writer 66s (read 490 new words at 26/s, wrote 399 at 8/s)
+[  18.2 min] writer 9s (read 4 new words at 9/s, wrote 64 at 7/s)
+[  18.2 min] writer 3s (read 4 new words at 8/s, wrote 19 at 9/s)
+[  18.2 min] review 4.0 ok {'hook': 3, 'clear': 4, 'ending': 6}
+[  18.2 min] second choice 4.0 The Pope Who Quit: Celestine V
+[  18.3 min] research The Flying Tank -> ['Antonov A-40', 'Antonov An-124 Ruslan']
+[  19.5 min] writer 70s (read 1878 new words at 28/s, wrote 20 at 8/s)
+[  19.5 min] article True Antonov A-40 prototype test flight
+[  22.5 min] writer 182s (read 1685 new words at 27/s, wrote 859 at 7/s)
+[  24.1 min] writer 94s (read 955 new words at 27/s, wrote 446 at 8/s)
+[  24.1 min] factcheck {'description': '"The experiment failed due to extreme drag, forcing an emergency landing in the snow." is contradicted; the sources say: the TB-3 bomber had to ditch the glider during its only flight, on September 2, 1942... due to the T-60\'s extreme drag', 's1': '"A tank flew. It crashed into snow." is contradicted; the sources say: The T-60 landed in a field near the airport, and after dropping the glider wings and tail, the driver returned it to its base.', 's5': '"Too heavy. The dream ended." is contradicted; the sources say: Due to the lack of a sufficiently powerful aircraft to tow it at the required 160 km/h (99 mph), the project was abandoned.'}
+[  24.9 min] writer 53s (read 797 new words at 26/s, wrote 175 at 8/s)
+[  24.9 min] repaired {'description': 'In 1942, Soviet pilot Sergei Anokhin tested the A-40 flying tank concept using a T-60 and TB-3 bomber. The mission was aborted early due to extreme drag from the modified vehicle.', 's1': 'The tank glided smoothly through air.', 's5': 'Tow power insufficient.'}
+[  25.8 min] writer 54s (read 492 new words at 26/s, wrote 273 at 8/s)
+[  25.8 min] factcheck passed
+[  26.9 min] writer 61s (read 607 new words at 25/s, wrote 290 at 8/s)
+[  27.7 min] writer 50s (read 296 new words at 24/s, wrote 310 at 8/s)
+[  28.1 min] writer 25s (read 500 new words at 27/s, wrote 48 at 7/s)
+[  28.1 min] lines Modified tank pulled bomber down low. / Mission ended abruptly. / Glider never flew again. | editor: Version 3 is the only one that accurately reflects the historical event (drag caused abort, not crash/ditch) while maintaining natural phrasing and a strong, un
+[  28.7 min] writer 34s (read 355 new words at 25/s, wrote 157 at 8/s)
+[  28.7 min] factcheck passed
+[  29.7 min] writer 63s (read 513 new words at 27/s, wrote 354 at 8/s)
+[  30.0 min] writer 15s (read 164 new words at 20/s, wrote 58 at 9/s)
+[  30.2 min] writer 14s (read 220 new words at 20/s, wrote 27 at 9/s)
+[  30.2 min] review 3.0 ok {'hook': 3, 'clear': 4, 'ending': 2}
+[  30.2 min] second choice 3.0 The Tank That Tried to Fly: A-40 Disaster
+[  30.3 min] research The Equator Line -> ['Line-crossing ceremony']
+[  31.3 min] writer 59s (read 1617 new words at 28/s, wrote 15 at 8/s)
+[  31.3 min] article True Line-crossing ceremony
+[  34.4 min] writer 188s (read 1685 new words at 27/s, wrote 913 at 7/s)
+[  35.8 min] writer 79s (read 958 new words at 28/s, wrote 337 at 8/s)
+[  35.8 min] factcheck {'s2': '"Picture: Extreme close-up of a wooden plank tilted upward, covered in pitch and paint, with water splashing off the edge. Camera pulls back smoothly and rises f" is invented; the sources say: nothing', 's4': '"Picture: Wide shot on the lower deck at night, Captain Fitzroy stands on a raised platform holding the speaking trumpet, Sailor Griffin is blindfolded and held " is invented; the sources say: nothing'}
+[  36.6 min] writer 53s (read 881 new words at 27/s, wrote 161 at 8/s)
+[  36.6 min] repaired {'s2': 'picture', 's4': 'picture'}
+[  37.3 min] writer 40s (read 499 new words at 27/s, wrote 163 at 7/s)
+[  37.3 min] factcheck passed
+[  38.3 min] writer 58s (read 544 new words at 26/s, wrote 287 at 8/s)
+[  38.9 min] writer 39s (read 298 new words at 24/s, wrote 223 at 9/s)
+[  39.3 min] writer 21s (read 342 new words at 23/s, wrote 47 at 8/s)
+[  39.3 min] lines Darwin was tilted head over heels. / Drenched in twenty buckets. / History remembers the wetness. | editor: Version 2 uses active verbs and concrete imagery ('tilted', 'drenched') that clearly conveys the physical action of the ceremony without ambiguity, unlike the '
+[  40.5 min] writer 73s (read 530 new words at 27/s, wrote 427 at 8/s)
+[  40.7 min] writer 16s (read 166 new words at 20/s, wrote 63 at 9/s)
+[  40.9 min] writer 12s (read 212 new words at 21/s, wrote 19 at 9/s)
+[  40.9 min] review 7.2 {'s3': 'it is not a complete, correct sentence; correct would be "He was drenched in twenty buckets."'} {'hook': 8, 'clear': 7, 'ending': 6}
+[  42.1 min] writer 68s (read 1704 new words at 28/s, wrote 53 at 8/s)
+[  42.1 min] repaired {'s3': 'He was drenched in water.'}
+[  42.6 min] writer 34s (read 618 new words at 25/s, wrote 75 at 8/s)
+[  42.6 min] factcheck passed
+[  43.7 min] writer 61s (read 531 new words at 27/s, wrote 335 at 8/s)
+[  43.9 min] writer 15s (read 167 new words at 20/s, wrote 62 at 9/s)
+[  44.1 min] writer 10s (read 168 new words at 22/s, wrote 19 at 9/s)
+[  44.1 min] review 6.0 ok {'hook': 7, 'clear': 6, 'ending': 4}
+[  44.1 min] story 6.0 Darwin's Pitch Black Baptism: The Line Crossing
+[  44.1 min] best of 1 stories: 6.0 Darwin's Pitch Black Baptism: The Line Crossing
+[  44.1 min] plan Darwin's Pitch Black Baptism: The Line Crossing ['speech', 'action', 'speech', 'quiet', 'speech']
