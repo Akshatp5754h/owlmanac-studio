@@ -1,135 +1,84 @@
+bench run 8
 4
                total        used        free      shared  buff/cache   available
 Mem:              15           1          12           0           2          14
 Swap:              2           0           2
 [   0.0 min] === Owlmanac: video 1
+[   0.0 min] unusual articles: 323 in the list, 323 not told yet
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-[   1.3 min] writer ready: Qwen3.6-35B-A3B-UD-Q2_K_XL.gguf (76s)
-[   2.6 min] writer 78s (read 430 new words at 44/s, wrote 689 at 10/s)
-[   3.2 min] writer 35s (read 478 new words at 46/s, wrote 248 at 10/s)
-[   3.2 min] guard The Man Who Stopped the World True Fits niche of little-known historical moments and inventions
-[   3.2 min] guard The Boy King's Last Breath False Tutankhamun is a famous historical figure, not little-known
-[   3.2 min] guard The Iceberg That Changed Maps True Fits niche of lost civilizations and historic voyages
-[   3.2 min] guard The Girl Who Saved the Republic False Boudica is a well-known historical figure, not little-known
-[   3.2 min] guard The Suicide Pill That Saved the War True Fits niche of historic legends and voyages
-[   3.2 min] guard The Queen Who Outsmarted a King False Elizabeth I is a famous historical figure, not little-known
-[   3.2 min] research The Man Who Stopped the World -> ['Georg Elser', 'Venlo incident']
-[   4.0 min] writer 49s (read 2179 new words at 47/s, wrote 24 at 10/s)
-[   4.0 min] article True Georg Elser's assassination attempt on Hitler
-[   6.6 min] writer 153s (read 1670 new words at 44/s, wrote 1026 at 9/s)
-[   7.6 min] writer 60s (read 959 new words at 45/s, wrote 361 at 9/s)
-[   7.6 min] factcheck {'description': '"This short film reveals the tense moment Elser realized his assassination attempt had failed." is invented; the sources say: nothing'}
-[   7.9 min] writer 19s (read 601 new words at 42/s, wrote 45 at 9/s)
-[   7.9 min] repaired {'description': 'Georg Elser placed a bomb at the Bürgerbräukeller in 1939, but Hitler left early. The explosion killed eight people and injured sixty-two others.'}
-[   8.4 min] writer 26s (read 589 new words at 42/s, wrote 117 at 9/s)
-[   8.4 min] factcheck passed
-[   9.2 min] writer 51s (read 704 new words at 43/s, wrote 312 at 9/s)
-[   9.4 min] writer 10s (read 304 new words at 37/s, wrote 21 at 11/s)
-[   9.4 min] lines A carpenter stole five minutes from a tyrant's future. / Hitler walked away alive. / Eight strangers paid the price. | editor: Strongest hook, clear stakes, perfect rhythm
-[   9.9 min] writer 29s (read 665 new words at 42/s, wrote 124 at 9/s)
-[   9.9 min] factcheck passed
-[  10.2 min] writer 21s (read 540 new words at 44/s, wrote 89 at 10/s)
-[  10.2 min] review 4.8 REJECTED {'fault': "The visual narrative contradicts the historical facts and the voiceover by depicting Georg Elser as a shocked bystander witnessing an explosion he did not cause, whereas he was the bomb-placer who failed to detonate it; additionally, the '5", 'one_story': False, 'good_english': True, 'hook': 6, 'clear': 3, 'ending': 4}
-[  10.2 min] script rejected The visual narrative contradicts the historical facts and the voiceover by depicting Georg Elser as a shocked bystander witnessing an explosion he did not cause, whereas he was the bomb-placer who failed to detonate it; additionally, the '5
-[  12.3 min] writer 126s (read 1383 new words at 44/s, wrote 830 at 9/s)
-[  13.2 min] writer 51s (read 727 new words at 42/s, wrote 307 at 9/s)
-[  13.2 min] factcheck {'s2': '"Picture: Extreme close-up of Georg Elser\'s hand tightening the time fuse on a wooden bomb casing hidden behind a pillar base. Camera pulls back slowly and rises" is invented; the sources say: nothing', 's4': '"Picture: Medium shot of Georg Elser standing alone in the bustling Bürgerbräukeller corridor, looking up at the empty platform where Hitler should have been, ho" is invented; the sources say: nothing'}
-[  13.5 min] writer 23s (read 456 new words at 43/s, wrote 119 at 9/s)
-[  13.5 min] repaired {'s2': 'picture', 's4': 'picture'}
-[  13.9 min] writer 20s (read 375 new words at 42/s, wrote 102 at 9/s)
-[  13.9 min] factcheck passed
-[  14.5 min] writer 36s (read 421 new words at 42/s, wrote 245 at 9/s)
-[  14.7 min] writer 10s (read 315 new words at 37/s, wrote 17 at 10/s)
-[  14.7 min] lines One bomb, one hour, one chance. / He left early. The clock stopped. / History held its breath. | editor: strongest hook and ending
-[  15.0 min] writer 19s (read 458 new words at 43/s, wrote 86 at 10/s)
-[  15.0 min] review 3.2 REJECTED {'fault': "The narrative fails to identify Georg Elser or the significance of the attempt, relying entirely on vague pronouns ('He') and abstract concepts ('History held its breath') without establishing the subject, resulting in a confusing and pret空", 'one_story': False, 'good_english': True, 'hook': 4, 'clear': 2, 'ending': 3}
-[  15.0 min] script rejected The narrative fails to identify Georg Elser or the significance of the attempt, relying entirely on vague pronouns ('He') and abstract concepts ('History held its breath') without establishing the subject, resulting in a confusing and pret空
-[  15.1 min] research The Iceberg That Changed Maps -> ['Sandy Island, New Caledonia', 'Dougherty Island']
-[  16.0 min] writer 50s (read 2207 new words at 46/s, wrote 20 at 10/s)
-[  16.0 min] article False Sandy Island phantom island
-[  16.0 min] research The Suicide Pill That Saved the War -> []
-[  16.0 min] no article of its own, next idea
-[  17.3 min] writer 76s (read 389 new words at 47/s, wrote 663 at 10/s)
-[  18.0 min] writer 41s (read 472 new words at 44/s, wrote 302 at 10/s)
-[  18.0 min] guard The Spectre in the Machine False The moth incident occurred in a Harvard Mark I computer (1947), not an 1880 Difference Engine; histo
-[  18.0 min] guard The Silent War of the Sandals True Fits niche of little-known historical moments and ancient history
-[  18.0 min] guard The Girl Who Saved the World False King George I died in 1727; Catherine Blount is not a recognized historical figure for this event; l
-[  18.0 min] guard The Ice that Floats Down True Fits niche of historic voyages and real historical events
-[  18.0 min] guard The Last Flight of the Graf Zeppelin False The Graf Zeppelin was destroyed in 1937; it did not make a final flight in 1952; historically inaccu
-[  18.0 min] guard The Man Who Stopped a War True Fits niche of historic legends and lesser-known moments from world history
-[  18.0 min] research The Silent War of the Sandals -> []
-[  18.0 min] no article of its own, next idea
-[  18.0 min] research The Ice that Floats Down -> []
-[  18.0 min] no article of its own, next idea
-[  18.1 min] research The Man Who Stopped a War -> []
-[  18.1 min] no article of its own, next idea
-[  19.2 min] writer 68s (read 386 new words at 46/s, wrote 584 at 10/s)
-[  19.7 min] writer 31s (read 410 new words at 40/s, wrote 199 at 10/s)
-[  19.7 min] guard The Bronze Horsemen False Historical inaccuracy; the statue did not walk
-[  19.7 min] guard The Dancing Plague True Fits niche: obscure historical event with cinematic potential
-[  19.7 min] guard The Emu War False Violates 'Real living people' policy (soldiers) and is often considered a modern myth/joke rather th
-[  19.7 min] guard The Tarrare Anomaly False Violates 'Gore, blood or graphic violence' policy due to consumption of live animals
-[  19.7 min] guard The Year Without a Summer True Fits niche: dramatic historical event with cinematic potential
-[  19.7 min] guard The Great Molasses Flood True Fits niche: obscure historical event with cinematic potential
-[  19.8 min] research The Dancing Plague -> []
-[  19.8 min] no article of its own, next idea
-[  19.9 min] research The Year Without a Summer -> ['Year Without a Summer', '1815 eruption of Mount Tambora']
-[  20.7 min] writer 50s (read 2042 new words at 43/s, wrote 20 at 7/s)
-[  20.7 min] article True Year Without a Summer 1816
-[  22.9 min] writer 129s (read 1670 new words at 42/s, wrote 774 at 9/s)
-[  24.0 min] writer 69s (read 850 new words at 41/s, wrote 433 at 9/s)
-[  24.0 min] factcheck passed
-[  24.8 min] writer 45s (read 473 new words at 42/s, wrote 303 at 9/s)
-[  25.0 min] writer 11s (read 323 new words at 37/s, wrote 18 at 9/s)
-[  25.0 min] lines A volcanic winter choked the atmosphere for years. / Frost killed the summer harvest completely. / People starved in July. | editor: strongest imagery and narrative arc
-[  25.5 min] writer 35s (read 686 new words at 41/s, wrote 153 at 9/s)
-[  25.5 min] factcheck passed
-[  25.9 min] writer 21s (read 468 new words at 42/s, wrote 94 at 10/s)
-[  25.9 min] review 6.8 ok {'fault': "The opening claim that Mount Tambora choked the atmosphere for years is historically inaccurate; the major atmospheric effects lasted roughly two years, not years in the plural sense implied, and the film fails to mention the volcano's name", 'one_story': True, 'good_english': True, 'hook': 6, 'clear': 8, 'ending': 7}
-[  25.9 min] story 1 6.8 Snow in July: The Year Without a Summer
-[  26.0 min] research The Great Molasses Flood -> ['Great Molasses Flood']
-[  26.6 min] writer 38s (read 1667 new words at 45/s, wrote 15 at 9/s)
-[  26.6 min] article True Great Molasses Flood
-[  29.0 min] writer 141s (read 1670 new words at 44/s, wrote 892 at 9/s)
-[  29.3 min] writer 22s (read 612 new words at 42/s, wrote 65 at 9/s)
-[  29.3 min] repaired {'s3': 'Tank burst, unleashing syrup wave.'}
-[  29.3 min] script rejected every character id used in a shot must be defined in characters
-[  31.7 min] writer 140s (read 1596 new words at 44/s, wrote 901 at 9/s)
-[  32.7 min] writer 63s (read 816 new words at 42/s, wrote 390 at 9/s)
-[  32.7 min] factcheck {'s2': '"Picture: Extreme close-up on a hand gripping the riveted steel side of a massive tank, fingers straining against metal. The camera pulls back rapidly, rising up" is invented; the sources say: nothing', 's4': '"Picture: Wide vertical shot of the street in North End, waist-deep molasses filling the frame. The pedestrian woman stands frozen in fear, while the rescuer cad" is invented; the sources say: nothing'}
-[  33.3 min] writer 32s (read 754 new words at 43/s, wrote 128 at 9/s)
-[  33.3 min] repaired {'s2': 'picture', 's4': 'picture'}
-[  33.6 min] writer 23s (read 429 new words at 43/s, wrote 114 at 9/s)
-[  33.6 min] factcheck {'s4': '"Picture: Wide shot of the street in Boston\'s North End, waist-deep molasses swirling and bubbling around wreckage. The camera remains steady as molasses-covered" is invented; the sources say: nothing'}
-[  33.9 min] writer 15s (read 355 new words at 40/s, wrote 58 at 9/s)
-[  33.9 min] repaired {'s4': 'picture'}
-[  34.2 min] writer 17s (read 381 new words at 41/s, wrote 69 at 9/s)
-[  34.2 min] factcheck passed
-[  35.0 min] writer 47s (read 472 new words at 44/s, wrote 328 at 9/s)
-[  35.2 min] writer 13s (read 232 new words at 30/s, wrote 48 at 10/s)
-[  35.2 min] lines Viscous syrup trapped bodies in its grip. / Doctors set up hospitals on the streets. / No one escaped unscathed. | editor: Version 2 is clearer and avoids the repetition of Version 3. It uses strong imagery ('trapped bodies', 'hospitals on streets') that instantly conveys the horror
-[  35.7 min] writer 33s (read 707 new words at 43/s, wrote 145 at 9/s)
-[  35.7 min] factcheck {'s3': '"Doctors set up hospitals on the streets." is contradicted; the sources say: doctors and surgeons set up a makeshift hospital in a nearby building'}
-[  35.8 min] writer 7s (read 153 new words at 33/s, wrote 25 at 10/s)
-[  35.8 min] lines A wave of syrup crushed this city. / It moved faster than a train. / Sweet poison lingered for decades. | editor: Identical versions; both hook clearly with strong imagery and natural flow
-[  36.2 min] writer 19s (read 468 new words at 41/s, wrote 75 at 10/s)
-[  36.2 min] review 7.0 ok {'fault': "The title uses 'Molasses' while the owl says 'syrup', creating a terminology inconsistency that undermines authority.", 'one_story': True, 'good_english': True, 'hook': 7, 'clear': 8, 'ending': 6}
-[  36.2 min] story 2 7.0 Boston's Sticky Disaster: The Molasses Flood of 1919
-[  37.7 min] writer 95s (read 381 new words at 44/s, wrote 806 at 9/s)
-[  38.4 min] writer 37s (read 545 new words at 42/s, wrote 228 at 9/s)
-[  38.4 min] guard The Bronze Bird Cage of Xiangliu True Fits niche of ancient myths and legends
-[  38.4 min] guard The Lament of the Lost Conquistadors True Historical account of lost conquistadors
-[  38.4 min] guard The Balkan Coin Mystery False Modern archaeological discovery, not historical narrative
-[  38.4 min] guard The Sunken City of Pavlopetri True Fits niche of lost civilizations and ancient ruins
-[  38.4 min] guard The Great Kiang Hoax True Historical legend and folklore
-[  38.4 min] guard The Silent Messenger of Nagashiro True Fits niche of historic legends and human stories
-[  38.5 min] research The Bronze Bird Cage of Xiangliu -> ['Hou Yi', 'Hou Yifan']
-[  39.1 min] writer 38s (read 1592 new words at 46/s, wrote 26 at 9/s)
-[  39.1 min] article False Hou Yi shooting the suns and slaying beasts
-[  39.2 min] research The Lament of the Lost Conquistadors -> []
-[  39.2 min] no article of its own, next idea
-[  39.3 min] research The Sunken City of Pavlopetri -> ['Pavlopetri', 'Ceramic petrography']
-[  40.1 min] writer 47s (read 2004 new words at 46/s, wrote 21 at 6/s)
-[  40.1 min] article False submerged ancient city in Greece
-[  40.1 min] best of 2 stories: 7.0 Boston's Sticky Disaster: The Molasses Flood of 1919
-[  40.1 min] plan Boston's Sticky Disaster: The Molasses Flood of 1919 ['speech', 'action', 'speech', 'quiet', 'speech']
+[   1.2 min] writer ready: Qwen3.6-35B-A3B-UD-Q2_K_XL.gguf (70s)
+[   2.7 min] writer 91s (read 1317 new words at 48/s, wrote 618 at 10/s)
+[   3.4 min] writer 42s (read 469 new words at 45/s, wrote 323 at 10/s)
+[   3.4 min] guard The King Who Burned True Fits niche: historical event (Bal des Ardents), photoreal cinematic style, no modern politics or gor
+[   3.4 min] guard The Castle of Allies False Violates rule: 'Never allowed: News, current events or modern politics' (WWII is often excluded from
+[   3.4 min] guard The Dead Man's Bite False Violates rule: 'Gore, blood or graphic violence' and potentially 'Real living people' if interpreted
+[   3.4 min] guard The Emperor's Crown True Fits niche: historical moment (end of dynasty), cinematic, no prohibited content.
+[   3.4 min] guard The Herring Siege True Fits niche: historical event (Herring Siege), photoreal cinematic, absurdity fits 'hidden stories' t
+[   3.4 min] guard The Drunk Survivor False Violates rule: 'Real living people' (Titanic survivors are real living people if interviewed, or the
+[   3.5 min] research The King Who Burned -> ['Bal des Ardents', 'Charles VI of France']
+[   4.2 min] writer 44s (read 2026 new words at 49/s, wrote 26 at 9/s)
+[   4.2 min] article True Bal des Ardents masquerade ball and fire incident
+[   6.7 min] writer 147s (read 1670 new words at 45/s, wrote 989 at 9/s)
+[   7.2 min] writer 29s (read 681 new words at 43/s, wrote 128 at 9/s)
+[   7.2 min] repaired {'s1': 'King dances with wild men covered in pitch.', 's5': 'Dance became pyre.'}
+[   8.2 min] writer 60s (read 833 new words at 45/s, wrote 386 at 9/s)
+[   8.2 min] factcheck {'description': '"In January 1393, King Charles VI of France participated in a masquerade ball where he and five nobles dressed as wild men, covered in pitch and tar." is invented; the sources say: held on 28 January 1393... King Charles VI had a dance performance with five members of the French nobility... dancers disguised as wild men', 's1': '"King dances with wild men covered in pitch." is invented; the sources say: King Charles VI had a dance performance with five members of the French nobility... dancers disguised as wild men'}
+[   8.6 min] writer 27s (read 569 new words at 42/s, wrote 128 at 10/s)
+[   8.6 min] repaired {'description': 'King Charles VI and five nobles danced as wild men at a royal masquerade on January 28, 1393. A torch brought by the Duke of Orléans ignited their costumes, killing four dancers.', 's1': 'Six nobles danced dressed as wild men.'}
+[   9.2 min] writer 35s (read 549 new words at 42/s, wrote 209 at 9/s)
+[   9.2 min] factcheck {'s1': '"Six nobles danced dressed as wild men." is contradicted; the sources say: King Charles VI had a dance performance with five members of the French nobility.'}
+[   9.5 min] writer 17s (read 376 new words at 42/s, wrote 73 at 10/s)
+[   9.5 min] repaired {'s1': 'The king danced with five noble wild men.'}
+[   9.8 min] writer 17s (read 462 new words at 44/s, wrote 59 at 9/s)
+[   9.8 min] factcheck passed
+[  10.6 min] writer 51s (read 769 new words at 43/s, wrote 312 at 9/s)
+[  11.3 min] writer 40s (read 332 new words at 39/s, wrote 319 at 10/s)
+[  11.5 min] writer 13s (read 442 new words at 43/s, wrote 26 at 10/s)
+[  11.5 min] lines Six dancers posed as wild men. / The fire consumed their shaggy hides. / Only two survived. | editor: Version 2 is clear, concise, and ends with a strong hook.
+[  11.9 min] writer 25s (read 479 new words at 44/s, wrote 133 at 9/s)
+[  11.9 min] factcheck {'s5': '"Only two survived." is contradicted; the sources say: Four of the dancers were killed in a fire'}
+[  12.1 min] writer 13s (read 352 new words at 46/s, wrote 58 at 10/s)
+[  12.1 min] lines Louis I brought a torch into the room. / The hemp shags caught fire immediately. / Four men burned alive. | editor: Version 3 is the only one that avoids the fatal ambiguity of 'Louis' (brother vs duke) and 'Isabeau' (watcher vs victim). It clearly identifies the actor, the易燃
+[  12.5 min] writer 24s (read 481 new words at 45/s, wrote 131 at 9/s)
+[  12.5 min] factcheck {'s3': '"The hemp shags caught fire immediately." is invented; the sources say: nothing'}
+[  13.0 min] writer 27s (read 795 new words at 45/s, wrote 95 at 10/s)
+[  13.0 min] review 5.5 ok {'retell': 'A noble holding a torch ignites the flammable costumes of King Charles VI and five nobles dancing as wild men, turning their dance into a deadly pyre.', 'clash': 'none', 'clash_in': 'none', 'broken_line': 'none', 'hook': 6, 'clear': 5, 'ending': 5}
+[  13.0 min] story 5.5 The Ball of Burning Men: King Charles VI's Nightmarish Masquerade
+[  13.0 min] research The Emperor's Crown -> ['Puyi', 'Family of Puyi']
+[  13.9 min] writer 53s (read 2393 new words at 48/s, wrote 24 at 9/s)
+[  13.9 min] article True Puyi's childhood and reign as emperor
+[  16.2 min] writer 137s (read 1670 new words at 44/s, wrote 875 at 9/s)
+[  16.7 min] writer 27s (read 638 new words at 42/s, wrote 114 at 9/s)
+[  16.7 min] repaired {'s3': 'Tears drowned the crown.', 's5': 'Lost emperor in palace.'}
+[  17.6 min] writer 55s (read 762 new words at 43/s, wrote 340 at 9/s)
+[  17.6 min] factcheck passed
+[  18.3 min] writer 42s (read 472 new words at 43/s, wrote 289 at 9/s)
+[  18.8 min] writer 34s (read 303 new words at 38/s, wrote 263 at 10/s)
+[  19.0 min] writer 10s (read 276 new words at 36/s, wrote 27 at 10/s)
+[  19.0 min] lines Officials avoided his eyes completely. / Kowtows filled the hall. / He wielded absolute power. | editor: Version 2 is clearer, more natural, and ends with a stronger hook.
+[  19.4 min] writer 25s (read 336 new words at 40/s, wrote 151 at 9/s)
+[  19.4 min] factcheck passed
+[  19.8 min] writer 22s (read 625 new words at 44/s, wrote 82 at 10/s)
+[  19.8 min] review 7.2 ok {'retell': 'A toddler emperor cries for his nanny while officials kneel before him in the Hall of Supreme Harmony.', 'clash': 'none', 'clash_in': 'none', 'broken_line': 'none', 'hook': 8, 'clear': 7, 'ending': 6}
+[  19.8 min] story 7.2 The Boy Who Cried Emperor: Puyi's First Day
+[  19.9 min] research The Herring Siege -> ['Battle of the Herrings', 'Rollmops']
+[  20.7 min] writer 46s (read 2120 new words at 48/s, wrote 20 at 10/s)
+[  20.7 min] article True Battle of the Herrings
+[  22.7 min] writer 124s (read 1670 new words at 44/s, wrote 778 at 9/s)
+[  23.8 min] writer 65s (read 923 new words at 45/s, wrote 421 at 9/s)
+[  23.8 min] factcheck {'s1': '"They fought not for land, but for fish." is invented; the sources say: nothing'}
+[  24.2 min] writer 22s (read 607 new words at 43/s, wrote 76 at 10/s)
+[  24.2 min] repaired {'s1': 'A supply convoy of herring sparked the battle.'}
+[  24.5 min] writer 22s (read 621 new words at 42/s, wrote 71 at 10/s)
+[  24.5 min] factcheck passed
+[  25.3 min] writer 47s (read 667 new words at 42/s, wrote 294 at 9/s)
+[  25.8 min] writer 30s (read 310 new words at 38/s, wrote 223 at 10/s)
+[  26.0 min] writer 11s (read 359 new words at 40/s, wrote 25 at 10/s)
+[  26.0 min] lines Barrels of herring filled the English supply convoy. / The Scots attacked against orders. / Fastolf won everything. | editor: strongest hook with absurdity, clear cause-effect, natural flow
+[  26.4 min] writer 22s (read 383 new words at 42/s, wrote 123 at 9/s)
+[  26.4 min] factcheck passed
+[  26.8 min] writer 23s (read 637 new words at 44/s, wrote 90 at 10/s)
+[  26.8 min] review 7.0 ok {'retell': 'An owl narrates how Scottish forces prematurely charged an English wagon fort filled with herring supplies, resulting in a decisive victory for Fastolf.', 'clash': 'none', 'clash_in': 'none', 'broken_line': 'none', 'hook': 7, 'clear': 8, 'ending': 6}
+[  26.8 min] story 7.0 The Battle That Was Over Herring
+[  26.8 min] best of 3 stories: 7.2 The Boy Who Cried Emperor: Puyi's First Day
+[  26.8 min] plan The Boy Who Cried Emperor: Puyi's First Day ['speech', 'action', 'speech', 'quiet', 'speech']

@@ -1,12 +1,11 @@
 {
  "plan": {
-  "title": "Boston's Sticky Disaster: The Molasses Flood of 1919",
-  "look": "1919 Boston North End, vertical portrait, 50mm lens, natural overcast daylight, muted brown and grey tones, photorealistic historical recreation",
+  "title": "The Boy Who Cried Emperor: Puyi's First Day",
+  "look": "Photorealistic, vertical portrait, chiaroscuro lighting, muted imperial reds and golds, 85mm lens focus on eyes, film grain texture.",
   "characters": {
    "owl": "a real great horned owl with tall feathered ear tufts, large orange-amber eyes, a grey hooked beak, mottled brown, cream and black feathers, photographed like a wildlife film, no clothes, no spectacles",
-   "worker_man": "Boston factory worker, early 20s, light skin, short dark hair, wearing a faded beige cotton work shirt and dark trousers",
-   "pedestrian_woman": "Street pedestrian, 30s, medium skin, dark hair in bun, wearing a long dark wool coat and hat",
-   "rescuer_cadet": "Nautical cadet, 20s, light skin, short brown hair, wearing a navy blue uniform with white collar"
+   "puyi": "2-year-old boy, pale skin, black hair in queue, wearing yellow silk dragon robe, terrified expression, small stature.",
+   "prince_chun": "30s Manchu man, tall build, black official hat and robe, solemn face, holding the boy."
   },
   "shots": [
    {
@@ -16,20 +15,21 @@
      "owl"
     ],
     "seconds": 3.2,
-    "still": "Close-up of the owl perched on a rough stone ledge near Boston Harbor, wind ruffling its feathers, looking directly into the camera with intense orange eyes.",
-    "move": "The owl blinks slowly, head turning slightly toward the lens as it speaks.",
-    "line": "A wave of syrup crushed this city.",
+    "still": "Close-up of the owl sitting on a weathered stone ledge in the Forbidden City courtyard, looking straight into the camera with intense orange-amber eyes, soft ambient daylight.",
+    "move": "Static shot, slight breathing movement.",
+    "line": "Officials avoided his eyes completely.",
     "show": 2.0
    },
    {
     "name": "s2",
     "kind": "action",
     "characters": [
-     "worker_man"
+     "puyi",
+     "prince_chun"
     ],
     "seconds": 4.05,
-    "still": "Close-up on the riveted steel side of the massive tank, rivets bursting outward.",
-    "move": "The camera shakes violently as the tank collapses, capturing a long rumble and a thunderclap-like bang.",
+    "still": "Extreme close-up of a small hand gripping Prince Chun's sleeve tightly, yellow silk fabric wrinkling under the force.",
+    "move": "Camera pulls back and rises rapidly from the hand to reveal Puyi screaming and struggling in his father's arms as they walk through the palace gates.",
     "line": "",
     "show": 4.05,
     "ends_on": "s4"
@@ -41,22 +41,21 @@
      "owl"
     ],
     "seconds": 2.6,
-    "still": "Close-up of the owl on the same stone ledge, head tilted slightly, eyes wide.",
-    "move": "The owl looks straight ahead, calm amidst the chaos.",
-    "line": "It moved faster than a train.",
+    "still": "Close-up of the owl on the same stone ledge, head tilted slightly, background blurred with palace architecture.",
+    "move": "Static shot.",
+    "line": "Kowtows filled the hall.",
     "show": 0
    },
    {
     "name": "s4",
     "kind": "quiet",
     "characters": [
-     "worker_man",
-     "pedestrian_woman",
-     "rescuer_cadet"
+     "puyi",
+     "prince_chun"
     ],
     "seconds": 2.55,
-    "still": "Wide shot of the street in Boston's North End, waist-deep molasses swirling and bubbling around wreckage.",
-    "move": "The camera remains steady as figures struggle to move through the thick syrup.",
+    "still": "Wide vertical shot in the Hall of Supreme Harmony, Prince Chun standing centrally holding the crying toddler Puyi, surrounded by kneeling officials and empty throne.",
+    "move": "Static camera, slight push-in as Puyi’s crying subsides into confused silence, highlighting the isolation of the child amidst the grand ceremony.",
     "line": "",
     "show": 1.75
    },
@@ -67,22 +66,23 @@
      "owl"
     ],
     "seconds": 2.3,
-    "still": "Close-up of the owl on the stone ledge, looking solemn.",
-    "move": "The owl closes its eyes briefly, then opens them to the camera.",
-    "line": "Sweet poison lingered for decades.",
+    "still": "Close-up of the owl on the stone ledge, looking solemnly into the camera as dusk light fades.",
+    "move": "Static shot.",
+    "line": "He wielded absolute power.",
     "show": 2.2
    }
   ],
-  "description": "On January 15, 1919, a massive tank burst in Boston's North End, unleashing a wave of molasses at 35 mph. This film recreates the devastating flood that killed 21 people and changed local history forever.",
+  "description": "The last emperor of China ascended the throne at age two, crying for his nanny instead of bowing to his subjects. A glimpse into the tragic childhood of Puyi.",
   "used_sources": [
    "S1"
   ],
   "tags": [
-   "Great Molasses Flood",
-   "Boston History",
-   "1919 Disaster",
-   "Historical Events",
-   "Photoreal Film"
+   "Puyi",
+   "Last Emperor",
+   "Qing Dynasty",
+   "Chinese History",
+   "Forbidden City",
+   "Owlmanac"
   ],
   "connected": true,
   "aspect": "9:16",
@@ -94,20 +94,24 @@
    "voice": "a warm, deep, unhurried British male narrator's voice"
   },
   "idea": {
-   "title": "The Great Molasses Flood",
-   "logline": "In 1919 Boston, a massive steel tank bursts, releasing a wave of thick brown molasses that engulbs the street.",
-   "why_viral": "Unique and visually striking disaster scene that is bizarre enough to be shareable but grounded in real history.",
+   "title": "The Emperor's Crown",
+   "logline": "A young boy sits on a throne alone in a vast, empty hall, the camera zooming out to show the weight of 2,000 years of dynastic rule ending silently as he steps down.",
+   "why_viral": "Powerful visual metaphor for the end of an era, melancholic and majestic, strong historical significance.",
    "search_terms": [
-    "Great Molasses Flood"
+    "Puyi"
    ],
-   "event": "Great Molasses Flood"
+   "event": "Puyi"
   },
-  "score": 7.0
+  "score": 7.2
  },
  "sources": [
   {
-   "title": "Great Molasses Flood",
-   "url": "https://en.wikipedia.org/wiki/Great_Molasses_Flood"
+   "title": "Puyi",
+   "url": "https://en.wikipedia.org/wiki/Puyi"
+  },
+  {
+   "title": "Family of Puyi",
+   "url": "https://en.wikipedia.org/wiki/Family_of_Puyi"
   }
  ]
 }
