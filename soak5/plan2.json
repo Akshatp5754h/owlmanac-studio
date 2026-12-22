@@ -1,0 +1,114 @@
+{
+ "plan": {
+  "title": "The Blizzard That Buried NYC: 50ft Drifts",
+  "look": "Cinematic photorealism, 9:16 portrait, 1888 New York interior and exterior, soft diffused winter light, desaturated color grade, shallow depth of field.",
+  "characters": {
+   "owl": "a real great horned owl with tall feathered ear tufts, large orange-amber eyes, a grey hooked beak, mottled brown, cream and black feathers, photographed like a wildlife film, no clothes, no spectacles",
+   "father": "Male, 40s, white collar worker, heavy wool coat, flat cap, rugged face.",
+   "daughter": "Female, 10, thick knitted scarf, wool dress, pale face."
+  },
+  "shots": [
+   {
+    "name": "s1",
+    "kind": "speech",
+    "characters": [
+     "owl"
+    ],
+    "seconds": 3.2,
+    "still": "Close-up of the owl sitting on a snow-covered stone ledge outside a brownstone, looking straight into the camera. Snow drifts in the background.",
+    "move": "Static shot, slight wind ruffle on feathers.",
+    "line": "Snow buried the city under massive drifts.",
+    "show": 2.0
+   },
+   {
+    "name": "s2",
+    "kind": "action",
+    "characters": [
+     "father"
+    ],
+    "seconds": 4.05,
+    "still": "Extreme close-up of the father's gloved hand gripping a heavy wooden door handle, knuckles white with strain.",
+    "move": "Slow pull-back camera movement that rises and pans right, traveling from the door handle to reveal the interior living room where snowdrifts reach the windows.",
+    "line": "",
+    "show": 4.05,
+    "ends_on": "s4"
+   },
+   {
+    "name": "s3",
+    "kind": "speech",
+    "characters": [
+     "owl"
+    ],
+    "seconds": 2.6,
+    "still": "Close-up of the owl on the same stone ledge, head tilted slightly, watching intently.",
+    "move": "Static shot, eyes blinking slowly.",
+    "line": "Railroads died. Silence took over.",
+    "show": 0
+   },
+   {
+    "name": "s4",
+    "kind": "quiet",
+    "characters": [
+     "father",
+     "daughter"
+    ],
+    "seconds": 2.55,
+    "still": "Wide shot of the living room. The father stands by the door, the daughter sits on a sofa. Snow has drifted through the upper windows, covering furniture.",
+    "move": "Static wide shot. The father slowly shakes his head in defeat while the daughter watches a snowflake fall from above. No dialogue.",
+    "line": "",
+    "show": 1.75
+   },
+   {
+    "name": "s5",
+    "kind": "speech",
+    "characters": [
+     "owl"
+    ],
+    "seconds": 2.3,
+    "still": "Close-up of the owl on the stone ledge, looking solemnly into the camera.",
+    "move": "Static shot.",
+    "line": "Snow held them captive.",
+    "show": 2.2
+   }
+  ],
+  "description": "Sustained winds produced snowdrifts exceeding 50 feet across the region. People were confined to their homes for days as transport ground to a halt.",
+  "used_sources": [
+   "S1"
+  ],
+  "tags": [
+   "Great Blizzard of 1888",
+   "New York History",
+   "1888 Storm",
+   "Historical Events",
+   "Photoreal Film"
+  ],
+  "connected": true,
+  "aspect": "9:16",
+  "host": {
+   "id": "owl",
+   "look": "a real great horned owl with tall feathered ear tufts, large orange-amber eyes, a grey hooked beak, mottled brown, cream and black feathers, photographed like a wildlife film, no clothes, no spectacles",
+   "role": "it sits on an old book, a ship's rail or a stone ledge at the scene of the story and looks straight into the camera",
+   "image": "https://raw.githubusercontent.com/Akshatp5754h/owlmanac-studio/main/brand/owl-host-clean.png",
+   "voice": "a warm, deep, unhurried British male narrator's voice"
+  },
+  "idea": {
+   "title": "The Great Blizzard of 1888",
+   "logline": "In New York City, a family is trapped in their home as snow piles up to the third floor, turning their living room into a silent sanctuary amidst the chaos.",
+   "why_viral": "Relatable domestic setting contrasted with extreme weather. High visual drama from the snow accumulation.",
+   "search_terms": [
+    "Great Blizzard of 1888"
+   ],
+   "event": "Great Blizzard of 1888"
+  }
+ },
+ "sources": [
+  {
+   "title": "Great Blizzard of 1888",
+   "url": "https://en.wikipedia.org/wiki/Great_Blizzard_of_1888"
+  },
+  {
+   "title": "Schoolhouse Blizzard",
+   "url": "https://en.wikipedia.org/wiki/Schoolhouse_Blizzard"
+  }
+ ]
+}

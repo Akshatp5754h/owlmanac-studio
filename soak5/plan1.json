@@ -1,10 +1,11 @@
 {
  "plan": {
-  "title": "Snow in July: The Year Without a Summer",
-  "look": "Photorealistic 9:16 vertical portrait, early 19th century natural lighting, high contrast, muted earth tones and cold whites, sharp focus on subjects.",
+  "title": "Takeda Katsuyori's Final Fire",
+  "look": "Vertical 9:16 photoreal cinematic, 16th century Japanese Sengoku period, dramatic chiarosc lighting, warm orange fire glow against cool night shadows, shallow depth of field, film grain texture.",
   "characters": {
    "owl": "a real great horned owl with tall feathered ear tufts, large orange-amber eyes, a grey hooked beak, mottled brown, cream and black feathers, photographed like a wildlife film, no clothes, no spectacles",
-   "farmer": "Male, 30s, weathered face, linen shirt stained with ash and mud, woolen vest, suspenders."
+   "katsuyori": "Takeda Katsuyori, 35 years old, Japanese male, sharp features, black hair tied in topknot, wearing dark lacquered samurai armor with red cords, determined expression.",
+   "keirin": "Keirin'in, 19 years old, Japanese female, pale complexion, long black hair flowing down back, wearing cream and purple silk kimono with wide sleeves, sorrowful but resolute."
   },
   "shots": [
    {
@@ -14,20 +15,20 @@
      "owl"
     ],
     "seconds": 3.2,
-    "still": "Close-up of the Owl perched on a stone ledge, large orange-amber eyes staring directly into the camera, soft ambient light highlighting feathers, background blurred.",
-    "move": "Static shot, slight head tilt forward as if leaning in to deliver the hook.",
-    "line": "Snow falls in July, freezing the world.",
+    "still": "Extreme close-up portrait of the owl perched on a rough stone ledge, night background blurred, large orange-amber eyes staring intensely into camera lens, soft ambient firelight reflecting in eyes.",
+    "move": "Static shot, slight wind ruffling ear tufts feathers, owl blinks slowly looking directly at viewer.",
+    "line": "One man's last stand burns tonight.",
     "show": 2.0
    },
    {
     "name": "s2",
     "kind": "action",
     "characters": [
-     "farmer"
+     "katsuyori"
     ],
     "seconds": 4.05,
-    "still": "Close detail of a farmer's gloved hand crumbling a frozen, frost-covered clod of dry wheat stalks.",
-    "move": "Camera pulls back smoothly from the hand to reveal the farmer standing in a grey, ash-lit field, looking down at his ruined crops.",
+    "still": "Close detail of Takeda Katsuyori's right hand gripping the hilt of a katana sword tightly, knuckles white with tension, dark lacquered armor sleeve visible, background blurred orange fire sparks.",
+    "move": "Camera pulls back smoothly and rises from the hand up to reveal Katsuyori standing alone in the center frame, surrounded by flames consuming wooden structures of Shinpu Castle, wind blowing his hair and armor cords violently, no speech.",
     "line": "",
     "show": 4.05,
     "ends_on": "s4"
@@ -39,20 +40,21 @@
      "owl"
     ],
     "seconds": 2.6,
-    "still": "Close-up of the Owl on the same stone ledge, intense gaze, natural diffused light.",
-    "move": "Static shot, eyes blink slowly.",
-    "line": "Tambora's ash turned day into night.",
+    "still": "Extreme close-up portrait of the owl perched on the same stone ledge, night background blurred, large orange-amber eyes staring intensely into camera lens, soft ambient firelight reflecting in eyes.",
+    "move": "Static shot, slight wind ruffling ear tufts feathers, owl blinks slowly looking directly at viewer.",
+    "line": "She chose death over survival.",
     "show": 0
    },
    {
     "name": "s4",
     "kind": "quiet",
     "characters": [
-     "farmer"
+     "katsuyori",
+     "keirin"
     ],
     "seconds": 2.55,
-    "still": "Wide shot of the farmer standing in a barren field under a dim, grey sky, small figure against vast landscape, pale sunlight filtered through ash.",
-    "move": "Camera holds steady, farmer slowly raises his head to look at the falling snowflakes drifting down onto his shoulders, expression of despair.",
+    "still": "Medium wide portrait framing of Takeda Katsuyori and Keirin'in standing together in the courtyard of Shinpu Castle, night time, orange firelight illuminating their faces, wooden structures burning in background, calm resigned expressions.",
+    "move": "Camera remains static, slight zoom out as both characters stand still holding hands, firelight flickers across their faces reflecting deep sorrow and acceptance, no speech.",
     "line": "",
     "show": 1.75
    },
@@ -63,22 +65,23 @@
      "owl"
     ],
     "seconds": 2.3,
-    "still": "Close-up of the Owl on the stone ledge, dimming light, eyes reflecting the cold.",
-    "move": "Static shot, Owl blinks once before cut.",
-    "line": "Crops failed. Famine followed.",
+    "still": "Extreme close-up portrait of the owl perched on the same stone ledge, night background blurred, large orange-amber eyes staring intensely into camera lens, soft ambient firelight reflecting in eyes.",
+    "move": "Static shot, slight wind ruffling ear tufts feathers, owl blinks slowly looking directly at viewer.",
+    "line": "The Takeda line ends here.",
     "show": 2.2
    }
   ],
-  "description": "In 1816, Mount Tambora's eruption caused global cooling, resulting in snow and frost during summer months in the Northern Hemisphere. This film depicts the agricultural disaster and food shortages that defined the Year Without a Summer.",
+  "description": "Trapped by Oda-Tokugawa forces, Katsuyori burns Shinpu Castle and flees to Tenmoku Mountain. There, he and Keirin'in end their lives as the Takeda clan falls.",
   "used_sources": [
    "S1"
   ],
   "tags": [
-   "Year Without a Summer",
-   "Mount Tambora",
-   "1816 Volcanic Winter",
-   "Historical Climate",
-   "Photoreal History"
+   "Takeda Katsuyori",
+   "Samurai History",
+   "Sengoku Period",
+   "Japanese History",
+   "Seppuku",
+   "Warrior Culture"
   ],
   "connected": true,
   "aspect": "9:16",
@@ -90,23 +93,23 @@
    "voice": "a warm, deep, unhurried British male narrator's voice"
   },
   "idea": {
-   "title": "The Year Without a Summer",
-   "logline": "Snow falls in July as a global ash cloud from Mount Tambora turns day into night and freezes crops.",
-   "why_viral": "Extreme weather contrast (snow in summer) creates a striking visual that feels apocalyptic yet historically true.",
+   "title": "The Samurai's Last Stand",
+   "logline": "In 1582, after betrayal by his ally, Uesugi Kenshin's rival Takeda Katsuyori faces a final, quiet moment of resignation in burning Tottenshujo Castle.",
+   "why_viral": "Cinematic, moody visuals of fire and shadow; explores loyalty and honor in lesser-known Sengoku battle.",
    "search_terms": [
-    "Year Without a Summer"
+    "Takeda Katsuyori"
    ],
-   "event": "Year Without a Summer"
+   "event": "Takeda Katsuyori"
   }
  },
  "sources": [
   {
-   "title": "Year Without a Summer",
-   "url": "https://en.wikipedia.org/wiki/Year_Without_a_Summer"
+   "title": "Takeda Katsuyori",
+   "url": "https://en.wikipedia.org/wiki/Takeda_Katsuyori"
   },
   {
-   "title": "A Year Without Rain",
-   "url": "https://en.wikipedia.org/wiki/A_Year_Without_Rain"
+   "title": "Takeda clan",
+   "url": "https://en.wikipedia.org/wiki/Takeda_clan"
   }
  ]
 }
