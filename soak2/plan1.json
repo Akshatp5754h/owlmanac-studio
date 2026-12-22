@@ -1,0 +1,119 @@
+{
+ "plan": {
+  "title": "The Dancing Plague of 1518: Strasbourg's Curse",
+  "look": "16th-century Strasbourg, photorealistic historical drama, candlelight and overcast daylight, high contrast, 35mm lens, muted earth tones with saturated red accents on shoes.",
+  "characters": {
+   "owl": "a real great horned owl with tall feathered ear tufts, large orange-amber eyes, a grey hooked beak, mottled brown, cream and black feathers, photographed like a wildlife film, no clothes, no spectacles",
+   "troffea": "Frau Troffea, 40s, pale face, vacant expression, simple linen dress, red shoes with painted crosses.",
+   "dancers": "Group of 10-20 people, mixed ages, simple tunics and skirts, red shoes, arms thrashing, eyes expressionless.",
+   "physician": "Male, 50s, scholar robes, concerned expression, observing the scene."
+  },
+  "shots": [
+   {
+    "name": "s1",
+    "kind": "speech",
+    "characters": [
+     "owl"
+    ],
+    "seconds": 3.2,
+    "still": "Close-up of the Owlmanac owl perched on a rough stone ledge in Strasbourg, large orange-amber eyes staring straight into the camera, soft ambient daylight, shallow depth of field.",
+    "move": "Static close-up, subtle head tilt, wind ruffling feathers slightly.",
+    "line": "She started dancing without music",
+    "show": 2.0
+   },
+   {
+    "name": "s2",
+    "kind": "action",
+    "characters": [
+     "troffea",
+     "dancers"
+    ],
+    "seconds": 4.05,
+    "still": "Extreme close-up of bare feet in red shoes striking cobblestones rhythmically, sweat glistening.",
+    "move": "The camera pulls back slowly and rises, revealing the dancers' thrashing bodies and spasmatic movements as they continue dancing uncontrollably on the narrow cobbled street.",
+    "line": "",
+    "show": 4.05,
+    "ends_on": "s4"
+   },
+   {
+    "name": "s3",
+    "kind": "speech",
+    "characters": [
+     "owl"
+    ],
+    "seconds": 2.6,
+    "still": "Close-up of the Owlmanac owl perched on the same stone ledge, looking slightly to the side, soft ambient daylight.",
+    "move": "Static close-up, slight blink and head turn.",
+    "line": "Others joined in fear",
+    "show": 0
+   },
+   {
+    "name": "s4",
+    "kind": "quiet",
+    "characters": [
+     "troffea",
+     "dancers",
+     "physician"
+    ],
+    "seconds": 2.55,
+    "still": "Wide shot of the narrow cobbled street in Strasbourg, Frau Troffea and dozens of others dancing with vacant expressions and thrashing arms, physician observing in background. In the middle of the picture, seen full length: Group of 10-20 people, mixed ages, simple tunics and skirts, red shoes, arms thrashing, eyes expressionless.",
+    "move": "Slow pan across the chaotic scene, showing the exhaustion and convulsions of the crowd under overcast sky.",
+    "line": "",
+    "show": 1.75
+   },
+   {
+    "name": "s5",
+    "kind": "speech",
+    "characters": [
+     "owl"
+    ],
+    "seconds": 2.3,
+    "still": "Close-up of the Owlmanac owl perched on the same stone ledge, looking directly into the camera, soft ambient daylight.",
+    "move": "Static close-up, subtle feather rustle.",
+    "line": "No one knew why",
+    "show": 2.2
+   }
+  ],
+  "description": "In 1518 Strasbourg, a woman's uncontrollable dance sparked a plague affecting hundreds. Explore the mystery behind this historical anomaly where people danced for weeks until exhaustion.",
+  "used_sources": [
+   "S1",
+   "S2"
+  ],
+  "tags": [
+   "Dancing Plague 1518",
+   "Strasbourg History",
+   "Historical Mystery",
+   "Mass Hysteria",
+   "Medieval Europe"
+  ],
+  "connected": true,
+  "aspect": "9:16",
+  "host": {
+   "id": "owl",
+   "look": "a real great horned owl with tall feathered ear tufts, large orange-amber eyes, a grey hooked beak, mottled brown, cream and black feathers, photographed like a wildlife film, no clothes, no spectacles",
+   "role": "it sits on an old book, a ship's rail or a stone ledge at the scene of the story and looks straight into the camera",
+   "image": "https://raw.githubusercontent.com/Akshatp5754h/owlmanac-studio/main/brand/owl-host-clean.png",
+   "voice": "a warm, deep, unhurried British male narrator's voice"
+  },
+  "idea": {
+   "title": "The Dancing Plague of 1518",
+   "logline": "A woman in Strasbourg begins dancing uncontrollably, infecting hundreds with a mysterious mass psychogenic illness that lasts weeks.",
+   "why_viral": "Bizarre, eerie, and visually chaotic; true mystery that defies logic.",
+   "search_terms": [
+    "Dancing plague of 1518"
+   ],
+   "event": "Dancing plague of 1518"
+  },
+  "score": 7.2
+ },
+ "sources": [
+  {
+   "title": "Dancing plague of 1518",
+   "url": "https://en.wikipedia.org/wiki/Dancing_plague_of_1518"
+  },
+  {
+   "title": "Dancing mania",
+   "url": "https://en.wikipedia.org/wiki/Dancing_mania"
+  }
+ ]
+}

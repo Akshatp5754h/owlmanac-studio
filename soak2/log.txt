@@ -4,146 +4,127 @@ Mem:              15           1          12           0           2          14
 Swap:              2           0           2
 [   0.0 min] === Owlmanac: video 1
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-[   0.6 min] writer ready: Qwen3.6-35B-A3B-UD-Q2_K_XL.gguf (38s)
-[   2.5 min] writer 111s (read 429 new words at 25/s, wrote 756 at 8/s)
-[   3.4 min] writer 55s (read 496 new words at 26/s, wrote 290 at 8/s)
-[   3.4 min] guard The Siege of Galata (1422) True Fits niche: historical siege, cinematic potential, no modern politics or gore.
-[   3.4 min] guard The Messenger from Brazil (1695) True Fits niche: lesser-known colonial history, dramatic moment, no prohibited content.
-[   3.4 min] guard The Race Against Time (1392) True Fits niche: significant historical event (Nanboku-chō), cinematic setting, no prohibited content.
-[   3.4 min] guard The Spanish Invention (1504) True Fits niche: historical invention, cinematic workshop scene, no modern science claims.
-[   3.4 min] guard The Animal Rescue (1796) False Historical inaccuracy: Siege of Savannah (1779) was not near the Mississippi delta and did not invol
-[   3.4 min] guard The Caribbean Rescue (1782) True Fits niche: lesser-known battle detail, dramatic rescue, no prohibited content.
-[   3.4 min] research The Siege of Galata (1422) -> ['Siege of Constantinople (1422)', 'Siege of Thessalonica (1422–1430)']
-[   4.3 min] writer 51s (read 1321 new words at 27/s, wrote 21 at 8/s)
-[   4.3 min] article False Siege of Constantinople (1422)
-[   4.4 min] research The Messenger from Brazil (1695) -> []
-[   4.4 min] no article of its own, next idea
-[   4.4 min] research The Race Against Time (1392) -> ['Nanboku-chō period', 'Suwa Yorishige (Nanboku-chō period)']
-[   5.8 min] writer 81s (read 2141 new words at 28/s, wrote 24 at 5/s)
-[   5.8 min] article False Nanboku-chō period historical overview
-[   5.9 min] research The Spanish Invention (1504) -> ['Francisco Coloma y Maceda']
-[   6.9 min] writer 57s (read 1525 new words at 28/s, wrote 29 at 8/s)
-[   6.9 min] article False Francisco Coloma y Maceda, Spanish governor-general of the Philippines
-[   7.0 min] research The Caribbean Rescue (1782) -> ['Battle of Saint Kitts', 'Saint Kitts']
-[   7.9 min] writer 57s (read 1519 new words at 28/s, wrote 22 at 8/s)
-[   7.9 min] article False Battle of Saint Kitts naval engagement
-[  12.2 min] writer 254s (read 387 new words at 28/s, wrote 1833 at 8/s)
-[  13.8 min] writer 101s (read 1606 new words at 27/s, wrote 312 at 7/s)
-[  13.8 min] guard The Day the Caribbean Sky Caught Fire True Fits niche: historical event, photoreal cinematic potential, no modern politics or gore.
-[  13.8 min] guard The Giant Who Never Lived False Confusing and inaccurate description; relies on real people (Barnum, Yañez) and lacks clear historic
-[  13.8 min] guard The Frenchman Who Survived 30 Days Alone False Vague and potentially involves modern politics or real living people if not carefully selected; lack
-[  13.8 min] guard The Coincidence That Stopped a War True Fits niche: historical moment (Civil War), little-known perspective, cinematic potential, no modern 
-[  13.8 min] guard The Accidental Discovery in Tibet False Dunhuang is China, not Tibet/Himalayas; vague and potentially inaccurate geography for the niche.
-[  13.8 min] guard The Lost Expedition of Suleiman the Magnificent True Fits niche: historic legend/mystery, lost civilization context (Ottoman), cinematic potential, no go
-[  13.9 min] research The Day the Caribbean Sky Caught Fire -> []
-[  13.9 min] no article of its own, next idea
-[  14.0 min] research The Coincidence That Stopped a War -> ['Special Order 191', 'Southern Victory']
-[  15.4 min] writer 87s (read 2272 new words at 27/s, wrote 24 at 7/s)
-[  15.4 min] article True Special Order 191 and the Battle of Antietam
-[  18.8 min] writer 202s (read 1627 new words at 26/s, wrote 961 at 7/s)
-[  19.3 min] writer 26s (read 475 new words at 26/s, wrote 58 at 7/s)
-[  19.3 min] repaired {'s5': 'One discovery ended the war.'}
-[  20.7 min] writer 86s (read 757 new words at 24/s, wrote 408 at 7/s)
-[  20.7 min] factcheck {'description': '"This single document revealed the Confederate army\'s divided plans, allowing General McClellan to prepare for battle at Antietam and potentially save Washington" is contradicted; the sources say: Lee divided his army... McClellan... defeated Lee at the Battle of Antietam... historians differ on how much the discovery contributed... concerned about a possible trap (Lee might draw McClellan and', 's1': '"A discarded cigar wrapper changed history forever." is invented; the sources say: nothing', 's5': '"One discovery ended the war." is contradicted; the sources say: McClellan stopped Lee\'s invasion at the subsequent Battle of Antietam... failed to fully exploit the strategic advantage... many military historians believe he failed'}
-[  21.4 min] writer 40s (read 397 new words at 23/s, wrote 172 at 8/s)
-[  21.4 min] repaired {'description': "Union troops found Lee's Special Order 191, enabling McClellan to defeat Lee at Antietam. Historians debate if this discovery determined the battle's outcome.", 's1': "Lee's secret order was lost.", 's5': 'The invasion stopped, war continued.'}
-[  22.1 min] writer 47s (read 324 new words at 24/s, wrote 238 at 7/s)
-[  22.1 min] factcheck passed
-[  23.2 min] writer 65s (read 400 new words at 25/s, wrote 344 at 7/s)
-[  23.5 min] writer 15s (read 217 new words at 20/s, wrote 37 at 8/s)
-[  23.5 min] lines Lee's secret order was lost. / Lee's entire army plan was now exposed. / The invasion stopped, war continued. | editor: Version 3 is concise, uses active voice, avoids ambiguity, and delivers a clear cause-and-effect narrative within the time limit.
-[  24.0 min] writer 28s (read 433 new words at 24/s, wrote 79 at 8/s)
-[  24.0 min] review 3.0 REJECTED {'fault': "The narrative arc is fundamentally flawed for a 10-second format; the voiceover claims the order 'saved Washington' and 'stopped the invasion,' but the visual and textual evidence points to Antietam, which was a tactical draw that prevented", 'one_story': False, 'good_english': True, 'hook': 3, 'clear': 4, 'ending': 2}
-[  24.0 min] script rejected The narrative arc is fundamentally flawed for a 10-second format; the voiceover claims the order 'saved Washington' and 'stopped the invasion,' but the visual and textual evidence points to Antietam, which was a tactical draw that prevented
-[  26.5 min] writer 152s (read 575 new words at 23/s, wrote 871 at 7/s)
-[  27.9 min] writer 87s (read 771 new words at 24/s, wrote 386 at 7/s)
-[  27.9 min] factcheck passed
-[  29.0 min] writer 63s (read 427 new words at 25/s, wrote 324 at 7/s)
-[  29.3 min] writer 18s (read 299 new words at 23/s, wrote 41 at 8/s)
-[  29.3 min] lines This single paper changed the war. / Discarded, then decisive. / Antietam's tide shifted. | editor: Version 2 is concise, dramatic, and instantly understandable without prior knowledge. It uses strong verbs and avoids specific names that confuse new viewers. '
-[  29.8 min] writer 29s (read 460 new words at 25/s, wrote 68 at 7/s)
-[  29.8 min] review 5.8 REJECTED {'fault': 'The owl storyteller is mentioned in the prompt but completely absent from the script and visual directions, creating a disconnect between the intended narrative device and the actual content.', 'one_story': True, 'good_english': True, 'hook': 6, 'clear': 7, 'ending': 4}
-[  29.8 min] script rejected The owl storyteller is mentioned in the prompt but completely absent from the script and visual directions, creating a disconnect between the intended narrative device and the actual content.
-[  29.8 min] research The Lost Expedition of Suleiman the Magnificent -> []
-[  29.8 min] no article of its own, next idea
-[  31.5 min] writer 105s (read 438 new words at 25/s, wrote 662 at 8/s)
-[  32.4 min] writer 52s (read 464 new words at 24/s, wrote 255 at 8/s)
-[  32.4 min] guard The Elephant That Broke The Siege True Fits niche of historical events and engineering failures.
-[  32.4 min] guard The Tiger Who Learned To Swim False Focuses on animal behavior rather than human history or civilizations.
-[  32.4 min] guard The King Who Ruled From A Pillow True Fits niche of historic legends and political consequences.
-[  32.4 min] guard The Siege That Lasted 10 Years False Historically inaccurate; the siege of Rome did not last 10 years in 535 AD.
-[  32.4 min] guard The Egyptian Mystery Of The Lost City True Fits niche of lost civilizations and archaeological discoveries.
-[  32.4 min] guard The Caribbean Invention That Changed The World False Attributing invention to a specific slave without historical record is likely fabricated.
-[  32.4 min] research The Elephant That Broke The Siege -> []
-[  32.4 min] no article of its own, next idea
-[  32.5 min] research The King Who Ruled From A Pillow -> ['John II of Portugal', 'John IV of Portugal']
-[  33.9 min] writer 82s (read 2115 new words at 27/s, wrote 19 at 7/s)
-[  33.9 min] article False John II of Portugal
-[  33.9 min] research The Egyptian Mystery Of The Lost City -> ['Heracleion', 'Canopus, Egypt']
-[  35.3 min] writer 81s (read 2096 new words at 27/s, wrote 29 at 7/s)
-[  35.3 min] article False Ancient Egyptian port city of Heracleion and its submersion
-[  36.9 min] writer 100s (read 385 new words at 27/s, wrote 636 at 7/s)
-[  37.8 min] writer 49s (read 417 new words at 25/s, wrote 238 at 7/s)
-[  37.8 min] guard The Great Emu War True Fits niche of little-known historical moments
-[  37.8 min] guard The Siege of Osaka's Ghosts True Fits niche of historic legends and lost civilisations
-[  37.8 min] guard The Ghost Ship of Spitsbergen True Fits niche of real historical voyages and mysteries
-[  37.8 min] guard The Dog Who Saved France True Fits niche of real historical moments from world history
-[  37.8 min] guard The Mystery of the Mary Celeste True Fits niche of historic legends and mysteries
-[  37.8 min] guard The Tsunami of 1970 Okushima False Violates rule against science or medical claims about today
-[  37.8 min] research The Great Emu War -> ['Emu War']
-[  38.9 min] writer 63s (read 1601 new words at 27/s, wrote 19 at 7/s)
-[  38.9 min] article True Great Emu War
-[  41.9 min] writer 180s (read 1627 new words at 26/s, wrote 785 at 7/s)
-[  43.3 min] writer 86s (read 894 new words at 26/s, wrote 368 at 7/s)
-[  43.3 min] factcheck passed
-[  44.3 min] writer 60s (read 428 new words at 25/s, wrote 297 at 7/s)
-[  44.6 min] writer 19s (read 309 new words at 22/s, wrote 37 at 8/s)
-[  44.6 min] lines The army fought birds, and lost badly. / They moved like tanks across the plains. / Nature won the emu war. | editor: Version 2 offers the highest stakes, clearest narrative arc, and strongest punchline in 7 seconds.
-[  45.1 min] writer 28s (read 455 new words at 24/s, wrote 65 at 7/s)
-[  45.1 min] review 5.8 REJECTED {'fault': 'The visual description of the owl storyteller is completely absent from the shot list, creating a disconnect between the intended narrative device and the actual footage.', 'one_story': True, 'good_english': True, 'hook': 6, 'clear': 7, 'ending': 4}
-[  45.1 min] script rejected The visual description of the owl storyteller is completely absent from the shot list, creating a disconnect between the intended narrative device and the actual footage.
-[  48.2 min] writer 185s (read 555 new words at 24/s, wrote 1067 at 7/s)
-[  49.7 min] writer 89s (read 934 new words at 25/s, wrote 353 at 7/s)
-[  49.7 min] factcheck {'s1': '"They said we could kill them all." is invented; the sources say: nothing'}
-[  50.3 min] writer 35s (read 601 new words at 23/s, wrote 58 at 6/s)
-[  50.3 min] repaired {'s1': 'Soldiers marched to cull the birds.'}
-[  50.8 min] writer 34s (read 588 new words at 23/s, wrote 48 at 5/s)
-[  50.8 min] factcheck passed
-[  52.1 min] writer 74s (read 687 new words at 24/s, wrote 300 at 7/s)
-[  52.3 min] writer 17s (read 287 new words at 20/s, wrote 19 at 7/s)
-[  52.3 min] lines Soldiers marched to cull the birds. / But emus were too fast. / We lost to birds. | editor: clear narrative arc with punchy irony
-[  53.0 min] writer 37s (read 493 new words at 24/s, wrote 90 at 6/s)
-[  53.0 min] review 3.0 REJECTED {'fault': "The narrative structure is fundamentally broken for a 10-second format; the voiceover claims 'We lost to birds' as the final line, but the visual sequence ends with an emu ignoring the threat, failing to visually depict the actual defeat or", 'one_story': False, 'good_english': True, 'hook': 3, 'clear': 4, 'ending': 2}
-[  53.0 min] script rejected The narrative structure is fundamentally broken for a 10-second format; the voiceover claims 'We lost to birds' as the final line, but the visual sequence ends with an emu ignoring the threat, failing to visually depict the actual defeat or
-[  53.0 min] research The Siege of Osaka's Ghosts -> ['Siege of Osaka', 'Toyotomi Hideyori']
-[  54.7 min] writer 98s (read 2291 new words at 24/s, wrote 19 at 5/s)
-[  54.7 min] article True Siege of Osaka
-[  58.0 min] writer 198s (read 1627 new words at 22/s, wrote 708 at 6/s)
-[  58.6 min] writer 37s (read 612 new words at 22/s, wrote 55 at 6/s)
-[  58.6 min] repaired {'s5': 'Ieyasu saw treason in bells.'}
-[  60.5 min] writer 117s (read 760 new words at 22/s, wrote 462 at 6/s)
-[  60.5 min] factcheck {'description': '"The Siege of Osaka began not with a sword, but with a bell." is contradicted; the sources say: This last incident led to the beginning of the siege of Osaka.', 's1': '"A bell cursed the Shogun with peace." is contradicted; the sources say: inscriptions that read \'May the nation be at peace\' (国家安康, kokka ankō)'}
-[  61.2 min] writer 39s (read 343 new words at 20/s, wrote 126 at 6/s)
-[  61.2 min] repaired {'description': 'Tensions escalated after Yodo-dono banished Katagiri Katsumoto and refused to send hostages to Edo. This final diplomatic breakdown triggered the siege of Osaka.', 's1': 'Inscriptions wishing for peace became a deadly curse.'}
-[  62.1 min] writer 57s (read 363 new words at 21/s, wrote 214 at 5/s)
-[  62.1 min] factcheck passed
-[  63.4 min] writer 73s (read 414 new words at 22/s, wrote 309 at 6/s)
-[  63.7 min] writer 23s (read 309 new words at 19/s, wrote 27 at 4/s)
-[  63.7 min] lines Inscriptions wishing peace meant treason / Ieyasu saw a deadly curse / Nobody was ever found | editor: Clear cause-and-effect, high stakes, strong mystery ending
-[  64.7 min] writer 55s (read 335 new words at 20/s, wrote 205 at 5/s)
-[  64.7 min] factcheck {'s5': '"Nobody was ever found" is invented; the sources say: nothing'}
-[  65.1 min] writer 26s (read 287 new words at 17/s, wrote 48 at 5/s)
-[  65.1 min] lines Inscriptions wishing for peace became a deadly curse. / But the words were a dangerous curse. / Ieyasu saw treason in bells. | editor: Version 3 uniquely identifies the specific artifact (the bell) and its ironic function (peace vs curse) in the first line, creating immediate intrigue. It is id
-[  65.8 min] writer 40s (read 403 new words at 19/s, wrote 87 at 5/s)
-[  65.8 min] review 5.2 REJECTED {'fault': "The narrative claims the bell's inscriptions were a 'deadly curse' that Ieyasu interpreted as treason, but historically the 'bell incident' involved casting bells to make cannons; the video shows a monk striking a bell for peace, creating a", 'one_story': False, 'good_english': True, 'hook': 6, 'clear': 4, 'ending': 5}
-[  65.8 min] script rejected The narrative claims the bell's inscriptions were a 'deadly curse' that Ieyasu interpreted as treason, but historically the 'bell incident' involved casting bells to make cannons; the video shows a monk striking a bell for peace, creating a
-[  69.8 min] writer 246s (read 1347 new words at 21/s, wrote 931 at 5/s)
-[  71.7 min] writer 109s (read 558 new words at 19/s, wrote 397 at 5/s)
-[  71.7 min] factcheck {'description': '"In 1614, Toyotomi Hideyori\'s clan cast a great bronze bell with inscriptions that Tokugawa Ieyasu interpreted as a curse against him." is contradicted; the sources say: the head of the clan sponsored the rebuilding of Hōkō-ji... These temple renovations included the casting of a great bronze bell, with inscriptions that read \'May the nation be at peace\'... The shogun'}
-[  72.1 min] writer 28s (read 287 new words at 17/s, wrote 51 at 5/s)
-[  72.1 min] repaired {'description': "The Tokugawa shogunate interpreted inscriptions on Hōkō-ji Temple's bronze bell as a curse against Ieyasu. This tension sparked the Siege of Osaka, ending Toyotomi opposition."}
-[  72.9 min] writer 48s (read 320 new words at 19/s, wrote 142 at 5/s)
-[  72.9 min] factcheck passed
-[  74.2 min] writer 77s (read 412 new words at 21/s, wrote 300 at 5/s)
-[  74.5 min] writer 19s (read 181 new words at 13/s, wrote 30 at 6/s)
-[  74.5 min] lines A bell cast peace, but hid treason. / Ieyasu saw his name shattered. / The last war ended. | editor: Version 2 connects cause and effect clearly with strong imagery while remaining concise and grammatically sound.
+[   1.2 min] writer ready: Qwen3.6-35B-A3B-UD-Q2_K_XL.gguf (74s)
+[   2.4 min] writer 68s (read 438 new words at 44/s, wrote 575 at 10/s)
+[   2.8 min] writer 26s (read 419 new words at 43/s, wrote 167 at 10/s)
+[   2.8 min] guard The Man Who Stopped the Tsar's Train True Fits niche of little-known historical moments
+[   2.8 min] guard The Great Stink True Fits niche of historic events and inventions
+[   2.8 min] guard The Dancing Plague of 1518 True Fits niche of historic legends and mysteries
+[   2.8 min] guard The Year Without a Name True Fits niche of lost history and natural phenomena
+[   2.8 min] guard The Emu War False Too comedic/meme-focused, lacks serious historical depth
+[   2.8 min] guard The Boston Molasses Flood True Fits niche of unique historic accidents and inventions
+[   2.8 min] research The Man Who Stopped the Tsar's Train -> []
+[   2.8 min] no article of its own, next idea
+[   2.9 min] research The Great Stink -> ['Great Stink', 'Joseph Bazalgette']
+[   3.7 min] writer 44s (read 2032 new words at 48/s, wrote 17 at 9/s)
+[   3.7 min] article True Great Stink and sewer system
+[   6.0 min] writer 141s (read 1670 new words at 44/s, wrote 907 at 9/s)
+[   7.0 min] writer 60s (read 881 new words at 44/s, wrote 361 at 9/s)
+[   7.0 min] factcheck {'s3': '"The stench forced Parliament to flee." is invented; the sources say: nothing'}
+[   7.2 min] writer 13s (read 232 new words at 35/s, wrote 63 at 9/s)
+[   7.2 min] repaired {'s3': "Authorities accepted Bazalgette's sewer proposal."}
+[   7.5 min] writer 17s (read 300 new words at 38/s, wrote 84 at 9/s)
+[   7.5 min] factcheck passed
+[   8.2 min] writer 43s (read 475 new words at 44/s, wrote 298 at 9/s)
+[   8.4 min] writer 12s (read 327 new words at 38/s, wrote 34 at 9/s)
+[   8.4 min] lines London held its breath in July 1858. / Authorities accepted Bazalgette's sewer proposal. / One man built the cure. | editor: Strongest hook with specific date, clear narrative arc, natural phrasing, and powerful ending.
+[   8.8 min] writer 20s (read 503 new words at 44/s, wrote 86 at 10/s)
+[   8.8 min] review 4.8 REJECTED {'fault': 'The voiceover claims authorities accepted the proposal during the crisis, but the visual shows men still suffering from the stink without any depiction of construction or acceptance, creating a narrative disconnect.', 'one_story': False, 'good_english': True, 'hook': 6, 'clear': 4, 'ending': 3}
+[   8.8 min] script rejected The voiceover claims authorities accepted the proposal during the crisis, but the visual shows men still suffering from the stink without any depiction of construction or acceptance, creating a narrative disconnect.
+[  11.0 min] writer 131s (read 562 new words at 40/s, wrote 1012 at 9/s)
+[  12.1 min] writer 66s (read 968 new words at 44/s, wrote 390 at 9/s)
+[  12.1 min] factcheck {'description': '"In 1858, the Thames became so polluted it halted government." is invented; the sources say: nothing', 's1': '"This stench halted Parliament completely." is invented; the sources say: nothing'}
+[  12.5 min] writer 27s (read 644 new words at 42/s, wrote 105 at 9/s)
+[  12.5 min] repaired {'description': 'The Thames turned into a sewer during the Great Stink of 1858. Joseph Bazalgette engineered a sewer system that ended cholera outbreaks.', 's1': 'July heat worsened the Thames stench.'}
+[  13.1 min] writer 33s (read 569 new words at 41/s, wrote 172 at 9/s)
+[  13.1 min] factcheck passed
+[  13.9 min] writer 53s (read 747 new words at 42/s, wrote 314 at 9/s)
+[  14.2 min] writer 13s (read 286 new words at 36/s, wrote 44 at 9/s)
+[  14.2 min] lines The Thames became a real sewer. / Miasma theory blamed the foul air. / Bazalgette built the secret sewers. | editor: Version 3 uses strong imagery ('real sewer'), introduces the key figure (Bazalgette), and follows a clear cause-effect narrative arc in natural English.
+[  14.4 min] writer 13s (read 291 new words at 38/s, wrote 52 at 9/s)
+[  14.4 min] factcheck passed
+[  14.8 min] writer 24s (read 589 new words at 43/s, wrote 96 at 10/s)
+[  14.8 min] review 4.8 REJECTED {'fault': "The narrative arc is incomplete and logically disjointed; it introduces the problem (Great Stink) and the solution (Bazalgette's sewers) but completely omits the result (the end of cholera/outbreaks), which was explicitly stated in the film", 'one_story': False, 'good_english': True, 'hook': 6, 'clear': 4, 'ending': 3}
+[  14.8 min] script rejected The narrative arc is incomplete and logically disjointed; it introduces the problem (Great Stink) and the solution (Bazalgette's sewers) but completely omits the result (the end of cholera/outbreaks), which was explicitly stated in the film
+[  14.8 min] research The Dancing Plague of 1518 -> ['Dancing plague of 1518', 'Dancing mania']
+[  15.6 min] writer 44s (read 1955 new words at 47/s, wrote 22 at 9/s)
+[  15.6 min] article True Dancing plague of 1518 in Strasbourg
+[  17.7 min] writer 128s (read 1670 new words at 44/s, wrote 781 at 9/s)
+[  18.1 min] writer 23s (read 596 new words at 38/s, wrote 51 at 7/s)
+[  18.1 min] repaired {'s5': 'Deaths remained unknown.'}
+[  19.1 min] writer 61s (read 769 new words at 42/s, wrote 377 at 9/s)
+[  19.1 min] factcheck {'s1': '"Hundreds danced until their hearts exploded." is contradicted; the sources say: Disagreement exists over whether people ultimately danced to death... There do not appear to be any sources related to the events that make note of any fatalities'}
+[  19.4 min] writer 16s (read 286 new words at 33/s, wrote 70 at 9/s)
+[  19.4 min] repaired {'s1': 'Hundreds danced uncontrollably for weeks on end.'}
+[  19.6 min] writer 16s (read 331 new words at 36/s, wrote 59 at 9/s)
+[  19.6 min] factcheck passed
+[  20.4 min] writer 44s (read 478 new words at 43/s, wrote 290 at 9/s)
+[  20.6 min] writer 14s (read 309 new words at 35/s, wrote 53 at 10/s)
+[  20.6 min] lines Hundreds danced until their feet bled. / Musicians made it worse. / No one survived. | editor: Version 2 offers visceral imagery ('feet bled'), clear cause-and-effect, and a definitive, shocking conclusion ('No one survived') that maximizes impact in 10s.
+[  21.2 min] writer 36s (read 678 new words at 40/s, wrote 160 at 9/s)
+[  21.2 min] factcheck {'s5': '"No one survived." is contradicted; the sources say: There is controversy concerning the number of deaths, but the total is unknown.'}
+[  21.4 min] writer 14s (read 286 new words at 33/s, wrote 47 at 9/s)
+[  21.4 min] lines Fingers grabbed cobblestones for balance. / Saint Vitus demanded penance. / Silence swallowed the street. | editor: Version 3 offers the strongest sensory hook ('Fingers grabbed cobblestones') and a poetic, chilling conclusion ('Silence swallowed the street'), creating a self
+[  21.9 min] writer 26s (read 519 new words at 44/s, wrote 127 at 9/s)
+[  21.9 min] factcheck {'s1': '"Fingers grabbed cobblestones for balance." is invented; the sources say: nothing', 's5': '"Silence swallowed the street." is contradicted; the sources say: no musical accompaniment'}
+[  22.2 min] writer 20s (read 473 new words at 41/s, wrote 85 at 9/s)
+[  22.2 min] review 4.8 REJECTED {'fault': "The voiceover claims 'Deaths remained unknown' while the description explicitly states the film explores deaths and the illness lasted weeks; this is a direct factual contradiction within the script itself.", 'one_story': False, 'good_english': True, 'hook': 6, 'clear': 4, 'ending': 3}
+[  22.2 min] script rejected The voiceover claims 'Deaths remained unknown' while the description explicitly states the film explores deaths and the illness lasted weeks; this is a direct factual contradiction within the script itself.
+[  24.5 min] writer 136s (read 1382 new words at 42/s, wrote 867 at 8/s)
+[  24.7 min] writer 15s (read 281 new words at 33/s, wrote 53 at 9/s)
+[  24.7 min] repaired {'s5': 'Stress or poison remains unclear.'}
+[  25.7 min] writer 57s (read 575 new words at 40/s, wrote 371 at 9/s)
+[  25.7 min] factcheck {'s1': '"Hundreds danced themselves to death in 1518." is contradicted; the sources say: Disagreement exists over whether people ultimately danced to death... There do not appear to be any sources related to the events that make note of any fatalities'}
+[  26.0 min] writer 18s (read 243 new words at 35/s, wrote 97 at 9/s)
+[  26.0 min] repaired {'s1': 'Hundreds danced uncontrollably for weeks in 1518.'}
+[  26.2 min] writer 14s (read 278 new words at 37/s, wrote 59 at 9/s)
+[  26.2 min] factcheck passed
+[  26.9 min] writer 44s (read 476 new words at 43/s, wrote 287 at 9/s)
+[  27.1 min] writer 11s (read 300 new words at 34/s, wrote 18 at 10/s)
+[  27.1 min] lines She started dancing without music / Others joined in fear / No one knew why | editor: strongest hook and narrative arc
+[  27.6 min] writer 28s (read 510 new words at 45/s, wrote 145 at 9/s)
+[  27.6 min] factcheck passed
+[  27.9 min] writer 21s (read 515 new words at 43/s, wrote 82 at 9/s)
+[  27.9 min] review 7.2 ok {'fault': "The visual description of 'dozens' of dancers with 'vacant expressions' and 'thrashing arms' contradicts historical accounts which describe specific individuals dancing with intense, often ecstatic or trance-like fervor rather than uniform,", 'one_story': True, 'good_english': True, 'hook': 8, 'clear': 7, 'ending': 6}
+[  27.9 min] story 1 7.2 The Dancing Plague of 1518: Strasbourg's Curse
+[  28.0 min] research The Year Without a Name -> []
+[  28.0 min] no article of its own, next idea
+[  28.0 min] research The Boston Molasses Flood -> ['Great Molasses Flood']
+[  28.7 min] writer 40s (read 1671 new words at 44/s, wrote 15 at 9/s)
+[  28.7 min] article True Great Molasses Flood
+[  31.0 min] writer 135s (read 1670 new words at 44/s, wrote 815 at 8/s)
+[  32.1 min] writer 66s (read 901 new words at 44/s, wrote 399 at 9/s)
+[  32.1 min] factcheck {'s2': '"Picture: Extreme close-up of a gloved hand gripping a steel girder tightly, knuckles white with tension. Camera pulls back rapidly and rises, revealing the work" is invented; the sources say: nothing', 's4': '"Picture: Wide shot of the flooded North End street, waist-deep brown molasses swirling around crushed brickwork; child1 stands frozen in the viscous wave. In th" is invented; the sources say: nothing'}
+[  32.6 min] writer 30s (read 467 new words at 43/s, wrote 167 at 9/s)
+[  32.6 min] repaired {'s2': 'picture', 's4': 'picture'}
+[  33.0 min] writer 27s (read 399 new words at 41/s, wrote 148 at 9/s)
+[  33.0 min] factcheck passed
+[  33.8 min] writer 46s (read 444 new words at 43/s, wrote 313 at 9/s)
+[  34.0 min] writer 12s (read 316 new words at 35/s, wrote 17 at 9/s)
+[  34.0 min] lines Two million gallons rushed at thirty five mph / Buildings were swept off foundations / Victims sank into the goo | editor: strongest hook and ending
+[  34.5 min] writer 31s (read 682 new words at 42/s, wrote 129 at 9/s)
+[  34.5 min] factcheck {'s1': '"Two million gallons rushed at thirty five mph" is contradicted; the sources say: 2.3 million U.S. gallons'}
+[  34.7 min] writer 10s (read 293 new words at 35/s, wrote 18 at 9/s)
+[  34.7 min] lines A steel tank burst with a thunderclap / Rivets shot out like bullets / The smell never faded | editor: strongest imagery and sensory hook
+[  35.1 min] writer 27s (read 517 new words at 44/s, wrote 139 at 9/s)
+[  35.1 min] factcheck {'s5': '"The smell never faded" is contradicted; the sources say: residents reported for decades afterwards that the area still smelled of molasses on hot summer days'}
+[  35.5 min] writer 21s (read 495 new words at 43/s, wrote 87 at 9/s)
+[  35.5 min] review 5.8 REJECTED {'fault': 'The visual narrative contradicts the historical reality by depicting a child standing frozen in waist-deep molasses; the flood was approximately 2.5 meters (8 feet) deep and moved at 35 mph, making survival or standing impossible for anyone', 'one_story': True, 'good_english': True, 'hook': 6, 'clear': 7, 'ending': 4}
+[  35.5 min] script rejected The visual narrative contradicts the historical reality by depicting a child standing frozen in waist-deep molasses; the flood was approximately 2.5 meters (8 feet) deep and moved at 35 mph, making survival or standing impossible for anyone
+[  37.7 min] writer 136s (read 1345 new words at 43/s, wrote 879 at 8/s)
+[  38.7 min] writer 58s (read 724 new words at 42/s, wrote 332 at 8/s)
+[  38.7 min] factcheck {'s2': '"Picture: Close detail of thick, viscous molasses rushing over a cobblestone street, bubbles bursting violently, dark amber fluid churning with debris. Camera pu" is invented; the sources say: nothing', 's4': '"Picture: Wide vertical shot of the North End street corner, two workers waist-deep in thick brown molasses, buildings looming overhead, debris suspended in syru" is invented; the sources say: nothing'}
+[  39.2 min] writer 31s (read 458 new words at 41/s, wrote 170 at 9/s)
+[  39.2 min] repaired {'s2': 'picture', 's4': 'picture'}
+[  39.5 min] writer 19s (read 420 new words at 42/s, wrote 79 at 9/s)
+[  39.5 min] factcheck passed
+[  40.3 min] writer 47s (read 459 new words at 42/s, wrote 304 at 8/s)
+[  40.7 min] writer 20s (read 293 new words at 24/s, wrote 52 at 7/s)
+[  40.7 min] lines Rivets shot out like machine gun fire. / The street vanished under amber doom. / Only the smell remained. | editor: Version 6 uses visceral imagery ('rivets shot out', 'amber doom') that instantly conveys violence and scale without needing context. It avoids the cliché 'melt'
+[  41.1 min] writer 28s (read 308 new words at 35/s, wrote 147 at 8/s)
+[  41.1 min] factcheck passed
+[  41.6 min] writer 28s (read 507 new words at 38/s, wrote 89 at 6/s)
+[  41.6 min] review 4.2 REJECTED {'fault': "The film fails to establish the primary subject (the molasses tank disaster) until after the first hook, relying on a vague 'amber doom' metaphor without visual context for the first 3 seconds, causing confusion about whether this is a food", 'one_story': False, 'good_english': True, 'hook': 4, 'clear': 3, 'ending': 6}
+[  41.6 min] script rejected The film fails to establish the primary subject (the molasses tank disaster) until after the first hook, relying on a vague 'amber doom' metaphor without visual context for the first 3 seconds, causing confusion about whether this is a food
+[  41.6 min] best of 1 stories: 7.2 The Dancing Plague of 1518: Strasbourg's Curse
+[  41.6 min] plan The Dancing Plague of 1518: Strasbourg's Curse ['speech', 'action', 'speech', 'quiet', 'speech']
