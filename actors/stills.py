@@ -49,7 +49,14 @@ def draw(key, size, refs, seed):
     return pipe(**kw).images[0]
 R = {}
 for k, p in cfg['refs'].items():
-    R[k] = draw(k, (1024, 1024), None, 5); R[k].save(f'ref_{k}.png'); say('ref', k)
+    url = cfg.get('ref_images', {}).get(k)          # a supplied picture (e.g. the channel's brand owl) instead of a drawn one
+    if url:
+        import urllib.request, io
+        im = Image.open(io.BytesIO(urllib.request.urlopen(url, timeout=120).read())).convert('RGBA')
+        bg = Image.new('RGBA', im.size, (14, 59, 67, 255)); bg.alpha_composite(im); R[k] = bg.convert('RGB').resize((1024, 1024))
+    else:
+        R[k] = draw(k, (1024, 1024), None, 5)
+    R[k].save(f'ref_{k}.png'); say('ref', k)
 for s in cfg['shots']:
     for alt in range(4):
         im = draw(s['name'], tuple(s.get('size', (1280, 704))), [R[k] for k in s['refs']] or None, s['seed'] + 100 * alt); im.save(f"still_{s['name']}_{alt}.png"); say('still', s['name'], alt)

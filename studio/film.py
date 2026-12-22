@@ -41,7 +41,8 @@ def scene(plan, key, prefix):
         shots.append({"name": s["name"], "kind": s["kind"], "refs": s.get("characters", []), "seed": random.randint(1, 10**6),
                       "frames": _frames_ltx(s["seconds"]), "wan_frames": _frames_wan(s["seconds"]), "steps": 4,
                       "still": f"{s['still']} {look}", "move": mv, "line": s.get("line", ""), "seconds": s["seconds"]})
-    return {"key": key, "prefix": prefix, "takes": TAKES, "refs": refs, "shots": shots, "pick": {}}
+    imgs = {h["id"]: h["image"] for h in [plan.get("host")] if h and h.get("image")}   # brand owl picture, not a drawn one
+    return {"key": key, "prefix": prefix, "takes": TAKES, "refs": refs, "ref_images": imgs, "shots": shots, "pick": {}}
 
 def make(plan, key, prefix, work):
     """Returns {shot_name: [take files]} and the stills folder, or raises."""

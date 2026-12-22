@@ -47,6 +47,10 @@ def script(ch, idea, sources):
     facts = ch.get("research") == "facts"
     rule = ("Only show events, names and details that the SOURCES support. Where sources disagree, follow the oldest primary text. "
             "Cite the source ids you used." if facts else "This is an original story: no real people, no factual claims.")
+    h = ch.get("host")
+    if h:   # the channel's mascot: the same brand owl in every film, silent (beak lip sync is not proven yet)
+        rule += (f"\nThe channel host is character \"{h['id']}\": {h['look']}. Put it in exactly one shot, the first or the last, "
+                 f"as a quiet shot ({h.get('role', 'it watches, turns its head, blinks')}). It never speaks. Use the id \"{h['id']}\" in that shot's characters.")
     return ask_json("You are a film director writing a shot list for a photoreal AI short film. " + FILM_RULES.format(length=ch.get("length_s", 10)),
         f"""Channel niche: {ch['niche']}
 Must: {ch.get('must')}\nNever: {ch.get('never')}
@@ -82,6 +86,8 @@ def plan_video(ch, history):
         if ch.get("research") == "facts" and len(sources) < 2: log("too few sources, next idea"); continue
         for attempt in range(2):
             plan = script(ch, idea, sources)
+            if ch.get("host"):                                   # fixed brand look and picture, never the LLM's
+                plan.setdefault("characters", {})[ch["host"]["id"]] = ch["host"]["look"]; plan["host"] = ch["host"]
             ok, why = factcheck(ch, plan, sources)
             if ok and _valid(plan): plan["idea"] = idea; return plan, sources
             log("script rejected", why if not ok else "shot rules broken (line too long, wrong kind, or total length)")

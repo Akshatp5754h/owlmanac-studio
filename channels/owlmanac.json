@@ -1,17 +1,26 @@
 {
  "name": "Owlmanac",
- "niche": "Short photoreal cinematic micro-films: emotional or thrilling human moments (storms at sea, a watchmaker and a child, a courier chase).",
+ "niche": "The hidden stories of history: short photoreal cinematic films of real, little-known moments from world history, lost civilisations, inventions, voyages and historic legends, hosted by the Owlmanac owl.",
  "must": [
+  "A real historical moment that the sources support",
   "One clear emotion per film",
   "Hook in the first second",
-  "Original characters and stories"
+  "The Owlmanac owl appears in the first or last shot"
  ],
  "never": [
-  "News or science claims",
+  "News, current events or modern politics",
+  "Science or medical claims about today",
   "Real living people",
+  "Gore or graphic violence",
   "Copying existing films, games or characters"
  ],
- "research": "story",
+ "host": {
+  "id": "owl",
+  "look": "a real great horned owl with tall feathered ear tufts, large orange-amber eyes, a grey hooked beak, mottled brown, cream and black feathers, photographed like a wildlife film, no clothes, no spectacles",
+  "role": "it sits on an old book, a ship's rail or a stone ledge near the scene, watches, slowly turns its head to the camera and blinks",
+  "image": "https://raw.githubusercontent.com/Akshatp5754h/owlmanac-studio/main/brand/owl-host.png"
+ },
+ "research": "facts",
  "sources": [],
  "language": "en",
  "length_s": 10,
@@ -21,5 +30,6 @@
  "videos_per_run": 1,
  "enabled": true,
  "upload": false,
- "category": "1"
+ "category": "27",
+ "footer": "Owlmanac: the hidden stories of history."
 }
