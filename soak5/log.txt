@@ -4,113 +4,110 @@ Mem:              15           1          12           0           2          14
 Swap:              2           0           2
 [   0.0 min] === Owlmanac: video 1
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-[   1.2 min] writer ready: Qwen3.6-35B-A3B-UD-Q2_K_XL.gguf (71s)
-[   2.2 min] writer 62s (read 433 new words at 70/s, wrote 718 at 13/s)
-[   2.7 min] writer 29s (read 463 new words at 67/s, wrote 286 at 13/s)
-[   2.7 min] guard The Lighthouse that Stopped the War False Admiral Shovel is a well-known historical figure, violating the 'little-known' constraint.
-[   2.7 min] guard The Woman Who Stopped an Execution True Fits niche of little-known legends and cinematic storytelling.
-[   2.7 min] guard The Island that Disappeared False 1965 is too recent and lacks the 'lost civilisation' or ancient mystery vibe; also potentially borde
-[   2.7 min] guard The Man Who Sold the Eiffel Tower True Fits niche of historic legends and clever deceptions from the past.
-[   2.7 min] guard The Dog Who Saved a City False Animal-centric stories often deviate from the human history/civilisation focus implied by the niche 
-[   2.7 min] guard The Silent Revolution False February Revolution is a major, well-known historical event, not 'little-known'.
-[   2.8 min] research The Woman Who Stopped an Execution -> []
-[   2.8 min] no article of its own, next idea
-[   2.9 min] research The Man Who Sold the Eiffel Tower -> ['Victor Lustig', 'Roman Polanski filmography']
-[   3.4 min] writer 28s (read 2022 new words at 76/s, wrote 18 at 13/s)
-[   3.4 min] article True Victor Lustig con artist biography
-[   5.0 min] writer 100s (read 1627 new words at 69/s, wrote 872 at 11/s)
-[   5.7 min] writer 41s (read 830 new words at 68/s, wrote 357 at 12/s)
-[   5.7 min] factcheck passed
-[   6.3 min] writer 31s (read 435 new words at 67/s, wrote 298 at 12/s)
-[   6.4 min] writer 7s (read 283 new words at 55/s, wrote 26 at 13/s)
-[   6.4 min] lines He sold the tower twice. / The government was fake. / A legend born from paper. | editor: Version 5 is concise, clear, and ends with a strong hook.
-[   6.6 min] writer 12s (read 406 new words at 63/s, wrote 67 at 13/s)
-[   6.6 min] review 6.0 ok {'fault': 'The visual description of the owl storyteller is completely absent from the provided script and imagery, creating a disconnect between the intended narrative device and the actual content.', 'one_story': True, 'good_english': True, 'hook': 6, 'clear': 7, 'ending': 5}
-[   6.6 min] story 1 6.0 The Man Who Sold the Eiffel Tower
-[   7.4 min] writer 52s (read 389 new words at 74/s, wrote 598 at 13/s)
-[   7.8 min] writer 22s (read 415 new words at 65/s, wrote 203 at 13/s)
-[   7.8 min] guard The Dog That Saved The Titanic False Historical inaccuracy; the dog did not save anyone from the sinking ship
-[   7.8 min] guard The Astronaut Who Died In A Bathtub False Fabricated story; no astronaut died in a bathtub on a space mission
-[   7.8 min] guard The Man Who Survived Two Nukes True Based on real historical events involving Harold Langley and other survivors of nuclear tests
-[   7.8 min] guard The Boy Who Led The Navy False Likely refers to Horatio Nelson as a child, which is historically inaccurate regarding naval command
-[   7.8 min] guard The Girl Who Saved The Village From Wolves False Falls under folklore or legend rather than documented historical fact
-[   7.8 min] guard The Ship That Sailed Around The World In 1740s True Refers to Juan Sebastián Elcano's circumnavigation, a documented historical voyage
-[   7.8 min] research The Man Who Survived Two Nukes -> []
-[   7.8 min] no article of its own, next idea
-[   7.9 min] research The Ship That Sailed Around The World In 1740s -> ['Abel Tasman', 'Abel Tasman National Park']
-[   8.5 min] writer 34s (read 2216 new words at 72/s, wrote 31 at 12/s)
-[   8.5 min] article False Abel Tasman's 1642-1644 voyages
-[   9.5 min] writer 60s (read 393 new words at 70/s, wrote 691 at 13/s)
-[   9.9 min] writer 28s (read 476 new words at 68/s, wrote 261 at 13/s)
-[   9.9 min] guard The Last Stand of the Chitral Scouts True Fits niche: historical military event with cinematic potential.
-[   9.9 min] guard The Boy Who Saved Singapore True Fits niche: lesser-known WWII anecdote involving a young scout.
-[   9.9 min] guard The Pacific Islander Who Rowed 3,000 Miles True Fits niche: obscure historical voyage and legend.
-[   9.9 min] guard Cleopatra's Arrival in Tarsus True Fits niche: famous but visually rich historical moment fitting the cinematic style.
-[   9.9 min] guard The Alhambra Rose False Likely apocryphal or myth rather than verified history; lacks factual basis for 'real moments'.
-[   9.9 min] guard The Ottoman Ship in the Bazaar True Fits niche: obscure historical deception involving naval engineering.
-[  10.1 min] research The Last Stand of the Chitral Scouts -> ['Chitral; the Story of a Minor Siege', 'George Scott Robertson']
-[  10.4 min] writer 18s (read 1120 new words at 70/s, wrote 25 at 12/s)
-[  10.4 min] article False Siege of Chitral and relief expeditions
-[  10.4 min] research The Boy Who Saved Singapore -> []
-[  10.4 min] no article of its own, next idea
-[  10.4 min] research The Pacific Islander Who Rowed 3,000 Miles -> []
-[  10.4 min] no article of its own, next idea
-[  11.0 min] research Cleopatra's Arrival in Tarsus -> []
-[  11.0 min] no article of its own, next idea
-[  11.1 min] research The Ottoman Ship in the Bazaar -> []
-[  11.1 min] no article of its own, next idea
-[  11.9 min] writer 48s (read 386 new words at 72/s, wrote 552 at 13/s)
-[  12.2 min] writer 22s (read 355 new words at 66/s, wrote 228 at 13/s)
-[  12.2 min] guard The Man Who Saved the Sky True Fits niche: historical stunt, photoreal cinematic style allowed.
-[  12.2 min] guard The Singing Ringing Tree False Not a historical moment or story; it is a natural phenomenon.
-[  12.2 min] guard The Last Duel False Violates 'Gore, blood or graphic violence' policy.
-[  12.2 min] guard The Man Who Never Ate False Violates 'Real living people' if the subject is alive; also potentially misleading/unverified histor
-[  12.2 min] guard The Dodo's Last Stand True Fits niche: historic extinction event, cinematic storytelling allowed.
-[  12.2 min] guard The Great Emu War True Fits niche: historical legend/event, cinematic storytelling allowed.
-[  12.3 min] research The Man Who Saved the Sky -> []
-[  12.3 min] no article of its own, next idea
-[  12.4 min] research The Dodo's Last Stand -> ['Dodo', 'Dodo (nickname)']
-[  12.9 min] writer 30s (read 2158 new words at 77/s, wrote 23 at 12/s)
-[  12.9 min] article True extinct flightless bird of Mauritius
-[  14.4 min] writer 93s (read 1627 new words at 72/s, wrote 834 at 12/s)
-[  15.1 min] writer 43s (read 889 new words at 71/s, wrote 364 at 12/s)
-[  15.1 min] factcheck passed
-[  15.6 min] writer 30s (read 431 new words at 71/s, wrote 295 at 12/s)
-[  15.8 min] writer 8s (read 308 new words at 55/s, wrote 25 at 14/s)
-[  15.8 min] lines They came for the last one. / 1662 marked the end. / Extinction is forever. | editor: Emotional narrative with clear stakes and finality
-[  16.0 min] writer 13s (read 446 new words at 67/s, wrote 86 at 13/s)
-[  16.0 min] review 3.2 REJECTED {'fault': "The narrative premise is factually incorrect and logically inconsistent; the Dodo was declared extinct decades before 1662, making a 'last sighting' in that year historically invalid, and the concept of a 'silent encounter' contradicts the ", 'one_story': False, 'good_english': True, 'hook': 3, 'clear': 4, 'ending': 3}
-[  16.0 min] script rejected The narrative premise is factually incorrect and logically inconsistent; the Dodo was declared extinct decades before 1662, making a 'last sighting' in that year historically invalid, and the concept of a 'silent encounter' contradicts the 
-[  17.3 min] writer 77s (read 575 new words at 60/s, wrote 778 at 12/s)
-[  17.5 min] writer 14s (read 616 new words at 65/s, wrote 58 at 12/s)
-[  17.5 min] repaired {'s5': 'It became a myth.'}
-[  18.3 min] writer 48s (read 782 new words at 70/s, wrote 439 at 12/s)
-[  18.3 min] factcheck {'description': '"This film explores the quiet moment when humans first encountered this unique flightless bird on Mauritius, unaware of its impending disappearance." is contradicted; the sources say: The first recorded mention of the dodo was by Dutch sailors in 1598. The last widely accepted sighting of a dodo was in 1662.'}
-[  18.4 min] writer 8s (read 287 new words at 57/s, wrote 32 at 12/s)
-[  18.4 min] repaired {'description': 'The last widely accepted sighting of the Dodo occurred in 1662. Its extinction was not immediately noticed.'}
-[  18.6 min] writer 13s (read 309 new words at 60/s, wrote 95 at 12/s)
-[  18.6 min] factcheck passed
-[  19.2 min] writer 31s (read 404 new words at 66/s, wrote 299 at 12/s)
-[  19.3 min] writer 8s (read 296 new words at 54/s, wrote 41 at 13/s)
-[  19.3 min] lines 1662. The final sighting of the Dodo. / Extinction went unnoticed for years. / It became a myth. | editor: Version 7 provides immediate context with the date, clearly states the event, and ends with a strong narrative hook about its legacy.
-[  19.5 min] writer 14s (read 412 new words at 61/s, wrote 93 at 13/s)
-[  19.5 min] review 4.8 REJECTED {'fault': "The narrative premise is factually flawed and visually contradictory; the Dodo was extinct by 1662 (last confirmed sighting ~1638), making the 'final sighting' claim historically inaccurate, and the visual of a sailor encountering a living,", 'one_story': False, 'good_english': True, 'hook': 4, 'clear': 6, 'ending': 5}
-[  19.5 min] script rejected The narrative premise is factually flawed and visually contradictory; the Dodo was extinct by 1662 (last confirmed sighting ~1638), making the 'final sighting' claim historically inaccurate, and the visual of a sailor encountering a living,
-[  19.6 min] research The Great Emu War -> ['Emu War']
-[  20.0 min] writer 22s (read 1589 new words at 77/s, wrote 18 at 12/s)
-[  20.0 min] article True Emu War
-[  21.7 min] writer 102s (read 1627 new words at 70/s, wrote 878 at 11/s)
-[  22.5 min] writer 50s (read 915 new words at 67/s, wrote 424 at 12/s)
-[  22.5 min] factcheck {'s1': '"We fought twenty thousand emus. We lost." is contradicted; the sources say: approximately 20,000 emus... number of birds killed is uncertain: one account estimates that it was 50 birds, but other accounts range from 200 to 500'}
-[  22.7 min] writer 10s (read 254 new words at 55/s, wrote 62 at 12/s)
-[  22.7 min] repaired {'s1': 'Twenty thousand emus invaded our farms.'}
-[  22.9 min] writer 9s (read 283 new words at 59/s, wrote 55 at 12/s)
-[  22.9 min] factcheck passed
-[  23.4 min] writer 29s (read 423 new words at 65/s, wrote 267 at 12/s)
-[  23.5 min] writer 9s (read 266 new words at 50/s, wrote 46 at 12/s)
-[  23.5 min] lines Twenty thousand emus invaded our farms. / The birds became tanks. / Nature won. | editor: Version 4 uses strong imagery ('invaded', 'tanks') and clear stakes, making it instantly understandable and engaging for a general audience.
-[  23.7 min] writer 15s (read 459 new words at 62/s, wrote 87 at 12/s)
-[  23.7 min] review 8.0 ok {'fault': "The visual description for the first shot contradicts the audio cue by stating 'No audio line' while simultaneously providing a voiceover script line, creating a synchronization error in the production brief.", 'one_story': True, 'good_english': True, 'hook': 8, 'clear': 9, 'ending': 7}
-[  23.7 min] story 2 8.0 The War We Lost to Birds
-[  23.7 min] best of 2 stories: 8.0 The War We Lost to Birds
-[  23.8 min] plan The War We Lost to Birds ['speech', 'action', 'speech', 'quiet', 'speech']
+[   1.3 min] writer ready: Qwen3.6-35B-A3B-UD-Q2_K_XL.gguf (76s)
+[   2.9 min] writer 97s (read 434 new words at 46/s, wrote 595 at 7/s)
+[   3.7 min] writer 52s (read 408 new words at 44/s, wrote 291 at 7/s)
+[   3.7 min] guard The Battle of the实际需求 False Factually impossible and historically inaccurate; kangaroo rats do not exist in Australia and did no
+[   3.7 min] guard The Dancing Plague of 1518 True Fits niche: real historical event, little-known moment, suitable for cinematic storytelling
+[   3.7 min] guard The Great Emu War True Fits niche: real historical event, little-known moment, suitable for cinematic storytelling
+[   3.7 min] guard The Year Without a Summer True Fits niche: real historical event, little-known moment, suitable for cinematic storytelling
+[   3.7 min] guard The Tangible Cloud False Factually inaccurate; fog does not solidify into a tangible cloud, making it unsuitable for 'real' h
+[   3.7 min] guard The Voynich Manuscript True Fits niche: real historical mystery, little-known aspect, suitable for cinematic storytelling
+[   3.8 min] research The Dancing Plague of 1518 -> ['Dancing plague of 1518', 'Dancing mania']
+[   4.5 min] writer 42s (read 1956 new words at 50/s, wrote 22 at 7/s)
+[   4.5 min] article True Dancing plague of 1518 in Strasbourg
+[   7.8 min] writer 200s (read 1670 new words at 46/s, wrote 992 at 6/s)
+[   8.2 min] writer 22s (read 606 new words at 42/s, wrote 45 at 6/s)
+[   8.2 min] repaired {'s5': 'History never solved this.'}
+[   9.5 min] writer 79s (read 803 new words at 47/s, wrote 396 at 6/s)
+[   9.5 min] factcheck {'s2': '"Picture: Extreme close-up of Frau\'s bare feet stomping rhythmically on narrow cobblestones, dust rising. Camera pulls back smoothly and rises from the feet to r" is invented; the sources say: nothing', 's4': '"Picture: Wide vertical shot of the cobblestone street, crowd of dancers visible in background, healer standing near Frau who is collapsing. Static shot. The dan" is invented; the sources say: nothing'}
+[  10.2 min] writer 39s (read 466 new words at 47/s, wrote 185 at 6/s)
+[  10.2 min] repaired {'s2': 'picture', 's4': 'picture'}
+[  10.8 min] writer 34s (read 429 new words at 44/s, wrote 161 at 6/s)
+[  10.8 min] factcheck passed
+[  11.7 min] writer 57s (read 476 new words at 47/s, wrote 302 at 6/s)
+[  11.9 min] writer 11s (read 309 new words at 41/s, wrote 25 at 7/s)
+[  11.9 min] lines She danced until blood pooled in her shoes / Doctors told them to dance it free / Nobody knows why | editor: Clear narrative arc, visceral imagery, strong hook
+[  12.5 min] writer 39s (read 686 new words at 46/s, wrote 159 at 7/s)
+[  12.5 min] factcheck passed
+[  13.0 min] writer 25s (read 514 new words at 48/s, wrote 98 at 7/s)
+[  13.0 min] review 7.2 ok {'fault': 'The claim that the woman danced until blood pooled in her shoes is a gross exaggeration and historically inaccurate; victims suffered from exhaustion, heatstroke, and heart attacks, but there is no evidence of blood pooling in shoes as a普遍状', 'one_story': True, 'good_english': True, 'hook': 8, 'clear': 7, 'ending': 6}
+[  13.0 min] story 1 7.2 1518 Strasbourg: The Dancing Plague That Killed
+[  13.1 min] research The Great Emu War -> ['Emu War']
+[  13.6 min] writer 35s (read 1596 new words at 50/s, wrote 15 at 7/s)
+[  13.6 min] article True Great Emu War
+[  16.3 min] writer 161s (read 1670 new words at 48/s, wrote 780 at 6/s)
+[  17.5 min] writer 72s (read 845 new words at 47/s, wrote 347 at 6/s)
+[  17.5 min] factcheck passed
+[  18.4 min] writer 52s (read 477 new words at 49/s, wrote 275 at 6/s)
+[  18.6 min] writer 14s (read 277 new words at 37/s, wrote 47 at 7/s)
+[  18.6 min] lines The army lost a war to birds. / Guerrilla tactics defeated them. / They built fences instead. | editor: Version 7 is the only one that functions as a complete narrative arc with a clear beginning, middle, and end. It explicitly states the outcome ('army lost'), so
+[  19.0 min] writer 24s (read 465 new words at 44/s, wrote 86 at 6/s)
+[  19.0 min] review 5.8 REJECTED {'fault': "The visual sequence contradicts the narrative timeline and factual reality; showing soldiers holding rifles in a defeated stance immediately after the 'guerrilla tactics' voiceover implies they were outmaneuvered by emus, whereas the actual", 'one_story': False, 'good_english': True, 'hook': 8, 'clear': 4, 'ending': 3}
+[  19.0 min] script rejected The visual sequence contradicts the narrative timeline and factual reality; showing soldiers holding rifles in a defeated stance immediately after the 'guerrilla tactics' voiceover implies they were outmaneuvered by emus, whereas the actual
+[  22.1 min] writer 188s (read 572 new words at 32/s, wrote 1007 at 6/s)
+[  23.3 min] writer 72s (read 934 new words at 44/s, wrote 316 at 6/s)
+[  23.3 min] factcheck passed
+[  24.4 min] writer 63s (read 567 new words at 43/s, wrote 308 at 6/s)
+[  24.6 min] writer 12s (read 325 new words at 38/s, wrote 22 at 7/s)
+[  24.6 min] lines Soldiers faced twenty thousand feathered tanks. / Small groups scattered the advancing troops. / The military surrendered. | editor: Strong imagery, clear narrative arc, punchy ending
+[  25.1 min] writer 30s (read 265 new words at 39/s, wrote 148 at 6/s)
+[  25.1 min] factcheck {'s3': '"Small groups scattered the advancing troops." is contradicted; the sources say: the emus split into small, alert and highly mobile groups'}
+[  25.3 min] writer 15s (read 301 new words at 35/s, wrote 48 at 7/s)
+[  25.3 min] lines The army deployed machine guns against the flock. / Guerrilla tactics outsmarted the heavy weapons. / The birds walked away. | editor: Version 5 uses active voice, clear imagery ('deployed machine guns'), and a punchy, ironic ending ('walked away') that perfectly fits the 10-second format.
+[  25.8 min] writer 29s (read 270 new words at 39/s, wrote 139 at 6/s)
+[  25.8 min] factcheck {'s5': '"The birds walked away." is contradicted; the sources say: the attempted cull was abandoned'}
+[  26.3 min] writer 28s (read 555 new words at 45/s, wrote 100 at 6/s)
+[  26.3 min] review 4.8 REJECTED {'fault': "The visual sequence contradicts the narrative timeline and logic: the first image shows active combat (gunner aiming, emu running) while the voiceover describes post-combat guerrilla tactics ('They split into small, alert groups'), and the ", 'one_story': False, 'good_english': True, 'hook': 6, 'clear': 4, 'ending': 3}
+[  26.3 min] script rejected The visual sequence contradicts the narrative timeline and logic: the first image shows active combat (gunner aiming, emu running) while the voiceover describes post-combat guerrilla tactics ('They split into small, alert groups'), and the 
+[  26.4 min] research The Year Without a Summer -> ['Year Without a Summer', '1815 eruption of Mount Tambora']
+[  27.1 min] writer 46s (read 2046 new words at 48/s, wrote 20 at 6/s)
+[  27.1 min] article True Year Without a Summer 1816
+[  30.0 min] writer 171s (read 1670 new words at 43/s, wrote 772 at 6/s)
+[  31.3 min] writer 80s (read 861 new words at 44/s, wrote 364 at 6/s)
+[  31.3 min] factcheck passed
+[  32.2 min] writer 54s (read 462 new words at 43/s, wrote 262 at 6/s)
+[  32.5 min] writer 15s (read 284 new words at 34/s, wrote 42 at 6/s)
+[  32.5 min] lines Snow fell in July, killing the harvest. / Tambora erased the summer warmth. / Famine became the lasting legacy. | editor: Strongest narrative arc with active verbs and clear cause-effect; 'erased' and 'lasting legacy' create emotional impact and clarity.
+[  32.9 min] writer 24s (read 472 new words at 43/s, wrote 87 at 6/s)
+[  32.9 min] review 8.0 ok {'fault': "The film depicts the 'Year Without a Summer' through the eyes of survivors, yet the visuals show a lone farmer in New England; while geographically plausible for some affected areas, the description implies a broader scope, and the visual叙事", 'one_story': True, 'good_english': True, 'hook': 8, 'clear': 9, 'ending': 7}
+[  32.9 min] story 2 8.0 Snow in July: The Year Without a Summer
+[  32.9 min] research The Voynich Manuscript -> ['Voynich manuscript', 'Wilfrid Voynich']
+[  33.7 min] writer 46s (read 2110 new words at 48/s, wrote 15 at 6/s)
+[  33.7 min] article True Voynich manuscript
+[  37.3 min] writer 215s (read 1670 new words at 45/s, wrote 1025 at 6/s)
+[  38.9 min] writer 97s (read 998 new words at 47/s, wrote 460 at 6/s)
+[  38.9 min] factcheck {'s1': '"A book no one has ever read." is contradicted; the sources say: The mystery of its meaning and origin has excited speculation... The manuscript has never been demonstrably deciphered', 's4': '"Picture: Medium shot of the female reader in a modern university library (Yale Beinecke Library style). She stands holding the open Voynich manuscript. The ligh" is contradicted; the sources say: Since 1969, it has been held in Yale University\'s Beinecke Rare Book and Manuscript Library... The manuscript measures 23.5 by 16.2 by 5 cm... The total number of pages is around 240', 's5': '"Some secrets stay lost forever." is contradicted; the sources say: none of the proposed hypotheses have been independently verified'}
+[  40.0 min] writer 66s (read 976 new words at 46/s, wrote 276 at 6/s)
+[  40.0 min] repaired {'s1': 'No one has ever deciphered its meaning.', 's4': 'picture', 's5': 'Hypotheses remain unverified.'}
+[  40.7 min] writer 39s (read 806 new words at 45/s, wrote 127 at 6/s)
+[  40.7 min] factcheck passed
+[  41.8 min] writer 67s (read 672 new words at 44/s, wrote 315 at 6/s)
+[  42.0 min] writer 13s (read 279 new words at 36/s, wrote 34 at 7/s)
+[  42.0 min] lines Foldable sheets hold unknown plant sketches. / Digital scans reveal no new clues. / Time has swallowed it whole. | editor: strongest hook with 'foldable' visual, clear narrative arc, natural flow, no repetition, powerful ending
+[  42.7 min] writer 41s (read 705 new words at 44/s, wrote 153 at 6/s)
+[  42.7 min] factcheck {'s3': '"Digital scans reveal no new clues." is contradicted; the sources say: In 2020, Yale University published the entire manuscript online in its digital library.'}
+[  42.8 min] writer 10s (read 253 new words at 36/s, wrote 18 at 7/s)
+[  42.8 min] lines Iron gall ink outlines strange green drawings. / Modern codebreakers finally admitted defeat. / The mystery remains unsolved. | editor: Strongest imagery and narrative arc
+[  43.5 min] writer 41s (read 517 new words at 45/s, wrote 183 at 6/s)
+[  43.5 min] factcheck {'s3': '"Modern codebreakers finally admitted defeat." is contradicted; the sources say: The Voynich manuscript has been studied by both professional and amateur cryptographers... Codebreakers Prescott Currier, William Friedman, Elizebeth Friedman, and John Tiltman were unsuccessful. The'}
+[  44.0 min] writer 31s (read 619 new words at 42/s, wrote 100 at 6/s)
+[  44.0 min] review 5.2 REJECTED {'fault': "The visual of a scribe actively writing and coloring in the 15th century contradicts the established fact that the manuscript's origin is unknown and undeciphered, as this implies a known authorial intent and process rather than a mystery.", 'one_story': False, 'good_english': True, 'hook': 6, 'clear': 4, 'ending': 5}
+[  44.0 min] script rejected The visual of a scribe actively writing and coloring in the 15th century contradicts the established fact that the manuscript's origin is unknown and undeciphered, as this implies a known authorial intent and process rather than a mystery.
+[  47.3 min] writer 199s (read 1440 new words at 44/s, wrote 936 at 6/s)
+[  49.0 min] writer 99s (read 743 new words at 41/s, wrote 469 at 6/s)
+[  49.0 min] factcheck passed
+[  50.2 min] writer 70s (read 682 new words at 40/s, wrote 313 at 6/s)
+[  50.4 min] writer 12s (read 311 new words at 34/s, wrote 18 at 6/s)
+[  50.4 min] lines A scribe painted greens on torn parchment. / He drew plants that never grew. / The script defies all speech. | editor: strongest imagery and clear hook
+[  51.1 min] writer 46s (read 418 new words at 40/s, wrote 203 at 6/s)
+[  51.1 min] factcheck {'s5': '"The script defies all speech." is contradicted; the sources say: undeciphered script referred to as \'Voynichese\'. ... Hypotheses range from a script for a natural language or constructed language, an unreadable code, cipher, or other form of cryptography'}
+[  51.3 min] writer 12s (read 283 new words at 32/s, wrote 18 at 6/s)
+[  51.3 min] lines Calf skin bore drawings of alien worlds. / The scribe worked in quiet solitude. / Only the silence speaks. | editor: strongest imagery and emotional resonance
+[  51.9 min] writer 31s (read 417 new words at 39/s, wrote 116 at 6/s)
+[  51.9 min] factcheck {'s1': '"Calf skin bore drawings of alien worlds." is contradicted; the sources say: unidentified plants', 's3': '"The scribe worked in quiet solitude." is invented; the sources say: nothing'}
+[  52.4 min] writer 31s (read 529 new words at 38/s, wrote 98 at 6/s)
+[  52.4 min] review 5.8 REJECTED {'fault': 'The title claims the manuscript is from 1404, but the visual and audio content only references the 15th century generally; this specific date is historically inaccurate (Carbon-14 dating places it between 1404 and 1445, but attributing it *', 'one_story': True, 'good_english': True, 'hook': 6, 'clear': 7, 'ending': 4}
+[  52.4 min] script rejected The title claims the manuscript is from 1404, but the visual and audio content only references the 15th century generally; this specific date is historically inaccurate (Carbon-14 dating places it between 1404 and 1445, but attributing it *
+[  52.4 min] best of 2 stories: 8.0 Snow in July: The Year Without a Summer
+[  52.4 min] plan Snow in July: The Year Without a Summer ['speech', 'action', 'speech', 'quiet', 'speech']

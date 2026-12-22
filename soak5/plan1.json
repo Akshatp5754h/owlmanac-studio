@@ -1,10 +1,10 @@
 {
  "plan": {
-  "title": "The War We Lost to Birds",
-  "look": "1930s Western Australia, 9:16 vertical portrait, Kodak film stock, harsh midday sun, high contrast earth tones, handheld documentary realism.",
+  "title": "Snow in July: The Year Without a Summer",
+  "look": "Photoreal 9:16 vertical, muted 1816 palette of grey-blue and white, high contrast, sharp textures.",
   "characters": {
    "owl": "a real great horned owl with tall feathered ear tufts, large orange-amber eyes, a grey hooked beak, mottled brown, cream and black feathers, photographed like a wildlife film, no clothes, no spectacles",
-   "soldier": "Royal Australian Artillery soldier, caucasian, 30s, clean-shaven, wearing khaki uniform, slouch hat, holding a Lewis gun."
+   "farmer": "Male, 30s, pale face, frostbite-red cheeks, worn wool coat buttoned tight, linen shirt, rough trousers, bare hands gripping snow."
   },
   "shots": [
    {
@@ -14,20 +14,20 @@
      "owl"
     ],
     "seconds": 3.2,
-    "still": "Close-up portrait of the owl perched on a rough stone ledge, sharp focus on orange-amber eyes, soft bokeh of dusty outback background.",
-    "move": "Static shot, slight wind ruffling ear tufts. Audio: Soft hoot, then deep male voiceover. Line: \"We fought twenty thousand emus. We lost.",
-    "line": "Twenty thousand emus invaded our farms.",
+    "still": "Close-up of owl on stone ledge, fog swirling, orange eyes staring into camera.",
+    "move": "Static close-up, slight head tilt.",
+    "line": "Snow fell in July, killing the harvest.",
     "show": 2.0
    },
    {
     "name": "s2",
     "kind": "action",
     "characters": [
-     "soldier"
+     "farmer"
     ],
     "seconds": 4.05,
-    "still": "Extreme close-up of a muddy boot stepping into dry cracked earth near a rusted truck wheel.",
-    "move": "Camera tilts up and pulls back rapidly to reveal the soldier running across the dry paddock, Lewis gun slung over shoulder, chasing erratic emus in the distance. The camera shakes with his run. No audio line.",
+    "still": "Extreme close-up of farmer's gloved hands clenching a lump of snow, frost on eyelashes.",
+    "move": "Camera pulls back and rises slowly from the snow-lump to reveal the farmer standing in a blizzard, coat heavy with ice.",
     "line": "",
     "show": 4.05,
     "ends_on": "s4"
@@ -39,20 +39,20 @@
      "owl"
     ],
     "seconds": 2.6,
-    "still": "Close-up portrait of the owl on the same stone ledge, head tilted slightly, intense gaze.",
-    "move": "Static shot. Audio: Voiceover continues. Line: \"The birds became tanks.",
-    "line": "The birds became tanks.",
+    "still": "Close-up of owl on stone ledge, fog swirling, orange eyes staring into camera.",
+    "move": "Static close-up, slight head tilt.",
+    "line": "Tambora erased the summer warmth.",
     "show": 0
    },
    {
     "name": "s4",
     "kind": "quiet",
     "characters": [
-     "soldier"
+     "farmer"
     ],
     "seconds": 2.55,
-    "still": "Wide vertical shot of the dusty Campion paddock, same dry cracked earth and rusted truck visible in lower frame, emus scattered in small agile groups.",
-    "move": "Static wide shot observing the scene. The soldier stands idle, gun jammed, watching the emus split into small alert groups that scatter away from him. He lowers his weapon in defeat. No audio line.",
+    "still": "Wide shot of farmer standing alone in a whiteout New England field, snow falling heavily, holding frozen crops.",
+    "move": "Slow push-in on the farmer's frozen expression as he looks at his ruined crops.",
     "line": "",
     "show": 1.75
    },
@@ -63,23 +63,23 @@
      "owl"
     ],
     "seconds": 2.3,
-    "still": "Close-up portrait of the owl on the stone ledge, eyes blinking slowly.",
-    "move": "Static shot. Audio: Voiceover ends. Line: \"Nature won.",
-    "line": "Nature won.",
+    "still": "Close-up of owl on stone ledge, fog swirling, orange eyes staring into camera.",
+    "move": "Static close-up, slight head tilt.",
+    "line": "Famine became the lasting legacy.",
     "show": 2.2
    }
   ],
-  "description": "In 1932, the Australian military deployed machine guns against a plague of emus in Western Australia. The operation was declared a failure as the birds outmaneuvered the soldiers. A lost chapter of history where nature defeated the army.",
+  "description": "In 1816, Mount Tambora's eruption caused global cooling so severe that snow fell in July, destroying crops and causing famine across the Northern Hemisphere. This film depicts the 'Year Without a Summer' through the eyes of those who survived it.",
   "used_sources": [
    "S1"
   ],
   "tags": [
-   "Emu War",
-   "Australian History",
-   "Great Emu War",
-   "1930s Australia",
-   "Military Failure",
-   "Owlmanac"
+   "Year Without a Summer",
+   "Mount Tambora",
+   "1816 history",
+   "Climate anomaly",
+   "New England history",
+   "Volcanic winter"
   ],
   "connected": true,
   "aspect": "9:16",
@@ -91,20 +91,24 @@
    "voice": "a warm, deep, unhurried British male narrator's voice"
   },
   "idea": {
-   "title": "The Great Emu War",
-   "logline": "Soldiers with rifles chase emus across the Australian outback, losing the battle to the birds.",
-   "why_viral": "Absurd historical conflict where humans are defeated by animals, providing dark humor and shock value.",
+   "title": "The Year Without a Summer",
+   "logline": "In 1816, after the eruption of Mount Tambora, snow falls in July in New England, forcing people to wear coats in midsummer.",
+   "why_viral": "Extreme weather contrast; visually striking with snow in summer scenes.",
    "search_terms": [
-    "Great Emu War"
+    "Year Without a Summer"
    ],
-   "event": "Emu War"
+   "event": "Year Without a Summer"
   },
   "score": 8.0
  },
  "sources": [
   {
-   "title": "Emu War",
-   "url": "https://en.wikipedia.org/wiki/Emu_War"
+   "title": "Year Without a Summer",
+   "url": "https://en.wikipedia.org/wiki/Year_Without_a_Summer"
+  },
+  {
+   "title": "1815 eruption of Mount Tambora",
+   "url": "https://en.wikipedia.org/wiki/1815_eruption_of_Mount_Tambora"
   }
  ]
 }
