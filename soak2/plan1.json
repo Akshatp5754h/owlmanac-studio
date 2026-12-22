@@ -1,11 +1,11 @@
 {
  "plan": {
-  "title": "The Bear Soldier Who Carried Ammo",
-  "look": "1944 photorealistic film stock, high contrast, desaturated greens and browns, sharp focus on subjects, handheld documentary intimacy.",
+  "title": "Strasbourg Plague: Dancing to Death",
+  "look": "16th-century photorealistic, candlelit warm tones, high contrast chiaroscuro, 50mm lens for intimacy, vertical 9:16 portrait framing.",
   "characters": {
    "owl": "a real great horned owl with tall feathered ear tufts, large orange-amber eyes, a grey hooked beak, mottled brown, cream and black feathers, photographed like a wildlife film, no clothes, no spectacles",
-   "Wojtek": "Syrian brown bear, large, muscular, dark fur, no markings on skin.",
-   "Soldier": "Polish soldier, young adult male, clean-shaven, olive drab uniform, steel helmet, no insignia visible."
+   "dancer_m": "40s male, pale skin, linen tunic, rough trousers, bare feet, arms thrashing violently.",
+   "dancer_f": "30s female, pale skin, wool dress, bodice, hair pinned back, eyes vacant and expressionless."
   },
   "shots": [
    {
@@ -15,21 +15,20 @@
      "owl"
     ],
     "seconds": 3.2,
-    "still": "Close-up of the owl sitting on a stone ledge amidst snowy mountain ruins, looking straight into the camera, dramatic side lighting highlighting its amber eyes.",
-    "move": "Static shot, slight wind ruffle feathers.",
-    "line": "A bear soldier carried heavy ammo.",
+    "still": "Close-up of the Owlmanac owl perched on a rough stone ledge in Strasbourg, night setting with cool moonlight and warm candle glow from below, looking straight into camera.",
+    "move": "Static shot, slight head tilt of the owl as it begins to speak.",
+    "line": "Stress caused people to dance hard",
     "show": 2.0
    },
    {
     "name": "s2",
     "kind": "action",
     "characters": [
-     "Wojtek",
-     "Soldier"
+     "dancer_f"
     ],
     "seconds": 4.05,
-    "still": "Close-up of Wojtek's thick paws gripping the wooden slats of an artillery crate.",
-    "move": "Camera tilts up slowly from the crate to reveal Wojtek's face as he lifts the load, with a blurred background of soldiers moving in the distance.",
+    "still": "Extreme close-up of a woman's bare feet stomping rapidly on narrow cobblestones, kicking up dust.",
+    "move": "Slow vertical pull-back and rise from the feet to reveal her upper body, showing her arms thrashing violently and sweat soaking her clothes as she spins in place.",
     "line": "",
     "show": 4.05,
     "ends_on": "s4"
@@ -41,21 +40,21 @@
      "owl"
     ],
     "seconds": 2.6,
-    "still": "Close-up of the owl sitting on the same stone ledge, same lighting, looking directly at the camera.",
-    "move": "Static shot.",
-    "line": "He became a legend.",
+    "still": "Close-up of the Owlmanac owl perched on the same stone ledge in Strasbourg, night setting, looking straight into camera.",
+    "move": "Static shot, owl blinks slowly while delivering the line.",
+    "line": "Doctors ordered them to dance more",
     "show": 0
    },
    {
     "name": "s4",
     "kind": "quiet",
     "characters": [
-     "Wojtek",
-     "Soldier"
+     "dancer_f",
+     "dancer_m"
     ],
     "seconds": 2.55,
-    "still": "Medium shot of Wojtek standing beside a truck, looking alert, with artillery crates stacked nearby. In the middle of the picture, seen full length: Polish soldier, young adult male, clean-shaven, olive drab uniform, steel helmet, no insignia visible.",
-    "move": "Static shot, Wojtek turns his head slightly towards the camera, ears perked.",
+    "still": "Medium wide shot of the narrow cobbled street outside a half-timbered home, showing a woman and man dancing in a trance-like state with vacant eyes, illuminated by flickering torchlight. In the middle of the picture, seen full length: 30s female, pale skin, wool dress, bodice, hair pinned back, eyes vacant and expressionless.",
+    "move": "Static camera observing the scene as their movements slow from frantic thrashing to exhausted swaying, capturing the eerie stillness of the crowd's fear.",
     "line": "",
     "show": 1.75
    },
@@ -66,24 +65,23 @@
      "owl"
     ],
     "seconds": 2.3,
-    "still": "Close-up of the owl on the stone ledge, same lighting, looking into the camera.",
-    "move": "Static shot.",
-    "line": "History remembers him.",
+    "still": "Close-up of the Owlmanac owl perched on the same stone ledge in Strasbourg, night setting, looking straight into camera.",
+    "move": "Static shot, owl looks directly at viewer with a solemn expression.",
+    "line": "The outbreak ended in September",
     "show": 2.2
    }
   ],
-  "description": "Wojtek, the Syrian brown bear drafted into the Polish Army, carried artillery crates during the Battle of Monte Cassino in 1944. This short film reveals the true story of the bear soldier who became a legend among Allied forces.",
+  "description": "In 1518 Strasbourg, doctors ordered the afflicted to dance themselves free of the plague, sparking an epidemic where hundreds joined in until exhaustion. The outbreak subsided in September after the remaining dancers sought absolution.",
   "used_sources": [
-   "S1"
+   "S1",
+   "S2"
   ],
   "tags": [
-   "Wojtek",
-   "Bear Soldier",
-   "Monte Cassino",
-   "WWII",
-   "Polish Army",
-   "Historical Bear",
-   "Photoreal"
+   "Dancing Plague 1518",
+   "Strasbourg History",
+   "Mass Hysteria",
+   "Medieval Europe",
+   "Owlmanac"
   ],
   "connected": true,
   "aspect": "9:16",
@@ -95,24 +93,30 @@
    "voice": "a warm, deep, unhurried British male narrator's voice"
   },
   "idea": {
-   "title": "The Bear Who Hauled Ammo",
-   "logline": "A massive Syrian Brown Bear, Wojtek, calmly lifts a heavy artillery shell and places it on the back of a truck in a snowy mountain pass, while a smiling Polish soldier pats his nose.",
-   "why_viral": "Unexpected cuteness and heroism of an animal soldier; highly emotional and heartwarming for broad audiences.",
+   "title": "The Dancing Plague",
+   "logline": "people in Strasbourg danced uncontrollably until the epidemic ended.",
+   "why_viral": "Uncanny valley effect; visually hypnotic and bizarre, prompting shares due to the 'what is happening' factor.",
    "search_terms": [
-    "Wojtek"
+    "Dancing plague of 1518"
    ],
-   "event": "Wojtek"
+   "event": "Dancing plague of 1518",
+   "lines": {
+    "s1": "Stress caused people to dance hard",
+    "s3": "Doctors ordered them to dance more",
+    "s5": "The outbreak ended in September"
+   },
+   "points": 7.5
   },
-  "score": 8.0
+  "score": 7.5
  },
  "sources": [
   {
-   "title": "Wojtek",
-   "url": "https://en.wikipedia.org/wiki/Wojtek"
+   "title": "Dancing plague of 1518",
+   "url": "https://en.wikipedia.org/wiki/Dancing_plague_of_1518"
   },
   {
-   "title": "Wojtek Wolski",
-   "url": "https://en.wikipedia.org/wiki/Wojtek_Wolski"
+   "title": "Dancing mania",
+   "url": "https://en.wikipedia.org/wiki/Dancing_mania"
   }
  ]
 }

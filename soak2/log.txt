@@ -1,4 +1,4 @@
-bench run 9
+bench run 10
 4
                total        used        free      shared  buff/cache   available
 Mem:              15           1          12           0           2          14
@@ -6,105 +6,62 @@ Swap:              2           0           2
 [   0.0 min] === Owlmanac: video 1
 [   0.0 min] unusual articles: 323 in the list, 322 not told yet
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-[   1.3 min] writer ready: Qwen3.6-35B-A3B-UD-Q2_K_XL.gguf (75s)
-[   3.2 min] writer 114s (read 1266 new words at 48/s, wrote 616 at 7/s)
-[   4.1 min] writer 54s (read 478 new words at 44/s, wrote 315 at 7/s)
-[   4.1 min] guard The Bee-Helmed Victory False Historical inaccuracy: British forces did not use bees as a weapon at Tanga; this is a myth or fabri
-[   4.1 min] guard The Bear Who Hauled Ammo True Fits niche: Real historical event involving Wojtek the bear during WWII, little-known to general aud
-[   4.1 min] guard The Shortest War True Fits niche: The Anglo-Zanzibar War is a real, obscure historical event fitting the 'short cinematic'
-[   4.1 min] guard The Cheese Riot False Historical inaccuracy: No record of a specific 'Cheese Riot' in Nottingham in 1766; likely fabricate
-[   4.1 min] guard The Pastry Peacebreaker True Fits niche: The Pastry War is a real, obscure historical conflict between France and Mexico.
-[   4.1 min] guard The Navy in Nebraska False Historical inaccuracy: No navy existed in Nebraska; this depicts fantasy/surrealism rather than real
-[   4.2 min] research The Bear Who Hauled Ammo -> ['Wojtek', 'Wojtek Wolski']
-[   5.0 min] writer 48s (read 2147 new words at 48/s, wrote 23 at 7/s)
-[   5.0 min] article True Wojtek the Syrian brown bear soldier
-[   7.6 min] writer 160s (read 1685 new words at 46/s, wrote 780 at 6/s)
-[   9.0 min] writer 82s (read 907 new words at 46/s, wrote 411 at 7/s)
-[   9.0 min] factcheck {'s2': '"Picture: Extreme close-up of a muddy 25-pound artillery shell crate being gripped by thick bear paws and human hands. Camera pulls back and rises continuously f" is invented; the sources say: nothing', 's4': '"Picture: Wide shot of the same snowy mountain pass at Monte Cassino, Wojtek and the soldier standing by the truck, the artillery crates visible in the backgroun" is invented; the sources say: nothing'}
-[   9.6 min] writer 39s (read 825 new words at 45/s, wrote 142 at 7/s)
-[   9.6 min] repaired {'s2': 'picture', 's4': 'picture'}
-[  10.1 min] writer 27s (read 513 new words at 45/s, wrote 105 at 7/s)
-[  10.1 min] factcheck {'s4': '"Picture: Medium shot of Wojtek standing beside a truck, looking alert, with artillery crates stacked nearby. In the middle of the picture, seen full length: Pol" is invented; the sources say: nothing'}
-[  10.4 min] writer 18s (read 388 new words at 43/s, wrote 62 at 7/s)
-[  10.4 min] repaired {'s4': 'picture'}
-[  10.7 min] writer 16s (read 450 new words at 46/s, wrote 45 at 7/s)
-[  10.7 min] factcheck passed
-[  11.6 min] writer 56s (read 543 new words at 44/s, wrote 295 at 7/s)
-[  12.2 min] writer 38s (read 305 new words at 39/s, wrote 223 at 7/s)
-[  12.5 min] writer 15s (read 355 new words at 41/s, wrote 50 at 7/s)
-[  12.5 min] lines A bear carried crates to the front. / Generals came to see him. / He never dropped a box. | editor: Version 4 uses concrete imagery (crates, generals, boxes) that instantly visualizes the unique premise without ambiguity. It avoids the vague 'legend' or 'rank'
-[  13.0 min] writer 33s (read 377 new words at 43/s, wrote 167 at 7/s)
-[  13.0 min] factcheck {'s5': '"He never dropped a box." is contradicted; the sources say: never dropping any of them. While this story generated debate over its accuracy'}
-[  13.2 min] writer 10s (read 274 new words at 45/s, wrote 26 at 7/s)
-[  13.2 min] lines He lifted heavy artillery shells for the army. / Soldiers named him Wojtek. / The bear wore a uniform. | editor: Version 4 has concrete imagery, clear narrative arc, and strong ending.
-[  13.7 min] writer 30s (read 377 new words at 43/s, wrote 144 at 7/s)
-[  13.7 min] factcheck {'s5': '"The bear wore a uniform." is invented; the sources say: nothing'}
-[  14.7 min] writer 62s (read 493 new words at 46/s, wrote 373 at 7/s)
-[  14.9 min] writer 13s (read 163 new words at 30/s, wrote 57 at 7/s)
-[  15.1 min] writer 9s (read 220 new words at 32/s, wrote 19 at 7/s)
-[  15.1 min] review 8.0 ok {'hook': 8, 'clear': 9, 'ending': 7}
-[  15.1 min] story 8.0 The Bear Soldier Who Carried Ammo
-[  15.2 min] research The Shortest War -> ['Anglo-Zanzibar War', 'Heligoland–Zanzibar Treaty']
-[  15.9 min] writer 44s (read 2044 new words at 50/s, wrote 21 at 7/s)
-[  15.9 min] article True Anglo-Zanzibar War
-[  18.9 min] writer 184s (read 1685 new words at 46/s, wrote 916 at 6/s)
-[  19.3 min] writer 22s (read 611 new words at 44/s, wrote 56 at 7/s)
-[  19.3 min] repaired {'s5': 'Sovereignty vanishes fast.'}
-[  20.6 min] writer 76s (read 818 new words at 45/s, wrote 384 at 7/s)
-[  20.6 min] factcheck passed
-[  21.6 min] writer 60s (read 758 new words at 45/s, wrote 289 at 7/s)
-[  22.2 min] writer 38s (read 306 new words at 39/s, wrote 223 at 7/s)
-[  22.5 min] writer 16s (read 359 new words at 42/s, wrote 53 at 7/s)
-[  22.5 min] lines Two cruisers waited in the harbour. / Artillery burned the palace. / Britain took the throne. | editor: Version 3 has the clearest cause-and-effect narrative flow, uses strong active verbs, and avoids the ambiguity of 'no one died' or 'unclear sovereignty'. It is 
-[  23.0 min] writer 35s (read 391 new words at 44/s, wrote 174 at 7/s)
-[  23.0 min] factcheck {'s5': '"Britain took the throne." is contradicted; the sources say: The British quickly placed Sultan Hamoud in power at the head of a puppet government.'}
-[  23.3 min] writer 13s (read 280 new words at 44/s, wrote 46 at 7/s)
-[  23.3 min] lines The palace flag fell before ten o'clock. / Smoke swallowed the roof. / Only one sailor bled. | editor: Version 3 uses strong visual imagery ('flag fell', 'smoke swallowed') and a shocking specific detail ('Only one sailor bled') that creates immediate intrigue, a
-[  23.8 min] writer 31s (read 392 new words at 44/s, wrote 148 at 7/s)
-[  23.8 min] factcheck {'s5': '"Only one sailor bled." is contradicted; the sources say: only one British sailor was injured'}
-[  24.5 min] writer 47s (read 486 new words at 47/s, wrote 266 at 7/s)
-[  24.8 min] writer 14s (read 170 new words at 31/s, wrote 65 at 7/s)
-[  25.0 min] writer 10s (read 229 new words at 34/s, wrote 27 at 7/s)
-[  25.0 min] review 5.8 ok {'hook': 6, 'clear': 7, 'ending': 4}
-[  25.0 min] story 5.8 The Shortest War: 38 Minutes That Changed Zanzibar
-[  25.0 min] research The Pastry Peacebreaker -> ['Pastry War', 'Centralist Republic of Mexico']
-[  25.6 min] writer 33s (read 1516 new words at 50/s, wrote 18 at 7/s)
-[  25.6 min] article False Pastry War between France and Mexico
-[  25.6 min] unusual articles: 323 in the list, 319 not told yet
-[  27.3 min] writer 105s (read 1392 new words at 48/s, wrote 532 at 7/s)
-[  28.2 min] writer 52s (read 398 new words at 43/s, wrote 311 at 7/s)
-[  28.2 min] guard The Last Samurai of WWII True Fits niche: real historical event (Japanese holdouts), cinematic potential, no modern politics or go
-[  28.2 min] guard The Whiskey Graveyard True Fits niche: real historical event (Great Molasses Flood or similar warehouse incident, though 'whisk
-[  28.2 min] guard The Snowmen Rebellion False Likely fictional or obscure anecdote lacking distinct historical significance or verifiable encyclop
-[  28.2 min] guard The Pirate King's Portrait True Fits niche: real historical legend/event (The Man in the Iron Mask or similar portrait mystery), cin
-[  28.2 min] guard The Icebound Pirate False Contains 'terrified locals' and 'silent captivity' which may border on graphic violence or mocking a
-[  28.2 min] guard The Boy Who Drew War True Fits niche: real historical artifact (The Boy Who Drew War likely refers to a specific archaeologica
-[  28.3 min] research The Last Samurai of WWII -> ['Hiroo Onoda', 'Norio Suzuki (explorer)']
-[  29.0 min] writer 46s (read 2094 new words at 50/s, wrote 24 at 7/s)
-[  29.0 min] article True Hiroo Onoda's guerrilla warfare on Lubang Island
-[  31.8 min] writer 164s (read 1685 new words at 46/s, wrote 800 at 6/s)
-[  32.5 min] writer 44s (read 722 new words at 43/s, wrote 189 at 7/s)
-[  32.5 min] repaired {'s1': 'He waited decades for surrender orders.', 's3': 'Peace letters were just propaganda.', 's5': 'Discipline outlasted the war.'}
-[  33.7 min] writer 71s (read 709 new words at 43/s, wrote 369 at 7/s)
-[  33.7 min] factcheck {'s2': '"Picture: Extreme close-up of Onoda\'s hand gripping the cold steel barrel of a Type 38 Arisaka rifle, knuckles white with tension. Camera pulls back and rises ra" is invented; the sources say: nothing', 's4': '"Picture: Wide vertical shot of Onoda standing still in the jungle clearing, surrounded by lush green ferns and trees, holding his rifle loosely at his side. Cam" is invented; the sources say: nothing'}
-[  34.2 min] writer 31s (read 446 new words at 45/s, wrote 144 at 7/s)
-[  34.2 min] repaired {'s2': 'picture', 's4': 'picture'}
-[  34.5 min] writer 21s (read 406 new words at 44/s, wrote 79 at 7/s)
-[  34.5 min] factcheck passed
-[  35.4 min] writer 55s (read 449 new words at 46/s, wrote 300 at 7/s)
-[  36.0 min] writer 34s (read 276 new words at 37/s, wrote 193 at 7/s)
-[  36.3 min] writer 15s (read 343 new words at 40/s, wrote 51 at 7/s)
-[  36.3 min] lines An adventurer found him in the trees / His commander had to fly down / He still held the rifle | editor: Version 5 uses active narrative beats (found, flew, held) that create a clear cinematic arc in 10 seconds, avoiding the abstract or ambiguous phrasing of other
-[  36.8 min] writer 29s (read 327 new words at 42/s, wrote 147 at 7/s)
-[  36.8 min] factcheck {'s5': '"He still held the rifle" is invented; the sources say: nothing'}
-[  36.9 min] writer 10s (read 265 new words at 43/s, wrote 29 at 7/s)
-[  36.9 min] lines He waited decades for surrender orders. / Peace letters were just propaganda. / Discipline outlasted the war. | editor: Version 2 is clear, grammatically correct, and ends with a strong thematic hook.
-[  38.0 min] writer 67s (read 467 new words at 46/s, wrote 414 at 7/s)
-[  38.3 min] writer 14s (read 167 new words at 31/s, wrote 62 at 7/s)
-[  38.4 min] writer 10s (read 216 new words at 32/s, wrote 27 at 7/s)
-[  38.4 min] review 7.2 ok {'hook': 8, 'clear': 6, 'ending': 7}
-[  38.4 min] story 7.2 The Soldier Who Waited 30 Years
-[  38.6 min] writer 11s (read 383 new words at 43/s, wrote 20 at 7/s)
-[  38.6 min] favourite The Bear Soldier Who Carried Ammo | Bear soldier is visually surprising and clear instantly
-[  38.6 min] best of 3 stories: 8.0 The Bear Soldier Who Carried Ammo
-[  38.6 min] plan The Bear Soldier Who Carried Ammo ['speech', 'action', 'speech', 'quiet', 'speech']
+[   1.2 min] writer ready: Qwen3.6-35B-A3B-UD-Q2_K_XL.gguf (68s)
+[   3.1 min] writer 115s (read 1225 new words at 42/s, wrote 546 at 6/s)
+[   4.0 min] writer 54s (read 411 new words at 38/s, wrote 275 at 6/s)
+[   4.0 min] guard The Glass King False The 'Glass King' is a myth/fictional event, not a real historical moment with an encyclopedia articl
+[   4.0 min] guard The Dead Men's Charge False Depicts zombies/undead, which violates the 'Real living people' and factual history constraints; it 
+[   4.0 min] guard The Pig War Stare True The Pig War is a real historical event with documented encyclopedia articles.
+[   4.0 min] guard The Dancing Plague True The Dancing Plague of 1518 is a well-documented historical event with encyclopedia entries.
+[   4.0 min] guard The Fake Taiwanese Emperor True Refers to the 'Fake Taiwanese Emperor' (likely the Swami or similar impostors), which is a real hist
+[   4.0 min] guard The War Pigeon's Last Flight False The glowing message tube is a cinematic fantasy element; while war pigeons were real, this specific 
+[   4.1 min] research The Pig War Stare -> ['Pig War (1859)']
+[   4.8 min] writer 41s (read 1606 new words at 43/s, wrote 23 at 6/s)
+[   4.8 min] article True Pig War (1859)
+[   6.2 min] writer 87s (read 833 new words at 41/s, wrote 412 at 6/s)
+[   6.7 min] writer 26s (read 455 new words at 38/s, wrote 90 at 7/s)
+[   7.1 min] writer 26s (read 402 new words at 44/s, wrote 107 at 6/s)
+[   7.3 min] writer 15s (read 165 new words at 27/s, wrote 60 at 7/s)
+[   8.0 min] writer 40s (read 405 new words at 40/s, wrote 187 at 6/s)
+[   8.0 min] telling 10.0 strong Two armies faced each other over a dead pig / Soldiers refused to shoot anyone / They left without fighting | wrong: Two armies faced each other over a dead pig (invented: nothing); Soldiers refused to shoot anyone (invented: nothing); They left without fighting (invented: nothing)
+[   8.3 min] writer 15s (read 166 new words at 28/s, wrote 60 at 7/s)
+[   9.0 min] writer 43s (read 406 new words at 39/s, wrote 203 at 6/s)
+[   9.0 min] telling 8.3 strong US troops and British ships met on an island / A gunshot killed only a pig / No humans were harmed | wrong: US troops and British ships met on an island (invented: nothing)
+[   9.2 min] writer 15s (read 166 new words at 27/s, wrote 60 at 7/s)
+[   9.9 min] writer 39s (read 406 new words at 40/s, wrote 185 at 6/s)
+[   9.9 min] telling 8.3 strong Generals placed soldiers on San Juan Island / A single pig caused the tension / The conflict ended without war | wrong: Generals placed soldiers on San Juan Island (invented: nothing)
+[   9.9 min] research The Dancing Plague -> ['Dancing plague of 1518', 'Dancing mania']
+[  10.7 min] writer 46s (read 1903 new words at 45/s, wrote 22 at 6/s)
+[  10.7 min] article True Dancing plague of 1518 in Strasbourg
+[  12.1 min] writer 82s (read 833 new words at 40/s, wrote 377 at 6/s)
+[  12.5 min] writer 24s (read 376 new words at 37/s, wrote 90 at 7/s)
+[  12.9 min] writer 24s (read 323 new words at 42/s, wrote 110 at 7/s)
+[  13.1 min] writer 15s (read 164 new words at 27/s, wrote 59 at 7/s)
+[  13.7 min] writer 36s (read 381 new words at 39/s, wrote 163 at 6/s)
+[  13.7 min] telling 7.5 strong Stress caused people to dance hard / Doctors ordered them to dance more / The outbreak ended in September 
+[  13.8 min] research The Fake Taiwanese Emperor -> ['George Psalmanazar', 'Universal History (Sale et al)']
+[  14.7 min] writer 50s (read 2003 new words at 44/s, wrote 28 at 6/s)
+[  14.7 min] article True George Psalmanazar's imposture and fabricated Formosan culture
+[  16.2 min] writer 91s (read 833 new words at 40/s, wrote 422 at 6/s)
+[  16.6 min] writer 27s (read 361 new words at 36/s, wrote 112 at 6/s)
+[  17.1 min] writer 25s (read 308 new words at 40/s, wrote 108 at 6/s)
+[  17.3 min] writer 16s (read 167 new words at 27/s, wrote 62 at 6/s)
+[  18.2 min] writer 55s (read 417 new words at 39/s, wrote 256 at 6/s)
+[  18.2 min] telling 9.0 strong A man said he came from Taiwan island / He taught them fake customs and rites / Society cheered the exotic stranger 
+[  18.5 min] writer 17s (read 232 new words at 30/s, wrote 56 at 6/s)
+[  18.5 min] favourite The Dancing Plague | Dancing plague is visually absurd and instantly understandable as a bizarre historical event, whereas the Taiwan impostor requires complex context to grasp the 
+[  22.3 min] writer 226s (read 3207 new words at 41/s, wrote 828 at 6/s)
+[  23.8 min] writer 90s (read 2305 new words at 43/s, wrote 222 at 6/s)
+[  23.8 min] factcheck passed
+[  24.8 min] writer 61s (read 527 new words at 40/s, wrote 310 at 7/s)
+[  25.0 min] writer 15s (read 164 new words at 26/s, wrote 59 at 7/s)
+[  25.0 min] review {'s3': 'it shows: owl narrator states doctors ordered them to dance more; but the story is: nothing', 's5': 'it shows: owl narrator states outbreak ended in September; but the story is: nothing'}
+[  26.4 min] writer 80s (read 2159 new words at 43/s, wrote 181 at 6/s)
+[  26.4 min] repaired {'description': 'In 1518 Strasbourg, doctors ordered the afflicted to dance themselves free of the plague, sparking an epidemic where hundreds joined in until exhaustion. The outbreak subsided in September after the remaining dancers sought absolution.', 's4': 'picture'}
+[  27.1 min] writer 45s (read 601 new words at 37/s, wrote 175 at 6/s)
+[  27.1 min] factcheck passed
+[  28.1 min] writer 59s (read 531 new words at 40/s, wrote 295 at 6/s)
+[  28.3 min] writer 9s (read 4 new words at 12/s, wrote 59 at 7/s)
+[  28.3 min] review ok
+[  28.3 min] best of 3 stories: 7.5 Strasbourg Plague: Dancing to Death
+[  28.3 min] plan Strasbourg Plague: Dancing to Death ['speech', 'action', 'speech', 'quiet', 'speech']
