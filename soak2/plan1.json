@@ -1,11 +1,11 @@
 {
  "plan": {
-  "title": "The Prince Trapped in a Rice Chest",
-  "look": "Vertical 9:16, photorealistic 18th-century Joseon period drama, chiaroscuro lighting, rich silk textures, high fidelity.",
+  "title": "The Bear Soldier Who Carried Ammo",
+  "look": "1944 photorealistic film stock, high contrast, desaturated greens and browns, sharp focus on subjects, handheld documentary intimacy.",
   "characters": {
    "owl": "a real great horned owl with tall feathered ear tufts, large orange-amber eyes, a grey hooked beak, mottled brown, cream and black feathers, photographed like a wildlife film, no clothes, no spectacles",
-   "Sado": "Crown Prince Sado, age 27, Korean male, pale face, wide panicked eyes, wearing voluminous white and grey layered royal hanbok robes.",
-   "Yeongjo": "King Yeongjo, age 68, Korean male, stern expression, wearing dark royal court robes with distinct official insignia."
+   "Wojtek": "Syrian brown bear, large, muscular, dark fur, no markings on skin.",
+   "Soldier": "Polish soldier, young adult male, clean-shaven, olive drab uniform, steel helmet, no insignia visible."
   },
   "shots": [
    {
@@ -15,20 +15,21 @@
      "owl"
     ],
     "seconds": 3.2,
-    "still": "Close-up portrait of the Owlmanac owl perched on a rough stone ledge, large orange-amber eyes staring directly into the lens, soft twilight lighting.",
-    "move": "Static close-up, slight head twitch to focus. Audio: ambient low drone and soft feather rustle,",
-    "line": "King Yeongjo ordered the chest shut.",
+    "still": "Close-up of the owl sitting on a stone ledge amidst snowy mountain ruins, looking straight into the camera, dramatic side lighting highlighting its amber eyes.",
+    "move": "Static shot, slight wind ruffle feathers.",
+    "line": "A bear soldier carried heavy ammo.",
     "show": 2.0
    },
    {
     "name": "s2",
     "kind": "action",
     "characters": [
-     "Sado"
+     "Wojtek",
+     "Soldier"
     ],
     "seconds": 4.05,
-    "still": "Extreme close-up detail of Sado's hand gripping the rough wooden edge of a large rice chest, fingers straining, skin pale.",
-    "move": "Continuous camera pull-back and rise from the hand to reveal Sado's upper body pressed against the lid, eyes wide with panic. Audio: frantic scratching sounds and heavy, ragged breathing.",
+    "still": "Close-up of Wojtek's thick paws gripping the wooden slats of an artillery crate.",
+    "move": "Camera tilts up slowly from the crate to reveal Wojtek's face as he lifts the load, with a blurred background of soldiers moving in the distance.",
     "line": "",
     "show": 4.05,
     "ends_on": "s4"
@@ -40,20 +41,21 @@
      "owl"
     ],
     "seconds": 2.6,
-    "still": "Close-up portrait of the Owlmanac owl in the same stone ledge setting, eyes narrowing slightly as if delivering a hard truth.",
-    "move": "Static close-up. Audio: wind howling faintly,",
-    "line": "Panic rose in his chest.",
+    "still": "Close-up of the owl sitting on the same stone ledge, same lighting, looking directly at the camera.",
+    "move": "Static shot.",
+    "line": "He became a legend.",
     "show": 0
    },
    {
     "name": "s4",
     "kind": "quiet",
     "characters": [
-     "Sado"
+     "Wojtek",
+     "Soldier"
     ],
     "seconds": 2.55,
-    "still": "Medium shot of Sado inside the confined wooden space, wearing voluminous white and grey hanbok robes, hands pressed against the lid, face turned upward in silent despair.",
-    "move": "Static camera, slight handheld shake to emphasize confinement. Sado's movements are minimal, just a slow head tilt and blinking. Audio: muffled ambient room tone, silence. Source: S1.",
+    "still": "Medium shot of Wojtek standing beside a truck, looking alert, with artillery crates stacked nearby. In the middle of the picture, seen full length: Polish soldier, young adult male, clean-shaven, olive drab uniform, steel helmet, no insignia visible.",
+    "move": "Static shot, Wojtek turns his head slightly towards the camera, ears perked.",
     "line": "",
     "show": 1.75
    },
@@ -64,24 +66,24 @@
      "owl"
     ],
     "seconds": 2.3,
-    "still": "Close-up portrait of the Owlmanac owl on the stone ledge, looking down slightly with a solemn expression.",
-    "move": "Static close-up. Audio: single soft owl hoot,",
-    "line": "Thirst claimed the prince.",
+    "still": "Close-up of the owl on the stone ledge, same lighting, looking into the camera.",
+    "move": "Static shot.",
+    "line": "History remembers him.",
     "show": 2.2
    }
   ],
-  "description": "Crown Prince Sado was confined in a rice chest by King Yeongjo in 1762, dying of dehydration and starvation. This film depicts the tragic final hours of the prince.",
+  "description": "Wojtek, the Syrian brown bear drafted into the Polish Army, carried artillery crates during the Battle of Monte Cassino in 1944. This short film reveals the true story of the bear soldier who became a legend among Allied forces.",
   "used_sources": [
-   "S1",
-   "S2"
+   "S1"
   ],
   "tags": [
-   "Crown Prince Sado",
-   "King Yeongjo",
-   "Joseon Dynasty",
-   "Historical Tragedy",
-   "Rice Chest Execution",
-   "Korean History"
+   "Wojtek",
+   "Bear Soldier",
+   "Monte Cassino",
+   "WWII",
+   "Polish Army",
+   "Historical Bear",
+   "Photoreal"
   ],
   "connected": true,
   "aspect": "9:16",
@@ -93,24 +95,24 @@
    "voice": "a warm, deep, unhurried British male narrator's voice"
   },
   "idea": {
-   "title": "The Starving Prince",
-   "logline": "A young man in royal silks frantically paws at the lid of a massive wooden rice chest, eyes filled with panic and thirst.",
-   "why_viral": "High stakes, claustrophobic visuals, and the shocking historical fact of a prince locked in a chest for days creates awe",
+   "title": "The Bear Who Hauled Ammo",
+   "logline": "A massive Syrian Brown Bear, Wojtek, calmly lifts a heavy artillery shell and places it on the back of a truck in a snowy mountain pass, while a smiling Polish soldier pats his nose.",
+   "why_viral": "Unexpected cuteness and heroism of an animal soldier; highly emotional and heartwarming for broad audiences.",
    "search_terms": [
-    "Crown Prince Sado"
+    "Wojtek"
    ],
-   "event": "Crown Prince Sado"
+   "event": "Wojtek"
   },
   "score": 8.0
  },
  "sources": [
   {
-   "title": "Crown Prince Sado",
-   "url": "https://en.wikipedia.org/wiki/Crown_Prince_Sado"
+   "title": "Wojtek",
+   "url": "https://en.wikipedia.org/wiki/Wojtek"
   },
   {
-   "title": "Yeongjo of Joseon",
-   "url": "https://en.wikipedia.org/wiki/Yeongjo_of_Joseon"
+   "title": "Wojtek Wolski",
+   "url": "https://en.wikipedia.org/wiki/Wojtek_Wolski"
   }
  ]
 }

@@ -1,93 +1,110 @@
-bench run 8
+bench run 9
 4
                total        used        free      shared  buff/cache   available
 Mem:              15           1          12           0           2          14
 Swap:              2           0           2
 [   0.0 min] === Owlmanac: video 1
-[   0.0 min] unusual articles: 323 in the list, 323 not told yet
+[   0.0 min] unusual articles: 323 in the list, 322 not told yet
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-[   1.2 min] writer ready: Qwen3.6-35B-A3B-UD-Q2_K_XL.gguf (72s)
-[   2.4 min] writer 67s (read 1278 new words at 71/s, wrote 592 at 12/s)
-[   2.8 min] writer 29s (read 421 new words at 65/s, wrote 286 at 13/s)
-[   2.8 min] guard The Emperor Who Was a Merchant True Fits niche: historical figure (Emperor Xiong Yizhi) with cinematic potential.
-[   2.8 min] guard The Penguin General False Violates rule: features a real living animal (penguin), not human history.
-[   2.8 min] guard The Emperor's Last Breath True Fits niche: generic historical death scene fits lost moments/inventions theme.
-[   2.8 min] guard The Starving Prince True Fits niche: dramatic historical moment (starvation/famine) fits cinematic style.
-[   2.8 min] guard The One-Star Review False Violates rule: 'One-Star Review' is a modern concept; ancient Romans did not write reviews in this m
-[   2.8 min] guard The Invisible Emperor True Fits niche: historical legend (Edward II or similar impostors) fits hidden stories theme.
-[   2.9 min] research The Emperor Who Was a Merchant -> ['Khalid Sheldrake']
-[   3.3 min] writer 22s (read 1418 new words at 72/s, wrote 31 at 12/s)
-[   3.3 min] article True Khalid Sheldrake's brief claim to kingship of Islamestan
-[   5.0 min] writer 102s (read 1670 new words at 69/s, wrote 895 at 12/s)
-[   5.7 min] writer 40s (read 886 new words at 71/s, wrote 329 at 12/s)
-[   5.7 min] factcheck {'s1': '"This pickle king ruled a dust empire." is contradicted; the sources say: dust empire', 's3': '"He sought jade, not power." is contradicted; the sources say: rumours... alleged that he wanted to steal Xinjiang\'s jade deposits'}
-[   5.9 min] writer 16s (read 283 new words at 58/s, wrote 129 at 12/s)
-[   5.9 min] repaired {'s1': 'One English man claimed kingship.', 's3': 'Rumors accused him of stealing jade.'}
-[   6.2 min] writer 14s (read 339 new words at 64/s, wrote 104 at 12/s)
-[   6.2 min] factcheck passed
-[   6.7 min] writer 31s (read 475 new words at 70/s, wrote 302 at 12/s)
-[   7.1 min] writer 23s (read 319 new words at 57/s, wrote 223 at 13/s)
-[   7.2 min] writer 10s (read 417 new words at 64/s, wrote 43 at 13/s)
-[   7.2 min] lines A pickle maker accepted a crown in the desert. / Spy rumors scared his new subjects away. / He fled home empty handed. | editor: Version 5 uses strong active verbs, clear cause-and-effect, and a punchy ending that fits the 10-second limit perfectly.
-[   7.6 min] writer 20s (read 351 new words at 66/s, wrote 179 at 12/s)
-[   7.6 min] factcheck {'s3': '"Spy rumors scared his new subjects away." is contradicted; the sources say: It was alleged that he wanted to steal Xinjiang\'s jade deposits, or that he was a British spy... China and Japan also opposed the intended coronation'}
-[   7.7 min] writer 10s (read 382 new words at 61/s, wrote 50 at 13/s)
-[   7.7 min] lines An Englishman sat on a saddle. / Coalition leaders abandoned the cause. / Power remained an illusion. | editor: Version 5 uses strong active verbs ('sat', 'abandoned') and a powerful thematic conclusion ('illusion') that fits the 10s format perfectly, avoiding the vaguen2
-[   8.0 min] writer 17s (read 346 new words at 65/s, wrote 138 at 12/s)
-[   8.0 min] factcheck passed
-[   8.3 min] writer 17s (read 612 new words at 65/s, wrote 92 at 13/s)
-[   8.3 min] review 5.2 ok {'retell': 'An Englishman named Khalid sat on a camel saddle with determination but ultimately fled because coalition leaders abandoned the cause and power proved to be an illusion.', 'clash': 'none', 'clash_in': 'none', 'broken_line': 'none', 'hook': 6, 'clear': 4, 'ending': 5}
-[   8.3 min] second choice 5.2 The Pickle King Who Became an Emperor
-[   8.4 min] research The Emperor's Last Breath -> ['Charles II of Spain', 'Philip V of Spain']
-[   8.8 min] writer 29s (read 1980 new words at 73/s, wrote 19 at 12/s)
-[   8.8 min] article True Charles II of Spain
-[  10.5 min] writer 102s (read 1670 new words at 68/s, wrote 886 at 11/s)
-[  11.3 min] writer 44s (read 926 new words at 70/s, wrote 361 at 12/s)
-[  11.3 min] factcheck passed
-[  11.8 min] writer 35s (read 876 new words at 68/s, wrote 263 at 12/s)
-[  12.2 min] writer 22s (read 276 new words at 54/s, wrote 223 at 13/s)
-[  12.3 min] writer 8s (read 333 new words at 58/s, wrote 26 at 13/s)
-[  12.3 min] lines The last Habsburg king held his final breath. / Europe waited for his death. / War followed his silence. | editor: Version 2 connects the personal death to the geopolitical consequence clearly and naturally.
-[  12.6 min] writer 16s (read 648 new words at 66/s, wrote 82 at 13/s)
-[  12.6 min] review 5.5 ok {'retell': 'The owl narrates the death of Charles II while showing his final moments in bed with ministers present, implying his death triggered a war.', 'clash': 'none', 'clash_in': 'none', 'broken_line': 'none', 'hook': 6, 'clear': 5, 'ending': 5}
-[  12.6 min] story 5.5 Charles II: The Last Habsburg King's Final Breath
-[  12.7 min] research The Starving Prince -> ['Crown Prince Sado', 'Yeongjo of Joseon']
-[  13.2 min] writer 33s (read 2198 new words at 71/s, wrote 28 at 12/s)
-[  13.2 min] article True Crown Prince Sado's confinement and death in a rice chest
-[  15.1 min] writer 112s (read 1670 new words at 67/s, wrote 985 at 11/s)
-[  15.3 min] writer 14s (read 604 new words at 62/s, wrote 57 at 12/s)
-[  15.3 min] repaired {'s5': 'His fear trapped him.'}
-[  16.0 min] writer 42s (read 835 new words at 67/s, wrote 339 at 12/s)
-[  16.0 min] factcheck {'s1': '"He was buried alive by his own father." is contradicted; the sources say: confined in a rice chest ... died, most likely of dehydration and possibly of starvation'}
-[  16.3 min] writer 14s (read 522 new words at 66/s, wrote 76 at 12/s)
-[  16.3 min] repaired {'s1': 'Crown Prince Sado was confined in a rice chest.'}
-[  16.5 min] writer 16s (read 608 new words at 63/s, wrote 72 at 12/s)
-[  16.5 min] factcheck passed
-[  17.1 min] writer 37s (read 697 new words at 63/s, wrote 300 at 12/s)
-[  17.4 min] writer 16s (read 318 new words at 56/s, wrote 138 at 13/s)
-[  17.6 min] writer 11s (read 417 new words at 63/s, wrote 51 at 13/s)
-[  17.6 min] lines King Yeongjo ordered the chest shut. / Panic rose in his chest. / Thirst claimed the prince. | editor: Version 4 uses active voice, clear cause-and-effect, and strong verbs like 'ordered' and 'claimed' to create immediate dramatic tension within the 10-second lim
-[  17.9 min] writer 17s (read 351 new words at 60/s, wrote 131 at 12/s)
-[  17.9 min] factcheck passed
-[  18.2 min] writer 17s (read 652 new words at 63/s, wrote 79 at 12/s)
-[  18.2 min] review 8.0 ok {'retell': 'The Crown Prince is trapped in a rice chest by his father and dies from thirst.', 'clash': 'none', 'clash_in': 'none', 'broken_line': 'none', 'hook': 8, 'clear': 9, 'ending': 7}
-[  18.2 min] story 8.0 The Prince Trapped in a Rice Chest
-[  18.2 min] research The Invisible Emperor -> ['Emperor Norton', 'The Emperor Norton Trust']
-[  18.7 min] writer 31s (read 2086 new words at 71/s, wrote 18 at 12/s)
-[  18.7 min] article True Emperor Norton
-[  20.6 min] writer 108s (read 1670 new words at 66/s, wrote 912 at 11/s)
-[  20.8 min] writer 14s (read 608 new words at 62/s, wrote 52 at 12/s)
-[  20.8 min] repaired {'s5': 'An emperor with no power.'}
-[  21.5 min] writer 43s (read 807 new words at 65/s, wrote 355 at 12/s)
-[  21.5 min] factcheck passed
-[  22.0 min] writer 33s (read 469 new words at 65/s, wrote 299 at 12/s)
-[  22.4 min] writer 23s (read 300 new words at 55/s, wrote 223 at 13/s)
-[  22.6 min] writer 10s (read 375 new words at 59/s, wrote 50 at 12/s)
-[  22.6 min] lines He signed papers as Emperor Norton / Ferry rides were free for him / The city played along | editor: Version 6 uses active verbs, concrete details, and a strong closing that implies the collective whimsy of the city, making it the most engaging and clear for a 
-[  22.9 min] writer 19s (read 336 new words at 60/s, wrote 162 at 12/s)
-[  22.9 min] factcheck passed
-[  23.2 min] writer 17s (read 619 new words at 65/s, wrote 91 at 13/s)
-[  23.2 min] review 6.2 ok {'retell': 'An owl narrator explains that Joshua Norton was treated as a beloved emperor by San Francisco merchants who honored his decrees and gave him free ferry rides.', 'clash': 'none', 'clash_in': 'none', 'broken_line': 'none', 'hook': 6, 'clear': 8, 'ending': 5}
-[  23.2 min] story 6.2 The Emperor Who Ruled With Bow
-[  23.2 min] best of 3 stories: 8.0 The Prince Trapped in a Rice Chest
-[  23.2 min] plan The Prince Trapped in a Rice Chest ['speech', 'action', 'speech', 'quiet', 'speech']
+[   1.3 min] writer ready: Qwen3.6-35B-A3B-UD-Q2_K_XL.gguf (75s)
+[   3.2 min] writer 114s (read 1266 new words at 48/s, wrote 616 at 7/s)
+[   4.1 min] writer 54s (read 478 new words at 44/s, wrote 315 at 7/s)
+[   4.1 min] guard The Bee-Helmed Victory False Historical inaccuracy: British forces did not use bees as a weapon at Tanga; this is a myth or fabri
+[   4.1 min] guard The Bear Who Hauled Ammo True Fits niche: Real historical event involving Wojtek the bear during WWII, little-known to general aud
+[   4.1 min] guard The Shortest War True Fits niche: The Anglo-Zanzibar War is a real, obscure historical event fitting the 'short cinematic'
+[   4.1 min] guard The Cheese Riot False Historical inaccuracy: No record of a specific 'Cheese Riot' in Nottingham in 1766; likely fabricate
+[   4.1 min] guard The Pastry Peacebreaker True Fits niche: The Pastry War is a real, obscure historical conflict between France and Mexico.
+[   4.1 min] guard The Navy in Nebraska False Historical inaccuracy: No navy existed in Nebraska; this depicts fantasy/surrealism rather than real
+[   4.2 min] research The Bear Who Hauled Ammo -> ['Wojtek', 'Wojtek Wolski']
+[   5.0 min] writer 48s (read 2147 new words at 48/s, wrote 23 at 7/s)
+[   5.0 min] article True Wojtek the Syrian brown bear soldier
+[   7.6 min] writer 160s (read 1685 new words at 46/s, wrote 780 at 6/s)
+[   9.0 min] writer 82s (read 907 new words at 46/s, wrote 411 at 7/s)
+[   9.0 min] factcheck {'s2': '"Picture: Extreme close-up of a muddy 25-pound artillery shell crate being gripped by thick bear paws and human hands. Camera pulls back and rises continuously f" is invented; the sources say: nothing', 's4': '"Picture: Wide shot of the same snowy mountain pass at Monte Cassino, Wojtek and the soldier standing by the truck, the artillery crates visible in the backgroun" is invented; the sources say: nothing'}
+[   9.6 min] writer 39s (read 825 new words at 45/s, wrote 142 at 7/s)
+[   9.6 min] repaired {'s2': 'picture', 's4': 'picture'}
+[  10.1 min] writer 27s (read 513 new words at 45/s, wrote 105 at 7/s)
+[  10.1 min] factcheck {'s4': '"Picture: Medium shot of Wojtek standing beside a truck, looking alert, with artillery crates stacked nearby. In the middle of the picture, seen full length: Pol" is invented; the sources say: nothing'}
+[  10.4 min] writer 18s (read 388 new words at 43/s, wrote 62 at 7/s)
+[  10.4 min] repaired {'s4': 'picture'}
+[  10.7 min] writer 16s (read 450 new words at 46/s, wrote 45 at 7/s)
+[  10.7 min] factcheck passed
+[  11.6 min] writer 56s (read 543 new words at 44/s, wrote 295 at 7/s)
+[  12.2 min] writer 38s (read 305 new words at 39/s, wrote 223 at 7/s)
+[  12.5 min] writer 15s (read 355 new words at 41/s, wrote 50 at 7/s)
+[  12.5 min] lines A bear carried crates to the front. / Generals came to see him. / He never dropped a box. | editor: Version 4 uses concrete imagery (crates, generals, boxes) that instantly visualizes the unique premise without ambiguity. It avoids the vague 'legend' or 'rank'
+[  13.0 min] writer 33s (read 377 new words at 43/s, wrote 167 at 7/s)
+[  13.0 min] factcheck {'s5': '"He never dropped a box." is contradicted; the sources say: never dropping any of them. While this story generated debate over its accuracy'}
+[  13.2 min] writer 10s (read 274 new words at 45/s, wrote 26 at 7/s)
+[  13.2 min] lines He lifted heavy artillery shells for the army. / Soldiers named him Wojtek. / The bear wore a uniform. | editor: Version 4 has concrete imagery, clear narrative arc, and strong ending.
+[  13.7 min] writer 30s (read 377 new words at 43/s, wrote 144 at 7/s)
+[  13.7 min] factcheck {'s5': '"The bear wore a uniform." is invented; the sources say: nothing'}
+[  14.7 min] writer 62s (read 493 new words at 46/s, wrote 373 at 7/s)
+[  14.9 min] writer 13s (read 163 new words at 30/s, wrote 57 at 7/s)
+[  15.1 min] writer 9s (read 220 new words at 32/s, wrote 19 at 7/s)
+[  15.1 min] review 8.0 ok {'hook': 8, 'clear': 9, 'ending': 7}
+[  15.1 min] story 8.0 The Bear Soldier Who Carried Ammo
+[  15.2 min] research The Shortest War -> ['Anglo-Zanzibar War', 'Heligoland–Zanzibar Treaty']
+[  15.9 min] writer 44s (read 2044 new words at 50/s, wrote 21 at 7/s)
+[  15.9 min] article True Anglo-Zanzibar War
+[  18.9 min] writer 184s (read 1685 new words at 46/s, wrote 916 at 6/s)
+[  19.3 min] writer 22s (read 611 new words at 44/s, wrote 56 at 7/s)
+[  19.3 min] repaired {'s5': 'Sovereignty vanishes fast.'}
+[  20.6 min] writer 76s (read 818 new words at 45/s, wrote 384 at 7/s)
+[  20.6 min] factcheck passed
+[  21.6 min] writer 60s (read 758 new words at 45/s, wrote 289 at 7/s)
+[  22.2 min] writer 38s (read 306 new words at 39/s, wrote 223 at 7/s)
+[  22.5 min] writer 16s (read 359 new words at 42/s, wrote 53 at 7/s)
+[  22.5 min] lines Two cruisers waited in the harbour. / Artillery burned the palace. / Britain took the throne. | editor: Version 3 has the clearest cause-and-effect narrative flow, uses strong active verbs, and avoids the ambiguity of 'no one died' or 'unclear sovereignty'. It is 
+[  23.0 min] writer 35s (read 391 new words at 44/s, wrote 174 at 7/s)
+[  23.0 min] factcheck {'s5': '"Britain took the throne." is contradicted; the sources say: The British quickly placed Sultan Hamoud in power at the head of a puppet government.'}
+[  23.3 min] writer 13s (read 280 new words at 44/s, wrote 46 at 7/s)
+[  23.3 min] lines The palace flag fell before ten o'clock. / Smoke swallowed the roof. / Only one sailor bled. | editor: Version 3 uses strong visual imagery ('flag fell', 'smoke swallowed') and a shocking specific detail ('Only one sailor bled') that creates immediate intrigue, a
+[  23.8 min] writer 31s (read 392 new words at 44/s, wrote 148 at 7/s)
+[  23.8 min] factcheck {'s5': '"Only one sailor bled." is contradicted; the sources say: only one British sailor was injured'}
+[  24.5 min] writer 47s (read 486 new words at 47/s, wrote 266 at 7/s)
+[  24.8 min] writer 14s (read 170 new words at 31/s, wrote 65 at 7/s)
+[  25.0 min] writer 10s (read 229 new words at 34/s, wrote 27 at 7/s)
+[  25.0 min] review 5.8 ok {'hook': 6, 'clear': 7, 'ending': 4}
+[  25.0 min] story 5.8 The Shortest War: 38 Minutes That Changed Zanzibar
+[  25.0 min] research The Pastry Peacebreaker -> ['Pastry War', 'Centralist Republic of Mexico']
+[  25.6 min] writer 33s (read 1516 new words at 50/s, wrote 18 at 7/s)
+[  25.6 min] article False Pastry War between France and Mexico
+[  25.6 min] unusual articles: 323 in the list, 319 not told yet
+[  27.3 min] writer 105s (read 1392 new words at 48/s, wrote 532 at 7/s)
+[  28.2 min] writer 52s (read 398 new words at 43/s, wrote 311 at 7/s)
+[  28.2 min] guard The Last Samurai of WWII True Fits niche: real historical event (Japanese holdouts), cinematic potential, no modern politics or go
+[  28.2 min] guard The Whiskey Graveyard True Fits niche: real historical event (Great Molasses Flood or similar warehouse incident, though 'whisk
+[  28.2 min] guard The Snowmen Rebellion False Likely fictional or obscure anecdote lacking distinct historical significance or verifiable encyclop
+[  28.2 min] guard The Pirate King's Portrait True Fits niche: real historical legend/event (The Man in the Iron Mask or similar portrait mystery), cin
+[  28.2 min] guard The Icebound Pirate False Contains 'terrified locals' and 'silent captivity' which may border on graphic violence or mocking a
+[  28.2 min] guard The Boy Who Drew War True Fits niche: real historical artifact (The Boy Who Drew War likely refers to a specific archaeologica
+[  28.3 min] research The Last Samurai of WWII -> ['Hiroo Onoda', 'Norio Suzuki (explorer)']
+[  29.0 min] writer 46s (read 2094 new words at 50/s, wrote 24 at 7/s)
+[  29.0 min] article True Hiroo Onoda's guerrilla warfare on Lubang Island
+[  31.8 min] writer 164s (read 1685 new words at 46/s, wrote 800 at 6/s)
+[  32.5 min] writer 44s (read 722 new words at 43/s, wrote 189 at 7/s)
+[  32.5 min] repaired {'s1': 'He waited decades for surrender orders.', 's3': 'Peace letters were just propaganda.', 's5': 'Discipline outlasted the war.'}
+[  33.7 min] writer 71s (read 709 new words at 43/s, wrote 369 at 7/s)
+[  33.7 min] factcheck {'s2': '"Picture: Extreme close-up of Onoda\'s hand gripping the cold steel barrel of a Type 38 Arisaka rifle, knuckles white with tension. Camera pulls back and rises ra" is invented; the sources say: nothing', 's4': '"Picture: Wide vertical shot of Onoda standing still in the jungle clearing, surrounded by lush green ferns and trees, holding his rifle loosely at his side. Cam" is invented; the sources say: nothing'}
+[  34.2 min] writer 31s (read 446 new words at 45/s, wrote 144 at 7/s)
+[  34.2 min] repaired {'s2': 'picture', 's4': 'picture'}
+[  34.5 min] writer 21s (read 406 new words at 44/s, wrote 79 at 7/s)
+[  34.5 min] factcheck passed
+[  35.4 min] writer 55s (read 449 new words at 46/s, wrote 300 at 7/s)
+[  36.0 min] writer 34s (read 276 new words at 37/s, wrote 193 at 7/s)
+[  36.3 min] writer 15s (read 343 new words at 40/s, wrote 51 at 7/s)
+[  36.3 min] lines An adventurer found him in the trees / His commander had to fly down / He still held the rifle | editor: Version 5 uses active narrative beats (found, flew, held) that create a clear cinematic arc in 10 seconds, avoiding the abstract or ambiguous phrasing of other
+[  36.8 min] writer 29s (read 327 new words at 42/s, wrote 147 at 7/s)
+[  36.8 min] factcheck {'s5': '"He still held the rifle" is invented; the sources say: nothing'}
+[  36.9 min] writer 10s (read 265 new words at 43/s, wrote 29 at 7/s)
+[  36.9 min] lines He waited decades for surrender orders. / Peace letters were just propaganda. / Discipline outlasted the war. | editor: Version 2 is clear, grammatically correct, and ends with a strong thematic hook.
+[  38.0 min] writer 67s (read 467 new words at 46/s, wrote 414 at 7/s)
+[  38.3 min] writer 14s (read 167 new words at 31/s, wrote 62 at 7/s)
+[  38.4 min] writer 10s (read 216 new words at 32/s, wrote 27 at 7/s)
+[  38.4 min] review 7.2 ok {'hook': 8, 'clear': 6, 'ending': 7}
+[  38.4 min] story 7.2 The Soldier Who Waited 30 Years
+[  38.6 min] writer 11s (read 383 new words at 43/s, wrote 20 at 7/s)
+[  38.6 min] favourite The Bear Soldier Who Carried Ammo | Bear soldier is visually surprising and clear instantly
+[  38.6 min] best of 3 stories: 8.0 The Bear Soldier Who Carried Ammo
+[  38.6 min] plan The Bear Soldier Who Carried Ammo ['speech', 'action', 'speech', 'quiet', 'speech']
