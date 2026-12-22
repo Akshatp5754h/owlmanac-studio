@@ -1,10 +1,11 @@
 {
  "plan": {
-  "title": "Boston Molasses Flood: 1919 Disaster",
-  "look": "1919 Boston North End, photorealistic film still, 50mm lens, natural winter daylight, muted browns and greys, high contrast textures.",
+  "title": "The Emu War: Soldiers vs Birds",
+  "look": "1930s Australia, dusty sepia tones, high contrast natural light, 50mm lens, realistic film grain, vertical portrait framing.",
   "characters": {
    "owl": "a real great horned owl with tall feathered ear tufts, large orange-amber eyes, a grey hooked beak, mottled brown, cream and black feathers, photographed like a wildlife film, no clothes, no spectacles",
-   "worker1": "Boston worker, male, 30s, fair skin, short dark hair, wearing a heavy woolen coat and flat cap, no scars or markings."
+   "soldier1": "Royal Australian Artillery Sergeant S. McMurray, 30s, white male, short buzz cut, clean shaven, wearing khaki service dress uniform with belt and Sam Browne strap.",
+   "soldier2": "Gunner J. O'Halloran, 20s, white male, short dark hair, clean shaven, wearing khaki service dress uniform with belt."
   },
   "shots": [
    {
@@ -14,20 +15,21 @@
      "owl"
     ],
     "seconds": 3.2,
-    "still": "Close-up of the Owlmanac owl sitting on a weathered stone ledge in the Boston North End, looking straight into the camera, soft winter diffused light.",
-    "move": "Static shot, slight head turn to engage audience.",
-    "line": "Twenty-one lives were swallowed whole.",
+    "still": "The owl sits on a weathered wooden fence post in the Western Australian scrub, backlit by harsh noon sun, looking directly into the camera.",
+    "move": "Static close-up, shallow depth of field blurs the background scrub.",
+    "line": "Two Lewis guns faced twenty thousand emus.",
     "show": 2.0
    },
    {
     "name": "s2",
     "kind": "action",
     "characters": [
-     "worker1"
+     "soldier1",
+     "soldier2"
     ],
     "seconds": 4.05,
-    "still": "Close detail of a worker's hand gripping a wet cobblestone street edge, molasses pooling around boots.",
-    "move": "Continuous camera pull-back and rise from the ground-level hand detail to reveal the wider street scene where the worker is engulfed by the wave.",
+    "still": "Close detail of Sergeant McMurray's hand gripping the cold steel stock of a Lewis gun, dust motes dancing in the air.",
+    "move": "The camera pulls back and rises rapidly from the gun stock to reveal both soldiers standing amidst dry grass, aiming at a chaotic flock of emus scattering across the scrubland.",
     "line": "",
     "show": 4.05,
     "ends_on": "s4"
@@ -39,20 +41,21 @@
      "owl"
     ],
     "seconds": 2.6,
-    "still": "Close-up of the Owlmanac owl on the same stone ledge, intense amber eyes fixed on camera.",
-    "move": "Static shot.",
-    "line": "Horses drowned like flies.",
+    "still": "The owl sits on a stone ledge near a dam, same lighting as s1, looking calmly at the camera.",
+    "move": "Static close-up.",
+    "line": "The birds split and ran like tanks.",
     "show": 0
    },
    {
     "name": "s4",
     "kind": "quiet",
     "characters": [
-     "worker1"
+     "soldier1",
+     "soldier2"
     ],
     "seconds": 2.55,
-    "still": "Wide view of the Boston North End street, same worker visible in the lower frame, waist-deep molasses swirling around buildings and debris.",
-    "move": "Slow pan across the devastation, showing the sheer volume of syrup and trapped figures.",
+    "still": "Sergeant McMurray and Gunner O'Halloran stand in the same scrubland spot, looking down at their jammed Lewis gun with defeated expressions. In the middle of the picture, seen full length: Royal Australian Artillery Sergeant S. McMurray, 30s, white male, short buzz cut, clean shaven, wearing khaki service dress uniform with belt and Sam Browne strap. In the middle of the picture, seen full length: Gunner J. O'Halloran, 20s, white male, short dark hair, clean shaven, wearing khaki service dress uniform with belt.",
+    "move": "Static medium shot, the emus are visible only as distant blurry shapes running away; the soldiers do not move much, conveying stillness.",
     "line": "",
     "show": 1.75
    },
@@ -63,22 +66,22 @@
      "owl"
     ],
     "seconds": 2.3,
-    "still": "Close-up of the Owlmanac owl on the stone ledge, head tilted slightly, solemn expression.",
-    "move": "Static shot.",
-    "line": "Sticky ghost lingered on breeze.",
+    "still": "The owl sits on a weathered wooden fence post in the Western Australian scrub, backlit by harsh noon sun, looking directly into the camera.",
+    "move": "Static close-up, shallow depth of field blurs the background scrub.",
+    "line": "No one won.",
     "show": 2.2
    }
   ],
-  "description": "In 1919, a massive molasses tank burst in Boston's North End, sending a 35 mph wave of syrup through the streets. This photorealistic short recreates that historic disaster and its lingering smell.",
+  "description": "In 1932, the Australian Army deployed machine guns against 20,000 emus destroying crops in Western Australia. The operation failed as the birds used guerrilla tactics and outran the soldiers.",
   "used_sources": [
    "S1"
   ],
   "tags": [
-   "Great Molasses Flood",
-   "Boston History",
-   "1919 Disaster",
-   "Photoreal Film",
-   "Historical Fact"
+   "Emu War",
+   "Australian History",
+   "1932",
+   "Military Failure",
+   "Historic Facts"
   ],
   "connected": true,
   "aspect": "9:16",
@@ -90,20 +93,20 @@
    "voice": "a warm, deep, unhurried British male narrator's voice"
   },
   "idea": {
-   "title": "The Boston Molasses Flood",
-   "logline": "In 1919, a massive tank bursts, sending a wave of sticky brown syrup crashing through the city. Workers and cars are engulfed in a sweet, crushing tidal wave.",
-   "why_viral": "Unique visual spectacle. The slow-motion chaos of molasses flooding streets is visually distinct from typical disaster",
+   "title": "The Emu War",
+   "logline": "An Australian soldier aims a machine gun at a flock of emus charging across the scrubland, only to watch them scatter faster than the bullets can track.",
+   "why_viral": "Unlikely military conflict with humorous irony; the visual of soldiers failing against birds is inherently shareable and",
    "search_terms": [
-    "Great Molasses Flood"
+    "Emu War"
    ],
-   "event": "Great Molasses Flood"
+   "event": "Emu War"
   },
   "score": 8.0
  },
  "sources": [
   {
-   "title": "Great Molasses Flood",
-   "url": "https://en.wikipedia.org/wiki/Great_Molasses_Flood"
+   "title": "Emu War",
+   "url": "https://en.wikipedia.org/wiki/Emu_War"
   }
  ]
 }
