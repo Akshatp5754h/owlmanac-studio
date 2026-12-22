@@ -1,14 +1,11 @@
 {
  "plan": {
-  "title": "The Beer Flood: When Porter Swallowed London",
-  "look": "Cinematic photoreal, 9:16 vertical portrait, naturalistic period lighting, desaturated earthy tones of 1814 London, shallow depth of field on faces.",
+  "title": "The Samurai Who Was Black In 16th Century Japan",
+  "look": "Photorealistic cinematic 9:16 vertical, 85mm lens, natural daylight or candlelight, muted earth tones with high contrast on skin tones, historically accurate textures for Sengoku period.",
   "characters": {
    "owl": "a real great horned owl with tall feathered ear tufts, large orange-amber eyes, a grey hooked beak, mottled brown, cream and black feathers, photographed like a wildlife film, no clothes, no spectacles",
-   "george_crick": "George Crick, male, 30s, pale complexion, short dark hair, wearing a simple white linen shirt and dark wool waistcoat, looking concerned.",
-   "anne_saville": "Anne Saville, female, 20s-30s, Irish features, wearing a dark shawl over a simple dress, holding a child.",
-   "mary_mulvey": "Mary Mulvey, female, 20s, wearing a dark shawl, holding her three-year-old son.",
-   "elizabeth_smith": "Elizabeth Smith, female, adult, plain clothing.",
-   "catherine_butler": "Catherine Butler, female, adult, plain clothing."
+   "yasuke": "African man, mid-twenties, robust build, smooth dark skin, short hair, wearing simple dark kimono under light armor.",
+   "nobunaga": "Japanese warlord, 40s, stern face, topknot hairstyle, wearing ornate dark haori and hakama with gold accents."
   },
   "shots": [
    {
@@ -18,20 +15,20 @@
      "owl"
     ],
     "seconds": 3.2,
-    "still": "Close-up of the owl perched on a rough stone ledge, backlit by dim grey daylight, looking straight into the lens with intense orange eyes.",
-    "move": "Static shot, slight focus pull to the owl's eyes. Camera holds still.",
-    "line": "A wall of porter burst, swallowing London whole.",
+    "still": "Close-up of the owl perched on a stone ledge at Honnō-ji temple grounds, looking straight into the camera, soft morning light filtering through smoke.",
+    "move": "Static shot, shallow depth of field blurring the temple background.",
+    "line": "Nobunaga saw a black warrior",
     "show": 2.0
    },
    {
     "name": "s2",
     "kind": "action",
     "characters": [
-     "george_crick"
+     "yasuke"
     ],
     "seconds": 4.05,
-    "still": "Close-up of George Crick standing on a platform thirty feet from the massive wooden vat, holding a note to Mr Young. He looks down at the vessel with unconcern.",
-    "move": "The camera remains static as Crick waits. Suddenly, the iron hoop slips off the vat. The shot holds steady as Crick turns his head sharply in shock, stepping back slightly.",
+    "still": "Extreme close-up of Yasuke's shoulder and neck as water splashes vigorously over his dark skin.",
+    "move": "Camera pulls back and rises smoothly from the splashing water detail to reveal Yasuke standing firmly in a wooden courtyard while Nobunaga’s unseen hands scrub him; Yasuke remains planted, head slightly tilted up, as the camera movement ends framing the interaction.",
     "line": "",
     "show": 4.05,
     "ends_on": "s4"
@@ -43,22 +40,21 @@
      "owl"
     ],
     "seconds": 2.6,
-    "still": "Close-up of the owl perched on the same stone ledge, head tilted slightly, feathers ruffled by a subtle breeze.",
-    "move": "Static shot, camera holds still.",
-    "line": "The wave hit the slums that afternoon.",
+    "still": "Close-up of the owl on the same stone ledge, eyes blinking slowly, dimmer indoor lighting from nearby candles.",
+    "move": "Static shot, focus remains sharp on the owl's amber eyes.",
+    "line": "He tested the dark skin",
     "show": 0
    },
    {
     "name": "s4",
     "kind": "quiet",
     "characters": [
-     "george_crick",
-     "anne_saville",
-     "mary_mulvey"
+     "yasuke",
+     "nobunaga"
     ],
     "seconds": 2.55,
-    "still": "Medium shot of a cellar in the St Giles rookery. A four-year-old girl, Hannah Bamfield, sits at a table having tea with her mother and another child. They look up in horror as murky beer rises. In the middle of the picture, seen full length: George Crick, male, 30s, pale complexion, short dark hair, wearing a simple white linen shirt and dark wool waistcoat, looking concerned.",
-    "move": "Static shot. The camera holds steady as the level of dark porter slowly rises around their feet, silhouetting them against the dim light from above. No camera movement, only the rising liquid.",
+    "still": "Medium shot of the Jesuit residence courtyard: Yasuke stands center-frame shirtless and wet, his dark skin glistening under bright daylight, while Nobunaga stands right in casual attire, pointing at Yasuke's torso with a skeptical expression. Nobunaga's children are visible in the background watching.",
+    "move": "Static camera holds the frame; Yasuke remains composed as Nobunaga steps closer to inspect him, then turns and gestures toward a servant who approaches with a sword and a stipend box.",
     "line": "",
     "show": 1.75
    },
@@ -69,23 +65,24 @@
      "owl"
     ],
     "seconds": 2.3,
-    "still": "Close-up of the owl on the stone ledge, looking solemn, eyes blinking slowly.",
-    "move": "Static shot, camera holds still.",
-    "line": "Porter flooded the rookery.",
+    "still": "Close-up of the owl on the stone ledge, head turned slightly, warm sunset light hitting its feathers.",
+    "move": "Static shot, gentle focus pull from foreground leaves to the owl's face.",
+    "line": "Yasuke became a samurai",
     "show": 2.2
    }
   ],
-  "description": "In 1814, a massive wooden vat at Meux's Brewery burst, releasing 128,000 gallons of porter into the St Giles rookery. This photoreal short reconstructs the terrifying moment the wave destroyed homes and claimed eight lives.",
+  "description": "Discover the true story of Yasuke, the African samurai who served Oda Nobunaga in 16th-century Japan. This photoreal film depicts the historical moment when Nobunaga tested Yasuke's skin and granted him samurai rank.",
   "used_sources": [
    "S1"
   ],
   "tags": [
-   "London Beer Flood",
-   "1814",
-   "Historical Disaster",
-   "St Giles Rookery",
-   "Meux Brewery",
-   "Victorian London"
+   "Yasuke",
+   "Oda Nobunaga",
+   "African Samurai",
+   "Sengoku Period",
+   "Japanese History",
+   "Honnō-ji Incident",
+   "Historical Facts"
   ],
   "connected": true,
   "aspect": "9:16",
@@ -97,20 +94,30 @@
    "voice": "a warm, deep, unhurried British male narrator's voice"
   },
   "idea": {
-   "title": "The Beer Tsunami",
-   "logline": "A Victorian pub worker opens a rogue cask, only to watch as a wall of dark stout violently bursts through the walls, swallowing the street.",
-   "why_viral": "Visually absurd and colorful; the contrast between a mundane job and a catastrophic flood of liquid creates instant awe.",
+   "title": "Yasuke the Black Samurai",
+   "logline": "Yasuke was an African warrior who served Oda Nobunaga after the warlord confirmed his skin color was natural by scrubbing him.",
+   "why_viral": "Striking visual contrast and underrepresented historical figure generate high engagement and awe",
    "search_terms": [
-    "London Beer Flood"
+    "Yasuke"
    ],
-   "event": "London Beer Flood"
+   "event": "Yasuke",
+   "lines": {
+    "s1": "Nobunaga saw a black warrior",
+    "s3": "He tested the dark skin",
+    "s5": "Yasuke became a samurai"
+   },
+   "points": 8.8
   },
-  "score": 5.8
+  "score": 8.8
  },
  "sources": [
   {
-   "title": "London Beer Flood",
-   "url": "https://en.wikipedia.org/wiki/London_Beer_Flood"
+   "title": "Yasuke",
+   "url": "https://en.wikipedia.org/wiki/Yasuke"
+  },
+  {
+   "title": "Assassin's Creed Shadows",
+   "url": "https://en.wikipedia.org/wiki/Assassin%27s_Creed_Shadows"
   }
  ]
 }

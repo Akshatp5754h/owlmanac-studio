@@ -1,4 +1,4 @@
-bench run 9
+bench run 10
 4
                total        used        free      shared  buff/cache   available
 Mem:              15           1          12           0           2          14
@@ -6,103 +6,55 @@ Swap:              2           0           2
 [   0.0 min] === Owlmanac: video 1
 [   0.0 min] unusual articles: 323 in the list, 322 not told yet
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-[   0.7 min] writer ready: Qwen3.6-35B-A3B-UD-Q2_K_XL.gguf (37s)
-[   2.5 min] writer 110s (read 1198 new words at 27/s, wrote 510 at 8/s)
-[   3.3 min] writer 48s (read 386 new words at 24/s, wrote 263 at 8/s)
-[   3.3 min] guard The Bear Soldier False Bear soldiers are not a real historical event.
-[   3.3 min] guard The Longbow Last Shot False Longbows were not used in WWII; this is anachronistic fiction.
-[   3.3 min] guard The Pope Resigns False No Pope has ever resigned in such a dramatic, terrified manner; lacks historical basis.
-[   3.3 min] guard Snowmen Protest False Snowmen protests are not a documented historical event.
-[   3.3 min] guard The Maze King False No specific 'Maze King' or legendary Duke fitting this exact cinematic description exists in history
-[   3.3 min] guard Scottish Ruin False Generic storm scene lacks a specific, little-known historical event or legend to anchor it.
-[   3.3 min] unusual articles: 323 in the list, 322 not told yet
-[   5.4 min] writer 125s (read 1318 new words at 27/s, wrote 588 at 8/s)
-[   6.3 min] writer 53s (read 406 new words at 28/s, wrote 300 at 8/s)
-[   6.3 min] guard The Beer Tsunami True Fits niche: Victorian history event (London beer flood), photoreal cinematic style allowed.
-[   6.3 min] guard The Dancing Plague True Fits niche: Historical event (Strasbourg dancing plague), photoreal cinematic style allowed.
-[   6.3 min] guard The Emperor's Masquerade False Violates rule: Mocking a people or religion; depicts absurdity rather than a serious historical stor
-[   6.3 min] guard The Nazi Simulation False Violates rule: Modern politics/current events context implied by 'Canadian family' and 'Nazi' juxtap
-[   6.3 min] guard The Rabbit President False Violates rule: Not a human historical event; depicts an animal in a non-historical context.
-[   6.3 min] guard The Flying Tank False Violates rule: Science/medical claims about today or fantasy; flying tanks are not real historical i
-[   6.4 min] research The Beer Tsunami -> ['London Beer Flood']
-[   7.5 min] writer 67s (read 1769 new words at 28/s, wrote 24 at 8/s)
-[   7.5 min] article True London Beer Flood of 1814
-[  10.6 min] writer 189s (read 1685 new words at 26/s, wrote 880 at 7/s)
-[  12.2 min] writer 92s (read 926 new words at 26/s, wrote 421 at 7/s)
-[  12.2 min] factcheck {'s2': '"Picture: Extreme close-up of a young man\'s hand gripping a cold, wet iron band around a massive wooden vat. The camera pulls back rapidly and rises, revealing t" is invented; the sources say: George Crick... saw that one of the 700-pound (320 kg) iron bands around a vat had slipped... when the vessel... burst', 's4': '"Picture: Wide shot of the brewery rear wall collapsing; George Crick stands in the doorway, soaked and shocked, watching the dark wave destroy the slum dwelling" is contradicted; the sources say: George Crick... told his supervisor about the problem... An hour after the hoop fell off, Crick was standing on a platform thirty feet (9.1 m) from the vat... when the vessel... burst'}
-[  13.1 min] writer 54s (read 912 new words at 27/s, wrote 148 at 8/s)
-[  13.1 min] repaired {'s2': 'picture', 's4': 'picture'}
-[  14.0 min] writer 56s (read 853 new words at 27/s, wrote 168 at 7/s)
-[  14.0 min] factcheck {'s4': '"Picture: Wide shot of the brewery rear wall collapsing into the St Giles rookery. In the middle of the picture, seen full length: George Crick, 30s, male, pale " is contradicted; the sources say: The force of the liquid destroyed the rear wall of the brewery... A wave of porter some 15 feet (4.6 m) high swept into New Street... All those in the brewery survived, although three workmen had tobe'}
-[  14.5 min] writer 33s (read 453 new words at 26/s, wrote 118 at 8/s)
-[  14.5 min] repaired {'s4': 'picture'}
-[  15.0 min] writer 28s (read 460 new words at 25/s, wrote 76 at 8/s)
-[  15.0 min] factcheck {'s4': '"Picture: Wide shot of the brewery rear wall collapsing into the St Giles rookery. In the middle of the picture, seen full length: George Crick, 30s, male, pale " is contradicted; the sources say: All those in the brewery survived, although three workmen had to be rescued from the rubble; the superintendent and one of the workers were taken to Middlesex Hospital'}
-[  15.5 min] writer 32s (read 437 new words at 26/s, wrote 118 at 8/s)
-[  15.5 min] repaired {'s4': 'picture'}
-[  16.0 min] writer 28s (read 460 new words at 25/s, wrote 76 at 8/s)
-[  16.0 min] factcheck {'s4': '"Picture: Wide shot of the brewery rear wall collapsing into the St Giles rookery. In the middle of the picture, seen full length: George Crick, 30s, male, pale " is contradicted; the sources say: All those in the brewery survived, although three workmen had to be rescued from the rubble; the superintendent and one of the workers were taken to Middlesex Hospital'}
-[  16.6 min] writer 33s (read 437 new words at 26/s, wrote 125 at 8/s)
-[  16.6 min] repaired {'s4': 'picture'}
-[  17.1 min] writer 31s (read 467 new words at 25/s, wrote 90 at 7/s)
-[  17.1 min] factcheck {'s4': '"Picture: Wide shot of the brewery rear wall collapsing into the St Giles rookery. In the middle of the picture, seen full length: George Crick, 30s, male, pale " is contradicted; the sources say: The force of the liquid destroyed the rear wall of the brewery... A wave of porter some 15 feet (4.6 m) high swept into New Street, where it destroyed two houses and badly damaged two others... All那些在'}
-[  17.1 min] script rejected s4: "Picture: Wide shot of the brewery rear wall collapsing into the St Giles rookery. In the middle of the picture, seen full length: George Crick, 30s, male, pale " is contradicted; the sources say: The force of the liquid destroyed the rear wall of the brewery... A wave of porter some 15 feet (4.6 m) high swept into New Street, where it destroyed two houses and badly damaged two others... All那些在
-[  20.5 min] writer 206s (read 1460 new words at 26/s, wrote 1054 at 7/s)
-[  20.8 min] writer 19s (read 285 new words at 22/s, wrote 50 at 8/s)
-[  20.8 min] repaired {'s5': 'One vat burst.'}
-[  22.3 min] writer 90s (read 664 new words at 25/s, wrote 462 at 7/s)
-[  22.3 min] factcheck {'s2': '"Picture: Extreme close-up of George Crick\'s hand gripping a cold iron band on a massive wooden vat, knuckles white with tension. Camera pulls back rapidly and r" is invented; the sources say: George Crick... saw that one of the 700-pound (320 kg) iron bands around a vat had slipped... vessel... burst', 's3': '"The wave hit the slums before dawn." is contradicted; the sources say: At around 4:30 in the afternoon of 17 October 1814', 's4': '"Picture: Wide shot of the interior of a dark cellar in the St Giles rookery. Anne Saville stands near a table, Mary Mulvey holding her son, Elizabeth Smith near" is contradicted; the sources say: George Crick... storehouse clerk... told his supervisor... An hour after the hoop fell off... vessel... burst. All those in the brewery survived', 's5': '"One vat burst." is contradicted; the sources say: one of the 22-foot-tall (6.7 m) wooden vats... burst... dislodged the valve of another vessel... several hogsheads of porter were destroyed'}
-[  23.6 min] writer 76s (read 797 new words at 25/s, wrote 332 at 7/s)
-[  23.6 min] repaired {'s2': 'picture', 's3': 'The wave hit the slums that afternoon.', 's4': 'picture', 's5': 'Two vats burst.'}
-[  24.6 min] writer 59s (read 580 new words at 25/s, wrote 260 at 7/s)
-[  24.6 min] factcheck {'s2': '"Picture: Close-up of George Crick standing on a platform thirty feet from the massive wooden vat, holding a note to Mr Young. He looks down at the vessel with u" is contradicted; the sources say: Crick was unconcerned. He told his supervisor about the problem... An hour after the hoop fell off, Crick was standing on a platform thirty feet (9.1 m) from the vat, holding the note to Mr Young, one', 's4': '"Picture: Wide shot of a cellar in the St Giles rookery. Anne Saville stands near a table with mourners, including Mary Mulvey holding her son and Elizabeth Smit" is contradicted; the sources say: George Crick, Meux\'s storehouse clerk... All those in the brewery survived', 's5': '"Two vats burst." is contradicted; the sources say: one of the 22-foot-tall (6.7 m) wooden vats... burst. The escaping liquid dislodged the valve of another vessel'}
-[  25.7 min] writer 63s (read 739 new words at 25/s, wrote 253 at 7/s)
-[  25.7 min] repaired {'s2': 'picture', 's4': 'picture', 's5': 'One vat burst.'}
-[  26.5 min] writer 50s (read 567 new words at 24/s, wrote 205 at 8/s)
-[  26.5 min] factcheck {'s4': '"Picture: Wide shot of a cellar in the St Giles rookery. Anne Saville stands near a table with mourners, including Mary Mulvey holding her son and Elizabeth Smit" is invented; the sources say: nothing', 's5': '"One vat burst." is contradicted; the sources say: one of the 22-foot-tall (6.7 m) wooden vats... burst... The force of the liquid\'s release knocked the stopcock from a neighbouring vat, which also began discharging its contents'}
-[  27.3 min] writer 46s (read 477 new words at 25/s, wrote 207 at 8/s)
-[  27.3 min] repaired {'s4': 'picture', 's5': 'Two vats released beer.'}
-[  27.8 min] writer 32s (read 444 new words at 26/s, wrote 104 at 7/s)
-[  27.8 min] factcheck passed
-[  28.8 min] writer 63s (read 575 new words at 25/s, wrote 293 at 7/s)
-[  29.5 min] writer 40s (read 312 new words at 24/s, wrote 223 at 8/s)
-[  29.9 min] writer 23s (read 393 new words at 24/s, wrote 50 at 8/s)
-[  29.9 min] lines Three hundred tons of beer flooded out. / A mother clutched her child. / The river was beer. | editor: Version 5 uses visceral imagery ('river was beer') and emotional stakes ('mother clutched her child') that hook instantly in 10 seconds, sounding natural and ev
-[  30.6 min] writer 41s (read 347 new words at 25/s, wrote 208 at 8/s)
-[  30.6 min] factcheck {'s1': '"Three hundred tons of beer flooded out." is contradicted; the sources say: Between 128,000 and 323,000 imperial gallons (580,000–1,470,000 L; 154,000–388,000 US gal) of beer were released in total.', 's5': '"The river was beer." is contradicted; the sources say: The resulting wave of porter destroyed the back wall of the brewery and swept into an area of slum dwellings known as the St Giles rookery.'}
-[  30.9 min] writer 19s (read 312 new words at 25/s, wrote 49 at 8/s)
-[  30.9 min] lines A twenty-foot vessel burst open. / Porter filled the cellar. / The slum drowned. | editor: Version 2 uses active verbs and concrete imagery ('burst', 'filled', 'drowned') that creates immediate visual stakes in 3 seconds. It avoids the passive vaguen3
-[  31.5 min] writer 34s (read 343 new words at 25/s, wrote 159 at 8/s)
-[  31.5 min] factcheck {'s1': '"A twenty-foot vessel burst open." is contradicted; the sources say: 22-foot-tall (6.7 m) wooden vats', 's5': '"The slum drowned." is contradicted; the sources say: destroyed the back wall... swept into an area of slum dwellings... destroyed two houses and badly damaged two others'}
-[  32.5 min] writer 60s (read 591 new words at 26/s, wrote 300 at 8/s)
-[  32.8 min] writer 22s (read 172 new words at 20/s, wrote 101 at 7/s)
-[  33.0 min] writer 13s (read 236 new words at 22/s, wrote 19 at 8/s)
-[  33.0 min] review 6.0 {'s5': 'it shows: the owl says: Two vats released beer.; but the story is: nothing'} {'hook': 6, 'clear': 8, 'ending': 4}
-[  34.3 min] writer 74s (read 1869 new words at 28/s, wrote 54 at 8/s)
-[  34.3 min] repaired {'s5': 'Porter flooded the rookery.'}
-[  34.9 min] writer 34s (read 615 new words at 25/s, wrote 72 at 8/s)
-[  34.9 min] factcheck passed
-[  35.8 min] writer 55s (read 518 new words at 29/s, wrote 292 at 8/s)
-[  36.0 min] writer 17s (read 173 new words at 20/s, wrote 68 at 8/s)
-[  36.3 min] writer 13s (read 237 new words at 21/s, wrote 19 at 8/s)
-[  36.3 min] review 5.8 ok {'hook': 6, 'clear': 7, 'ending': 4}
-[  36.3 min] story 5.8 The Beer Flood: When Porter Swallowed London
-[  36.3 min] research The Dancing Plague -> ['Dancing plague of 1518', 'Dancing mania']
-[  37.5 min] writer 73s (read 1960 new words at 28/s, wrote 22 at 8/s)
-[  37.5 min] article True Dancing plague of 1518 in Strasbourg
-[  40.5 min] writer 175s (read 1685 new words at 26/s, wrote 763 at 7/s)
-[  42.0 min] writer 91s (read 884 new words at 26/s, wrote 417 at 7/s)
-[  42.0 min] factcheck passed
-[  43.0 min] writer 59s (read 460 new words at 26/s, wrote 299 at 7/s)
-[  43.6 min] writer 40s (read 305 new words at 24/s, wrote 223 at 8/s)
-[  44.0 min] writer 22s (read 359 new words at 23/s, wrote 47 at 8/s)
-[  44.0 min] lines Frau Troffea started the frenzy. / Guild halls hosted the crowd. / Sweat drenched their bodies. | editor: Version 4 uses strong active verbs and concrete imagery ('started the frenzy', 'hosted the crowd', 'sweat drenched') that creates a clear, visceral narrative of
-[  44.5 min] writer 32s (read 355 new words at 25/s, wrote 137 at 8/s)
-[  44.5 min] factcheck passed
-[  45.6 min] writer 64s (read 467 new words at 25/s, wrote 362 at 8/s)
-[  45.9 min] writer 17s (read 167 new words at 18/s, wrote 64 at 8/s)
-[  46.1 min] writer 13s (read 219 new words at 21/s, wrote 19 at 8/s)
-[  46.1 min] review 4.2 ok {'hook': 3, 'clear': 7, 'ending': 4}
-[  46.1 min] second choice 4.2 The Dancing Plague of 1518: A Mania Unchecked
-[  46.1 min] best of 1 stories: 5.8 The Beer Flood: When Porter Swallowed London
-[  46.1 min] plan The Beer Flood: When Porter Swallowed London ['speech', 'action', 'speech', 'quiet', 'speech']
+[   1.2 min] writer ready: Qwen3.6-35B-A3B-UD-Q2_K_XL.gguf (72s)
+[   2.3 min] writer 64s (read 1381 new words at 73/s, wrote 519 at 11/s)
+[   2.8 min] writer 31s (read 403 new words at 61/s, wrote 298 at 12/s)
+[   2.8 min] guard The Boy Who Was Emperor for a Day True Fits niche: historical legend (Child Emperor of Song) with cinematic potential.
+[   2.8 min] guard Jack Churchill's Last Arrow False Violates rule: 'Never allowed: Real living people' (Jack Churchill died in 2000, but the prompt impl
+[   2.8 min] guard The Castle War Alliance False Violates rule: 'Mocking a people... or copying existing films'. The SS/GI back-to-back trope is heav
+[   2.8 min] guard Yasuke the Black Samurai True Fits niche: real historical figure (Yasuke) and little-known moment.
+[   2.8 min] guard The Puckle Gun's Square Bullets True Fits niche: obscure invention (Puckle gun) with clear cinematic visual.
+[   2.8 min] guard Emo War Standoff True Fits niche: real historical event (Emu War) with cinematic potential.
+[   3.0 min] research The Boy Who Was Emperor for a Day -> ['Emperor Xiaoming of Northern Wei']
+[   3.4 min] writer 25s (read 1745 new words at 74/s, wrote 22 at 12/s)
+[   3.4 min] article True Emperor Xiaoming of Northern Wei
+[   4.2 min] writer 48s (read 833 new words at 72/s, wrote 450 at 12/s)
+[   4.2 min] no telling fits its time
+[   4.3 min] research Yasuke the Black Samurai -> ['Yasuke', "Assassin's Creed Shadows"]
+[   4.8 min] writer 29s (read 2095 new words at 76/s, wrote 23 at 11/s)
+[   4.8 min] article True Yasuke, African samurai in Sengoku Japan
+[   5.6 min] writer 48s (read 833 new words at 67/s, wrote 405 at 11/s)
+[   5.8 min] writer 16s (read 423 new words at 64/s, wrote 118 at 12/s)
+[   6.1 min] writer 15s (read 370 new words at 68/s, wrote 117 at 12/s)
+[   6.3 min] writer 12s (read 166 new words at 44/s, wrote 98 at 12/s)
+[   6.8 min] writer 28s (read 418 new words at 64/s, wrote 244 at 11/s)
+[   6.8 min] telling 8.8 strong A black man amazed a Japanese lord / He scrubbed him with soap / The man stayed as samurai | wrong: He scrubbed him with soap (invented: nothing)
+[   6.9 min] writer 9s (read 165 new words at 43/s, wrote 61 at 12/s)
+[   7.4 min] writer 30s (read 417 new words at 64/s, wrote 268 at 11/s)
+[   7.4 min] telling 8.8 strong Nobunaga saw a black warrior / He tested the dark skin / Yasuke became a samurai 
+[   7.5 min] research The Puckle Gun's Square Bullets -> ['Puckle gun', 'James Puckle']
+[   7.9 min] writer 28s (read 1971 new words at 74/s, wrote 17 at 12/s)
+[   7.9 min] article True Puckle gun invention and history
+[   8.7 min] writer 49s (read 833 new words at 67/s, wrote 422 at 12/s)
+[   9.0 min] writer 13s (read 363 new words at 60/s, wrote 88 at 13/s)
+[   9.2 min] writer 12s (read 310 new words at 67/s, wrote 89 at 13/s)
+[   9.3 min] writer 8s (read 166 new words at 44/s, wrote 60 at 13/s)
+[   9.7 min] writer 25s (read 401 new words at 65/s, wrote 224 at 12/s)
+[   9.7 min] telling 6.0 strong James Puckle built a rotating cylinder gun / He claimed square bullets caused worse wounds / The project failed completely | wrong: The project failed completely (contradicted: never achieved mass production or sales... Production was limited... purchased two guns for an unsuccessful expedition)
+[   9.8 min] writer 9s (read 169 new words at 45/s, wrote 64 at 13/s)
+[  10.2 min] writer 20s (read 404 new words at 65/s, wrote 171 at 12/s)
+[  10.2 min] telling 6.0 strong Puckle offered a tripod mounted flintlock weapon / Soldiers preferred their standard muskets instead / He stopped making the guns | wrong: James Puckle invented an early machine gun with square bullets for war, but it was too unreliable to sell. (contradicted: no surviving evidence it was used during any combat operation or war); Soldiers preferred their standard muskets instead (invented: nothing); He stopped making the guns (contradicted: never achieved mass production or sales)
+[  10.2 min] research Emo War Standoff -> []
+[  10.2 min] no article of its own, next idea
+[  12.3 min] writer 123s (read 3376 new words at 74/s, wrote 866 at 11/s)
+[  13.3 min] writer 59s (read 2525 new words at 77/s, wrote 301 at 11/s)
+[  13.3 min] factcheck {'s4': '"Picture: Wide shot of the wooden courtyard at Honnō-ji: Yasuke stands center-left in his dark kimono, Nobunaga stands right in ornate armor, both facing each ot" is contradicted; the sources say: Honnō-ji Incident... Nobunaga\'s death'}
+[  14.0 min] writer 41s (read 2333 new words at 75/s, wrote 125 at 12/s)
+[  14.0 min] repaired {'s4': 'picture'}
+[  14.2 min] writer 16s (read 578 new words at 63/s, wrote 80 at 11/s)
+[  14.2 min] factcheck passed
+[  14.8 min] writer 33s (read 556 new words at 69/s, wrote 324 at 13/s)
+[  14.9 min] writer 8s (read 165 new words at 44/s, wrote 61 at 13/s)
+[  14.9 min] review ok
+[  14.9 min] best of 3 stories: 8.8 The Samurai Who Was Black In 16th Century Japan
+[  14.9 min] plan The Samurai Who Was Black In 16th Century Japan ['speech', 'action', 'speech', 'quiet', 'speech']
