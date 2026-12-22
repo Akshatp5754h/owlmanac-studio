@@ -1,168 +1,140 @@
 4
                total        used        free      shared  buff/cache   available
-Mem:              15           1          11           0           2          14
+Mem:              15           1          12           0           2          14
 Swap:              2           0           2
 [   0.0 min] === Owlmanac: video 1
-Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-[   1.1 min] writer ready: Qwen3.6-35B-A3B-UD-Q2_K_XL.gguf (64s)
-[   2.7 min] writer 100s (read 430 new words at 45/s, wrote 661 at 7/s)
-[   3.6 min] writer 53s (read 486 new words at 40/s, wrote 293 at 7/s)
-[   3.6 min] guard The West African Hoax that Fooled the World: The Fatimid Caliph's Golden Bird True Fits niche: historical legend/hoax, photoreal cinematic potential, no modern politics or gore.
-[   3.6 min] guard The Persian Mystery of the Seven Sleepers' Cave True Fits niche: historic legend/myth, cinematic cave setting, no living people or gore.
-[   3.6 min] guard The Accidental Discovery of Chocolate: The Maya Resin Jar False Too mundane/culinary; lacks the 'hidden story' or dramatic historical weight required for cinematic 
-[   3.6 min] guard The American Frontier Trick: The Oregon Trail Map Forged by a Scout True Fits niche: real historical moment, dramatic tension, no modern politics or gore.
-[   3.6 min] guard The Lone Survivor of the French Alpine Disaster True Fits niche: historic legend/survival story, cinematic blizzard setting, no gore or living people.
-[   3.6 min] guard The Lost Expedition of the Xuanzang's Western Regions True Fits niche: real historical voyage, dramatic desert survival, no modern politics or gore.
-[   3.7 min] research The West African Hoax that Fooled the World: The Fatimid Caliph's Golden Bird -> []
-[   3.7 min] no article of its own, next idea
-[   3.7 min] research The Persian Mystery of the Seven Sleepers' Cave -> ['Seven Sleepers', 'Cave of the Seven Sleepers']
-[   4.5 min] writer 46s (read 2257 new words at 52/s, wrote 15 at 7/s)
-[   4.5 min] article True Seven Sleepers legend
-[   7.6 min] writer 184s (read 1627 new words at 48/s, wrote 973 at 6/s)
-[   8.9 min] writer 81s (read 908 new words at 49/s, wrote 420 at 7/s)
-[   8.9 min] factcheck passed
-[   9.9 min] writer 58s (read 812 new words at 49/s, wrote 284 at 7/s)
-[  10.1 min] writer 13s (read 299 new words at 41/s, wrote 42 at 8/s)
-[  10.1 min] lines Seven men slept for three centuries. / They woke to a changed world. / Time had forgotten them completely. | editor: Version 6 provides immediate clarity on the core event (7 men sleeping for 3 centuries) without requiring prior knowledge or complex metaphors, ensuring instant
-[  10.4 min] writer 21s (read 481 new words at 48/s, wrote 82 at 7/s)
-[  10.4 min] review 5.2 REJECTED {'fault': "The script fails to mention the Cave of the Seven Sleepers or Ephesus, relying on vague 'changed world' imagery that could be any historical event, and the owl narrator is completely absent from the visual description despite being central.", 'one_story': True, 'good_english': True, 'hook': 6, 'clear': 4, 'ending': 5}
-[  10.4 min] script rejected The script fails to mention the Cave of the Seven Sleepers or Ephesus, relying on vague 'changed world' imagery that could be any historical event, and the owl narrator is completely absent from the visual description despite being central.
-[  12.8 min] writer 142s (read 572 new words at 42/s, wrote 837 at 6/s)
-[  14.0 min] writer 73s (read 889 new words at 50/s, wrote 376 at 7/s)
-[  14.0 min] factcheck {'s1': '"Seven slept for three hundred years inside." is contradicted; the sources say: The precise number of sleepers is not stated... it has been suggested to have been seven... unanimously agreed by most exegetes in Sunni Islam as the number being seven sleepers with the dog being the'}
-[  14.4 min] writer 22s (read 617 new words at 46/s, wrote 62 at 7/s)
-[  14.4 min] repaired {'s1': 'Seven youths slept for three hundred years.'}
-[  14.7 min] writer 19s (read 543 new words at 48/s, wrote 54 at 7/s)
-[  14.7 min] factcheck passed
-[  15.6 min] writer 56s (read 680 new words at 47/s, wrote 290 at 7/s)
-[  15.8 min] writer 12s (read 303 new words at 38/s, wrote 28 at 8/s)
-[  15.8 min] lines Seven youths slept for three hundred years. / They woke to a changed world. / Faith outlasted emperors. | editor: Version 7 provides immediate context, clarity, and a strong thematic conclusion without ambiguity.
-[  16.2 min] writer 20s (read 477 new words at 47/s, wrote 76 at 7/s)
-[  16.2 min] review 5.2 REJECTED {'fault': 'The visual description of the youths emerging into a world with crosses contradicts the historical premise of Roman persecution; if they woke to a Christianized world, the initial persecution context is undermined or requires significant nu', 'one_story': False, 'good_english': True, 'hook': 6, 'clear': 4, 'ending': 5}
-[  16.2 min] script rejected The visual description of the youths emerging into a world with crosses contradicts the historical premise of Roman persecution; if they woke to a Christianized world, the initial persecution context is undermined or requires significant nu
-[  16.2 min] research The American Frontier Trick: The Oregon Trail Map Forged by a Scout -> []
-[  16.2 min] no article of its own, next idea
-[  16.3 min] research The Lone Survivor of the French Alpine Disaster -> []
-[  16.3 min] no article of its own, next idea
-[  16.3 min] research The Lost Expedition of the Xuanzang's Western Regions -> []
-[  16.3 min] no article of its own, next idea
-[  17.8 min] writer 92s (read 384 new words at 52/s, wrote 623 at 7/s)
-[  18.4 min] writer 34s (read 416 new words at 39/s, wrote 173 at 7/s)
-[  18.4 min] guard The Last Stand of the Valiant True Fits niche of historical conflict and indigenous history
-[  18.4 min] guard The Ghost Ship of the Caribbean False Ghost ship is folklore, not a real historical moment
-[  18.4 min] guard The Bronze Bird Trap False Yeti is mythological, not a real historical event
-[  18.4 min] guard The Silent Messenger of the Tundra True Fits niche of historic voyages and survival stories
-[  18.4 min] guard The Forgotten Treasure of Venice True Fits niche of lost treasures and historical legends
-[  18.4 min] guard The Siege of the Stone Tower True Fits niche of historic battles and little-known moments
-[  18.4 min] research The Last Stand of the Valiant -> []
-[  18.4 min] no article of its own, next idea
-[  18.5 min] research The Silent Messenger of the Tundra -> []
-[  18.5 min] no article of its own, next idea
-[  18.5 min] research The Forgotten Treasure of Venice -> []
-[  18.5 min] no article of its own, next idea
-[  18.6 min] research The Siege of the Stone Tower -> ['Battle of Xiangyang', 'Battle of Xiangyang (191)']
-[  19.3 min] writer 46s (read 2093 new words at 52/s, wrote 34 at 6/s)
-[  19.3 min] article False Yuan-Song siege of Xiangyang (1267-1273)
-[  21.0 min] writer 99s (read 386 new words at 51/s, wrote 655 at 7/s)
-[  21.8 min] writer 51s (read 433 new words at 43/s, wrote 286 at 7/s)
-[  21.8 min] guard The Dancing Plague of 1518 True Fits niche: historical event, cinematic potential, no modern politics or gore.
-[  21.8 min] guard The Great Stink True Fits niche: historical event, cinematic potential, no modern politics or gore.
-[  21.8 min] guard The Tunguska Event False Violates rule: involves 'scientific mysteries' and implies science claims about today's understandin
-[  21.8 min] guard The Voynich Manuscript True Fits niche: historical mystery, cinematic potential, no modern politics or gore.
-[  21.8 min] guard The Emu War False Violates rule: involves 'real living people' (soldiers) and is often considered a meme/joke rather t
-[  21.8 min] guard The Year Without a Summer True Fits niche: historical event, cinematic potential, no modern politics or gore.
-[  21.9 min] research The Dancing Plague of 1518 -> ['Dancing plague of 1518', 'Dancing mania']
-[  22.6 min] writer 43s (read 1965 new words at 49/s, wrote 22 at 6/s)
-[  22.6 min] article True Dancing plague of 1518 in Strasbourg
-[  25.5 min] writer 173s (read 1627 new words at 46/s, wrote 840 at 6/s)
-[  27.0 min] writer 91s (read 851 new words at 44/s, wrote 450 at 6/s)
-[  27.0 min] factcheck {'s1': '"Hundreds danced until they died." is contradicted; the sources say: Disagreement exists over whether people ultimately danced to death... There do not appear to be any sources related to the events that make note of any fatalities.'}
-[  27.3 min] writer 18s (read 274 new words at 36/s, wrote 67 at 6/s)
-[  27.3 min] repaired {'s1': 'Centuries later, we still debate their fate.'}
-[  27.6 min] writer 18s (read 317 new words at 40/s, wrote 62 at 6/s)
-[  27.6 min] factcheck passed
-[  28.6 min] writer 61s (read 442 new words at 44/s, wrote 329 at 6/s)
-[  28.9 min] writer 16s (read 314 new words at 36/s, wrote 48 at 7/s)
-[  28.9 min] lines Five hundred souls danced until shoes filled with blood. / Doctors ordered more frantic spinning. / Silence claimed them all. | editor: Version 6 offers visceral imagery ('shoes filled with blood') and a clear narrative arc from cause to tragic end, maximizing emotional impact in 10 seconds.
-[  29.6 min] writer 41s (read 669 new words at 41/s, wrote 152 at 6/s)
-[  29.6 min] factcheck {'s5': '"Silence claimed them all." is contradicted; the sources say: There is controversy concerning the number of deaths, but the total is unknown.'}
-[  29.8 min] writer 15s (read 288 new words at 33/s, wrote 38 at 6/s)
-[  29.8 min] lines Ergot fungus turned bread into a deadly trance. / Holy rituals failed to stop the convulsions. / The plague simply vanished. | editor: Version 3 offers the clearest cause-and-effect narrative with a strong mystery hook, avoiding ambiguity while remaining concise and grammatically sound.
-[  30.6 min] writer 45s (read 520 new words at 44/s, wrote 200 at 6/s)
-[  30.6 min] factcheck {'s3': '"Holy rituals failed to stop the convulsions." is contradicted; the sources say: Word soon spread that participants had been \'forgiven by Vitus,\' suggesting the ritual\'s success. The Dancing Plague ultimately ceased in September, when the remaining dancers were led to a mountainto'}
-[  31.0 min] writer 26s (read 434 new words at 38/s, wrote 94 at 6/s)
-[  31.0 min] review 5.5 REJECTED {'fault': "The opening voiceover 'Centuries later, we still debate their fate' is a cliché that fails to hook the viewer in the first second; it should start with the immediate action of the dancing to maximize retention.", 'one_story': True, 'good_english': True, 'hook': 4, 'clear': 8, 'ending': 6}
-[  31.0 min] script rejected The opening voiceover 'Centuries later, we still debate their fate' is a cliché that fails to hook the viewer in the first second; it should start with the immediate action of the dancing to maximize retention.
-[  33.9 min] writer 175s (read 1346 new words at 42/s, wrote 831 at 6/s)
-[  34.2 min] writer 19s (read 263 new words at 33/s, wrote 67 at 6/s)
-[  34.2 min] repaired {'s3': 'Council ordered them to dance more.'}
-[  35.6 min] writer 81s (read 538 new words at 38/s, wrote 389 at 6/s)
-[  35.6 min] factcheck {'s2': '"Picture: Extreme close-up of Frau Troffea\'s bare feet pounding violently against the wet, uneven cobblestones of a narrow Strasbourg street. Camera pulls back r" is invented; the sources say: nothing', 's4': '"Picture: Wider shot of the same street scene, cobblestones slick with rain, dozens of figures dancing erratically in the distance, Guildsman standing frozen hol" is invented; the sources say: nothing', 's5': '"Hundreds danced. None survived." is contradicted; the sources say: Disagreement exists over whether people ultimately danced to death... There do not appear to be any sources related to the events that make note of any fatalities.'}
-[  36.3 min] writer 43s (read 539 new words at 38/s, wrote 165 at 6/s)
-[  36.3 min] repaired {'s2': 'picture', 's4': 'picture', 's5': 'Deaths remain unknown.'}
-[  36.9 min] writer 36s (read 582 new words at 37/s, wrote 114 at 6/s)
-[  36.9 min] factcheck passed
-[  37.9 min] writer 61s (read 515 new words at 43/s, wrote 286 at 6/s)
-[  38.2 min] writer 17s (read 284 new words at 29/s, wrote 45 at 6/s)
-[  38.2 min] lines Her frantic arms started the frenzy / Musicians played to cure the plague / No one knows why | editor: Version 6 offers the clearest narrative arc (cause, action, mystery) with strong active verbs and a compelling hook, making it instantly understandable and most
-[  38.8 min] writer 34s (read 342 new words at 36/s, wrote 137 at 6/s)
-[  38.8 min] factcheck passed
-[  39.2 min] writer 27s (read 396 new words at 32/s, wrote 86 at 6/s)
-[  39.2 min] review 5.2 REJECTED {'fault': "The voiceover 'Musicians played to cure the plague' is historically inaccurate; musicians were hired to dance with the victims to exhaust them, not to cure a disease called plague. The description also mislabels the event as a 'deadly fever", 'one_story': False, 'good_english': True, 'hook': 6, 'clear': 4, 'ending': 5}
-[  39.2 min] script rejected The voiceover 'Musicians played to cure the plague' is historically inaccurate; musicians were hired to dance with the victims to exhaust them, not to cure a disease called plague. The description also mislabels the event as a 'deadly fever
-[  39.3 min] research The Great Stink -> ['Great Stink', 'Joseph Bazalgette']
-[  40.3 min] writer 57s (read 2038 new words at 39/s, wrote 24 at 5/s)
-[  40.3 min] article True Great Stink of 1858 and sewerage system
-[  43.8 min] writer 209s (read 1627 new words at 38/s, wrote 901 at 5/s)
-[  45.3 min] writer 95s (read 890 new words at 36/s, wrote 380 at 5/s)
-[  45.3 min] factcheck {'description': '"The Owlmanac recounts this pivotal moment in Victorian history." is invented; the sources say: nothing', 's4': '"Picture: Wide shot of the Thames embankment, hazy heat distortion, dark murky water, men standing at the edge. Slow pan left to right, showing Faraday dropping " is contradicted; the sources say: Michael Faraday... dropped pieces of white paper into the river... feculence rolled up in clouds so dense that they were visible at the surface'}
-[  46.0 min] writer 38s (read 390 new words at 33/s, wrote 137 at 5/s)
-[  46.0 min] repaired {'description': "In the summer of 1858, unbearable heat intensified the Thames' stench into the Great Stink, halting government and inspiring Joseph Bazalgette's revolutionary sewer system.", 's4': 'picture'}
-[  46.5 min] writer 34s (read 386 new words at 33/s, wrote 115 at 5/s)
-[  46.5 min] factcheck {'description': '"In the summer of 1858, unbearable heat intensified the Thames\' stench into the Great Stink, halting government and inspiring Joseph Bazalgette\'s revolutionary s" is contradicted; the sources say: Great Stink was an event in Central London during July and August 1858 in which the hot weather exacerbated the smell... prompted action by the national and local administrators... authorities... had'}
-[  46.8 min] writer 18s (read 276 new words at 29/s, wrote 44 at 5/s)
-[  46.8 min] repaired {'description': "The Great Stink of 1858 saw the Thames' stench halt Parliament under intense heat. Joseph Bazalgette's new sewer system transformed the city."}
-[  47.4 min] writer 33s (read 310 new words at 31/s, wrote 119 at 5/s)
-[  47.4 min] factcheck {'description': '"The Great Stink of 1858 saw the Thames\' stench halt Parliament under intense heat." is invented; the sources say: nothing'}
-[  47.7 min] writer 17s (read 217 new words at 26/s, wrote 46 at 5/s)
-[  47.7 min] repaired {'description': "The Great Stink of 1858 exposed London's failing sewer system to intense heat. Joseph Bazalgette's new sewers ended the stench and protected the city."}
-[  48.3 min] writer 38s (read 316 new words at 30/s, wrote 140 at 5/s)
-[  48.3 min] factcheck passed
-[  49.4 min] writer 67s (read 422 new words at 36/s, wrote 305 at 6/s)
-[  49.7 min] writer 18s (read 299 new words at 25/s, wrote 32 at 5/s)
-[  49.7 min] lines London boiled in July 1858. / Parliament suspended its business. / Bazalgette built a new London. | editor: Strongest hook with 'boiled', clear cause-effect, no jargon, ends with lasting impact
-[  50.3 min] writer 32s (read 450 new words at 30/s, wrote 85 at 5/s)
-[  50.3 min] review 4.8 REJECTED {'fault': "The voiceover line 'Bazalgette built a new London' is historically inaccurate and hyperbolic; he built a sewer system, not a new city. This contradicts the visual of specific infrastructure work and overstates the achievement.", 'one_story': False, 'good_english': True, 'hook': 6, 'clear': 4, 'ending': 3}
-[  50.3 min] script rejected The voiceover line 'Bazalgette built a new London' is historically inaccurate and hyperbolic; he built a sewer system, not a new city. This contradicts the visual of specific infrastructure work and overstates the achievement.
-[  53.3 min] writer 180s (read 575 new words at 30/s, wrote 826 at 5/s)
-[  55.2 min] writer 114s (read 879 new words at 34/s, wrote 433 at 5/s)
-[  55.2 min] factcheck {'s2': '"Picture: Extreme close-up of a hand dropping white paper into dark, cloudy water on the River Thames bridge. The camera pulls back and rises continuously from t" is contradicted; the sources say: The scientist Michael Faraday described the situation in a letter to The Times in July 1855: shocked at the state of the Thames, he dropped pieces of white paper into the river to "test the degree of"'}
-[  55.7 min] writer 30s (read 362 new words at 27/s, wrote 81 at 5/s)
-[  55.7 min] repaired {'s2': 'picture'}
-[  56.2 min] writer 30s (read 354 new words at 32/s, wrote 87 at 5/s)
-[  56.2 min] factcheck passed
-[  57.3 min] writer 70s (read 437 new words at 35/s, wrote 301 at 5/s)
-[  57.7 min] writer 25s (read 301 new words at 21/s, wrote 52 at 5/s)
-[  57.7 min] lines The river became a sewer of death. / Heat unleashed a toxic miasma. / One man built the future. | editor: Version 2 creates immediate high stakes with visceral imagery ('sewer of death', 'toxic miasma') and resolves with a strong, heroic character arc ('One man'), p
-[  58.3 min] writer 35s (read 454 new words at 29/s, wrote 93 at 5/s)
-[  58.3 min] review 5.2 REJECTED {'fault': 'The visual description features scientist Michael Faraday, who died in 1865, but the Great Stink occurred in 1858; while he was alive, attributing this specific iconic reaction to him is historically inaccurate as Joseph Bazalgette and the]', 'one_story': False, 'good_english': True, 'hook': 7, 'clear': 4, 'ending': 3}
-[  58.3 min] script rejected The visual description features scientist Michael Faraday, who died in 1865, but the Great Stink occurred in 1858; while he was alive, attributing this specific iconic reaction to him is historically inaccurate as Joseph Bazalgette and the]
-[  58.4 min] research The Voynich Manuscript -> ['Voynich manuscript', 'Wilfrid Voynich']
-[  59.6 min] writer 74s (read 2112 new words at 30/s, wrote 15 at 3/s)
-[  59.6 min] article True Voynich manuscript
-[  63.1 min] writer 207s (read 1627 new words at 28/s, wrote 696 at 5/s)
-[  64.9 min] writer 108s (read 848 new words at 26/s, wrote 376 at 5/s)
-[  64.9 min] factcheck {'s1': '"This book holds no secret word." is contradicted; the sources say: The Voynich manuscript has never been demonstrably deciphered... Hypotheses range from a script for a natural language or constructed language, an unreadable code, cipher, or other form of cryptograph', 's3': '"Centuries of code remain broken." is contradicted; the sources say: The Voynich manuscript has never been demonstrably deciphered'}
-[  65.5 min] writer 39s (read 361 new words at 26/s, wrote 130 at 5/s)
-[  65.5 min] repaired {'s1': 'Undeciphered script baffles scholars still.', 's3': 'Never deciphered, it stays obscure.'}
-[  66.1 min] writer 36s (read 350 new words at 28/s, wrote 111 at 5/s)
-[  66.1 min] factcheck passed
-[  67.4 min] writer 74s (read 439 new words at 30/s, wrote 310 at 5/s)
-[  67.9 min] writer 32s (read 320 new words at 15/s, wrote 49 at 4/s)
-[  67.9 min] lines Iron gall ink outlines fantastical plants. / No cipher broke the code yet. / Pages turn. | editor: Version 2 uses strong visual verbs ('outlines', 'turn') and concrete imagery ('fantastical plants', 'iron gall ink') that immediately grab attention in the 10s,
-[  68.7 min] writer 48s (read 353 new words at 25/s, wrote 154 at 4/s)
-[  68.7 min] factcheck passed
-[  69.4 min] writer 42s (read 409 new words at 15/s, wrote 63 at 4/s)
-[  69.4 min] review 4.2 REJECTED {'fault': 'The owl storyteller premise is completely absent from the script and visuals, creating a disconnect between the intended narrative device and the actual content.', 'one_story': False, 'good_english': True, 'hook': 4, 'clear': 6, 'ending': 3}
-[  69.4 min] script rejected The owl storyteller premise is completely absent from the script and visuals, creating a disconnect between the intended narrative device and the actual content.
-[  73.7 min] writer 255s (read 1332 new words at 27/s, wrote 952 at 5/s)
+[   1.2 min] writer ready: Qwen3.6-35B-A3B-UD-Q2_K_XL.gguf (74s)
+[   2.4 min] writer 69s (read 432 new words at 43/s, wrote 589 at 10/s)
+[   2.6 min] writer 11s (read 213 new words at 34/s, wrote 53 at 10/s)
+[   2.6 min] guard The Dog That Saved The Spanish Armada True Fits niche of little-known historical moments and legends
+[   2.6 min] research The Dog That Saved The Spanish Armada -> []
+[   2.6 min] no article of its own, next idea
+[   3.6 min] writer 59s (read 389 new words at 48/s, wrote 519 at 10/s)
+[   4.0 min] writer 22s (read 328 new words at 44/s, wrote 156 at 10/s)
+[   4.0 min] guard The Antikythera Mechanism True Fits niche of lost inventions and history
+[   4.0 min] guard The Voynich Manuscript True Fits niche of historical mysteries
+[   4.0 min] guard The Dancing Plague of 1518 True Fits niche of historic legends and events
+[   4.0 min] guard The Year Without a Summer True Fits niche of historical moments
+[   4.0 min] guard The Bronze Age Collapse True Fits niche of lost civilisations
+[   4.0 min] guard The Roanoke Colony True Fits niche of historic legends
+[   4.0 min] research The Antikythera Mechanism -> ['Antikythera mechanism', 'Antikythera']
+[   4.8 min] writer 48s (read 2138 new words at 47/s, wrote 23 at 10/s)
+[   4.8 min] article True Antikythera mechanism discovery and analysis
+[   7.2 min] writer 138s (read 1670 new words at 44/s, wrote 897 at 9/s)
+[   7.5 min] writer 19s (read 602 new words at 41/s, wrote 44 at 9/s)
+[   7.5 min] repaired {'s5': 'Time waited below.'}
+[   8.4 min] writer 57s (read 790 new words at 43/s, wrote 355 at 9/s)
+[   8.4 min] factcheck {'description': '"Discover how this mechanical marvel predicted eclipses and planetary movements." is contradicted; the sources say: It could be used to predict astronomical positions and eclipses... There is speculation that a portion of the mechanism is missing and it calculated the positions of the five classical planets.', 's1': '"A gear hidden in bronze for two thousand years." is invented; the sources say: nothing'}
+[   8.8 min] writer 20s (read 310 new words at 39/s, wrote 113 at 9/s)
+[   8.8 min] repaired {'description': 'Sponge divers recovered a corroded bronze lump from an ancient shipwreck. X-ray scans revealed gears capable of predicting eclipses and tracking celestial cycles.', 's1': 'A bronze gear hidden for centuries in seaweed.'}
+[   9.2 min] writer 25s (read 337 new words at 39/s, wrote 157 at 9/s)
+[   9.2 min] factcheck {'s1': '"A bronze gear hidden for centuries in seaweed." is invented; the sources say: nothing'}
+[   9.4 min] writer 14s (read 231 new words at 35/s, wrote 72 at 9/s)
+[   9.4 min] repaired {'s1': 'A corroded bronze lump lay beneath the sea.'}
+[   9.6 min] writer 14s (read 301 new words at 38/s, wrote 55 at 9/s)
+[   9.6 min] factcheck passed
+[  10.4 min] writer 43s (read 469 new words at 44/s, wrote 302 at 9/s)
+[  10.6 min] writer 11s (read 318 new words at 38/s, wrote 28 at 10/s)
+[  10.6 min] lines Bronze gears predicted eclipses decades early. / It calculated the moon's irregular path. / Silence remained. | editor: Version 6 is instantly clear, accurate, and ends with a strong atmospheric hook.
+[  11.1 min] writer 32s (read 676 new words at 42/s, wrote 154 at 9/s)
+[  11.1 min] factcheck passed
+[  11.4 min] writer 19s (read 485 new words at 45/s, wrote 86 at 10/s)
+[  11.4 min] review 4.8 REJECTED {'fault': "The visual narrative contradicts the historical reality of the Antikythera mechanism's discovery; the footage depicts a dramatic, modern-day salvage operation with a diver hauling a large lump, whereas the artifact was actually found in a s", 'one_story': False, 'good_english': True, 'hook': 6, 'clear': 4, 'ending': 3}
+[  11.4 min] script rejected The visual narrative contradicts the historical reality of the Antikythera mechanism's discovery; the footage depicts a dramatic, modern-day salvage operation with a diver hauling a large lump, whereas the artifact was actually found in a s
+[  13.6 min] writer 133s (read 1365 new words at 43/s, wrote 882 at 9/s)
+[  14.1 min] writer 28s (read 354 new words at 39/s, wrote 172 at 9/s)
+[  14.1 min] repaired {'s1': 'Sponge divers found a gear-covered bronze lump in 1901.', 's3': 'It predicted eclipses decades in advance.'}
+[  15.1 min] writer 61s (read 745 new words at 41/s, wrote 385 at 9/s)
+[  15.1 min] factcheck {'s1': '"Sponge divers found a gear-covered bronze lump in 1901." is contradicted; the sources say: The mechanism appeared to be a lump of corroded bronze and wood... On 17 May 1902... found one of the pieces of rock had a gear wheel embedded in it.'}
+[  15.4 min] writer 18s (read 303 new words at 38/s, wrote 91 at 9/s)
+[  15.4 min] repaired {'s1': 'Divers discovered a corroded bronze lump in 1901.'}
+[  15.7 min] writer 16s (read 320 new words at 39/s, wrote 69 at 9/s)
+[  15.7 min] factcheck passed
+[  16.4 min] writer 43s (read 497 new words at 44/s, wrote 284 at 9/s)
+[  16.6 min] writer 10s (read 295 new words at 36/s, wrote 18 at 10/s)
+[  16.6 min] lines Divers discovered a corroded bronze lump in 1901. / It predicted eclipses decades in advance. / A masterwork of Hellenistic engineering. | editor: Narrative clarity and specific intrigue
+[  16.9 min] writer 21s (read 514 new words at 44/s, wrote 88 at 10/s)
+[  16.9 min] review 4.8 REJECTED {'fault': "The visual sequence is chronologically incoherent; it shows the underwater recovery first, then jumps to the deck for the voiceover about prediction, but the 'masterwork' line appears before any restoration or scientific analysis is shown,割", 'one_story': False, 'good_english': True, 'hook': 6, 'clear': 4, 'ending': 3}
+[  16.9 min] script rejected The visual sequence is chronologically incoherent; it shows the underwater recovery first, then jumps to the deck for the voiceover about prediction, but the 'masterwork' line appears before any restoration or scientific analysis is shown,割
+[  17.0 min] research The Voynich Manuscript -> ['Voynich manuscript', 'Wilfrid Voynich']
+[  17.8 min] writer 47s (read 2109 new words at 47/s, wrote 19 at 9/s)
+[  17.8 min] article True Voynich manuscript
+[  19.8 min] writer 120s (read 1670 new words at 44/s, wrote 709 at 9/s)
+[  20.1 min] writer 21s (read 616 new words at 41/s, wrote 58 at 9/s)
+[  20.1 min] repaired {'s3': 'Hidden script defies translation.'}
+[  21.2 min] writer 63s (read 772 new words at 43/s, wrote 405 at 9/s)
+[  21.2 min] factcheck {'s1': '"A scribe hides an extinct language forever." is invented; the sources say: Hypotheses range from a script for a natural language or constructed language... or perhaps a hoax'}
+[  21.4 min] writer 14s (read 271 new words at 37/s, wrote 59 at 9/s)
+[  21.4 min] repaired {'s1': "The manuscript's true origin remains unknown."}
+[  21.6 min] writer 15s (read 323 new words at 40/s, wrote 64 at 9/s)
+[  21.6 min] factcheck passed
+[  22.4 min] writer 43s (read 463 new words at 43/s, wrote 291 at 9/s)
+[  22.6 min] writer 12s (read 292 new words at 36/s, wrote 34 at 10/s)
+[  22.6 min] lines Vellum sheets bear strange astrological marks / Code breaks no key / Darkness holds it | editor: Strongest imagery and rhythm; 'Darkness holds it' is a powerful, concise closer.
+[  22.9 min] writer 22s (read 337 new words at 39/s, wrote 118 at 9/s)
+[  22.9 min] factcheck passed
+[  23.3 min] writer 21s (read 475 new words at 41/s, wrote 87 at 10/s)
+[  23.3 min] review 3.2 REJECTED {'fault': "The visual description of a 'scribe writing' directly contradicts the core premise that the script is undeciphered and mysterious; showing the mechanical act of creation demystifies the subject rather than enhancing the intrigue, and the 'f", 'one_story': False, 'good_english': True, 'hook': 4, 'clear': 3, 'ending': 2}
+[  23.3 min] script rejected The visual description of a 'scribe writing' directly contradicts the core premise that the script is undeciphered and mysterious; showing the mechanical act of creation demystifies the subject rather than enhancing the intrigue, and the 'f
+[  25.5 min] writer 134s (read 1371 new words at 43/s, wrote 854 at 8/s)
+[  26.4 min] writer 55s (read 557 new words at 40/s, wrote 365 at 9/s)
+[  26.4 min] factcheck {'s1': '"A book no one can read holds the key." is invented; the sources say: never been demonstrably deciphered', 's3': '"Voynichese hides an ancient truth." is invented; the sources say: lack the translation and context required to either properly entertain or eliminate any of the possibilities regarding its origin, authorship and purpose'}
+[  26.8 min] writer 23s (read 296 new words at 37/s, wrote 139 at 9/s)
+[  26.8 min] repaired {'s1': 'A book defies all decipherment attempts.', 's3': 'Origin and purpose remain a mystery.'}
+[  27.2 min] writer 20s (read 298 new words at 37/s, wrote 111 at 9/s)
+[  27.2 min] factcheck passed
+[  27.9 min] writer 45s (read 456 new words at 42/s, wrote 300 at 9/s)
+[  28.1 min] writer 13s (read 322 new words at 36/s, wrote 40 at 10/s)
+[  28.1 min] lines A book defies all decipherment attempts. / Origin and purpose remain a mystery. / Some secrets remain forever lost. | editor: Version 6 is instantly clear, grammatically perfect, tells a complete micro-story, and ends with the strongest thematic hook.
+[  28.5 min] writer 22s (read 509 new words at 41/s, wrote 86 at 9/s)
+[  28.5 min] review 3.8 REJECTED {'fault': 'The visual narrative contradicts the audio script by depicting a scribe actively writing and creating the text, while the voiceover claims the origin and purpose are a mystery and the book defies decipherment; this implies authorship and a ', 'one_story': False, 'good_english': True, 'hook': 4, 'clear': 3, 'ending': 4}
+[  28.5 min] script rejected The visual narrative contradicts the audio script by depicting a scribe actively writing and creating the text, while the voiceover claims the origin and purpose are a mystery and the book defies decipherment; this implies authorship and a 
+[  28.5 min] research The Dancing Plague of 1518 -> ['Dancing plague of 1518', 'Dancing mania']
+[  29.3 min] writer 45s (read 1953 new words at 46/s, wrote 22 at 8/s)
+[  29.3 min] article True Dancing plague of 1518 in Strasbourg
+[  31.8 min] writer 148s (read 1670 new words at 43/s, wrote 910 at 8/s)
+[  32.9 min] writer 66s (read 870 new words at 42/s, wrote 394 at 9/s)
+[  32.9 min] factcheck {'description': '"This film explores the mysterious mass hysteria where exhaustion, not music, became the only relief." is contradicted; the sources say: physicians, who prescribed the afflicted to \'dance themselves free of it\'', 's1': '"She began to dance, and never stopped." is contradicted; the sources say: Troffea kept up the constant dancing for a week only stopping to sleep after which she continued', 's2': '"Picture: Extreme close-up of Anna\'s feet in leather shoes hitting the cobblestones, sweat glistening on skin. Camera pulls back rapidly and rises, revealing Fra" is invented; the sources say: nothing', 's4': '"Picture: Wide shot of the narrow cobbled street in Strasbourg, Franz, Anna, and another man standing amidst a sparse crowd, bodies limp and drenched in sweat. S" is invented; the sources say: nothing', 's5': '"Death was their only cure." is contradicted; the sources say: physicians, who prescribed the afflicted to \'dance themselves free of it\''}
+[  33.8 min] writer 56s (read 650 new words at 39/s, wrote 334 at 9/s)
+[  33.8 min] repaired {'description': 'In July 1518, a woman in Strasbourg began dancing uncontrollably, leading to an epidemic that afflicted hundreds. This film explores the mysterious mass hysteria where physicians prescribed dancing itself as the remedy.', 's1': 'She danced on July 14th without music.', 's2': 'picture', 's4': 'picture', 's5': 'Physicians ordered them to dance.'}
+[  34.5 min] writer 45s (read 481 new words at 43/s, wrote 294 at 9/s)
+[  34.5 min] factcheck passed
+[  35.4 min] writer 49s (read 458 new words at 42/s, wrote 330 at 9/s)
+[  35.5 min] writer 11s (read 258 new words at 33/s, wrote 29 at 10/s)
+[  35.5 min] lines Blood pooled into swollen feet from constant motion. / Musicians were hired to fuel the frenzy. / That backfired completely. | editor: Version 4 offers visceral imagery, clear cause-and-effect, and a punchy ending.
+[  36.1 min] writer 32s (read 691 new words at 41/s, wrote 135 at 9/s)
+[  36.1 min] factcheck passed
+[  36.4 min] writer 21s (read 472 new words at 41/s, wrote 92 at 9/s)
+[  36.4 min] review 4.8 REJECTED {'fault': "The narrative arc is broken and logically incoherent; the owl claims musicians 'fueling the frenzy' backfired, but historically and narratively, hiring musicians was an attempt to cure the dancing, not fuel it, and the visual of dancers sw着", 'one_story': False, 'good_english': True, 'hook': 6, 'clear': 3, 'ending': 4}
+[  36.4 min] script rejected The narrative arc is broken and logically incoherent; the owl claims musicians 'fueling the frenzy' backfired, but historically and narratively, hiring musicians was an attempt to cure the dancing, not fuel it, and the visual of dancers sw着
+[  38.8 min] writer 144s (read 1378 new words at 43/s, wrote 941 at 8/s)
+[  39.1 min] writer 14s (read 264 new words at 33/s, wrote 58 at 9/s)
+[  39.1 min] repaired {'s5': 'Ritual absolved sin'}
+[  40.1 min] writer 62s (read 580 new words at 40/s, wrote 410 at 9/s)
+[  40.1 min] factcheck passed
+[  40.9 min] writer 45s (read 519 new words at 43/s, wrote 288 at 9/s)
+[  41.1 min] writer 15s (read 311 new words at 34/s, wrote 49 at 9/s)
+[  41.1 min] lines Rye bread may have triggered the frenzy. / Music only worsened the chaos. / She danced until death. | editor: Version 6 offers the clearest cause-and-effect hook (bread -> chaos) and ends with the most visceral, definitive image ('danced until death'), ensuring high ret
+[  41.7 min] writer 33s (read 530 new words at 42/s, wrote 184 at 9/s)
+[  41.7 min] factcheck {'s5': '"She danced until death." is contradicted; the sources say: Disagreement exists over whether people ultimately danced to death... There do not appear to be any sources related to the events that make note of any fatalities'}
+[  41.9 min] writer 12s (read 285 new words at 34/s, wrote 39 at 10/s)
+[  41.9 min] lines Ergot fungus poisoned their minds. / Rituals failed to save them. / Shadows swallowed the street. | editor: Version 5 offers the clearest scientific hook (ergot fungus) while maintaining narrative tension and a strong visual ending.
+[  42.4 min] writer 33s (read 514 new words at 40/s, wrote 177 at 9/s)
+[  42.4 min] factcheck {'s3': '"Rituals failed to save them." is contradicted; the sources say: This backfired, and the council was forced to ban public dancing... The Dancing Plague ultimately ceased in September, when the remaining dancers were led to a mountaintop chapel to pray for absension'}
+[  42.8 min] writer 26s (read 533 new words at 38/s, wrote 87 at 7/s)
+[  42.8 min] review 4.8 REJECTED {'fault': "The opening hook 'She danced until her blood boiled' is a cliché metaphor that lacks historical specificity and fails to grab attention within the critical first second; additionally, the transition from the specific individual (Frau Troffe", 'one_story': True, 'good_english': True, 'hook': 4, 'clear': 6, 'ending': 5}
+[  42.8 min] script rejected The opening hook 'She danced until her blood boiled' is a cliché metaphor that lacks historical specificity and fails to grab attention within the critical first second; additionally, the transition from the specific individual (Frau Troffe
+[  43.0 min] research The Year Without a Summer -> ['Year Without a Summer', '1815 eruption of Mount Tambora']
+[  44.0 min] writer 63s (read 2035 new words at 35/s, wrote 24 at 4/s)
+[  44.0 min] article True Year Without a Summer 1816
+[  47.6 min] writer 216s (read 1670 new words at 33/s, wrote 977 at 6/s)
+[  49.9 min] writer 139s (read 940 new words at 23/s, wrote 375 at 4/s)
+[  49.9 min] factcheck passed
+[  51.5 min] writer 96s (read 882 new words at 25/s, wrote 295 at 5/s)
+[  51.9 min] writer 21s (read 295 new words at 17/s, wrote 18 at 6/s)
+[  51.9 min] lines July brought snow, not sun. / Mount Tambora changed everything. / The world held its breath. | editor: strongest imagery and narrative arc
+[  52.8 min] writer 56s (read 536 new words at 19/s, wrote 103 at 4/s)
+[  52.8 min] review 7.0 ok {'fault': "The visual of 'frozen, blackened wheat stalks' is botanically and historically inaccurate for the Year Without a Summer; crops failed due to frost killing them while still green or unripe, not by being blackened and frozen like charred stub", 'one_story': True, 'good_english': True, 'hook': 7, 'clear': 8, 'ending': 6}
+[  52.8 min] story 1 7.0 The Summer That Never Came: 1816
+[  52.8 min] best of 1 stories: 7.0 The Summer That Never Came: 1816
+[  52.9 min] plan The Summer That Never Came: 1816 ['speech', 'action', 'speech', 'quiet', 'speech']
