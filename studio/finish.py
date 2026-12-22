@@ -51,6 +51,10 @@ def upscale(src, dst, ow=1920, out_h=1080):
 def silence(dst, seconds):
     run(["-f", "lavfi", "-i", "anullsrc=r=48000:cl=stereo", "-t", f"{seconds + 1:.2f}", "-c:a", "pcm_s16le", str(dst)])
 
+def loudness(f):
+    from .pick import audio16k
+    a = audio16k(f); return 20 * np.log10(np.sqrt(float((a ** 2).mean())) + 1e-6) if len(a) else -120.0
+
 def edit(cfg, chosen, work, length):
     """Builds the cut plan from the chosen takes and renders the film (actors/cut.py). Returns the film path."""
     work = pathlib.Path(work); clips = []; bed = None; t = 0
@@ -62,11 +66,14 @@ def edit(cfg, chosen, work, length):
             log("upscale", s["name"], upscale(base, up, *out_size(cfg)), "frames")
         aud = f if probe(f) else None
         if aud is None: aud = work / f"{s['name']}_sil.wav"; silence(aud, s["seconds"])
-        elif bed is None: bed = len(clips)
-        dur = min(s["seconds"], length - t)
+        elif bed is None and not s.get("line"): bed = len(clips)   # never a talking shot: its voice would echo under the whole film
+        dur = min(s.get("show", s["seconds"]), length - t)
         if dur < 0.8: break
-        clips.append({"file": str(up), "audio": str(aud), "in": 0.0, "out": round(dur, 2), "gain": 0}); t += dur
-    plan = {"clips": clips, "bed": bed, "bed_db": -14, "length": length,
+        c = {"file": str(up), "audio": str(aud), "in": 0.0, "out": round(dur, 2), "gain": 0}
+        if s.get("host"): c["aout"] = s["seconds"]                 # the owl keeps narrating over the next picture
+        elif cfg["shots"][0].get("host"): c["gain"] = round(max(-20, min(22, -32 - loudness(aud))), 1) if probe(f) else 0   # story sound: clearly there, but under the voice (about -18 dB)
+        clips.append(c); t += dur
+    plan = {"clips": clips, "bed": bed, "bed_db": -13 if cfg["shots"][0].get("host") else -14, "bed_even": bool(cfg["shots"][0].get("host")), "xfade": 0.25 if cfg["shots"][0].get("host") else 0, "length": length,
             "grade": "eq=contrast=1.04:saturation=1.04,vignette=PI/6,noise=alls=4:allf=t"}
     save_json(work / "cut.json", plan); film = work / "film.mp4"
     r = subprocess.run([sys.executable, str(ROOT / "actors" / "cut.py"), str(work / "cut.json"), str(film)], capture_output=True, text=True)
@@ -80,10 +87,16 @@ def captions(film, cfg, dst):
     if not any(s.get("line") for s in cfg["shots"]):
         import shutil; shutil.copy(film, dst); return dst
     from .pick import whisper, audio16k
-    segs, _ = whisper().transcribe(audio16k(film), word_timestamps=True, vad_filter=True)
-    ws = [w for sg in segs if sg.no_speech_prob <= 0.6 for w in sg.words or []]
-    ends = [min(w.end + 0.15, n.start) for w, n in zip(ws, ws[1:])] + [w.end + 0.15 for w in ws[-1:]]   # one word on screen at a time
-    ev = [f"Dialogue: 0,{_ts(w.start)},{_ts(e)},W,,0,0,0,,{w.word.strip().upper()}" for w, e in zip(ws, ends)]
+    # Each talking shot is heard on its own and moved to its place in the film: on the full mix, whisper skipped the owl's last line.
+    ws = []; t0 = 0.0
+    for s, c in zip(cfg["shots"], json.load(open(pathlib.Path(dst).parent / "cut.json", encoding="utf-8"))["clips"]):
+        if s.get("line"):
+            a = audio16k(c["audio"])[:int(c.get("aout", c["out"]) * 16000)]
+            segs, _ = whisper().transcribe(a, word_timestamps=True, vad_filter=False)
+            ws += [(t0 + w.start, t0 + w.end, w.word.strip().upper()) for sg in segs if sg.no_speech_prob <= 0.6 for w in sg.words or []]
+        t0 += c["out"] - c["in"]
+    ends = [min(w[1] + 0.15, n[0]) for w, n in zip(ws, ws[1:])] + [w[1] + 0.15 for w in ws[-1:]]   # one word on screen at a time
+    ev = [f"Dialogue: 0,{_ts(w[0])},{_ts(e)},W,,0,0,0,,{w[2]}" for w, e in zip(ws, ends)]
     W, H = out_size(cfg); size, low = (112, 560) if H > W else (86, 120)      # Shorts: stay above the title and buttons YouTube draws over the video
     ass = pathlib.Path(dst).with_suffix(".ass")
     ass.write_text("[Script Info]\nScriptType: v4.00+\nPlayResX: " f"{W}\nPlayResY: {H}\n\n[V4+ Styles]\n"

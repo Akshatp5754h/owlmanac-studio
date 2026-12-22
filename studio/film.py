@@ -42,14 +42,18 @@ def scene(plan, key, prefix):
     look = plan["look"] + ", photorealistic live-action film still, natural skin texture, subtle film grain, realistic, not an illustration, not CGI"
     refs = {c: f"Neutral character portrait, head and shoulders, facing camera, plain dark backdrop, soft key light. {d}. Photorealistic, natural skin texture, 85mm lens."
             for c, d in plan["characters"].items()}
-    shots = []; host = plan.get("host"); st, lx, wn = SIZES[plan.get("aspect", "16:9")]
+    shots = []; first = None; owl_seed = random.randint(1, 10**6); host = plan.get("host"); st, lx, wn = SIZES[plan.get("aspect", "16:9")]
     for s in plan["shots"]:
         hs = host if host and s.get("characters") == [host["id"]] else None
         mv = s["move"] if s["kind"] == "action" else ltx_move(s, hs)
         shots.append({"name": s["name"], "kind": s["kind"], "refs": s.get("characters", []), "seed": random.randint(1, 10**6),
                       "frames": _frames_ltx(s["seconds"]), "wan_frames": _frames_wan(s["seconds"]), "steps": 4,
-                      "size": st, "ltx_size": lx, "wan_size": wn, "host": bool(hs),
+                      "size": st, "ltx_size": lx, "wan_size": wn, "host": bool(hs), "show": s.get("show", s["seconds"]),
                       "still": f"{s['still']} {look}", "move": mv, "line": s.get("line", ""), "seconds": s["seconds"]})
+        if hs:                                                 # every owl shot starts from the same picture and seed: same bird, same place, closest voice
+            shots[-1]["seed"] = owl_seed
+            if first: shots[-1]["still"] = ""; shots[-1]["same_as"] = first
+            else: first = s["name"]
     imgs = {h["id"]: h["image"] for h in [plan.get("host")] if h and h.get("image")}   # brand owl picture, not a drawn one
     return {"key": key, "prefix": prefix, "takes": TAKES, "aspect": plan.get("aspect", "16:9"), "refs": refs, "ref_images": imgs, "shots": shots, "pick": {}}
 
@@ -61,7 +65,7 @@ def make(plan, key, prefix, work):
     files, _ = kaggle.fetch(f"{prefix}-stills-{key}", work / "stills", (".png",))
     if not any("still_" in f.name for f in files): raise RuntimeError(f"no stills ({st})")
     for s in cfg["shots"]:
-        cfg["pick"][s["name"]] = best_still(work / "stills", s["name"], [] if s["host"] else s["refs"])
+        cfg["pick"][s["name"]] = cfg["pick"][s["same_as"]] if s.get("same_as") else best_still(work / "stills", s["name"], [] if s["host"] else s["refs"])
     save_json(work / "scene.json", cfg)
     return cfg, shoot(cfg, cfg["shots"], key, prefix, work)
 

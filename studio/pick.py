@@ -38,9 +38,9 @@ def whisper():
         _wm = WhisperModel("base.en", device="cpu", compute_type="int8")
     return _wm
 
-def heard(video):
+def heard(video, upto=None):
     """Transcribes a take's sound (faster-whisper on CPU)."""
-    a = audio16k(video)
+    a = audio16k(video)[:int(upto * 16000) if upto else None]
     if len(a) < 1600: return ""
     segs, _ = whisper().transcribe(a, vad_filter=False)
     return " ".join(s.text for s in segs if s.no_speech_prob < 0.6).strip()
@@ -65,8 +65,10 @@ def score_take(video, shot):
     if v == "FACE CHANGES": return -1, r, ""
     s = face; said = ""
     if shot.get("line"):
-        said = heard(video)
+        last = shot.get("last")                              # the closing shot has no picture after it: the line must fit on screen
+        said = heard(video, shot["show"] if last else None)
         want, got = _words(shot["line"]), _words(said)
+        if last and want[-1] not in got[-2:]: return -1, r, said     # last word cut off
         sm = difflib.SequenceMatcher(None, want, got)
         hit = sum(b.size for b in sm.get_matching_blocks())
         if hit < 0.7 * len(want): return -1, r, said           # the line is not clearly spoken
@@ -78,7 +80,7 @@ def best_takes(cfg, takes):
     """Returns {shot: (file, info)}; a shot with no passing take is missing (quality gate)."""
     out = {}
     for s in cfg["shots"]:
-        best = None
+        best = None; s["last"] = s["name"] == "s5" and bool(s.get("host"))
         for f in takes.get(s["name"], []):
             sc, r, said = score_take(f, s); log("take", f.name, round(sc, 2), r.get("verdict"), repr(said)[:60])
             if sc >= 0 and (best is None or sc > best[0]): best = (sc, f, r)

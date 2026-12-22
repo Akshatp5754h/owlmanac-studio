@@ -6,7 +6,7 @@ from .llm import ask_json
 from . import research
 
 FILM_RULES = """Rules for shots (learned the hard way, follow exactly):
-- 3 or 4 shots, total {length} seconds, each shot 2.0-3.5 s. ONE simple action per shot. No crowded directions.
+- {shots} ONE simple action per shot. No crowded directions.
 - kind "speech": a close-up of ONE speaker who says one short line (max 8 words) that starts immediately. Describe the voice (age, tone).
   Never put two speakers' lines in one shot. Give each speaker their own close-up.
 - kind "action": a body movement (run, jump, fall, fight, wave hits). Frame so the face is not tiny during big moves; keep it to one movement.
@@ -49,12 +49,17 @@ def script(ch, idea, sources, problem=None):
             "Cite the source ids you used." if facts else "This is an original story: no real people, no factual claims.")
     h = ch.get("host")
     if h:   # the channel's mascot: the same brand owl opens every film and speaks the hook
-        rule += (f"\nThe channel host is character \"{h['id']}\": {h['look']}. It is in shot s1 and in no other shot, alone (characters: [\"{h['id']}\"]), "
-                 f"kind \"speech\", 3 seconds, a close-up ({h.get('role', 'it looks into the camera')}). Its line is the hook of the whole film: 5 to 9 plain words that make "
-                 f"people need to see what happens next, true according to the sources, never a greeting. The other shots show the event itself.")
+        rule += (f"\nThe channel host is character \"{h['id']}\": {h['look']}. It is the storyteller. The film has exactly 5 shots in this order:\n"
+                 f"s1 owl: kind \"speech\", characters [\"{h['id']}\"], close-up ({h.get('role', 'it looks into the camera')}). Line of 6 to 8 words: the hook, people must need to know what happens next. Never a greeting.\n"
+                 f"s2 story: the event itself begins. No line. characters: the people of the story, never \"{h['id']}\".\n"
+                 f"s3 owl again, same place, kind \"speech\". Line of 4 to 6 words: the turn of the story.\n"
+                 f"s4 story: the most striking moment of the event. No line.\n"
+                 f"s5 owl again, same place, kind \"speech\". Line of 3 to 5 words: the ending that stays with you.\n"
+                 f"Exactly one of s2 and s4 is kind \"quiet\", the other is \"action\". The three lines, read one after another, must tell one clear true story: "
+                 f"the owl's voice keeps talking while the story pictures are shown.")
     if ch.get("aspect") == "9:16": rule += "\nThe film is VERTICAL (9:16, for phones): every still is a tall portrait framing with the subject large and centred."
     if problem: rule += f"\nYour last version was rejected, fix this: {problem}"
-    return ask_json("You are a film director writing a shot list for a photoreal AI short film. " + FILM_RULES.format(length=ch.get("length_s", 10)),
+    return ask_json("You are a film director writing a shot list for a photoreal AI short film. " + FILM_RULES.format(shots="Exactly 5 shots, as described below." if h else f"3 or 4 shots, total {ch.get('length_s', 10)} seconds, each shot 2.0-3.5 s."),
         f"""Channel niche: {ch['niche']}
 Must: {ch.get('must')}\nNever: {ch.get('never')}
 Idea: {idea['title']}: {idea['logline']}
@@ -93,19 +98,37 @@ def plan_video(ch, history):
             plan["aspect"] = ch.get("aspect", "16:9")
             if ch.get("host"):                                   # fixed brand look and picture, never the LLM's
                 plan.setdefault("characters", {})[ch["host"]["id"]] = ch["host"]["look"]; plan["host"] = ch["host"]
+                _shape(plan, ch.get("length_s", 10))
             ok, why = factcheck(ch, plan, sources)
             bad = _problem(plan)
             if ok and not bad: plan["idea"] = idea; return plan, sources
             why = bad if ok else f"{why}"[:600]; log("script rejected", why)
     return None, "no idea passed the niche guard, research and fact check"
 
+def _shape(p, length):
+    """Owl films: owl, story, owl, story, owl. Code sets the timing, the AI only writes content.
+    show = seconds on screen; seconds = seconds filmed. The owl is filmed longer than it is shown: its voice runs on over the story picture."""
+    sh = p.get("shots") or []; h = p["host"]["id"]
+    if len(sh) != 5: return
+    story = round((length - 4.9) / 2, 2); show = [1.7, story, 1.3, story, 1.9]
+    for i, s in enumerate(sh):
+        s["name"] = f"s{i + 1}"; s["show"] = show[i]
+        if i % 2 == 0: s["kind"] = "speech"; s["characters"] = [h]; s["seconds"] = [3.2, 0, 2.6, 0, 2.2][i]
+        else: s["line"] = ""; s["characters"] = [c for c in s.get("characters", []) if c != h]; s["seconds"] = round(story + 0.35, 2); s["kind"] = "action" if s.get("kind") == "action" else "quiet"
+    if sh[1]["kind"] == sh[3]["kind"] == "action": sh[3]["kind"] = "quiet"     # one story shot must bring real sound (Wan films are silent)
+
 def _problem(p):
     """None if the shot list follows the rules, else what is wrong (sent back to the writer)."""
     sh = p.get("shots") or []; h = (p.get("host") or {}).get("id")
     if h:
-        own = [i for i, s in enumerate(sh) if h in s.get("characters", [])]
-        if own != [0] or sh[0].get("characters") != [h] or sh[0].get("kind") != "speech" or not sh[0].get("line"):
-            return f'shot s1 must be a "speech" shot with only "{h}" in it and a spoken line, and "{h}" must not be in any other shot'
+        if len(sh) != 5: return f'write exactly 5 shots: s1 {h}, s2 story, s3 {h}, s4 story, s5 {h}'
+        for i, lo, hi in ((0, 4, 9), (2, 3, 7), (4, 2, 5)):
+            n = len((sh[i].get("line") or "").split())
+            if not lo <= n <= hi: return f'the line of s{i + 1} has {n} words, it needs {lo} to {hi}'
+        chars = p.get("characters") or {}
+        if any(c not in chars for s in sh for c in s["characters"]): return "every character id used in a shot must be defined in characters"
+        if any(not s.get("still") or not s.get("move") for s in sh): return "every shot needs a still and a move description"
+        return None
     return None if _valid(p) else "use 3-4 shots of 2.0-3.5 s, 7.5-12.5 s in total; lines of at most 10 words, only in speech shots; every character id defined"
 
 def _valid(p):
