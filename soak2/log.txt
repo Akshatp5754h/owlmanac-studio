@@ -3,128 +3,89 @@
 Mem:              15           1          12           0           2          14
 Swap:              2           0           2
 [   0.0 min] === Owlmanac: video 1
+[   0.0 min] unusual articles: 323 in the list, 323 not told yet
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-[   1.2 min] writer ready: Qwen3.6-35B-A3B-UD-Q2_K_XL.gguf (74s)
-[   2.4 min] writer 68s (read 438 new words at 44/s, wrote 575 at 10/s)
-[   2.8 min] writer 26s (read 419 new words at 43/s, wrote 167 at 10/s)
-[   2.8 min] guard The Man Who Stopped the Tsar's Train True Fits niche of little-known historical moments
-[   2.8 min] guard The Great Stink True Fits niche of historic events and inventions
-[   2.8 min] guard The Dancing Plague of 1518 True Fits niche of historic legends and mysteries
-[   2.8 min] guard The Year Without a Name True Fits niche of lost history and natural phenomena
-[   2.8 min] guard The Emu War False Too comedic/meme-focused, lacks serious historical depth
-[   2.8 min] guard The Boston Molasses Flood True Fits niche of unique historic accidents and inventions
-[   2.8 min] research The Man Who Stopped the Tsar's Train -> []
-[   2.8 min] no article of its own, next idea
-[   2.9 min] research The Great Stink -> ['Great Stink', 'Joseph Bazalgette']
-[   3.7 min] writer 44s (read 2032 new words at 48/s, wrote 17 at 9/s)
-[   3.7 min] article True Great Stink and sewer system
-[   6.0 min] writer 141s (read 1670 new words at 44/s, wrote 907 at 9/s)
-[   7.0 min] writer 60s (read 881 new words at 44/s, wrote 361 at 9/s)
-[   7.0 min] factcheck {'s3': '"The stench forced Parliament to flee." is invented; the sources say: nothing'}
-[   7.2 min] writer 13s (read 232 new words at 35/s, wrote 63 at 9/s)
-[   7.2 min] repaired {'s3': "Authorities accepted Bazalgette's sewer proposal."}
-[   7.5 min] writer 17s (read 300 new words at 38/s, wrote 84 at 9/s)
-[   7.5 min] factcheck passed
-[   8.2 min] writer 43s (read 475 new words at 44/s, wrote 298 at 9/s)
-[   8.4 min] writer 12s (read 327 new words at 38/s, wrote 34 at 9/s)
-[   8.4 min] lines London held its breath in July 1858. / Authorities accepted Bazalgette's sewer proposal. / One man built the cure. | editor: Strongest hook with specific date, clear narrative arc, natural phrasing, and powerful ending.
-[   8.8 min] writer 20s (read 503 new words at 44/s, wrote 86 at 10/s)
-[   8.8 min] review 4.8 REJECTED {'fault': 'The voiceover claims authorities accepted the proposal during the crisis, but the visual shows men still suffering from the stink without any depiction of construction or acceptance, creating a narrative disconnect.', 'one_story': False, 'good_english': True, 'hook': 6, 'clear': 4, 'ending': 3}
-[   8.8 min] script rejected The voiceover claims authorities accepted the proposal during the crisis, but the visual shows men still suffering from the stink without any depiction of construction or acceptance, creating a narrative disconnect.
-[  11.0 min] writer 131s (read 562 new words at 40/s, wrote 1012 at 9/s)
-[  12.1 min] writer 66s (read 968 new words at 44/s, wrote 390 at 9/s)
-[  12.1 min] factcheck {'description': '"In 1858, the Thames became so polluted it halted government." is invented; the sources say: nothing', 's1': '"This stench halted Parliament completely." is invented; the sources say: nothing'}
-[  12.5 min] writer 27s (read 644 new words at 42/s, wrote 105 at 9/s)
-[  12.5 min] repaired {'description': 'The Thames turned into a sewer during the Great Stink of 1858. Joseph Bazalgette engineered a sewer system that ended cholera outbreaks.', 's1': 'July heat worsened the Thames stench.'}
-[  13.1 min] writer 33s (read 569 new words at 41/s, wrote 172 at 9/s)
-[  13.1 min] factcheck passed
-[  13.9 min] writer 53s (read 747 new words at 42/s, wrote 314 at 9/s)
-[  14.2 min] writer 13s (read 286 new words at 36/s, wrote 44 at 9/s)
-[  14.2 min] lines The Thames became a real sewer. / Miasma theory blamed the foul air. / Bazalgette built the secret sewers. | editor: Version 3 uses strong imagery ('real sewer'), introduces the key figure (Bazalgette), and follows a clear cause-effect narrative arc in natural English.
-[  14.4 min] writer 13s (read 291 new words at 38/s, wrote 52 at 9/s)
-[  14.4 min] factcheck passed
-[  14.8 min] writer 24s (read 589 new words at 43/s, wrote 96 at 10/s)
-[  14.8 min] review 4.8 REJECTED {'fault': "The narrative arc is incomplete and logically disjointed; it introduces the problem (Great Stink) and the solution (Bazalgette's sewers) but completely omits the result (the end of cholera/outbreaks), which was explicitly stated in the film", 'one_story': False, 'good_english': True, 'hook': 6, 'clear': 4, 'ending': 3}
-[  14.8 min] script rejected The narrative arc is incomplete and logically disjointed; it introduces the problem (Great Stink) and the solution (Bazalgette's sewers) but completely omits the result (the end of cholera/outbreaks), which was explicitly stated in the film
-[  14.8 min] research The Dancing Plague of 1518 -> ['Dancing plague of 1518', 'Dancing mania']
-[  15.6 min] writer 44s (read 1955 new words at 47/s, wrote 22 at 9/s)
-[  15.6 min] article True Dancing plague of 1518 in Strasbourg
-[  17.7 min] writer 128s (read 1670 new words at 44/s, wrote 781 at 9/s)
-[  18.1 min] writer 23s (read 596 new words at 38/s, wrote 51 at 7/s)
-[  18.1 min] repaired {'s5': 'Deaths remained unknown.'}
-[  19.1 min] writer 61s (read 769 new words at 42/s, wrote 377 at 9/s)
-[  19.1 min] factcheck {'s1': '"Hundreds danced until their hearts exploded." is contradicted; the sources say: Disagreement exists over whether people ultimately danced to death... There do not appear to be any sources related to the events that make note of any fatalities'}
-[  19.4 min] writer 16s (read 286 new words at 33/s, wrote 70 at 9/s)
-[  19.4 min] repaired {'s1': 'Hundreds danced uncontrollably for weeks on end.'}
-[  19.6 min] writer 16s (read 331 new words at 36/s, wrote 59 at 9/s)
-[  19.6 min] factcheck passed
-[  20.4 min] writer 44s (read 478 new words at 43/s, wrote 290 at 9/s)
-[  20.6 min] writer 14s (read 309 new words at 35/s, wrote 53 at 10/s)
-[  20.6 min] lines Hundreds danced until their feet bled. / Musicians made it worse. / No one survived. | editor: Version 2 offers visceral imagery ('feet bled'), clear cause-and-effect, and a definitive, shocking conclusion ('No one survived') that maximizes impact in 10s.
-[  21.2 min] writer 36s (read 678 new words at 40/s, wrote 160 at 9/s)
-[  21.2 min] factcheck {'s5': '"No one survived." is contradicted; the sources say: There is controversy concerning the number of deaths, but the total is unknown.'}
-[  21.4 min] writer 14s (read 286 new words at 33/s, wrote 47 at 9/s)
-[  21.4 min] lines Fingers grabbed cobblestones for balance. / Saint Vitus demanded penance. / Silence swallowed the street. | editor: Version 3 offers the strongest sensory hook ('Fingers grabbed cobblestones') and a poetic, chilling conclusion ('Silence swallowed the street'), creating a self
-[  21.9 min] writer 26s (read 519 new words at 44/s, wrote 127 at 9/s)
-[  21.9 min] factcheck {'s1': '"Fingers grabbed cobblestones for balance." is invented; the sources say: nothing', 's5': '"Silence swallowed the street." is contradicted; the sources say: no musical accompaniment'}
-[  22.2 min] writer 20s (read 473 new words at 41/s, wrote 85 at 9/s)
-[  22.2 min] review 4.8 REJECTED {'fault': "The voiceover claims 'Deaths remained unknown' while the description explicitly states the film explores deaths and the illness lasted weeks; this is a direct factual contradiction within the script itself.", 'one_story': False, 'good_english': True, 'hook': 6, 'clear': 4, 'ending': 3}
-[  22.2 min] script rejected The voiceover claims 'Deaths remained unknown' while the description explicitly states the film explores deaths and the illness lasted weeks; this is a direct factual contradiction within the script itself.
-[  24.5 min] writer 136s (read 1382 new words at 42/s, wrote 867 at 8/s)
-[  24.7 min] writer 15s (read 281 new words at 33/s, wrote 53 at 9/s)
-[  24.7 min] repaired {'s5': 'Stress or poison remains unclear.'}
-[  25.7 min] writer 57s (read 575 new words at 40/s, wrote 371 at 9/s)
-[  25.7 min] factcheck {'s1': '"Hundreds danced themselves to death in 1518." is contradicted; the sources say: Disagreement exists over whether people ultimately danced to death... There do not appear to be any sources related to the events that make note of any fatalities'}
-[  26.0 min] writer 18s (read 243 new words at 35/s, wrote 97 at 9/s)
-[  26.0 min] repaired {'s1': 'Hundreds danced uncontrollably for weeks in 1518.'}
-[  26.2 min] writer 14s (read 278 new words at 37/s, wrote 59 at 9/s)
-[  26.2 min] factcheck passed
-[  26.9 min] writer 44s (read 476 new words at 43/s, wrote 287 at 9/s)
-[  27.1 min] writer 11s (read 300 new words at 34/s, wrote 18 at 10/s)
-[  27.1 min] lines She started dancing without music / Others joined in fear / No one knew why | editor: strongest hook and narrative arc
-[  27.6 min] writer 28s (read 510 new words at 45/s, wrote 145 at 9/s)
-[  27.6 min] factcheck passed
-[  27.9 min] writer 21s (read 515 new words at 43/s, wrote 82 at 9/s)
-[  27.9 min] review 7.2 ok {'fault': "The visual description of 'dozens' of dancers with 'vacant expressions' and 'thrashing arms' contradicts historical accounts which describe specific individuals dancing with intense, often ecstatic or trance-like fervor rather than uniform,", 'one_story': True, 'good_english': True, 'hook': 8, 'clear': 7, 'ending': 6}
-[  27.9 min] story 1 7.2 The Dancing Plague of 1518: Strasbourg's Curse
-[  28.0 min] research The Year Without a Name -> []
-[  28.0 min] no article of its own, next idea
-[  28.0 min] research The Boston Molasses Flood -> ['Great Molasses Flood']
-[  28.7 min] writer 40s (read 1671 new words at 44/s, wrote 15 at 9/s)
-[  28.7 min] article True Great Molasses Flood
-[  31.0 min] writer 135s (read 1670 new words at 44/s, wrote 815 at 8/s)
-[  32.1 min] writer 66s (read 901 new words at 44/s, wrote 399 at 9/s)
-[  32.1 min] factcheck {'s2': '"Picture: Extreme close-up of a gloved hand gripping a steel girder tightly, knuckles white with tension. Camera pulls back rapidly and rises, revealing the work" is invented; the sources say: nothing', 's4': '"Picture: Wide shot of the flooded North End street, waist-deep brown molasses swirling around crushed brickwork; child1 stands frozen in the viscous wave. In th" is invented; the sources say: nothing'}
-[  32.6 min] writer 30s (read 467 new words at 43/s, wrote 167 at 9/s)
-[  32.6 min] repaired {'s2': 'picture', 's4': 'picture'}
-[  33.0 min] writer 27s (read 399 new words at 41/s, wrote 148 at 9/s)
-[  33.0 min] factcheck passed
-[  33.8 min] writer 46s (read 444 new words at 43/s, wrote 313 at 9/s)
-[  34.0 min] writer 12s (read 316 new words at 35/s, wrote 17 at 9/s)
-[  34.0 min] lines Two million gallons rushed at thirty five mph / Buildings were swept off foundations / Victims sank into the goo | editor: strongest hook and ending
-[  34.5 min] writer 31s (read 682 new words at 42/s, wrote 129 at 9/s)
-[  34.5 min] factcheck {'s1': '"Two million gallons rushed at thirty five mph" is contradicted; the sources say: 2.3 million U.S. gallons'}
-[  34.7 min] writer 10s (read 293 new words at 35/s, wrote 18 at 9/s)
-[  34.7 min] lines A steel tank burst with a thunderclap / Rivets shot out like bullets / The smell never faded | editor: strongest imagery and sensory hook
-[  35.1 min] writer 27s (read 517 new words at 44/s, wrote 139 at 9/s)
-[  35.1 min] factcheck {'s5': '"The smell never faded" is contradicted; the sources say: residents reported for decades afterwards that the area still smelled of molasses on hot summer days'}
-[  35.5 min] writer 21s (read 495 new words at 43/s, wrote 87 at 9/s)
-[  35.5 min] review 5.8 REJECTED {'fault': 'The visual narrative contradicts the historical reality by depicting a child standing frozen in waist-deep molasses; the flood was approximately 2.5 meters (8 feet) deep and moved at 35 mph, making survival or standing impossible for anyone', 'one_story': True, 'good_english': True, 'hook': 6, 'clear': 7, 'ending': 4}
-[  35.5 min] script rejected The visual narrative contradicts the historical reality by depicting a child standing frozen in waist-deep molasses; the flood was approximately 2.5 meters (8 feet) deep and moved at 35 mph, making survival or standing impossible for anyone
-[  37.7 min] writer 136s (read 1345 new words at 43/s, wrote 879 at 8/s)
-[  38.7 min] writer 58s (read 724 new words at 42/s, wrote 332 at 8/s)
-[  38.7 min] factcheck {'s2': '"Picture: Close detail of thick, viscous molasses rushing over a cobblestone street, bubbles bursting violently, dark amber fluid churning with debris. Camera pu" is invented; the sources say: nothing', 's4': '"Picture: Wide vertical shot of the North End street corner, two workers waist-deep in thick brown molasses, buildings looming overhead, debris suspended in syru" is invented; the sources say: nothing'}
-[  39.2 min] writer 31s (read 458 new words at 41/s, wrote 170 at 9/s)
-[  39.2 min] repaired {'s2': 'picture', 's4': 'picture'}
-[  39.5 min] writer 19s (read 420 new words at 42/s, wrote 79 at 9/s)
-[  39.5 min] factcheck passed
-[  40.3 min] writer 47s (read 459 new words at 42/s, wrote 304 at 8/s)
-[  40.7 min] writer 20s (read 293 new words at 24/s, wrote 52 at 7/s)
-[  40.7 min] lines Rivets shot out like machine gun fire. / The street vanished under amber doom. / Only the smell remained. | editor: Version 6 uses visceral imagery ('rivets shot out', 'amber doom') that instantly conveys violence and scale without needing context. It avoids the cliché 'melt'
-[  41.1 min] writer 28s (read 308 new words at 35/s, wrote 147 at 8/s)
-[  41.1 min] factcheck passed
-[  41.6 min] writer 28s (read 507 new words at 38/s, wrote 89 at 6/s)
-[  41.6 min] review 4.2 REJECTED {'fault': "The film fails to establish the primary subject (the molasses tank disaster) until after the first hook, relying on a vague 'amber doom' metaphor without visual context for the first 3 seconds, causing confusion about whether this is a food", 'one_story': False, 'good_english': True, 'hook': 4, 'clear': 3, 'ending': 6}
-[  41.6 min] script rejected The film fails to establish the primary subject (the molasses tank disaster) until after the first hook, relying on a vague 'amber doom' metaphor without visual context for the first 3 seconds, causing confusion about whether this is a food
-[  41.6 min] best of 1 stories: 7.2 The Dancing Plague of 1518: Strasbourg's Curse
-[  41.6 min] plan The Dancing Plague of 1518: Strasbourg's Curse ['speech', 'action', 'speech', 'quiet', 'speech']
+[   0.7 min] writer ready: Qwen3.6-35B-A3B-UD-Q2_K_XL.gguf (38s)
+[   2.7 min] writer 120s (read 1307 new words at 27/s, wrote 554 at 8/s)
+[   3.3 min] writer 36s (read 381 new words at 25/s, wrote 180 at 8/s)
+[   3.3 min] guard The Pope Who Quitted True Fits niche of little-known historical moments and legends
+[   3.3 min] guard The Bat Bomb Fail True Fits niche of obscure historical inventions and events
+[   3.3 min] guard The Tricycle Tank True Fits niche of lost or unusual historical inventions
+[   3.3 min] guard The Bucket War False Historical legend likely fabricated or apocryphal, not a verified real moment
+[   3.3 min] guard The Emu Victory True Fits niche of little-known historical events and legends
+[   3.3 min] guard The Smelly Summer True Fits niche of obscure historical moments and daily life
+[   3.4 min] research The Pope Who Quitted -> ['Pope Celestine V', 'Pope Celestine III']
+[   4.7 min] writer 83s (read 2181 new words at 27/s, wrote 21 at 8/s)
+[   4.7 min] article True Pope Celestine V abdication and imprisonment
+[   7.7 min] writer 181s (read 1670 new words at 26/s, wrote 816 at 7/s)
+[   8.5 min] writer 45s (read 664 new words at 25/s, wrote 127 at 7/s)
+[   8.5 min] repaired {'s3': 'His reign lasted only five months.', 's5': 'He found peace in solitude.'}
+[  10.0 min] writer 92s (read 741 new words at 26/s, wrote 456 at 7/s)
+[  10.0 min] factcheck {'description': '"Watch how he slipped away into the snow, leaving power behind." is contradicted; the sources say: He was subsequently imprisoned by Boniface in the castle of Fumone ... He died in prison on 19 May 1296.', 's4': '"Picture: Wide vertical shot of the snowy courtyard outside Castel Fumone. Celestine stands small and white against the dark stone walls, turning his back to the" is contradicted; the sources say: He was subsequently imprisoned by Boniface in the castle of Fumone ... He died in prison on 19 May 1296.'}
+[  10.6 min] writer 35s (read 431 new words at 25/s, wrote 124 at 7/s)
+[  10.6 min] repaired {'description': 'Pope Celestine V abdicated after five months and was imprisoned by Boniface VIII at Castel Fumone, where he died in captivity.', 's4': 'picture'}
+[  11.1 min] writer 33s (read 374 new words at 25/s, wrote 133 at 7/s)
+[  11.1 min] factcheck passed
+[  12.1 min] writer 58s (read 444 new words at 25/s, wrote 303 at 8/s)
+[  12.4 min] writer 19s (read 313 new words at 23/s, wrote 34 at 6/s)
+[  12.4 min] lines The pope abandoned the world for winter / Solitude became a cage / Chill took his breath | editor: Strongest hook with 'abandoned' and 'winter', clear narrative arc, natural phrasing, powerful ending
+[  13.2 min] writer 43s (read 673 new words at 25/s, wrote 126 at 8/s)
+[  13.2 min] factcheck passed
+[  13.7 min] writer 31s (read 475 new words at 25/s, wrote 99 at 8/s)
+[  13.7 min] review 4.8 REJECTED {'fault': "The narrative arc is fundamentally broken by the final voiceover 'Chill took his breath', which implies death or suffocation, yet the video ends on a static shot of him alive in captivity, creating a jarring contradiction between audio and;", 'one_story': False, 'good_english': True, 'hook': 6, 'clear': 4, 'ending': 3}
+[  13.7 min] script rejected The narrative arc is fundamentally broken by the final voiceover 'Chill took his breath', which implies death or suffocation, yet the video ends on a static shot of him alive in captivity, creating a jarring contradiction between audio and;
+[  17.0 min] writer 198s (read 1355 new words at 25/s, wrote 990 at 7/s)
+[  18.3 min] writer 76s (read 787 new words at 25/s, wrote 328 at 7/s)
+[  18.3 min] factcheck passed
+[  19.5 min] writer 72s (read 739 new words at 25/s, wrote 303 at 7/s)
+[  19.7 min] writer 16s (read 306 new words at 23/s, wrote 27 at 8/s)
+[  19.7 min] lines The pope who quit his crown. / He chose silence over power. / Peace found in humility. | editor: Strongest hook with 'quit' and clear narrative arc ending on 'legacy'
+[  20.3 min] writer 34s (read 557 new words at 26/s, wrote 96 at 7/s)
+[  20.3 min] review 6.2 ok {'fault': 'The visual narrative of discarding the ring in the snow is historically inaccurate and misleading; Celestine V abdicated in Rome and retired to a monastery, not a snowy courtyard, making the imagery purely decorative rather than truthful to', 'one_story': True, 'good_english': True, 'hook': 7, 'clear': 6, 'ending': 5}
+[  20.3 min] story 1 6.2 Pope Celestine V: The Pope Who Quit
+[  20.4 min] research The Bat Bomb Fail -> ['Bat bomb', 'Animal-borne bomb attacks']
+[  21.7 min] writer 78s (read 2007 new words at 27/s, wrote 18 at 7/s)
+[  21.7 min] article False Bat bomb project
+[  21.8 min] research The Tricycle Tank -> ['Tsar Tank', 'Nikolay Lebedenko']
+[  22.6 min] writer 49s (read 1257 new words at 27/s, wrote 17 at 8/s)
+[  22.6 min] article True Tsar Tank development and testing
+[  25.7 min] writer 189s (read 1670 new words at 27/s, wrote 848 at 7/s)
+[  27.2 min] writer 88s (read 901 new words at 25/s, wrote 344 at 7/s)
+[  27.2 min] factcheck {'s1': '"A nine-meter wheel trapped in mud forever." is contradicted; the sources say: tank was finally dismantled for scrap', 's2': '"Picture: Extreme close-up of the soldier\'s muddy hand gripping a large metal lever on the side of the massive tank chassis. The camera pulls back and rises stea" is invented; the sources say: nothing', 's4': '"Picture: Wide vertical shot showing the soldier standing on the lower hull platform of the massive Lebedenko tank, dwarfed by the gigantic front wheels. The mud" is invented; the sources say: nothing'}
+[  28.1 min] writer 51s (read 517 new words at 25/s, wrote 209 at 7/s)
+[  28.1 min] repaired {'s1': 'The colossal tank was dismantled for scrap.', 's2': 'picture', 's4': 'picture'}
+[  28.7 min] writer 41s (read 393 new words at 24/s, wrote 168 at 7/s)
+[  28.7 min] factcheck passed
+[  29.7 min] writer 57s (read 426 new words at 26/s, wrote 276 at 7/s)
+[  30.0 min] writer 17s (read 296 new words at 22/s, wrote 27 at 8/s)
+[  30.0 min] lines Spoked wheels nearly thirty feet high. / The machine froze. / Forest swallowed it. | editor: Strong visual imagery, clear narrative arc, punchy ending
+[  30.7 min] writer 46s (read 692 new words at 25/s, wrote 135 at 8/s)
+[  30.7 min] factcheck {'s3': '"The machine froze." is contradicted; the sources say: got stuck in soft ground'}
+[  31.0 min] writer 18s (read 275 new words at 22/s, wrote 45 at 8/s)
+[  31.0 min] lines The colossal tank was dismantled for scrap. / It was built to cross trenches. / History left it behind. | editor: Version 2 offers the clearest narrative arc with high stakes and irony, making it instantly understandable and emotionally resonant for a viewer about to swipe.
+[  31.5 min] writer 31s (read 468 new words at 25/s, wrote 86 at 7/s)
+[  31.5 min] review 4.0 REJECTED {'fault': 'The opening claim that the tank was dismantled for scrap is factually incorrect; it was abandoned in a field and later recovered by the Red Army, not scrapped immediately. Furthermore, the visual sequence contradicts the narrative flow: the', 'one_story': False, 'good_english': True, 'hook': 4, 'clear': 3, 'ending': 5}
+[  31.5 min] script rejected The opening claim that the tank was dismantled for scrap is factually incorrect; it was abandoned in a field and later recovered by the Red Army, not scrapped immediately. Furthermore, the visual sequence contradicts the narrative flow: the
+[  34.4 min] writer 170s (read 1340 new words at 26/s, wrote 834 at 7/s)
+[  35.6 min] writer 73s (read 677 new words at 25/s, wrote 339 at 7/s)
+[  35.6 min] factcheck {'s2': '"Picture: Extreme close-up of muddy hands gripping a heavy brass steering lever on the tank\'s hull. Camera pulls back and rises rapidly from the hands to reveal " is invented; the sources say: nothing', 's4': '"Picture: Wide vertical shot of the Tsar Tank\'s lower hull and massive wheels embedded in a muddy field, soldier_1 standing small beside the rear roller, looking" is invented; the sources say: nothing'}
+[  36.2 min] writer 35s (read 467 new words at 26/s, wrote 127 at 8/s)
+[  36.2 min] repaired {'s2': 'picture', 's4': 'picture'}
+[  36.7 min] writer 31s (read 425 new words at 24/s, wrote 106 at 8/s)
+[  36.7 min] factcheck {'s4': '"Picture: Wide vertical shot of the Tsar Tank\'s lower hull and massive wheels embedded in a muddy field, soldier_1 standing small beside the rear roller, looking" is invented; the sources say: nothing'}
+[  37.2 min] writer 27s (read 349 new words at 25/s, wrote 100 at 7/s)
+[  37.2 min] repaired {'s4': 'picture'}
+[  37.6 min] writer 28s (read 405 new words at 24/s, wrote 87 at 7/s)
+[  37.6 min] factcheck passed
+[  38.7 min] writer 61s (read 494 new words at 27/s, wrote 307 at 7/s)
+[  39.0 min] writer 20s (read 331 new words at 23/s, wrote 45 at 8/s)
+[  39.0 min] lines Two hundred thousand rubles bought a dream. / The test track became a grave. / Nature claimed the tricycle. | editor: Version 2 uses strong emotional stakes ('dream', 'grave') and clear narrative progression from cost to failure to abandonment, making it instantly gripping and聽
+[  39.6 min] writer 34s (read 308 new words at 24/s, wrote 148 at 7/s)
+[  39.6 min] factcheck {'s1': '"Two hundred thousand rubles bought a dream." is contradicted; the sources say: ordered 210,000 rubles to be allocated from his own funds for the project'}
+[  39.8 min] writer 17s (read 304 new words at 23/s, wrote 32 at 8/s)
+[  39.8 min] lines This tank was too big for war. / It never finished its first test. / History left it there. | editor: Version 6 is instantly clear, concise, and ends with a strong narrative punch.
+[  40.4 min] writer 31s (read 487 new words at 25/s, wrote 90 at 8/s)
+[  40.4 min] review 5.2 REJECTED {'fault': "The visual description of the Tsar Tank is factually incorrect and misleading; it describes a rusted, corroded machine stuck in mud, whereas historical footage shows a pristine, operational vehicle during its test, and the 'stuck in mud' is", 'one_story': False, 'good_english': True, 'hook': 6, 'clear': 4, 'ending': 5}
+[  40.4 min] script rejected The visual description of the Tsar Tank is factually incorrect and misleading; it describes a rusted, corroded machine stuck in mud, whereas historical footage shows a pristine, operational vehicle during its test, and the 'stuck in mud' is
+[  40.4 min] best of 1 stories: 6.2 Pope Celestine V: The Pope Who Quit
+[  40.4 min] plan Pope Celestine V: The Pope Who Quit ['speech', 'action', 'speech', 'quiet', 'speech']

@@ -1,12 +1,11 @@
 {
  "plan": {
-  "title": "The Dancing Plague of 1518: Strasbourg's Curse",
-  "look": "16th-century Strasbourg, photorealistic historical drama, candlelight and overcast daylight, high contrast, 35mm lens, muted earth tones with saturated red accents on shoes.",
+  "title": "Pope Celestine V: The Pope Who Quit",
+  "look": "Photorealistic 9:16 vertical video, cinematic lighting, historical drama aesthetic, cool blue and grey tones for winter scenes, warm amber for owl shots.",
   "characters": {
    "owl": "a real great horned owl with tall feathered ear tufts, large orange-amber eyes, a grey hooked beak, mottled brown, cream and black feathers, photographed like a wildlife film, no clothes, no spectacles",
-   "troffea": "Frau Troffea, 40s, pale face, vacant expression, simple linen dress, red shoes with painted crosses.",
-   "dancers": "Group of 10-20 people, mixed ages, simple tunics and skirts, red shoes, arms thrashing, eyes expressionless.",
-   "physician": "Male, 50s, scholar robes, concerned expression, observing the scene."
+   "peter": "Pietro Angelerio (Celestine V), elderly man, thin beard, wearing simple white Benedictine monk habit with black scapular, weathered face.",
+   "cardinal": "Cardinal, 60s, balding, wearing red velvet zucchetto and red silk tunic, stern expression."
   },
   "shots": [
    {
@@ -16,21 +15,20 @@
      "owl"
     ],
     "seconds": 3.2,
-    "still": "Close-up of the Owlmanac owl perched on a rough stone ledge in Strasbourg, large orange-amber eyes staring straight into the camera, soft ambient daylight, shallow depth of field.",
-    "move": "Static close-up, subtle head tilt, wind ruffling feathers slightly.",
-    "line": "She started dancing without music",
+    "still": "Close-up of the owl perched on a rough stone ledge, snow falling softly in background, moonlight illuminating its orange eyes, 85mm lens.",
+    "move": "Camera slowly pushes in slightly on the owl's face as it blinks once. Audio: Ambient wind, soft owl hoot.",
+    "line": "The pope who quit his crown.",
     "show": 2.0
    },
    {
     "name": "s2",
     "kind": "action",
     "characters": [
-     "troffea",
-     "dancers"
+     "peter"
     ],
     "seconds": 4.05,
-    "still": "Extreme close-up of bare feet in red shoes striking cobblestones rhythmically, sweat glistening.",
-    "move": "The camera pulls back slowly and rises, revealing the dancers' thrashing bodies and spasmatic movements as they continue dancing uncontrollably on the narrow cobbled street.",
+    "still": "Extreme close-up of a hand in a white sleeve gripping a heavy gold papal ring on a stone floor covered in snow.",
+    "move": "Camera pulls back and rises, following the hand as it slowly slides off the ring and pushes it away into the snow. Only the camera moves; the hand retreats slightly. Audio: Crunching snow, heavy breathing.",
     "line": "",
     "show": 4.05,
     "ends_on": "s4"
@@ -42,22 +40,20 @@
      "owl"
     ],
     "seconds": 2.6,
-    "still": "Close-up of the Owlmanac owl perched on the same stone ledge, looking slightly to the side, soft ambient daylight.",
-    "move": "Static close-up, slight blink and head turn.",
-    "line": "Others joined in fear",
+    "still": "Close-up of the owl perched on the same stone ledge, snow falling, moonlight illuminating its orange eyes, 85mm lens.",
+    "move": "Camera holds steady. Audio: Wind howling slightly louder.",
+    "line": "He chose silence over power.",
     "show": 0
    },
    {
     "name": "s4",
     "kind": "quiet",
     "characters": [
-     "troffea",
-     "dancers",
-     "physician"
+     "peter"
     ],
     "seconds": 2.55,
-    "still": "Wide shot of the narrow cobbled street in Strasbourg, Frau Troffea and dozens of others dancing with vacant expressions and thrashing arms, physician observing in background. In the middle of the picture, seen full length: Group of 10-20 people, mixed ages, simple tunics and skirts, red shoes, arms thrashing, eyes expressionless.",
-    "move": "Slow pan across the chaotic scene, showing the exhaustion and convulsions of the crowd under overcast sky.",
+    "still": "Wide shot of Pietro Angelerio standing alone in a snowy courtyard at night, wearing his simple white monk habit, the gold ring discarded in snow nearby, same lighting as s2. In the middle of the picture, seen full length: Pietro Angelerio (Celestine V), elderly man, thin beard, wearing simple white Benedictine monk habit with black scapular, weathered face.",
+    "move": "Camera remains static as Pietro turns his back to the camera and walks slowly away into the dark, foggy distance. Audio: Footsteps in snow fading.",
     "line": "",
     "show": 1.75
    },
@@ -68,23 +64,23 @@
      "owl"
     ],
     "seconds": 2.3,
-    "still": "Close-up of the Owlmanac owl perched on the same stone ledge, looking directly into the camera, soft ambient daylight.",
-    "move": "Static close-up, subtle feather rustle.",
-    "line": "No one knew why",
+    "still": "Close-up of the owl perched on the same stone ledge, snow falling softly, moonlight illuminating its orange eyes, 85mm lens.",
+    "move": "Camera slowly pulls back slightly. Audio: Wind fades to silence.",
+    "line": "Peace found in humility.",
     "show": 2.2
    }
   ],
-  "description": "In 1518 Strasbourg, a woman's uncontrollable dance sparked a plague affecting hundreds. Explore the mystery behind this historical anomaly where people danced for weeks until exhaustion.",
+  "description": "In 1294, Pope Celestine V became the first pontiff in history to abdicate the papacy after only five months. This film depicts his quiet departure from power to return to a life of monastic silence.",
   "used_sources": [
-   "S1",
-   "S2"
+   "S1"
   ],
   "tags": [
-   "Dancing Plague 1518",
-   "Strasbourg History",
-   "Historical Mystery",
-   "Mass Hysteria",
-   "Medieval Europe"
+   "Pope Celestine V",
+   "history",
+   "papal abdication",
+   "medieval history",
+   "Catholic Church",
+   "monk"
   ],
   "connected": true,
   "aspect": "9:16",
@@ -96,24 +92,24 @@
    "voice": "a warm, deep, unhurried British male narrator's voice"
   },
   "idea": {
-   "title": "The Dancing Plague of 1518",
-   "logline": "A woman in Strasbourg begins dancing uncontrollably, infecting hundreds with a mysterious mass psychogenic illness that lasts weeks.",
-   "why_viral": "Bizarre, eerie, and visually chaotic; true mystery that defies logic.",
+   "title": "The Pope Who Quitted",
+   "logline": "Celestine V abandons his papal regalia in the snow, stepping into the frozen darkness to escape the office he never wanted.",
+   "why_viral": "Visually striking contrast of white snow and black robes; taps into modern 'burnout' and 'quiet quitting' sentiment with",
    "search_terms": [
-    "Dancing plague of 1518"
+    "Pope Celestine V"
    ],
-   "event": "Dancing plague of 1518"
+   "event": "Pope Celestine V"
   },
-  "score": 7.2
+  "score": 6.2
  },
  "sources": [
   {
-   "title": "Dancing plague of 1518",
-   "url": "https://en.wikipedia.org/wiki/Dancing_plague_of_1518"
+   "title": "Pope Celestine V",
+   "url": "https://en.wikipedia.org/wiki/Pope_Celestine_V"
   },
   {
-   "title": "Dancing mania",
-   "url": "https://en.wikipedia.org/wiki/Dancing_mania"
+   "title": "Pope Celestine III",
+   "url": "https://en.wikipedia.org/wiki/Pope_Celestine_III"
   }
  ]
 }
