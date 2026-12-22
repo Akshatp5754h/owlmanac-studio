@@ -1,84 +1,103 @@
-bench run 8
+bench run 9
 4
                total        used        free      shared  buff/cache   available
 Mem:              15           1          12           0           2          14
 Swap:              2           0           2
 [   0.0 min] === Owlmanac: video 1
-[   0.0 min] unusual articles: 323 in the list, 323 not told yet
+[   0.0 min] unusual articles: 323 in the list, 322 not told yet
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-[   1.2 min] writer ready: Qwen3.6-35B-A3B-UD-Q2_K_XL.gguf (70s)
-[   2.7 min] writer 91s (read 1317 new words at 48/s, wrote 618 at 10/s)
-[   3.4 min] writer 42s (read 469 new words at 45/s, wrote 323 at 10/s)
-[   3.4 min] guard The King Who Burned True Fits niche: historical event (Bal des Ardents), photoreal cinematic style, no modern politics or gor
-[   3.4 min] guard The Castle of Allies False Violates rule: 'Never allowed: News, current events or modern politics' (WWII is often excluded from
-[   3.4 min] guard The Dead Man's Bite False Violates rule: 'Gore, blood or graphic violence' and potentially 'Real living people' if interpreted
-[   3.4 min] guard The Emperor's Crown True Fits niche: historical moment (end of dynasty), cinematic, no prohibited content.
-[   3.4 min] guard The Herring Siege True Fits niche: historical event (Herring Siege), photoreal cinematic, absurdity fits 'hidden stories' t
-[   3.4 min] guard The Drunk Survivor False Violates rule: 'Real living people' (Titanic survivors are real living people if interviewed, or the
-[   3.5 min] research The King Who Burned -> ['Bal des Ardents', 'Charles VI of France']
-[   4.2 min] writer 44s (read 2026 new words at 49/s, wrote 26 at 9/s)
-[   4.2 min] article True Bal des Ardents masquerade ball and fire incident
-[   6.7 min] writer 147s (read 1670 new words at 45/s, wrote 989 at 9/s)
-[   7.2 min] writer 29s (read 681 new words at 43/s, wrote 128 at 9/s)
-[   7.2 min] repaired {'s1': 'King dances with wild men covered in pitch.', 's5': 'Dance became pyre.'}
-[   8.2 min] writer 60s (read 833 new words at 45/s, wrote 386 at 9/s)
-[   8.2 min] factcheck {'description': '"In January 1393, King Charles VI of France participated in a masquerade ball where he and five nobles dressed as wild men, covered in pitch and tar." is invented; the sources say: held on 28 January 1393... King Charles VI had a dance performance with five members of the French nobility... dancers disguised as wild men', 's1': '"King dances with wild men covered in pitch." is invented; the sources say: King Charles VI had a dance performance with five members of the French nobility... dancers disguised as wild men'}
-[   8.6 min] writer 27s (read 569 new words at 42/s, wrote 128 at 10/s)
-[   8.6 min] repaired {'description': 'King Charles VI and five nobles danced as wild men at a royal masquerade on January 28, 1393. A torch brought by the Duke of Orléans ignited their costumes, killing four dancers.', 's1': 'Six nobles danced dressed as wild men.'}
-[   9.2 min] writer 35s (read 549 new words at 42/s, wrote 209 at 9/s)
-[   9.2 min] factcheck {'s1': '"Six nobles danced dressed as wild men." is contradicted; the sources say: King Charles VI had a dance performance with five members of the French nobility.'}
-[   9.5 min] writer 17s (read 376 new words at 42/s, wrote 73 at 10/s)
-[   9.5 min] repaired {'s1': 'The king danced with five noble wild men.'}
-[   9.8 min] writer 17s (read 462 new words at 44/s, wrote 59 at 9/s)
-[   9.8 min] factcheck passed
-[  10.6 min] writer 51s (read 769 new words at 43/s, wrote 312 at 9/s)
-[  11.3 min] writer 40s (read 332 new words at 39/s, wrote 319 at 10/s)
-[  11.5 min] writer 13s (read 442 new words at 43/s, wrote 26 at 10/s)
-[  11.5 min] lines Six dancers posed as wild men. / The fire consumed their shaggy hides. / Only two survived. | editor: Version 2 is clear, concise, and ends with a strong hook.
-[  11.9 min] writer 25s (read 479 new words at 44/s, wrote 133 at 9/s)
-[  11.9 min] factcheck {'s5': '"Only two survived." is contradicted; the sources say: Four of the dancers were killed in a fire'}
-[  12.1 min] writer 13s (read 352 new words at 46/s, wrote 58 at 10/s)
-[  12.1 min] lines Louis I brought a torch into the room. / The hemp shags caught fire immediately. / Four men burned alive. | editor: Version 3 is the only one that avoids the fatal ambiguity of 'Louis' (brother vs duke) and 'Isabeau' (watcher vs victim). It clearly identifies the actor, the易燃
-[  12.5 min] writer 24s (read 481 new words at 45/s, wrote 131 at 9/s)
-[  12.5 min] factcheck {'s3': '"The hemp shags caught fire immediately." is invented; the sources say: nothing'}
-[  13.0 min] writer 27s (read 795 new words at 45/s, wrote 95 at 10/s)
-[  13.0 min] review 5.5 ok {'retell': 'A noble holding a torch ignites the flammable costumes of King Charles VI and five nobles dancing as wild men, turning their dance into a deadly pyre.', 'clash': 'none', 'clash_in': 'none', 'broken_line': 'none', 'hook': 6, 'clear': 5, 'ending': 5}
-[  13.0 min] story 5.5 The Ball of Burning Men: King Charles VI's Nightmarish Masquerade
-[  13.0 min] research The Emperor's Crown -> ['Puyi', 'Family of Puyi']
-[  13.9 min] writer 53s (read 2393 new words at 48/s, wrote 24 at 9/s)
-[  13.9 min] article True Puyi's childhood and reign as emperor
-[  16.2 min] writer 137s (read 1670 new words at 44/s, wrote 875 at 9/s)
-[  16.7 min] writer 27s (read 638 new words at 42/s, wrote 114 at 9/s)
-[  16.7 min] repaired {'s3': 'Tears drowned the crown.', 's5': 'Lost emperor in palace.'}
-[  17.6 min] writer 55s (read 762 new words at 43/s, wrote 340 at 9/s)
-[  17.6 min] factcheck passed
-[  18.3 min] writer 42s (read 472 new words at 43/s, wrote 289 at 9/s)
-[  18.8 min] writer 34s (read 303 new words at 38/s, wrote 263 at 10/s)
-[  19.0 min] writer 10s (read 276 new words at 36/s, wrote 27 at 10/s)
-[  19.0 min] lines Officials avoided his eyes completely. / Kowtows filled the hall. / He wielded absolute power. | editor: Version 2 is clearer, more natural, and ends with a stronger hook.
-[  19.4 min] writer 25s (read 336 new words at 40/s, wrote 151 at 9/s)
-[  19.4 min] factcheck passed
-[  19.8 min] writer 22s (read 625 new words at 44/s, wrote 82 at 10/s)
-[  19.8 min] review 7.2 ok {'retell': 'A toddler emperor cries for his nanny while officials kneel before him in the Hall of Supreme Harmony.', 'clash': 'none', 'clash_in': 'none', 'broken_line': 'none', 'hook': 8, 'clear': 7, 'ending': 6}
-[  19.8 min] story 7.2 The Boy Who Cried Emperor: Puyi's First Day
-[  19.9 min] research The Herring Siege -> ['Battle of the Herrings', 'Rollmops']
-[  20.7 min] writer 46s (read 2120 new words at 48/s, wrote 20 at 10/s)
-[  20.7 min] article True Battle of the Herrings
-[  22.7 min] writer 124s (read 1670 new words at 44/s, wrote 778 at 9/s)
-[  23.8 min] writer 65s (read 923 new words at 45/s, wrote 421 at 9/s)
-[  23.8 min] factcheck {'s1': '"They fought not for land, but for fish." is invented; the sources say: nothing'}
-[  24.2 min] writer 22s (read 607 new words at 43/s, wrote 76 at 10/s)
-[  24.2 min] repaired {'s1': 'A supply convoy of herring sparked the battle.'}
-[  24.5 min] writer 22s (read 621 new words at 42/s, wrote 71 at 10/s)
-[  24.5 min] factcheck passed
-[  25.3 min] writer 47s (read 667 new words at 42/s, wrote 294 at 9/s)
-[  25.8 min] writer 30s (read 310 new words at 38/s, wrote 223 at 10/s)
-[  26.0 min] writer 11s (read 359 new words at 40/s, wrote 25 at 10/s)
-[  26.0 min] lines Barrels of herring filled the English supply convoy. / The Scots attacked against orders. / Fastolf won everything. | editor: strongest hook with absurdity, clear cause-effect, natural flow
-[  26.4 min] writer 22s (read 383 new words at 42/s, wrote 123 at 9/s)
-[  26.4 min] factcheck passed
-[  26.8 min] writer 23s (read 637 new words at 44/s, wrote 90 at 10/s)
-[  26.8 min] review 7.0 ok {'retell': 'An owl narrates how Scottish forces prematurely charged an English wagon fort filled with herring supplies, resulting in a decisive victory for Fastolf.', 'clash': 'none', 'clash_in': 'none', 'broken_line': 'none', 'hook': 7, 'clear': 8, 'ending': 6}
-[  26.8 min] story 7.0 The Battle That Was Over Herring
-[  26.8 min] best of 3 stories: 7.2 The Boy Who Cried Emperor: Puyi's First Day
-[  26.8 min] plan The Boy Who Cried Emperor: Puyi's First Day ['speech', 'action', 'speech', 'quiet', 'speech']
+[   0.7 min] writer ready: Qwen3.6-35B-A3B-UD-Q2_K_XL.gguf (39s)
+[   2.6 min] writer 116s (read 1377 new words at 28/s, wrote 512 at 8/s)
+[   3.4 min] writer 49s (read 419 new words at 26/s, wrote 261 at 8/s)
+[   3.4 min] guard The War That Never Fought True Fits niche: historical anomaly with encyclopedia article.
+[   3.4 min] guard The Pope Who Wasn't False Violates rule: Mocking a religion (Papacy) and lacks serious historical gravity.
+[   3.4 min] guard The 20-Minute King True Fits niche: obscure historical legend/event with encyclopedia article.
+[   3.4 min] guard The Toyotastrophe True Fits niche: real historical military event (Toyota War) with encyclopedia article.
+[   3.4 min] guard The 38-Minute War True Fits niche: short historic war with encyclopedia article.
+[   3.4 min] guard The Dolphin Spies True Fits niche: little-known historical invention/program (Sea Lion Project) with encyclopedia article.
+[   3.5 min] research The War That Never Fought -> ["Three Hundred and Thirty Five Years' War"]
+[   4.5 min] writer 59s (read 1567 new words at 28/s, wrote 26 at 8/s)
+[   4.5 min] article True Three Hundred and Thirty Five Years' War between Netherlands and Isles of Scilly
+[   7.9 min] writer 205s (read 1685 new words at 26/s, wrote 1017 at 7/s)
+[   8.7 min] writer 43s (read 670 new words at 26/s, wrote 128 at 8/s)
+[   8.7 min] repaired {'s3': 'Records showed no peace treaty existed.', 's5': 'Peace ended the war officially.'}
+[  10.0 min] writer 82s (read 878 new words at 27/s, wrote 363 at 7/s)
+[  10.0 min] factcheck {'s2': '"Picture: Extreme close-up of a hand slamming a parchment document onto a rough wooden table in a ship\'s cabin, dim candlelight casting long shadows. The camera " is invented; the sources say: nothing', 's4': '"Picture: Wide shot of Roy Duncan and Ambassador Jonkheer Rein Huydecoper standing together on a grassy hill overlooking the Isles of Scilly, sunny day, blue sky" is invented; the sources say: nothing'}
+[  10.9 min] writer 53s (read 812 new words at 26/s, wrote 166 at 8/s)
+[  10.9 min] repaired {'s2': 'picture', 's4': 'picture'}
+[  11.6 min] writer 45s (read 720 new words at 25/s, wrote 127 at 8/s)
+[  11.6 min] factcheck {'s4': '"Picture: Close-up of an official document titled \'Peace Treaty\' or similar diplomatic text, held by two pairs of hands. In the middle of the picture, seen full " is contradicted; the sources say: no peace treaty had ever been signed... peace was finally declared in 1986'}
+[  12.1 min] writer 29s (read 396 new words at 25/s, wrote 105 at 8/s)
+[  12.1 min] repaired {'s4': 'picture'}
+[  12.5 min] writer 24s (read 465 new words at 25/s, wrote 45 at 8/s)
+[  12.5 min] factcheck passed
+[  13.6 min] writer 65s (read 604 new words at 26/s, wrote 311 at 7/s)
+[  14.1 min] writer 31s (read 275 new words at 23/s, wrote 163 at 8/s)
+[  14.4 min] writer 18s (read 309 new words at 22/s, wrote 35 at 8/s)
+[  14.4 min] lines Two fleets faced each other without drawing swords. / The conflict lasted three centuries. / It ended with a handshake. | editor: Version 3 uses strong visual imagery and clear narrative arc, making it the most engaging and understandable for a quick scroll.
+[  15.0 min] writer 35s (read 372 new words at 25/s, wrote 156 at 8/s)
+[  15.0 min] factcheck passed
+[  16.2 min] writer 73s (read 587 new words at 26/s, wrote 411 at 8/s)
+[  16.5 min] writer 17s (read 168 new words at 18/s, wrote 62 at 8/s)
+[  16.7 min] writer 13s (read 227 new words at 21/s, wrote 19 at 9/s)
+[  16.7 min] review 7.2 {'s4': 'it shows: Jonkheer Rein Huydecoper and Maarten Harpertszoon Tromp shaking hands over a peace declaration document; but the story is: The war was formally ended in 1986; Tromp died in 1653, so he cannot be alive to shake hands in 1986 with the 1980s ambassador'} {'hook': 8, 'clear': 6, 'ending': 7}
+[  18.2 min] writer 87s (read 1856 new words at 27/s, wrote 147 at 8/s)
+[  18.2 min] repaired {'s4': 'picture'}
+[  18.7 min] writer 32s (read 538 new words at 25/s, wrote 82 at 8/s)
+[  18.7 min] factcheck {'s4': '"Picture: Close-up of an official diplomatic letter titled \'Official Declaration of Peace\' or similar text, held by two pairs of hands. In the middle of the pict" is invented; the sources say: Roy Duncan, a local historian and chairman of the Isles of Scilly Council... invited the Dutch ambassador to Britain, Jonkheer Rein Huydecoper, to visit the islands and officially end the \'conflict\'.'}
+[  19.4 min] writer 42s (read 544 new words at 26/s, wrote 152 at 7/s)
+[  19.4 min] repaired {'s4': 'picture'}
+[  19.9 min] writer 29s (read 473 new words at 26/s, wrote 88 at 8/s)
+[  19.9 min] factcheck passed
+[  21.1 min] writer 71s (read 629 new words at 26/s, wrote 379 at 8/s)
+[  21.4 min] writer 17s (read 168 new words at 20/s, wrote 62 at 7/s)
+[  21.6 min] writer 13s (read 227 new words at 21/s, wrote 19 at 8/s)
+[  21.6 min] review 7.2 ok {'hook': 8, 'clear': 6, 'ending': 7}
+[  21.6 min] story 7.2 The 335 Year War That Never Fought
+[  21.7 min] research The 20-Minute King -> ['Louis Antoine, Duke of Angoulême', 'Marie Thérèse of France']
+[  23.0 min] writer 81s (read 2188 new words at 28/s, wrote 22 at 8/s)
+[  23.0 min] article False Louis Antoine Duke of Angoulême
+[  23.1 min] research The Toyotastrophe -> ['Toyota War', 'Chadian–Libyan War']
+[  24.3 min] writer 75s (read 2045 new words at 28/s, wrote 24 at 7/s)
+[  24.3 min] article True Toyota War (Chadian-Libyan War)
+[  27.4 min] writer 185s (read 1685 new words at 26/s, wrote 839 at 7/s)
+[  28.8 min] writer 83s (read 923 new words at 27/s, wrote 351 at 7/s)
+[  28.8 min] factcheck {'s1': '"Trucks defeated an army in one day." is invented; the sources say: nothing'}
+[  29.4 min] writer 34s (read 607 new words at 25/s, wrote 74 at 7/s)
+[  29.4 min] repaired {'s1': 'Pickup trucks became decisive weapons in 1987.'}
+[  29.9 min] writer 33s (read 620 new words at 25/s, wrote 61 at 7/s)
+[  29.9 min] factcheck passed
+[  31.0 min] writer 67s (read 693 new words at 25/s, wrote 295 at 7/s)
+[  31.6 min] writer 32s (read 314 new words at 23/s, wrote 138 at 8/s)
+[  31.9 min] writer 20s (read 372 new words at 25/s, wrote 41 at 8/s)
+[  31.9 min] lines Libya lost one tenth of its army. / Trucks brought the surprise. / They vanished in the dust. | editor: Version 4 uses active voice, clear cause-and-effect, and a strong visual ending. It avoids ambiguity while maintaining narrative flow.
+[  32.4 min] writer 33s (read 352 new words at 25/s, wrote 129 at 7/s)
+[  32.4 min] factcheck passed
+[  33.4 min] writer 60s (read 496 new words at 26/s, wrote 326 at 8/s)
+[  33.7 min] writer 16s (read 166 new words at 20/s, wrote 62 at 8/s)
+[  33.9 min] writer 12s (read 210 new words at 21/s, wrote 19 at 8/s)
+[  33.9 min] review 6.0 ok {'hook': 7, 'clear': 6, 'ending': 4}
+[  33.9 min] story 6.0 The Toyota War: Trucks That Saved a Nation
+[  34.0 min] research The 38-Minute War -> ['Anglo-Zanzibar War', 'Heligoland–Zanzibar Treaty']
+[  35.2 min] writer 75s (read 2036 new words at 28/s, wrote 17 at 8/s)
+[  35.2 min] article True Anglo-Zanzibar War
+[  38.3 min] writer 185s (read 1685 new words at 26/s, wrote 854 at 7/s)
+[  39.0 min] writer 45s (read 671 new words at 25/s, wrote 139 at 8/s)
+[  39.0 min] repaired {'s1': "History's shortest war lasted under an hour.", 's5': 'He fled the burning palace.'}
+[  40.4 min] writer 81s (read 824 new words at 26/s, wrote 354 at 7/s)
+[  40.4 min] factcheck passed
+[  41.6 min] writer 71s (read 770 new words at 26/s, wrote 299 at 7/s)
+[  42.2 min] writer 36s (read 293 new words at 23/s, wrote 193 at 8/s)
+[  42.5 min] writer 22s (read 366 new words at 24/s, wrote 54 at 8/s)
+[  42.5 min] lines The sultan ignored the British warning. / Cruisers bombarded the timber palace. / He escaped to German soil. | editor: Version 3 offers clear cause-and-effect with strong verbs and a definitive ending. Version 5 has a factual error (he didn't take the throne). Versions 1, 2, and
+[  43.3 min] writer 44s (read 577 new words at 25/s, wrote 166 at 8/s)
+[  43.3 min] factcheck passed
+[  44.2 min] writer 58s (read 546 new words at 25/s, wrote 304 at 8/s)
+[  44.5 min] writer 17s (read 169 new words at 18/s, wrote 64 at 8/s)
+[  44.8 min] writer 14s (read 220 new words at 21/s, wrote 27 at 9/s)
+[  44.8 min] review 5.8 ok {'hook': 6, 'clear': 7, 'ending': 4}
+[  44.8 min] story 5.8 The 38-Minute War: Zanzibar's Last Stand
+[  45.0 min] writer 18s (read 380 new words at 25/s, wrote 22 at 8/s)
+[  45.0 min] favourite The Toyota War: Trucks That Saved a Nation | unexpected trucks vs tanks visual is instantly clear and surprising
+[  45.0 min] best of 3 stories: 6.0 The Toyota War: Trucks That Saved a Nation
+[  45.1 min] plan The Toyota War: Trucks That Saved a Nation ['speech', 'action', 'speech', 'quiet', 'speech']

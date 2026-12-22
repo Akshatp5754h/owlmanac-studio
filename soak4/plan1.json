@@ -1,11 +1,12 @@
 {
  "plan": {
-  "title": "The Boy Who Cried Emperor: Puyi's First Day",
-  "look": "Photorealistic, vertical portrait, chiaroscuro lighting, muted imperial reds and golds, 85mm lens focus on eyes, film grain texture.",
+  "title": "The Toyota War: Trucks That Saved a Nation",
+  "look": "1980s photorealistic military documentary, high contrast, dusty atmosphere, vertical portrait framing, cinematic lighting.",
   "characters": {
    "owl": "a real great horned owl with tall feathered ear tufts, large orange-amber eyes, a grey hooked beak, mottled brown, cream and black feathers, photographed like a wildlife film, no clothes, no spectacles",
-   "puyi": "2-year-old boy, pale skin, black hair in queue, wearing yellow silk dragon robe, terrified expression, small stature.",
-   "prince_chun": "30s Manchu man, tall build, black official hat and robe, solemn face, holding the boy."
+   "chad_soldier_1": "Chadian soldier, male, 20s, wearing olive drab uniform, helmet, tactical vest, no face paint or markings.",
+   "libyans_group": "Group of Libyan soldiers, 3-5 men, wearing camouflage uniforms and helmets, standing near vehicles.",
+   "fanti_commander": "Chadian commander, male, 30s, wearing olive drab uniform, helmet, holding binoculars, no face paint or markings."
   },
   "shots": [
    {
@@ -15,21 +16,20 @@
      "owl"
     ],
     "seconds": 3.2,
-    "still": "Close-up of the owl sitting on a weathered stone ledge in the Forbidden City courtyard, looking straight into the camera with intense orange-amber eyes, soft ambient daylight.",
-    "move": "Static shot, slight breathing movement.",
-    "line": "Officials avoided his eyes completely.",
+    "still": "Close-up of the owl sitting on a weathered stone ledge at dusk, looking straight into the camera, sharp focus on eyes and feathers.",
+    "move": "Static shot, slight wind ruffling feathers.",
+    "line": "Libya lost one tenth of its army.",
     "show": 2.0
    },
    {
     "name": "s2",
     "kind": "action",
     "characters": [
-     "puyi",
-     "prince_chun"
+     "chad_soldier_1"
     ],
     "seconds": 4.05,
-    "still": "Extreme close-up of a small hand gripping Prince Chun's sleeve tightly, yellow silk fabric wrinkling under the force.",
-    "move": "Camera pulls back and rises rapidly from the hand to reveal Puyi screaming and struggling in his father's arms as they walk through the palace gates.",
+    "still": "Extreme close-up of hands gripping the steering wheel of a Toyota pickup truck, dusty interior.",
+    "move": "Camera pulls back rapidly and rises, revealing the truck speeding across the arid desert landscape towards a distant base, maintaining vertical framing.",
     "line": "",
     "show": 4.05,
     "ends_on": "s4"
@@ -41,21 +41,22 @@
      "owl"
     ],
     "seconds": 2.6,
-    "still": "Close-up of the owl on the same stone ledge, head tilted slightly, background blurred with palace architecture.",
-    "move": "Static shot.",
-    "line": "Kowtows filled the hall.",
+    "still": "Close-up of the owl sitting on the same stone ledge at dusk, looking straight into the camera.",
+    "move": "Static shot, slight head tilt.",
+    "line": "Trucks brought the surprise.",
     "show": 0
    },
    {
     "name": "s4",
     "kind": "quiet",
     "characters": [
-     "puyi",
-     "prince_chun"
+     "chad_soldier_1",
+     "fanti_commander",
+     "libyans_group"
     ],
     "seconds": 2.55,
-    "still": "Wide vertical shot in the Hall of Supreme Harmony, Prince Chun standing centrally holding the crying toddler Puyi, surrounded by kneeling officials and empty throne.",
-    "move": "Static camera, slight push-in as Puyi’s crying subsides into confused silence, highlighting the isolation of the child amidst the grand ceremony.",
+    "still": "Wide shot of the FANT commander standing beside a Toyota technical with mounted weapons, observing the scene, Libyan garrison visible in background. In the middle of the picture, seen full length: Chadian soldier, male, 20s, wearing olive drab uniform, helmet, tactical vest, no face paint or markings.",
+    "move": "Static wide shot, focusing on the contrast between the mobile Chadian force and the stationary Libyan position.",
     "line": "",
     "show": 1.75
    },
@@ -66,23 +67,22 @@
      "owl"
     ],
     "seconds": 2.3,
-    "still": "Close-up of the owl on the stone ledge, looking solemnly into the camera as dusk light fades.",
+    "still": "Close-up of the owl sitting on the same stone ledge at dusk, looking straight into the camera.",
     "move": "Static shot.",
-    "line": "He wielded absolute power.",
+    "line": "They vanished in the dust.",
     "show": 2.2
    }
   ],
-  "description": "The last emperor of China ascended the throne at age two, crying for his nanny instead of bowing to his subjects. A glimpse into the tragic childhood of Puyi.",
+  "description": "The 1987 Toyota War saw Chadian forces use modified pickup trucks to defeat Libyan troops in Northern Chad. A historic moment of asymmetric warfare defined by mobility and strategy.",
   "used_sources": [
    "S1"
   ],
   "tags": [
-   "Puyi",
-   "Last Emperor",
-   "Qing Dynasty",
-   "Chinese History",
-   "Forbidden City",
-   "Owlmanac"
+   "Toyota War",
+   "Chadian-Libyan War",
+   "Military History",
+   "1987",
+   "Photoreal Film"
   ],
   "connected": true,
   "aspect": "9:16",
@@ -94,24 +94,24 @@
    "voice": "a warm, deep, unhurried British male narrator's voice"
   },
   "idea": {
-   "title": "The Emperor's Crown",
-   "logline": "A young boy sits on a throne alone in a vast, empty hall, the camera zooming out to show the weight of 2,000 years of dynastic rule ending silently as he steps down.",
-   "why_viral": "Powerful visual metaphor for the end of an era, melancholic and majestic, strong historical significance.",
+   "title": "The Toyotastrophe",
+   "logline": "Toyota pickup trucks, modified with anti-aircraft guns, dominate a battlefield against Libyan forces.",
+   "why_viral": "Unexpected military hardware; the image of civilian trucks as war machines is visually striking and ironic.",
    "search_terms": [
-    "Puyi"
+    "Toyota War"
    ],
-   "event": "Puyi"
+   "event": "Toyota War"
   },
-  "score": 7.2
+  "score": 6.0
  },
  "sources": [
   {
-   "title": "Puyi",
-   "url": "https://en.wikipedia.org/wiki/Puyi"
+   "title": "Toyota War",
+   "url": "https://en.wikipedia.org/wiki/Toyota_War"
   },
   {
-   "title": "Family of Puyi",
-   "url": "https://en.wikipedia.org/wiki/Family_of_Puyi"
+   "title": "Chadian–Libyan War",
+   "url": "https://en.wikipedia.org/wiki/Chadian%E2%80%93Libyan_War"
   }
  ]
 }
