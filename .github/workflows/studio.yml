@@ -5,6 +5,9 @@ on:
   # schedule paused 2026-12-22 until the owl format is tested; turn back on by removing the '#' on the next two lines
   # schedule:
   #   - cron: "0 1,9,17 * * *"
+  push:                       # start a run without the website: change run_now.txt and push
+    paths:
+      - run_now.txt
   workflow_dispatch:
     inputs:
       channel:
