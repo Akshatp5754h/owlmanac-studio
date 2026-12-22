@@ -37,7 +37,7 @@ jobs:
       - name: Install
         run: |
           sudo apt-get install -y -qq fonts-dejavu-core > /dev/null
-          pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -q torch torchvision --index-url https://download.pytorch.org/whl/cpu   # matching pair; a PyPI torchvision broke spandrel (torchvision::nms)
           pip install -q -r requirements.txt
           pip install -q llama-cpp-python --extra-index-url https://abetlen.github.io/llama-cpp-python/whl/cpu || echo "local LLM unavailable"
       - name: Make videos

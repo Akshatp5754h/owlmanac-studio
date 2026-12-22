@@ -20,10 +20,12 @@ def ltx_move(s):
     line = (s.get("line") or "").strip().strip('"')
     if s["kind"] == "speech" and line:
         if f'"{line}"'.lower() not in pic.lower():
-            pic += f' Right at the start the speaker says aloud: "{line}"'
+            voice = re.sub(r'"[^"]*"', "", audio).strip(" .,;:")[:80]     # e.g. "a deep strained voice, 30s old"
+            pic += f' Right at the start the speaker says aloud{", in " + voice if voice else ""}: "{line}"'
         pic += " Clear natural lip movement for each word, then the mouth closes."
-        audio = re.sub(r'"[^"]*"', "", audio).strip(" .,;:")      # the words live in the picture part only
-        audio = f"{audio + '. ' if audio else ''}The clear spoken voice, nothing else spoken. No music."
+        # Run #5: LTX read the LLM's voice description aloud ("Audio, a deep strained voice 30s old"). The voice is described in
+        # the picture part ("says in a ... voice"), so the Audio part for speech is fixed, short and wordless.
+        audio = "Only that one spoken line, quiet natural room sound. No music."
     else:
         audio = f"{audio + '. ' if audio else ''}No speech, no music."
     return f"{pic} {SAME} Audio: {audio}"

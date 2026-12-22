@@ -54,9 +54,12 @@ def score_take(video, shot):
     s = face; said = ""
     if shot.get("line"):
         said = heard(video)
-        m = difflib.SequenceMatcher(None, _words(shot["line"]), _words(said)).ratio()
-        if m < 0.6: return -1, r, said                       # the line is not clearly spoken
-        s += m
+        want, got = _words(shot["line"]), _words(said)
+        sm = difflib.SequenceMatcher(None, want, got)
+        hit = sum(b.size for b in sm.get_matching_blocks())
+        if hit < 0.7 * len(want): return -1, r, said           # the line is not clearly spoken
+        if len(got) - hit > max(2, len(want) // 2): return -1, r, said   # extra words spoken (e.g. the prompt read aloud)
+        s += hit / max(len(want), len(got))
     return s, r, said
 
 def best_takes(cfg, takes):
