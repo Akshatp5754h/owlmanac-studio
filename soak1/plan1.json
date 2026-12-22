@@ -1,10 +1,12 @@
 {
  "plan": {
-  "title": "The White City Hidden in Honduran Jungle",
-  "look": "Photorealistic 9:16 vertical portrait, cinematic lighting, high texture detail on stone and foliage, earthy color palette of moss green and limestone white.",
+  "title": "The Dancing Plague of 1518: Strasbourg's Fatal Rhythm",
+  "look": "Hyper-realistic 16th century European street photography, 35mm lens, overcast natural light, desaturated earth tones with muted browns and greys, high texture detail on cobblestones and linen fabrics.",
   "characters": {
    "owl": "a real great horned owl with tall feathered ear tufts, large orange-amber eyes, a grey hooked beak, mottled brown, cream and black feathers, photographed like a wildlife film, no clothes, no spectacles",
-   "explorer": "Male, 30s, weathered face, wearing tattered khaki field shirt and faded cargo pants, no visible tattoos or scars."
+   "dancer_1": "Frau Troffea, 40s, pale skin, dark hair pulled back simply, wearing a coarse brown woolen dress and simple leather shoes.",
+   "crowd_1": "30s, male, strong build, roughspun tunic, sweating profusely.",
+   "crowd_2": "50s, female, hunched posture, grey shawl, eyes vacant and expressionless."
   },
   "shots": [
    {
@@ -14,20 +16,20 @@
      "owl"
     ],
     "seconds": 3.2,
-    "still": "Close-up of the owl perched on a mossy stone ledge in dense Honduran jungle, soft dappled light filtering through canopy.",
-    "move": "Static camera, shallow depth of field focusing on owl's amber eyes.",
-    "line": "A city of white stone vanished in the rainforest.",
+    "still": "Close-up portrait of the owl perched on a rough stone ledge in Strasbourg, facing directly into the camera lens, eyes sharp and amber, background blurred grey stone.",
+    "move": "Static shot, slight focus pull from feathers to eyes.",
+    "line": "They danced until their feet bled in 1518.",
     "show": 2.0
    },
    {
     "name": "s2",
     "kind": "action",
     "characters": [
-     "explorer"
+     "dancer_1"
     ],
     "seconds": 4.05,
-    "still": "Extreme close-up of a hand brushing thick green moss off a smooth white stone wall.",
-    "move": "Camera pulls back and rises steadily as the hand sweeps left, revealing more of the moss-covered white stone wall and the explorer's face looking up in shock.",
+    "still": "Extreme close-up of Frau Troffea’s bare foot striking a wet cobblestone in Strasbourg, dust kicking up from the impact.",
+    "move": "Camera pulls back rapidly and rises, revealing her convulsive leg movements as she dances uncontrollably on the narrow street, no cuts.",
     "line": "",
     "show": 4.05,
     "ends_on": "s4"
@@ -39,20 +41,22 @@
      "owl"
     ],
     "seconds": 2.6,
-    "still": "Close-up of the owl in same jungle setting, eyes sharp and alert.",
-    "move": "Static camera, focus on owl.",
-    "line": "LiDAR saw what eyes could not.",
+    "still": "Close-up portrait of the owl in the same position, head tilted slightly, watching intently.",
+    "move": "Static shot, subtle ambient movement in background.",
+    "line": "One woman started it all.",
     "show": 0
    },
    {
     "name": "s4",
     "kind": "quiet",
     "characters": [
-     "explorer"
+     "dancer_1",
+     "crowd_1",
+     "crowd_2"
     ],
     "seconds": 2.55,
-    "still": "Wide vertical frame of the explorer standing amidst massive, moss-covered white stone structures and walls in the jungle clearing.",
-    "move": "Slow push-in on the explorer as he stands still, looking around at the hidden Pre-Columbian city.",
+    "still": "Wide shot of the Strasbourg street, cobblestones wet, dozens of people swaying and thrashing violently in a trance-like state, light is flat and grey.",
+    "move": "Slow pan across the crowd, showing exhaustion and sweat, focusing on Frau Troffea leading the movement with vacant eyes.",
     "line": "",
     "show": 1.75
    },
@@ -63,23 +67,23 @@
      "owl"
     ],
     "seconds": 2.3,
-    "still": "Close-up of the owl on the stone ledge, golden hour light hitting its feathers.",
-    "move": "Static camera, slight blink from owl.",
-    "line": "Debate continues.",
+    "still": "Close-up portrait of the owl in the same position, looking solemnly into the lens.",
+    "move": "Static shot, slight wind movement on feathers.",
+    "line": "Their fate remains unknown.",
     "show": 2.2
    }
   ],
-  "description": "LiDAR mapping uncovered large Pre-Columbian settlements beneath the Honduran rainforest. Archaeological findings have sparked both acclaim and ongoing debate.",
+  "description": "In July 1518, Strasbourg was gripped by a mysterious dancing plague where hundreds danced uncontrollably for days. Historians remain divided over whether this epidemic claimed any lives.",
   "used_sources": [
-   "S1"
+   "S1",
+   "S2"
   ],
   "tags": [
-   "Ciudad Blanca",
-   "Honduras",
-   "LiDAR",
-   "Archaeology",
-   "Lost City",
-   "Pre-Columbian"
+   "Dancing Plague 1518",
+   "Strasbourg History",
+   "Mass Hysteria",
+   "Historical Mystery",
+   "Owlmanac"
   ],
   "connected": true,
   "aspect": "9:16",
@@ -91,23 +95,24 @@
    "voice": "a warm, deep, unhurried British male narrator's voice"
   },
   "idea": {
-   "title": "The Lost City of the Monkey God",
-   "logline": "A lone explorer in Honduras stumbles upon a massive, moss-covered stone city hidden deep in the jungle, defying all maps.",
-   "why_viral": "Visual spectacle of a lost civilization matches high-interest 'lost city' tropes and mystery.",
+   "title": "The Dancing Plague of 1518",
+   "logline": "A woman steps into the street in Strasbourg and begins to convulse with an irresistible rhythm, joining dozens of others in a silent, exhausting ballet that defies medical explanation.",
+   "why_viral": "Visually bizarre and hypnotic, the image of people dancing to their own demise is inherently unsettling and curiosity-sp",
    "search_terms": [
-    "Lost City of the Monkey God"
+    "Dancing plague of 1518"
    ],
-   "event": "La Ciudad Blanca"
-  }
+   "event": "Dancing plague of 1518"
+  },
+  "score": 7.2
  },
  "sources": [
   {
-   "title": "La Ciudad Blanca",
-   "url": "https://en.wikipedia.org/wiki/La_Ciudad_Blanca"
+   "title": "Dancing plague of 1518",
+   "url": "https://en.wikipedia.org/wiki/Dancing_plague_of_1518"
   },
   {
-   "title": "Eva García Sáenz de Urturi",
-   "url": "https://en.wikipedia.org/wiki/Eva_Garc%C3%ADa_S%C3%A1enz_de_Urturi"
+   "title": "Dancing mania",
+   "url": "https://en.wikipedia.org/wiki/Dancing_mania"
   }
  ]
 }

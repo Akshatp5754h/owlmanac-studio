@@ -4,41 +4,149 @@ Mem:              15           1          12           0           2          14
 Swap:              2           0           2
 [   0.0 min] === Owlmanac: video 1
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-[   0.0 min] writer ready: Qwen3.6-35B-A3B-UD-Q2_K_XL.gguf (2s)
-[   1.6 min] writer 90s (read 421 new words at 26/s, wrote 616 at 8/s)
-[   2.3 min] writer 47s (read 421 new words at 25/s, wrote 253 at 8/s)
-[   2.3 min] guard The 38-Day Siege of the Brazilian Fort True Fits niche of little-known historical moments and fits criteria
-[   2.3 min] guard The Japanese Race Against a Volcano True Historical event from 1888, fits niche and criteria
-[   2.3 min] guard The British Invention That Saved Ships True Historical invention story, fits niche and criteria
-[   2.3 min] guard The Andean Survivor's Last Trek False Involves real living people (survivors of 1971 crash)
-[   2.3 min] guard The First Flight Over the Spanish Pyrenees True Historical aviation milestone, fits niche and criteria
-[   2.3 min] guard The West African Tsunami That Toppled Forts True Historical natural disaster event, fits niche and criteria
-[   2.4 min] research The 38-Day Siege of the Brazilian Fort -> ['Siege of Mozambique (1607)', 'Siege of Syriam (1607)']
-[   5.9 min] writer 206s (read 2518 new words at 28/s, wrote 864 at 7/s)
-[   7.8 min] writer 117s (read 1738 new words at 28/s, wrote 412 at 8/s)
-[   7.8 min] factcheck {'title': '"The 40-Day Siege of Mozambique Fortress" is contradicted; the sources say: The 1607 Siege of Mozambique was an armed encounter... After a six-month campaign, the Dutch withdrew.', 'description': '"In 1607, a tiny Portuguese garrison held off the powerful Dutch East India Company fleet for over a month." is contradicted; the sources say: After a six-month campaign, the Dutch withdrew.', 's1': '"One hundred men held this fortress alone." is contradicted; the sources say: having only 60 soldiers, 60 resident Portuguese militiamen and a number of slave auxiliaries'}
-[   8.3 min] writer 27s (read 378 new words at 26/s, wrote 101 at 8/s)
-[   8.3 min] repaired {'title': 'Siege of Mozambique 1607', 'description': 'Dutch VOC forces besieged the Portuguese fortress for six months. The defenders held out until the Dutch withdrew.', 's1': 'Sixty soldiers defended this fortress.'}
-[   8.9 min] writer 38s (read 310 new words at 25/s, wrote 192 at 7/s)
-[   8.9 min] factcheck passed
-[   8.9 min] plan Siege of Mozambique 1607 ['speech', 'action', 'speech', 'quiet', 'speech']
-[   0.0 min] === Owlmanac: video 1
-Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-[   0.0 min] writer ready: Qwen3.6-35B-A3B-UD-Q2_K_XL.gguf (2s)
-[   1.4 min] writer 83s (read 425 new words at 26/s, wrote 543 at 8/s)
-[   2.0 min] writer 36s (read 383 new words at 25/s, wrote 163 at 8/s)
-[   2.0 min] guard The Lost City of the Monkey God True Fits niche of lost civilizations and historical mysteries
-[   2.0 min] guard The Christmas Truce of 1914 True Historical moment fitting the cinematic history theme
-[   2.0 min] guard The Dancing Plague of 1518 True Little-known historical event suitable for storytelling
-[   2.0 min] guard The Year Without a Summer True Historical climate event fits lost moments category
-[   2.0 min] guard The Emu War True Historical legend/event fits the niche criteria
-[   2.0 min] guard The Great Stink True Historical invention moment fits the niche criteria
-[   2.1 min] research The Lost City of the Monkey God -> ['La Ciudad Blanca', 'Eva García Sáenz de Urturi']
-[   5.9 min] writer 227s (read 3168 new words at 27/s, wrote 801 at 7/s)
-[   8.1 min] writer 133s (read 2333 new words at 28/s, wrote 370 at 7/s)
-[   8.1 min] factcheck {'description': '"Discover how LiDAR technology revealed the hidden Pre-Columbian city of Ciudad Blanca in Honduras\' rainforest, challenging long-held archaeological doubts about" is contradicted; the sources say: The lidar mapping revealed not one but two large settlements... expedition archaeologists determined was in fact a Pre-Columbian city. This work has also been met with both acclaim and criticism.', 's5': '"The legend was real." is contradicted; the sources say: most professional archaeologists doubt that it refers to any one actual settlement... references to the legendary White City cannot be proven to refer to any single place.'}
-[   8.5 min] writer 27s (read 398 new words at 25/s, wrote 86 at 8/s)
-[   8.5 min] repaired {'description': 'LiDAR mapping uncovered large Pre-Columbian settlements beneath the Honduran rainforest. Archaeological findings have sparked both acclaim and ongoing debate.', 's5': 'Debate continues.'}
-[   9.1 min] writer 34s (read 372 new words at 24/s, wrote 144 at 8/s)
-[   9.1 min] factcheck passed
-[   9.1 min] plan The White City Hidden in Honduran Jungle ['speech', 'action', 'speech', 'quiet', 'speech']
+[   1.2 min] writer ready: Qwen3.6-35B-A3B-UD-Q2_K_XL.gguf (72s)
+[   2.6 min] writer 81s (read 430 new words at 45/s, wrote 725 at 10/s)
+[   3.2 min] writer 39s (read 505 new words at 46/s, wrote 285 at 10/s)
+[   3.2 min] guard The Dancing Plague of 1518 True Fits niche: historical event, cinematic potential, no modern politics or gore.
+[   3.2 min] guard The Great Stink of London True Fits niche: historical event, cinematic potential, no modern politics or gore.
+[   3.2 min] guard The Man Who Saved the Shakespeare First Folio True Fits niche: historical anecdote, cinematic potential, no modern politics or gore.
+[   3.2 min] guard The Exploding Tree of New Jersey False Violates niche: focuses on a bizarre natural phenomenon rather than human history, civilizations, or
+[   3.2 min] guard The Phantom Time Hypothesis Event: The Coronation of Henry VII False Violates niche: promotes pseudoscience (Phantom Time Hypothesis) which contradicts factual historica
+[   3.2 min] guard The Year Without a Summer True Fits niche: historical event, cinematic potential, no modern politics or gore.
+[   3.3 min] research The Dancing Plague of 1518 -> ['Dancing plague of 1518', 'Dancing mania']
+[   4.0 min] writer 43s (read 1965 new words at 48/s, wrote 22 at 10/s)
+[   4.0 min] article True Dancing plague of 1518 in Strasbourg
+[   6.2 min] writer 131s (read 1627 new words at 45/s, wrote 867 at 9/s)
+[   7.2 min] writer 62s (read 923 new words at 46/s, wrote 390 at 9/s)
+[   7.2 min] factcheck {'description': '"This short film explores the terrifying historical event through the lens of the Owlmanac owl, revealing how a single woman\'s convulsive start led to a fatal ep" is invented; the sources say: Frau Troffea had started dancing... baffled physicians and authorities alike', 's5': '"They danced until they died." is contradicted; the sources say: There is controversy concerning the number of deaths, but the total is unknown... There do not appear to be any sources related to the events that make note of any fatalities.'}
+[   7.6 min] writer 27s (read 725 new words at 43/s, wrote 99 at 10/s)
+[   7.6 min] repaired {'description': 'In July 1518, Strasbourg was gripped by a mysterious dancing plague where hundreds danced uncontrollably for days. Historians remain divided over whether this epidemic claimed any lives.', 's5': 'Their fate remains unknown.'}
+[   8.1 min] writer 28s (read 491 new words at 45/s, wrote 164 at 10/s)
+[   8.1 min] factcheck passed
+[   8.9 min] writer 45s (read 572 new words at 42/s, wrote 294 at 9/s)
+[   9.1 min] writer 11s (read 292 new words at 37/s, wrote 37 at 10/s)
+[   9.1 min] lines They danced until their feet bled in 1518. / One woman started it all. / Their fate remains unknown. | editor: Version 5 uses active voice, specific imagery (bleeding feet), and a clear narrative arc in under 10 seconds.
+[   9.3 min] writer 17s (read 438 new words at 43/s, wrote 71 at 10/s)
+[   9.3 min] review 7.2 ok {'fault': "The description explicitly states the owl is the storyteller but provides no visual or auditory cue for the owl's presence, creating a disconnect between the intended narrator and the described footage.", 'one_story': True, 'good_english': True, 'hook': 8, 'clear': 7, 'ending': 6}
+[   9.3 min] story 1 7.2 The Dancing Plague of 1518: Strasbourg's Fatal Rhythm
+[   9.4 min] research The Great Stink of London -> ['Great Stink', 'Joseph Bazalgette']
+[  10.2 min] writer 45s (read 2046 new words at 48/s, wrote 20 at 10/s)
+[  10.2 min] article True Great Stink of 1858
+[  12.4 min] writer 136s (read 1627 new words at 45/s, wrote 890 at 9/s)
+[  12.8 min] writer 20s (read 598 new words at 42/s, wrote 53 at 9/s)
+[  12.8 min] repaired {'s5': 'Bazalgette saved millions.'}
+[  13.6 min] writer 52s (read 785 new words at 43/s, wrote 311 at 9/s)
+[  13.6 min] factcheck {'description': '"In July 1858, the Great Stink forced Parliament to suspend business as the Thames became a sewer." is invented; the sources say: nothing', 's5': '"Bazalgette saved millions." is invented; the sources say: saved more lives than the efforts of any other Victorian official'}
+[  14.0 min] writer 21s (read 295 new words at 37/s, wrote 119 at 9/s)
+[  14.0 min] repaired {'description': "The Thames reeked with untreated waste during the 1858 heatwave. Joseph Bazalgette's sewer system ended the cholera outbreaks.", 's5': 'Bazalgette saved millions.'}
+[  14.4 min] writer 28s (read 329 new words at 39/s, wrote 181 at 9/s)
+[  14.4 min] factcheck {'s5': '"Bazalgette saved millions." is invented; the sources say: his actions are thought to have saved more lives than the efforts of any other Victorian official'}
+[  14.7 min] writer 14s (read 241 new words at 36/s, wrote 68 at 9/s)
+[  14.7 min] repaired {'s5': 'Bazalgette saved the most lives.'}
+[  14.9 min] writer 14s (read 293 new words at 38/s, wrote 56 at 9/s)
+[  14.9 min] factcheck {'s5': '"Bazalgette saved the most lives." is contradicted; the sources say: his actions are thought to have saved more lives than the efforts of any other Victorian official'}
+[  15.1 min] writer 12s (read 246 new words at 36/s, wrote 54 at 9/s)
+[  15.1 min] repaired {'s5': 'Victorian hero indeed'}
+[  15.3 min] writer 14s (read 287 new words at 38/s, wrote 63 at 10/s)
+[  15.3 min] factcheck passed
+[  16.0 min] writer 41s (read 421 new words at 43/s, wrote 290 at 9/s)
+[  16.2 min] writer 10s (read 299 new words at 37/s, wrote 21 at 10/s)
+[  16.2 min] lines Twenty thousand lives depended on it. / Sewers carried effluent away. / The stench stopped. | editor: high stakes, clear cause-effect, strong ending
+[  16.7 min] writer 30s (read 660 new words at 42/s, wrote 131 at 9/s)
+[  16.7 min] factcheck {'s1': '"Twenty thousand lives depended on it." is invented; the sources say: nothing'}
+[  16.9 min] writer 12s (read 275 new words at 36/s, wrote 42 at 10/s)
+[  16.9 min] lines Cesspits leaked poisonous gases upward. / Engineer built interconnecting tubes. / Death retreated. | editor: Version 2 offers the clearest cause-and-effect narrative with strong active verbs and a definitive resolution, making it instantly understandable and compelling
+[  17.3 min] writer 25s (read 515 new words at 45/s, wrote 130 at 9/s)
+[  17.3 min] factcheck {'s3': '"Engineer built interconnecting tubes." is contradicted; the sources say: interconnecting sewers'}
+[  17.6 min] writer 19s (read 434 new words at 42/s, wrote 88 at 10/s)
+[  17.6 min] review 3.8 REJECTED {'fault': "The visual narrative is historically inaccurate and confusing; the 'lime-soaked curtain' in Parliament windows is a specific detail for the Great Stink but does not visually convey the Thames as a sewer or the scale of the crisis, and the '", 'one_story': False, 'good_english': True, 'hook': 4, 'clear': 3, 'ending': 4}
+[  17.6 min] script rejected The visual narrative is historically inaccurate and confusing; the 'lime-soaked curtain' in Parliament windows is a specific detail for the Great Stink but does not visually convey the Thames as a sewer or the scale of the crisis, and the '
+[  20.0 min] writer 139s (read 1334 new words at 43/s, wrote 957 at 9/s)
+[  20.3 min] writer 23s (read 311 new words at 38/s, wrote 135 at 9/s)
+[  20.3 min] repaired {'s1': 'The Thames became an open sewer.', 's5': 'Nine million lives saved today.'}
+[  21.3 min] writer 61s (read 797 new words at 43/s, wrote 379 at 9/s)
+[  21.3 min] factcheck {'s5': '"Nine million lives saved today." is contradicted; the sources say: servicing a city that has grown to a population of over nine million'}
+[  21.6 min] writer 13s (read 253 new words at 36/s, wrote 57 at 9/s)
+[  21.6 min] repaired {'s5': 'Serving nine million people.'}
+[  21.8 min] writer 14s (read 305 new words at 39/s, wrote 56 at 9/s)
+[  21.8 min] factcheck passed
+[  22.6 min] writer 46s (read 501 new words at 45/s, wrote 313 at 9/s)
+[  22.8 min] writer 12s (read 326 new words at 37/s, wrote 33 at 9/s)
+[  22.8 min] lines The Thames became an open sewer. / Engineer Bazalgette built a subterranean miracle. / Serving nine million people. | editor: Strongest narrative arc with clear cause-and-effect; ends on a definitive, satisfying resolution.
+[  23.1 min] writer 20s (read 514 new words at 43/s, wrote 78 at 10/s)
+[  23.1 min] review 4.8 REJECTED {'fault': "The visual metaphor of the lime-soaked curtain is confusing and does not clearly convey the 'open sewer' or 'Great Stink' concept; it feels arbitrary and disconnected from the historical reality of the Thames.", 'one_story': False, 'good_english': True, 'hook': 4, 'clear': 6, 'ending': 5}
+[  23.1 min] script rejected The visual metaphor of the lime-soaked curtain is confusing and does not clearly convey the 'open sewer' or 'Great Stink' concept; it feels arbitrary and disconnected from the historical reality of the Thames.
+[  23.2 min] research The Man Who Saved the Shakespeare First Folio -> ['John Heminges and Henry Condell Memorial']
+[  23.5 min] writer 15s (read 555 new words at 43/s, wrote 23 at 9/s)
+[  23.5 min] article False Memorial to Heminges and Condell
+[  24.1 min] research The Year Without a Summer -> ['Year Without a Summer', '1815 eruption of Mount Tambora']
+[  24.9 min] writer 45s (read 2006 new words at 48/s, wrote 24 at 9/s)
+[  24.9 min] article True Year Without a Summer 1816
+[  27.1 min] writer 133s (read 1627 new words at 43/s, wrote 828 at 9/s)
+[  27.4 min] writer 20s (read 590 new words at 40/s, wrote 42 at 9/s)
+[  27.4 min] repaired {'s5': 'A frozen world.'}
+[  28.5 min] writer 65s (read 766 new words at 42/s, wrote 419 at 9/s)
+[  28.5 min] factcheck {'description': '"In 1816, a volcanic winter brought snow to New England in July." is contradicted; the sources say: Summer temperatures in Europe that year were the coldest... In the eastern United States... unusual cold and frost throughout the summer months. Crops failed in regions such as New England', 's1': '"Snow fell in July across the land" is contradicted; the sources say: nothing'}
+[  28.9 min] writer 21s (read 340 new words at 38/s, wrote 111 at 9/s)
+[  28.9 min] repaired {'description': 'The 1815 eruption of Mount Tambora triggered a global volcanic winter in 1816. Unprecedented cold and frost devastated crops across Europe and North America.', 's1': 'Frost covered fields during midsummer days'}
+[  29.4 min] writer 30s (read 369 new words at 39/s, wrote 182 at 9/s)
+[  29.4 min] factcheck passed
+[  30.1 min] writer 41s (read 428 new words at 42/s, wrote 280 at 9/s)
+[  30.2 min] writer 10s (read 268 new words at 34/s, wrote 18 at 10/s)
+[  30.2 min] lines Snow fell on green leaves in July / Tambora swallowed the sun / Winter never left | editor: Strongest imagery and narrative arc
+[  30.8 min] writer 36s (read 665 new words at 41/s, wrote 179 at 9/s)
+[  30.8 min] factcheck {'s1': '"Snow fell on green leaves in July" is contradicted; the sources say: Summer snowfall or otherwise mixed precipitation was reported in various locations in Jiangxi and Anhui. In Taiwan, snow was reported in Hsinchu and Miaoli', 's5': '"Winter never left" is contradicted; the sources say: Summer temperatures in Europe that year were the coldest of any on record between 1766 and 2000'}
+[  31.0 min] writer 11s (read 199 new words at 38/s, wrote 50 at 9/s)
+[  31.0 min] lines New England buried in snow / Eruption stole the heat / Ice held fast | editor: Version 2 uses strong active verbs ('buried', 'stole') and clear imagery ('New England buried in snow') that immediately conveys the scale and impact of the 181
+[  31.5 min] writer 29s (read 514 new words at 44/s, wrote 158 at 9/s)
+[  31.5 min] factcheck {'s1': '"New England buried in snow" is invented; the sources say: Summer snowfall or otherwise mixed precipitation was reported in various locations in Jiangxi and Anhui. In Taiwan, snow was reported in Hsinchu and Miaoli'}
+[  31.8 min] writer 18s (read 407 new words at 39/s, wrote 68 at 9/s)
+[  31.8 min] review 6.0 ok {'fault': 'The prompt specifies an owl as the storyteller but provides no visual or audio cue for the owl, creating a disconnect between the intended narrator and the described visuals.', 'one_story': True, 'good_english': True, 'hook': 6, 'clear': 7, 'ending': 5}
+[  31.8 min] story 2 6.0 Snow in July: The Year Without a Summer
+[  33.0 min] writer 71s (read 388 new words at 43/s, wrote 565 at 9/s)
+[  33.4 min] writer 28s (read 393 new words at 39/s, wrote 169 at 10/s)
+[  33.4 min] guard The Dog That Saved Antarctica True Fits niche of historic moments and fits constraints
+[  33.4 min] guard The Messenger of the Champa True Fits niche of lost civilizations and historic legends
+[  33.4 min] guard The Lost City of the Jungle True Fits niche of lost civilisations and exploration
+[  33.4 min] guard The Caribbean Rescue True Fits niche of historic voyages and survival stories
+[  33.4 min] guard The Ghost Ship of Japan True Fits niche of historic legends and mysterious events
+[  33.4 min] guard The Prague Disaster True Fits niche of historic inventions and engineering moments
+[  33.5 min] research The Dog That Saved Antarctica -> ['Balto', 'Balto-Slavic languages']
+[  34.3 min] writer 48s (read 2055 new words at 46/s, wrote 32 at 9/s)
+[  34.3 min] article False Balto's role in the 1925 serum run to Nome, Alaska
+[  34.4 min] research The Messenger of the Champa -> ['Champa', 'Chams']
+[  35.2 min] writer 47s (read 2065 new words at 47/s, wrote 21 at 9/s)
+[  35.2 min] article False Champa kingdom history and culture
+[  35.2 min] research The Lost City of the Jungle -> ['Angkor Wat', 'Angkor']
+[  36.2 min] writer 60s (read 2115 new words at 38/s, wrote 20 at 6/s)
+[  36.2 min] article True Angkor Wat temple complex
+[  38.6 min] writer 142s (read 1627 new words at 41/s, wrote 762 at 7/s)
+[  38.9 min] writer 22s (read 609 new words at 38/s, wrote 49 at 9/s)
+[  38.9 min] repaired {'s5': 'His mausoleum stands eternal.'}
+[  40.0 min] writer 62s (read 777 new words at 40/s, wrote 334 at 8/s)
+[  40.0 min] factcheck {'s3': '"Suryavarman II chose the direction of death." is invented; the sources say: nothing'}
+[  40.2 min] writer 16s (read 254 new words at 34/s, wrote 71 at 8/s)
+[  40.2 min] repaired {'s3': 'Westward orientation signals his mausoleum.'}
+[  40.5 min] writer 16s (read 315 new words at 35/s, wrote 52 at 7/s)
+[  40.5 min] factcheck {'s3': '"Westward orientation signals his mausoleum." is contradicted; the sources say: Unlike most Angkorian temples, it is oriented toward the west.'}
+[  40.8 min] writer 16s (read 266 new words at 33/s, wrote 64 at 8/s)
+[  40.8 min] repaired {'s3': 'A westward orientation honors his memory.'}
+[  41.0 min] writer 15s (read 313 new words at 37/s, wrote 50 at 8/s)
+[  41.0 min] factcheck passed
+[  41.9 min] writer 50s (read 433 new words at 41/s, wrote 320 at 8/s)
+[  42.1 min] writer 17s (read 302 new words at 30/s, wrote 47 at 7/s)
+[  42.1 min] lines Most temples face east, but this one faces west. / A westward orientation honors his memory. / His mausoleum stands eternal. | editor: Version 3 offers the clearest hook with a direct contrast (east vs west), maintains perfect clarity for novices, avoids repetition, and ends with a strong, evoc
+[  42.6 min] writer 26s (read 432 new words at 33/s, wrote 76 at 6/s)
+[  42.6 min] review 5.2 REJECTED {'fault': 'The visual of a living King standing on the roof contradicts the premise that the temple is his mausoleum (a place for the dead), creating a logical inconsistency rather than a symbolic representation.', 'one_story': False, 'good_english': True, 'hook': 6, 'clear': 4, 'ending': 5}
+[  42.6 min] script rejected The visual of a living King standing on the roof contradicts the premise that the temple is his mausoleum (a place for the dead), creating a logical inconsistency rather than a symbolic representation.
+[  45.4 min] writer 168s (read 1323 new words at 36/s, wrote 838 at 6/s)
+[  46.7 min] writer 78s (read 529 new words at 29/s, wrote 338 at 6/s)
+[  46.7 min] factcheck passed
+[  47.6 min] writer 59s (read 438 new words at 28/s, wrote 300 at 7/s)
+[  48.0 min] writer 22s (read 314 new words at 20/s, wrote 32 at 5/s)
+[  48.0 min] lines A king built this for his dead body. / He never expected to live here. / Stone outlived the empire. | editor: Strongest hook, clear imagery, perfect grammar, cohesive narrative arc, powerful ending.
+[  48.7 min] writer 41s (read 450 new words at 26/s, wrote 89 at 4/s)
+[  48.7 min] review 4.8 REJECTED {'fault': "The voiceover 'A king built this for his dead body' is historically inaccurate and misleading; Suryavarman II commissioned Angkor Wat as a Hindu temple dedicated to Vishnu and as his mausoleum, but the phrasing reduces a complex religious, ", 'one_story': False, 'good_english': True, 'hook': 4, 'clear': 6, 'ending': 5}
+[  48.7 min] script rejected The voiceover 'A king built this for his dead body' is historically inaccurate and misleading; Suryavarman II commissioned Angkor Wat as a Hindu temple dedicated to Vishnu and as his mausoleum, but the phrasing reduces a complex religious, 
+[  48.7 min] best of 2 stories: 7.2 The Dancing Plague of 1518: Strasbourg's Fatal Rhythm
+[  48.7 min] plan The Dancing Plague of 1518: Strasbourg's Fatal Rhythm ['speech', 'action', 'speech', 'quiet', 'speech']
