@@ -1,0 +1,115 @@
+{
+ "plan": {
+  "title": "The Christmas Truce of 1914: When Enemies Became Brothers",
+  "look": "Photorealistic 1914 Western Front, cold desaturated blue-grey tones, high contrast chiarosc lighting from candlelight and muzzle flashes, 35mm lens, shallow depth of field.",
+  "characters": {
+   "owl": "a real great horned owl with tall feathered ear tufts, large orange-amber eyes, a grey hooked beak, mottled brown, cream and black feathers, photographed like a wildlife film, no clothes, no spectacles",
+   "soldier_1": "British Tommy, early 20s, pale face, short brown hair, wearing a khaki tunic, steel helmet (Brodie), and a thick woolen scarf. No markings on skin.",
+   "soldier_2": "German Landser, early 20s, fair complexion, short blond hair, wearing a grey-green tunic, pickelhaube helmet with fur cap, and a heavy greatcoat. No markings on skin."
+  },
+  "shots": [
+   {
+    "name": "s1",
+    "kind": "speech",
+    "characters": [
+     "owl"
+    ],
+    "seconds": 3.2,
+    "still": "Close-up of the owl perched on a muddy trench wall, snow falling lightly. Its orange-amber eyes stare directly into the camera. Cold blue twilight lighting.",
+    "move": "Static shot. The owl blinks once slowly.",
+    "line": "Unofficial ceasefires broke out around Christmas 1914.",
+    "show": 2.0
+   },
+   {
+    "name": "s2",
+    "kind": "action",
+    "characters": [
+     "soldier_1",
+     "soldier_2"
+    ],
+    "seconds": 4.05,
+    "still": "Extreme close-up of two pairs of muddy boots stepping out of opposing trenches simultaneously onto the same patch of frozen mud in no man's land.",
+    "move": "Camera pulls back and rises smoothly from the boots to reveal both soldiers standing face-to-face in the middle distance, extending hands for a handshake. The movement is continuous, ending just as they clasp hands.",
+    "line": "",
+    "show": 4.05,
+    "ends_on": "s4"
+   },
+   {
+    "name": "s3",
+    "kind": "speech",
+    "characters": [
+     "owl"
+    ],
+    "seconds": 2.6,
+    "still": "Same close-up of the owl on the trench wall, snow accumulating slightly more on its feathers. The background is dark and blurry.",
+    "move": "Static shot. The owl turns its head slightly to the left.",
+    "line": "One night, brotherhood silenced the war.",
+    "show": 0
+   },
+   {
+    "name": "s4",
+    "kind": "quiet",
+    "characters": [
+     "soldier_1",
+     "soldier_2"
+    ],
+    "seconds": 2.55,
+    "still": "Wide shot of the same frozen no man's land at night. Snow covers the ground. The handshake from s2 is visible in the foreground left, while in the mid-ground, groups of men are gathered around a makeshift football being passed between them. Candles are lit on the trench edges.",
+    "move": "Slow pan to the right, showing more soldiers mingling and singing, focusing on the shared humanity and quiet camaraderie under the starlight. No sudden movements.",
+    "line": "",
+    "show": 1.75
+   },
+   {
+    "name": "s5",
+    "kind": "speech",
+    "characters": [
+     "owl"
+    ],
+    "seconds": 2.3,
+    "still": "Close-up of the owl on the trench wall, looking somber. Snow falls heavier now.",
+    "move": "Static shot. The owl looks directly into the camera.",
+    "line": "Christmas peace ended quickly.",
+    "show": 2.2
+   }
+  ],
+  "description": "In December 1914, British and German soldiers crossed into no man's land to exchange gifts, sing carols, and play football. This rare moment of fraternization offers a glimpse of humanity amidst the brutality of the Western Front.",
+  "used_sources": [
+   "S1"
+  ],
+  "tags": [
+   "Christmas Truce 1914",
+   "WWI History",
+   "Soldiers",
+   "No Mans Land",
+   "Historical Moment"
+  ],
+  "connected": true,
+  "aspect": "9:16",
+  "host": {
+   "id": "owl",
+   "look": "a real great horned owl with tall feathered ear tufts, large orange-amber eyes, a grey hooked beak, mottled brown, cream and black feathers, photographed like a wildlife film, no clothes, no spectacles",
+   "role": "it sits on an old book, a ship's rail or a stone ledge at the scene of the story and looks straight into the camera",
+   "image": "https://raw.githubusercontent.com/Akshatp5754h/owlmanac-studio/main/brand/owl-host-clean.png",
+   "voice": "a warm, deep, unhurried British male narrator's voice"
+  },
+  "idea": {
+   "title": "The Man Who Stopped The War",
+   "logline": "A lone soldier stands unarmed in a frozen trench, holding up a hand to stop artillery fire, forcing his enemies to surrender by sheer will.",
+   "why_viral": "Visuals of a massive, silent standoff in deep snow with the Owlmanac owl watching from a snowy ledge create a powerful,怼",
+   "search_terms": [
+    "The Christmas truce"
+   ],
+   "event": "Christmas truce"
+  }
+ },
+ "sources": [
+  {
+   "title": "Christmas truce",
+   "url": "https://en.wikipedia.org/wiki/Christmas_truce"
+  },
+  {
+   "title": "2023 Russian Christmas truce proposal",
+   "url": "https://en.wikipedia.org/wiki/2023_Russian_Christmas_truce_proposal"
+  }
+ ]
+}

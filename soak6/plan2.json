@@ -1,0 +1,117 @@
+{
+ "plan": {
+  "title": "The Cats That Saved Egypt's Fall",
+  "look": "Photoreal cinematic, vertical 9:16, ancient Egyptian and Persian military attire, warm golden hour light, sharp focus on faces and textures.",
+  "characters": {
+   "owl": "a real great horned owl with tall feathered ear tufts, large orange-amber eyes, a grey hooked beak, mottled brown, cream and black feathers, photographed like a wildlife film, no clothes, no spectacles",
+   "egyptian_soldier": "Young Egyptian man, bronze skin, short dark hair, linen kilt, bronze chest plate, holding a bow",
+   "persian_warrior": "Persian soldier, tanned skin, trimmed beard, bronze helmet with cheek guards, heavy cloak, carrying spear and shield"
+  },
+  "shots": [
+   {
+    "name": "s1",
+    "kind": "speech",
+    "characters": [
+     "owl"
+    ],
+    "seconds": 3.2,
+    "still": "Close-up of the owl perched on a cracked stone ledge against a blurred desert background, looking straight into camera, dramatic side lighting.",
+    "move": "Static shot, slight wind rustling feathers.",
+    "line": "Persians marched with sacred cats forward.",
+    "show": 2.0
+   },
+   {
+    "name": "s2",
+    "kind": "action",
+    "characters": [
+     "egyptian_soldier"
+    ],
+    "seconds": 4.05,
+    "still": "Extreme close-up of the Egyptian soldier's eye, tense and fearful, reflecting firelight.",
+    "move": "Camera pulls back rapidly to reveal the soldier standing on the battlefield line, bow raised but trembling, as a shadow passes over him.",
+    "line": "",
+    "show": 4.05,
+    "ends_on": "s4"
+   },
+   {
+    "name": "s3",
+    "kind": "speech",
+    "characters": [
+     "owl"
+    ],
+    "seconds": 2.6,
+    "still": "Close-up of the owl perched on the same stone ledge, head tilted slightly, intense gaze.",
+    "move": "Static shot.",
+    "line": "Persians carried gods to war.",
+    "show": 0
+   },
+   {
+    "name": "s4",
+    "kind": "quiet",
+    "characters": [
+     "egyptian_soldier",
+     "persian_warrior"
+    ],
+    "seconds": 2.55,
+    "still": "Wide shot of the battlefield near Pelusium, the Egyptian soldier in foreground, Persian lines in distance, hazy atmosphere.",
+    "move": "Slow pan right to show a small cat walking calmly between the Egyptian soldiers, who lower their bows in awe and fear; the Egyptian soldier stares at the animal, paralyzed.",
+    "line": "",
+    "show": 1.75
+   },
+   {
+    "name": "s5",
+    "kind": "speech",
+    "characters": [
+     "owl"
+    ],
+    "seconds": 2.3,
+    "still": "Close-up of the owl perched on the stone ledge, eyes narrowed, serious expression.",
+    "move": "Static shot.",
+    "line": "Faith cost them the throne.",
+    "show": 2.2
+   }
+  ],
+  "description": "Polyaenus attributes the capture of Pelusium to Cambyses II using sacred cats in battle. This legendary stratagem highlights how religious reverence influenced the Egyptian defense.",
+  "used_sources": [
+   "S1"
+  ],
+  "tags": [
+   "Battle of Pelusium",
+   "Cambyses II",
+   "Ancient Egypt",
+   "Achaemenid Empire",
+   "Herodotus",
+   "Bastet",
+   "Polyaenus",
+   "Historical Legends"
+  ],
+  "connected": true,
+  "aspect": "9:16",
+  "host": {
+   "id": "owl",
+   "look": "a real great horned owl with tall feathered ear tufts, large orange-amber eyes, a grey hooked beak, mottled brown, cream and black feathers, photographed like a wildlife film, no clothes, no spectacles",
+   "role": "it sits on an old book, a ship's rail or a stone ledge at the scene of the story and looks straight into the camera",
+   "image": "https://raw.githubusercontent.com/Akshatp5754h/owlmanac-studio/main/brand/owl-host-clean.png",
+   "voice": "a warm, deep, unhurried British male narrator's voice"
+  },
+  "idea": {
+   "title": "The Silent War of the Cats",
+   "logline": "A Persian army stands frozen in terror as a swarm of wild cats descends from the hills, their eyes glowing in the moonlight.",
+   "why_viral": "Absurd historical fact meets high-stakes horror imagery; highly shareable due to its bizarre nature.",
+   "search_terms": [
+    "Battle of Pelusium"
+   ],
+   "event": "Battle of Pelusium"
+  }
+ },
+ "sources": [
+  {
+   "title": "Battle of Pelusium",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Pelusium"
+  },
+  {
+   "title": "Pelusium",
+   "url": "https://en.wikipedia.org/wiki/Pelusium"
+  }
+ ]
+}
