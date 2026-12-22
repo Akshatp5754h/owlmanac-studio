@@ -1,13 +1,12 @@
 {
  "plan": {
-  "title": "The Soldier of Three Armies",
-  "look": "Cinematic 9:16 vertical portrait, desaturated cold tones, high contrast snow, shallow depth of field, historical documentary aesthetic",
+  "title": "Zwingli's Sausage Rebellion in Zurich",
+  "look": "16th century photorealism, candlelit interior, warm amber and deep shadow tones, 85mm lens portrait.",
   "characters": {
    "owl": "a real great horned owl with tall feathered ear tufts, large orange-amber eyes, a grey hooked beak, mottled brown, cream and black feathers, photographed like a wildlife film, no clothes, no spectacles",
-   "soldier": "Young East Asian male, clean-shaven, intense fearful eyes, wearing simple dark winter clothing",
-   "soldier_japanese": "Same young man, wearing Imperial Japanese Army khaki uniform with cap",
-   "soldier_soviet": "Same young man, wearing Soviet Red Army wool coat and ushanka hat",
-   "soldier_german": "Same young man, wearing German Wehrmacht field grey uniform"
+   "froschauer": "Christoph Froschauer, 40s, clean-shaven, wearing a dark wool tunic and cap, exhausted expression.",
+   "zwingli": "Huldrych Zwingli, 30s, clean-shaven, wearing black clerical robes with a white collar.",
+   "workers": "Swiss workers, rough linen shirts and breeches, tired and huddled."
   },
   "shots": [
    {
@@ -17,22 +16,21 @@
      "owl"
     ],
     "seconds": 3.2,
-    "still": "Close-up of the owl perched on a snowy stone ledge, looking straight into the camera, soft ambient daylight, shallow depth of field blurring the snow behind.",
-    "move": "Slight head tilt, eyes blinking slowly, camera static.",
-    "line": "Antony Beevor included the tale in his book.",
+    "still": "Close-up of the owl perched on a stone ledge at dusk, looking directly into the camera with intense orange-amber eyes.",
+    "move": "Static shot, slight breathing movement from the owl.",
+    "line": "Zwingli defended eating meat during Lent",
     "show": 2.0
    },
    {
     "name": "s2",
     "kind": "action",
     "characters": [
-     "soldier_japanese",
-     "soldier_soviet",
-     "soldier_german"
+     "froschauer",
+     "workers"
     ],
     "seconds": 4.05,
-    "still": "Extreme close-up of a prisoner of war processing photo showing an unidentified man in Wehrmacht attire with Asian features.",
-    "move": "Camera holds steady on the grainy black and white image, then slowly zooms in to emphasize the ambiguity of his identity.",
+    "still": "Extreme close-up of a hand holding a sharp smoked hard sausage, smoke rising.",
+    "move": "Camera pulls back smoothly and rises, revealing Christoph Froschauer standing exhausted next to his workers at a table, the sausage still visible in the foreground.",
     "line": "",
     "show": 4.05,
     "ends_on": "s4"
@@ -44,22 +42,22 @@
      "owl"
     ],
     "seconds": 2.6,
-    "still": "Same close-up of the owl on the snowy stone ledge, looking straight into the camera.",
-    "move": "Owl turns head slightly, watching the story unfold, camera static.",
-    "line": "He cited no sources.",
+    "still": "Close-up of the owl perched on a stone ledge at dusk, looking directly into the camera with intense orange-amber eyes.",
+    "move": "Static shot, slight head tilt.",
+    "line": "His friend was arrested for it",
     "show": 0
    },
    {
     "name": "s4",
     "kind": "quiet",
     "characters": [
-     "soldier_japanese",
-     "soldier_soviet",
-     "soldier_german"
+     "froschauer",
+     "workers",
+     "zwingli"
     ],
     "seconds": 2.55,
-    "still": "Close-up of an unidentified man in Wehrmacht attire being processed as a prisoner of war. In the middle of the picture, seen full length: Same young man, wearing Imperial Japanese Army khaki uniform with cap In the middle of the picture, seen full length: Same young man, wearing Soviet Red Army wool coat and ushanka hat In the middle of the picture, seen full length: Same young man, wearing German Wehrmacht field grey uniform",
-    "move": "Camera holds static on the subject's face, focusing on his Asian features and helmet, dissolving into static.",
+    "still": "Static wide shot of a modest dining hall interior. In the center, Christoph Froschauer and several dignitaries sit at a long wooden table. On the table are slices of sharp smoked hard sausage and Swiss Fasnachtskiechli. In the middle of the picture, seen full length: Swiss workers, rough linen shirts and breeches, tired and huddled.",
+    "move": "Subtle pan across the table showing the food and the faces of the guests, including Zwingli, who is present but not eating.",
     "line": "",
     "show": 1.75
    },
@@ -70,24 +68,22 @@
      "owl"
     ],
     "seconds": 2.3,
-    "still": "Same close-up of the owl on the snowy stone ledge, looking straight into the camera.",
-    "move": "Owl blinks slowly, ending the film, camera static.",
-    "line": "It remains unverified.",
+    "still": "Close-up of the owl perched on a stone ledge at dusk, looking directly into the camera with intense orange-amber eyes.",
+    "move": "Static shot, slight eye blink.",
+    "line": "The pastor won public support",
     "show": 2.2
    }
   ],
-  "description": "A photorealistic reconstruction of the purported story of Yang Kyoungjong, who served in three different armies. Based on historical accounts and unverified testimonies from D-Day captures.",
+  "description": "In 1522, Ulrich Zwingli defended eating sausages during Lent to show fasting is voluntary, which sparked the Swiss Reformation. His friend Christoph Froschauer faced arrest, but the pastor avoided punishment.",
   "used_sources": [
-   "S1",
-   "S2"
+   "S1"
   ],
   "tags": [
-   "Yang Kyoungjong",
-   "WWII History",
-   "D-Day",
-   "Historical Mystery",
-   "Photoreal Film",
-   "Owlmanac"
+   "Swiss Reformation",
+   "Zurich History",
+   "Ulrich Zwingli",
+   "16th Century",
+   "Historical Events"
   ],
   "connected": true,
   "aspect": "9:16",
@@ -99,24 +95,30 @@
    "voice": "a warm, deep, unhurried British male narrator's voice"
   },
   "idea": {
-   "title": "The Soldier of Three Armies",
-   "logline": "A soldier in the snow stands frozen as three ghostly uniforms (Imperial Japanese, Red Army, Wehrmacht) flicker rapidly over his body, highlighting the tragic absurdity of being forced to fight for everyone.",
-   "why_viral": "Visually stunning 'morph' effect representing identity crisis. Humanizes a statistic with one shocking fact: served in 3",
+   "title": "The Sausage Schism",
+   "logline": "Zwingli defended eating sausages during Lent in 1522 to show fasting is voluntary, which sparked the Swiss Reformation.",
+   "why_viral": "Religious tension mixed with mundane food; relatable holiday diet struggles amplified to historical extremes.",
    "search_terms": [
-    "Yang Kyoungjong"
+    "Affair of the Sausages"
    ],
-   "event": "Yang Kyoungjong"
+   "event": "Affair of the Sausages",
+   "lines": {
+    "s1": "Zwingli defended eating meat during Lent",
+    "s3": "His friend was arrested for it",
+    "s5": "The pastor won public support"
+   },
+   "points": 8.3
   },
-  "score": 7.2
+  "score": 8.3
  },
  "sources": [
   {
-   "title": "Yang Kyoungjong",
-   "url": "https://en.wikipedia.org/wiki/Yang_Kyoungjong"
+   "title": "Affair of the Sausages",
+   "url": "https://en.wikipedia.org/wiki/Affair_of_the_Sausages"
   },
   {
-   "title": "The Second World War (book)",
-   "url": "https://en.wikipedia.org/wiki/The_Second_World_War_%28book%29"
+   "title": "Zollikon",
+   "url": "https://en.wikipedia.org/wiki/Zollikon"
   }
  ]
 }
