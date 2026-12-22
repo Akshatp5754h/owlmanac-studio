@@ -42,12 +42,13 @@ def stop():
     if _srv: _srv.terminate(); _srv.wait(30); _srv = None
     for f in (DIR / "model").rglob("*.gguf") if not os.environ.get("KEEP_LLM") else (): f.unlink()
 
-def ask(system, user, temp=0.7, max_tokens=3000):
+def ask(system, user, temp=0.7, max_tokens=2200, schema=None):
     for attempt in range(3):
         try:
             _start(); t = time.time()
             r = _call("/v1/chat/completions", {"messages": [{"role": "system", "content": system}, {"role": "user", "content": user}], "temperature": temp,
-                      "max_tokens": max_tokens, "seed": random.randint(1, 2**31 - 1), "cache_prompt": True, "response_format": {"type": "json_object"},
+                      "max_tokens": max_tokens, "seed": random.randint(1, 2**31 - 1), "cache_prompt": True, "response_format": {"type": "json_schema", "json_schema": {"name": "answer", "schema": schema}} if schema else {"type": "json_object"},
+                      "repeat_penalty": 1.05,
                       "chat_template_kwargs": {"enable_thinking": False, "reasoning_effort": "low"}})
             m = r["choices"][0]["message"]; k = r.get("timings", {})
             log(f"writer {time.time() - t:.0f}s (read {k.get('prompt_n', '?')} new words at {k.get('prompt_per_second', 0):.0f}/s, wrote {k.get('predicted_n', '?')} at {k.get('predicted_per_second', 0):.0f}/s)")
@@ -56,11 +57,12 @@ def ask(system, user, temp=0.7, max_tokens=3000):
             log(f"writer failed: {e!r}"[:600]); time.sleep(5)
     raise RuntimeError("no text AI available")
 
-def ask_json(system, user, temp=0.7, tries=3):
-    """Asks for JSON and retries until it parses."""
+def ask_json(system, user, temp=0.7, tries=3, schema=None, max_tokens=2200):
+    """Asks for JSON. The schema fixes its exact shape and length: without it the model once wrote on and on until its limit, three times (run #7).
+    A failed answer is asked again a little warmer, because the same settings would give the same loop."""
     sys2 = system + "\nAnswer with ONE valid JSON object only. No markdown, no comments."
     for i in range(tries):
-        m = re.search(r"\{.*\}", ask(sys2, user, temp), flags=re.S)
+        m = re.search(r"\{.*\}", ask(sys2, user, temp + 0.3 * i, max_tokens, schema), flags=re.S)
         if m:
             try: return json.loads(m.group(0))
             except json.JSONDecodeError as e: log("writer gave broken JSON", str(e)[:80])

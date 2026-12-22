@@ -19,6 +19,15 @@ FILM_RULES = """Rules for shots (learned the hard way, follow exactly):
   "Audio: ..." with the sounds and the exact spoken line in double quotes for speech shots.
 """
 
+TXT, YES = {"type": "string"}, {"type": "boolean"}
+def _obj(**k): return {"type": "object", "properties": k, "required": list(k), "additionalProperties": False}
+def _arr(x, lo=0, hi=8): return {"type": "array", "items": x, "minItems": lo, "maxItems": hi}
+def _script_schema(host):
+    shot = _obj(name=TXT, kind={"type": "string", "enum": ["speech", "action", "quiet"]}, characters=_arr(TXT, 0, 3), seconds={"type": "number"}, still=TXT, move=TXT, line=TXT)
+    s = _obj(title=TXT, look=TXT, characters={"type": "object", "additionalProperties": TXT}, shots=_arr(shot, 5 if host else 3, 5 if host else 4), description=TXT, used_sources=_arr(TXT, 0, 3), tags=_arr(TXT, 1, 8))
+    if host: s["properties"]["connected"] = YES; s["required"].append("connected")
+    return s
+
 def ideas(ch, history, n=8):
     past = "\n".join(f"- {h['title']}{' [' + h['event'] + ']' if h.get('event') else ''} ({h.get('views', '?')} views)" for h in history[-60:]) or "none yet"
     trend = research.youtube_top(ch["niche"][:80])
@@ -34,7 +43,7 @@ Our past videos and their views (learn what works, never repeat a story):
 What gets views in this niche on YouTube this month:
 {trend_txt}
 {real}Propose {n} new film ideas of {ch.get('length_s', 10)} seconds each. Each: a gripping single moment, one emotion, visually spectacular, filmable with 1-2 characters.
-JSON: {{"ideas": [{{"title": "...", "logline": "...", "why_viral": "...", "search_terms": ["..."]}}]}}""", temp=0.9)
+JSON: {{"ideas": [{{"title": "...", "logline": "...", "why_viral": "...", "search_terms": ["..."]}}]}}""", temp=0.9, schema=_obj(ideas=_arr(_obj(title=TXT, logline=TXT, why_viral=TXT, search_terms=_arr(TXT, 1, 3)), n, n)))
     return r.get("ideas", [])
 
 def guard(ch, idea_list):
@@ -42,7 +51,8 @@ def guard(ch, idea_list):
     r = ask_json("You check that video ideas fit a YouTube channel's niche. Be strict.",
         f"""Niche: {ch['niche']}\nNever allowed: {ch.get('never')}\nIdeas:
 """ + "\n".join(f"{i + 1}. {x['title']}: {x['logline']}" for i, x in enumerate(idea_list)) + """
-JSON: {"verdicts": [{"idea": 1, "fits": true or false, "reason": "a few words"}]}""", temp=0.0)
+JSON: {"verdicts": [{"idea": 1, "fits": true or false, "reason": "a few words"}]}""", temp=0.0, max_tokens=900,
+        schema=_obj(verdicts=_arr(_obj(idea={"type": "integer"}, fits=YES, reason={"type": "string", "maxLength": 120}), len(idea_list), len(idea_list))))
     ok = {v.get("idea"): v for v in r.get("verdicts", []) if isinstance(v, dict)}
     for i, x in enumerate(idea_list): log("guard", x["title"], bool(ok.get(i + 1, {}).get("fits")), str(ok.get(i + 1, {}).get("reason", "no verdict"))[:100])
     return [x for i, x in enumerate(idea_list) if ok.get(i + 1, {}).get("fits") is True]
@@ -51,7 +61,7 @@ DESK = "You are the writing desk of a channel that makes short photoreal films. 
 
 def _sources(sources):
     """Always first and always identical, so the AI reads it once for all tries and checks of one idea."""
-    return "SOURCES:\n" + ("\n\n".join(f"[S{i + 1}] {s['title']} ({s['url']})\n{s['text'][:3000]}" for i, s in enumerate(sources)) or "none") + "\n\n"
+    return "SOURCES:\n" + ("\n\n".join(f"[S{i + 1}] {s['title']} ({s['url']})\n{s['text'][:(4500, 1800, 1200)[min(i, 2)]]}" for i, s in enumerate(sources)) or "none") + "\n\n"
 
 def script(ch, idea, sources, problem=None):
     facts = ch.get("research") == "facts"
@@ -82,7 +92,7 @@ JSON: {{"title": "YouTube title, max 60 characters, curiosity hook, no clickbait
    "still": "...", "move": "... Audio: ...", "line": "exact spoken words or empty"}}],
 {' "connected": true,' if h else ""}
  "description": "2-3 sentences for the YouTube description",
- "used_sources": ["S1"], "tags": ["..."]}}""", temp=0.8)
+ "used_sources": ["S1"], "tags": ["..."]}}""", temp=0.8, schema=_script_schema(h))
 
 def factcheck(ch, plan, sources):
     if ch.get("research") != "facts": return True, "story channel"
@@ -92,31 +102,34 @@ def factcheck(ch, plan, sources):
     r = ask_json(DESK, _sources(sources) + f"""TASK: check this film against the sources above.
 FILM: {film}
 Fail it if a statement in the title, narration or description, or an event, name, date or relationship, is wrong, contradicts the sources or is not supported by them.
-Do NOT fail it for: the narrator (an owl, a fictional storyteller, that is intended), camera, light, weather, faces, clothes, gestures or small staging details the sources do not mention, or for shortening the story.
-JSON: {{"pass": true or false, "problems": ["the wrong statement and what the sources say instead"]}}""", temp=0.0)
+Do NOT fail it for: the narrator (an owl, a fictional storyteller, that is intended), camera, light, weather, faces, clothes, gestures or small staging details the sources do not mention, for shortening the story, or for other words with the same meaning. Only a clear error counts: something the sources say differently, or an invented fact.
+JSON: {{"pass": true or false, "problems": ["the wrong statement and what the sources say instead"]}}""", temp=0.0, max_tokens=500,
+        schema=_obj(problems=_arr({"type": "string", "maxLength": 260}, 0, 3), **{"pass": YES}))
     log("factcheck", r.get("pass"), r.get("problems")); return r.get("pass") is True, r.get("problems")
 
-def plan_video(ch, history):
-    """Returns (plan, sources) or (None, reason)."""
+def plan_video(ch, history, rounds=2):
+    """Returns (plan, sources) or (None, reason). No single bad answer of the AI may end the run: it costs one try, then one idea."""
     told = {str(x).lower() for h in history for x in (h["title"], h.get("event")) if x}; event = lambda x: str((x.get("search_terms") or [x.get("title")])[0])
-    for idea in guard(ch, [x for x in ideas(ch, history) if x.get("title") and x.get("logline") and x["title"].lower() not in told and event(x).lower() not in told]):
-        idea["event"] = event(idea)                               # one event is told once, whatever the title
-        facts = ch.get("research") == "facts"; sources = research.gather(idea["title"], idea.get("search_terms", [])) if facts else []
-        if facts and not sources: log("no source, next idea"); continue
-        why = None
-        for attempt in range(3):
-            try: plan = _tidy(script(ch, idea, sources, why))
-            except Exception as e: why = "the answer did not have the asked JSON shape"; log("script unusable:", repr(e)[:150]); continue
-            plan["aspect"] = ch.get("aspect", "16:9")
-            if ch.get("host"):                                   # fixed brand look and picture, never the LLM's
-                plan.setdefault("characters", {})[ch["host"]["id"]] = ch["host"]["look"]; plan["host"] = ch["host"]
-                _shape(plan, ch.get("length_s", 10))
-            why = _problem(plan)                                 # instant check first, the slow fact check only for a usable script
-            if not why:
-                ok, bad = factcheck(ch, plan, sources)
-                if ok: plan["idea"] = idea; return plan, sources
-                why = f"{bad}"[:600]
-            log("script rejected", why)
+    for _ in range(rounds):                                      # a second list of ideas if none of the first survives
+        try: todo = guard(ch, [x for x in ideas(ch, history) if x.get("title") and x.get("logline") and x["title"].lower() not in told and event(x).lower() not in told])
+        except Exception as e: log("no usable ideas:", repr(e)[:150]); continue
+        for idea in todo:
+            idea["event"] = event(idea); told.add(event(idea).lower())   # one event is told once, whatever the title
+            facts = ch.get("research") == "facts"; sources = research.gather(idea["title"], idea.get("search_terms", [])) if facts else []
+            if facts and not sources: log("no source, next idea"); continue
+            why = None
+            for attempt in range(3):
+                try:
+                    plan = _tidy(script(ch, idea, sources, why)); plan["aspect"] = ch.get("aspect", "16:9")
+                    if ch.get("host"):                           # fixed brand look and picture, never the LLM's
+                        plan["characters"][ch["host"]["id"]] = ch["host"]["look"]; plan["host"] = ch["host"]; _shape(plan, ch.get("length_s", 10))
+                    why = _problem(plan)                         # instant check first, the slow fact check only for a usable script
+                    if not why:
+                        ok, bad = factcheck(ch, plan, sources)
+                        if ok: plan["idea"] = idea; return plan, sources
+                        why = f"{bad}"[:600]
+                    log("script rejected", why)
+                except Exception as e: log("try failed:", repr(e)[:200]); why = None
     return None, "no idea passed the niche guard, research and fact check"
 
 MOVE = 4.05      # seconds of the camera move inside the story: 65 Wan frames (3 s was too rushed for a real move), all of them used so it arrives exactly on the next picture

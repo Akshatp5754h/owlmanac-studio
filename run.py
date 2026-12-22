@@ -20,6 +20,7 @@ def one_video(slug, ch, state, dry):
     if plan is None: log("no video:", sources); return False
     key = f"{slug[:8]}{datetime.datetime.utcnow():%m%d%H%M}".lower().replace("_", "")
     work = WORK / slug / key; save_json(work / "plan.json", {"plan": plan, "sources": [{k: s[k] for k in ("title", "url")} for s in sources]})
+    save_json(ROOT / "state" / "last_plan.json", plan)             # readable without a GitHub login
     log("plan", plan["title"], [s["kind"] for s in plan["shots"]])
     if dry: return True
     cfg, takes = film.make(plan, key, ch.get("prefix", "owlmanac"), work)
@@ -46,6 +47,7 @@ def one_video(slug, ch, state, dry):
 
 def main():
     a = sys.argv[1:]; only = a[a.index("--channel") + 1] if "--channel" in a else None; dry = "--dry" in a
+    failed = []
     for slug, ch in channels(only):
         sp = ROOT / "state" / f"{slug}.json"; state = load_json(sp, {})
         try:
@@ -57,11 +59,13 @@ def main():
             except Exception as e: log("statistics skipped:", repr(e)[:200])     # never a reason to stop making films
             for n in range(ch.get("videos_per_run", 1)):
                 log(f"=== {ch['name']}: video {n + 1}")
-                one_video(slug, ch, state, dry)
+                if not one_video(slug, ch, state, dry): failed.append(slug)
         except Exception:
             log("ERROR in channel", slug, traceback.format_exc()[-2000:])
+            failed.append(slug)
         finally:
             save_json(sp, state)
+    if failed: sys.exit(1)                                        # GitHub shows the run as failed and emails the owner
 
 if __name__ == "__main__":
     main()
