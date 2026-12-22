@@ -1,5 +1,5 @@
 """Topic -> niche guard -> research -> script (shot list) -> fact check -> title/description.
-All steps use the free text AI chain in llm.py. A failed guard or fact check means no video."""
+All steps use our own free text AI (llm.py). A failed guard or fact check means no video."""
 import random
 from . import log
 from .llm import ask_json
@@ -23,6 +23,8 @@ def ideas(ch, history, n=8):
     past = "\n".join(f"- {h['title']} ({h.get('views', '?')} views)" for h in history[-25:]) or "none yet"
     trend = research.youtube_top(ch["niche"][:80])
     trend_txt = "\n".join(f"- {t['title']} ({t['views']} views)" for t in trend[:12]) or "not available"
+    real = ("Every idea must be ONE real, well-documented event or legend that has its own English Wikipedia article. Prefer surprising, little-known ones over famous ones. "
+            "The first search term is the exact title of that article.\n" if ch.get("research") == "facts" else "")
     r = ask_json("You are the showrunner of a YouTube channel that makes photoreal AI short films. You pick ideas that can go viral.",
         f"""Channel niche: {ch['niche']}
 Must: {ch.get('must')}
@@ -31,19 +33,27 @@ Our past videos and their views (learn what works, never repeat a story):
 {past}
 What gets views in this niche on YouTube this month:
 {trend_txt}
-Propose {n} new film ideas of {ch.get('length_s', 10)} seconds each. Each: a gripping single moment, one emotion, visually spectacular, filmable with 1-2 characters.
+{real}Propose {n} new film ideas of {ch.get('length_s', 10)} seconds each. Each: a gripping single moment, one emotion, visually spectacular, filmable with 1-2 characters.
 JSON: {{"ideas": [{{"title": "...", "logline": "...", "why_viral": "...", "search_terms": ["..."]}}]}}""", temp=0.9)
     return r.get("ideas", [])
 
-def guard(ch, idea):
-    """Niche guard: strict yes/no. Off-niche ideas never get made."""
-    r = ask_json("You check that a video idea fits a YouTube channel's niche. Be strict.",
-        f"""Niche: {ch['niche']}\nNever allowed: {ch.get('never')}\nIdea: {idea['title']}: {idea['logline']}
-JSON: {{"fits": true or false, "reason": "..."}}""", temp=0.0)
-    log("guard", idea["title"], r.get("fits"), r.get("reason", "")[:120]); return bool(r.get("fits"))
+def guard(ch, idea_list):
+    """Niche guard: strict yes/no for every idea, in one question. Off-niche ideas never get made."""
+    r = ask_json("You check that video ideas fit a YouTube channel's niche. Be strict.",
+        f"""Niche: {ch['niche']}\nNever allowed: {ch.get('never')}\nIdeas:
+""" + "\n".join(f"{i + 1}. {x['title']}: {x['logline']}" for i, x in enumerate(idea_list)) + """
+JSON: {"verdicts": [{"idea": 1, "fits": true or false, "reason": "a few words"}]}""", temp=0.0)
+    ok = {v.get("idea"): v for v in r.get("verdicts", []) if isinstance(v, dict)}
+    for i, x in enumerate(idea_list): log("guard", x["title"], bool(ok.get(i + 1, {}).get("fits")), str(ok.get(i + 1, {}).get("reason", "no verdict"))[:100])
+    return [x for i, x in enumerate(idea_list) if ok.get(i + 1, {}).get("fits") is True]
+
+DESK = "You are the writing desk of a channel that makes short photoreal films. You write shot lists and you check facts strictly."
+
+def _sources(sources):
+    """Always first and always identical, so the AI reads it once for all tries and checks of one idea."""
+    return "SOURCES:\n" + ("\n\n".join(f"[S{i + 1}] {s['title']} ({s['url']})\n{s['text'][:3000]}" for i, s in enumerate(sources)) or "none") + "\n\n"
 
 def script(ch, idea, sources, problem=None):
-    src = "\n\n".join(f"[S{i + 1}] {s['title']} ({s['url']})\n{s['text'][:3500]}" for i, s in enumerate(sources)) or "none"
     facts = ch.get("research") == "facts"
     rule = ("Only show events, names and details that the SOURCES support. Where sources disagree, follow the oldest primary text. "
             "Cite the source ids you used." if facts else "This is an original story: no real people, no factual claims.")
@@ -60,13 +70,11 @@ def script(ch, idea, sources, problem=None):
                  f"s2 is kind \"action\", s4 is kind \"quiet\". The three lines, read one after another, must tell one clear true story.")
     if ch.get("aspect") == "9:16": rule += "\nThe film is VERTICAL (9:16, for phones): every still is a tall portrait framing with the subject large and centred."
     if problem: rule += f"\nYour last version was rejected, fix this: {problem}"
-    return ask_json("You are a film director writing a shot list for a photoreal AI short film. " + FILM_RULES.format(shots="Exactly 5 shots, as described below." if h else f"3 or 4 shots, total {ch.get('length_s', 10)} seconds, each shot 2.0-3.5 s."),
+    return ask_json(DESK, _sources(sources) + "TASK: write the shot list for a photoreal AI short film from the sources above.\n" + FILM_RULES.format(shots="Exactly 5 shots, as described below." if h else f"3 or 4 shots, total {ch.get('length_s', 10)} seconds, each shot 2.0-3.5 s.") +
         f"""Channel niche: {ch['niche']}
 Must: {ch.get('must')}\nNever: {ch.get('never')}
 Idea: {idea['title']}: {idea['logline']}
 {rule}
-SOURCES:
-{src}
 JSON: {{"title": "YouTube title, max 60 characters, curiosity hook, no clickbait lies",
  "look": "one line of photographic style for every still (camera, lens, light, colour, era)",
  "characters": {{"id": "full look: age, ethnicity, face, hair, build, exact costume"}},
@@ -78,22 +86,22 @@ JSON: {{"title": "YouTube title, max 60 characters, curiosity hook, no clickbait
 
 def factcheck(ch, plan, sources):
     if ch.get("research") != "facts": return True, "story channel"
-    src = "\n\n".join(f"[S{i + 1}] {s['title']}\n{s['text'][:3500]}" for i, s in enumerate(sources))
-    r = ask_json("You are a strict fact checker for a channel about " + ch["niche"],
-        f"""Check this film against the SOURCES. Every shown event, name, relationship and spoken line must be supported or clearly be
-dramatisation of a supported event. Nothing may contradict the sources or be off-niche.
-FILM: {plan}
-SOURCES:\n{src}
-JSON: {{"pass": true or false, "problems": ["..."]}}""", temp=0.0)
-    log("factcheck", r.get("pass"), r.get("problems")); return bool(r.get("pass")), r.get("problems")
+    h = (plan.get("host") or {}).get("id"); sh = plan.get("shots", [])
+    film = {"title": plan.get("title"), "description": plan.get("description"), "people": {k: v for k, v in (plan.get("characters") or {}).items() if k != h},
+            "narration": [s["line"] for s in sh if s.get("line")], "pictures": [f"{s.get('still')} {s.get('move')}" for s in sh if h not in s.get("characters", [])]}
+    r = ask_json(DESK, _sources(sources) + f"""TASK: check this film against the sources above.
+FILM: {film}
+Fail it if a statement in the title, narration or description, or an event, name, date or relationship, is wrong, contradicts the sources or is not supported by them.
+Do NOT fail it for: the narrator (an owl, a fictional storyteller, that is intended), camera, light, weather, faces, clothes, gestures or small staging details the sources do not mention, or for shortening the story.
+JSON: {{"pass": true or false, "problems": ["the wrong statement and what the sources say instead"]}}""", temp=0.0)
+    log("factcheck", r.get("pass"), r.get("problems")); return r.get("pass") is True, r.get("problems")
 
 def plan_video(ch, history):
     """Returns (plan, sources) or (None, reason)."""
-    for idea in ideas(ch, history):
-        if any(idea["title"].lower() == h["title"].lower() for h in history): continue
-        if not guard(ch, idea): continue
-        sources = research.gather(idea["title"], idea.get("search_terms", [])) if ch.get("research") == "facts" else []
-        if ch.get("research") == "facts" and len(sources) < 2: log("too few sources, next idea"); continue
+    told = {h["title"].lower() for h in history}
+    for idea in guard(ch, [x for x in ideas(ch, history) if x.get("title") and x.get("logline") and x["title"].lower() not in told]):
+        facts = ch.get("research") == "facts"; sources = research.gather(idea["title"], idea.get("search_terms", [])) if facts else []
+        if facts and not sources: log("no source, next idea"); continue
         why = None
         for attempt in range(3):
             plan = script(ch, idea, sources, why)
@@ -101,10 +109,12 @@ def plan_video(ch, history):
             if ch.get("host"):                                   # fixed brand look and picture, never the LLM's
                 plan.setdefault("characters", {})[ch["host"]["id"]] = ch["host"]["look"]; plan["host"] = ch["host"]
                 _shape(plan, ch.get("length_s", 10))
-            ok, why = factcheck(ch, plan, sources)
-            bad = _problem(plan)
-            if ok and not bad: plan["idea"] = idea; return plan, sources
-            why = bad if ok else f"{why}"[:600]; log("script rejected", why)
+            why = _problem(plan)                                 # instant check first, the slow fact check only for a usable script
+            if not why:
+                ok, bad = factcheck(ch, plan, sources)
+                if ok: plan["idea"] = idea; return plan, sources
+                why = f"{bad}"[:600]
+            log("script rejected", why)
     return None, "no idea passed the niche guard, research and fact check"
 
 MOVE = 4.05      # seconds of the camera move inside the story: 65 Wan frames (3 s was too rushed for a real move), all of them used so it arrives exactly on the next picture

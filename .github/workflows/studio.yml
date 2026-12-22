@@ -36,19 +36,16 @@ jobs:
       - uses: actions/cache@v4
         with:
           path: /home/runner/.cache/huggingface
-          key: hf-${{ hashFiles('requirements.txt') }}
+          key: hf2-${{ hashFiles('requirements.txt') }}
       - name: Install
         run: |
           sudo apt-get install -y -qq fonts-dejavu-core > /dev/null
           pip install -q torch torchvision --index-url https://download.pytorch.org/whl/cpu   # matching pair; a PyPI torchvision broke spandrel (torchvision::nms)
           pip install -q -r requirements.txt
-          pip install -q llama-cpp-python --extra-index-url https://abetlen.github.io/llama-cpp-python/whl/cpu || echo "local LLM unavailable"
       - name: Make videos
         env:
           KAGGLE_TOKEN: ${{ secrets.KAGGLE_TOKEN }}
           KAGGLE_USER: ${{ secrets.KAGGLE_USER }}
-          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
           YT_TOKEN_OWLMANAC: ${{ secrets.YT_TOKEN_OWLMANAC }}
           YT_TOKEN_CHANNEL2: ${{ secrets.YT_TOKEN_CHANNEL2 }}

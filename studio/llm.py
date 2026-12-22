@@ -1,63 +1,67 @@
-"""Free text AI. Tries, in order: Groq free tier (GROQ_API_KEY), Gemini free tier (GEMINI_API_KEY),
-then a local open model on CPU (Qwen3-8B GGUF via llama.cpp, Apache 2.0): always free, never rate-limited."""
-import os, json, re, time, random, urllib.request
+"""Our own text AI: an open model (Apache 2.0) run by llama.cpp's server on the runner's CPU. No account, no key, no usage limit.
+Hosted services (Groq, Gemini, Claude, GPT) are left out on purpose: their free tiers have limits (owner's decision, 2026-12-22).
+The server keeps what it has read: when two questions start with the same text (the sources), that text is read only once."""
+import os, json, re, time, random, subprocess, tarfile, pathlib, urllib.request
 from . import log
 
-LOCAL_REPO = os.environ.get("LOCAL_LLM_REPO", "Qwen/Qwen3-8B-GGUF")
-LOCAL_FILE = os.environ.get("LOCAL_LLM_FILE", "Qwen3-8B-Q4_K_M.gguf")
-_local = None
+LLAMA = os.environ.get("LLAMA_BUILD", "b13604")          # pinned: a new build must not break an unattended run
+REPO = os.environ.get("LLM_REPO") or "ggml-org/gpt-oss-20b-GGUF"
+FILE = os.environ.get("LLM_FILE") or "gpt-oss-20b-MXFP4.gguf"
+DIR = pathlib.Path(os.environ.get("LLM_DIR", pathlib.Path.home() / "llm"))
+PORT = 8089
+_srv = None
 
-def _post(url, body, headers, timeout=180):
-    q = urllib.request.Request(url, data=json.dumps(body).encode(), headers={"Content-Type": "application/json", **headers})
+def _call(path, body=None, timeout=1800):
+    q = urllib.request.Request(f"http://127.0.0.1:{PORT}{path}", data=json.dumps(body).encode() if body else None, headers={"Content-Type": "application/json"})
     return json.loads(urllib.request.urlopen(q, timeout=timeout).read())
 
-def _groq(system, user, temp):
-    k = os.environ.get("GROQ_API_KEY")
-    if not k: return None
-    r = _post("https://api.groq.com/openai/v1/chat/completions",
-              {"model": os.environ.get("GROQ_MODEL", "openai/gpt-oss-120b"), "temperature": temp,
-               "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}]}, {"Authorization": "Bearer " + k})
-    return r["choices"][0]["message"]["content"]
+def _start():
+    global _srv
+    if _srv and _srv.poll() is None: return
+    t = time.time(); DIR.mkdir(parents=True, exist_ok=True); exe = next(DIR.rglob("llama-server"), None)
+    if exe is None:
+        tgz = DIR / "llama.tgz"
+        urllib.request.urlretrieve(f"https://github.com/ggml-org/llama.cpp/releases/download/{LLAMA}/llama-{LLAMA}-bin-ubuntu-x64.tar.gz", tgz)
+        with tarfile.open(tgz) as z: z.extractall(DIR / "bin", filter="data")
+        tgz.unlink(); exe = next(DIR.rglob("llama-server"))
+    from huggingface_hub import hf_hub_download
+    model = hf_hub_download(REPO, FILE, local_dir=DIR / "model")
+    out = open(DIR / "server.log", "w")
+    _srv = subprocess.Popen([str(exe), "-m", model, "-c", "12288", "-np", "1", "-t", str(os.cpu_count()), "--jinja", "--host", "127.0.0.1", "--port", str(PORT)],
+                            stdout=out, stderr=subprocess.STDOUT, env=dict(os.environ, LD_LIBRARY_PATH=str(exe.parent)))
+    for _ in range(300):
+        time.sleep(2)
+        if _srv.poll() is not None: break
+        try: _call("/health", timeout=5); log(f"writer ready: {FILE} ({time.time() - t:.0f}s)"); return
+        except Exception: pass
+    raise RuntimeError("the text AI did not start: " + (DIR / "server.log").read_text(errors="replace")[-800:])
 
-def _gemini(system, user, temp):
-    k = os.environ.get("GEMINI_API_KEY")
-    if not k: return None
-    m = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash")
-    r = _post(f"https://generativelanguage.googleapis.com/v1beta/models/{m}:generateContent", {
-        "systemInstruction": {"parts": [{"text": system}]}, "contents": [{"role": "user", "parts": [{"text": user}]}],
-        "generationConfig": {"temperature": temp}}, {"x-goog-api-key": k})
-    return r["candidates"][0]["content"]["parts"][0]["text"]
+def stop():
+    """Frees the memory and disk the model needs before the video work starts."""
+    global _srv
+    if _srv: _srv.terminate(); _srv.wait(30); _srv = None
+    for f in (DIR / "model").rglob("*.gguf") if not os.environ.get("KEEP_LLM") else (): f.unlink()
 
-def _localllm(system, user, temp):
-    global _local
-    if _local is None:
-        from huggingface_hub import hf_hub_download
-        from llama_cpp import Llama
-        p = hf_hub_download(LOCAL_REPO, LOCAL_FILE, cache_dir=os.environ.get("HF_HOME"))
-        _local = Llama(model_path=p, n_ctx=16384, n_threads=os.cpu_count(), verbose=False)
-    r = _local.create_chat_completion(messages=[{"role": "system", "content": system}, {"role": "user", "content": user + "\n/no_think"}],
-                                      temperature=temp, max_tokens=4096, seed=random.randint(1, 2**31 - 1))  # fixed default seed repeated ideas
-    return r["choices"][0]["message"]["content"]
-
-def ask(system, user, temp=0.7):
-    for name, fn in (("groq", _groq), ("gemini", _gemini), ("local", _localllm)):
-        for attempt in range(2):
-            try:
-                t = time.time(); out = fn(system, user, temp)
-                if out is None: break
-                out = re.sub(r"<think>.*?</think>", "", out, flags=re.S).strip()
-                log(f"llm {name} {time.time() - t:.0f}s"); return out
-            except Exception as e:
-                log(f"llm {name} failed: {e!r}"[:200]); time.sleep(10 * (attempt + 1))
+def ask(system, user, temp=0.7, max_tokens=3000):
+    for attempt in range(3):
+        try:
+            _start(); t = time.time()
+            r = _call("/v1/chat/completions", {"messages": [{"role": "system", "content": system}, {"role": "user", "content": user}], "temperature": temp,
+                      "max_tokens": max_tokens, "seed": random.randint(1, 2**31 - 1), "cache_prompt": True, "response_format": {"type": "json_object"},
+                      "chat_template_kwargs": {"enable_thinking": False, "reasoning_effort": "low"}})
+            m = r["choices"][0]["message"]; k = r.get("timings", {})
+            log(f"writer {time.time() - t:.0f}s (read {k.get('prompt_n', '?')} new words at {k.get('prompt_per_second', 0):.0f}/s, wrote {k.get('predicted_n', '?')} at {k.get('predicted_per_second', 0):.0f}/s)")
+            return re.sub(r"<think>.*?</think>", "", m.get("content") or "", flags=re.S).strip()
+        except Exception as e:
+            log(f"writer failed: {e!r}"[:600]); time.sleep(5)
     raise RuntimeError("no text AI available")
 
 def ask_json(system, user, temp=0.7, tries=3):
-    """Asks for JSON and repairs/retries until it parses."""
+    """Asks for JSON and retries until it parses."""
     sys2 = system + "\nAnswer with ONE valid JSON object only. No markdown, no comments."
     for i in range(tries):
-        out = ask(sys2, user, temp)
-        m = re.search(r"\{.*\}", out, flags=re.S)
+        m = re.search(r"\{.*\}", ask(sys2, user, temp), flags=re.S)
         if m:
             try: return json.loads(m.group(0))
-            except json.JSONDecodeError as e: user = user + f"\n\nYour last answer was not valid JSON ({e}). Return valid JSON only."
+            except json.JSONDecodeError as e: log("writer gave broken JSON", str(e)[:80])
     raise ValueError("text AI gave no valid JSON")

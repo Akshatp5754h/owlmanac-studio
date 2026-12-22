@@ -30,12 +30,12 @@ def wiki_text(title, site="en.wikipedia.org", chars=6000):
     except Exception as e: log("wiki text failed", title, repr(e)[:100]); text = ""
     return re.sub(r"\n{3,}", "\n\n", text)[:chars]
 
-def gather(topic, queries, max_sources=6):
-    """Returns a list of {title, url, text}. Searches Wikipedia, then Wikisource for primary texts."""
+def gather(topic, queries, max_sources=3):
+    """Returns a list of {title, url, text}: the event's own article first, then related ones. Few and relevant: the AI reads slowly."""
     out, seen = [], set()
-    for q in [topic] + list(queries):
+    for q in [str(x) for x in list(queries)[:3]] or [topic]:     # a catchy film title finds the wrong articles
         for site in ("en.wikipedia.org", "en.wikisource.org"):
-            for t in wiki_search(q, site, n=2):
+            for t in wiki_search(q, site, n=2 if site == "en.wikipedia.org" else 1):
                 if (site, t) in seen or len(out) >= max_sources or BAD_TITLE.search(t): continue   # no films/series/lists as sources
                 seen.add((site, t)); text = wiki_text(t, site)
                 if len(text) > 400:

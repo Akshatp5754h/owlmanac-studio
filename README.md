@@ -35,10 +35,8 @@ On kaggle.com > Settings > API, create a token. In the GitHub repository: Settin
 6. **Important:** YouTube keeps videos uploaded through a new, unaudited API project **private** until the project passes YouTube's free API compliance audit. Apply once with the "YouTube API Services - Audit and Quota Extension" form (search that name). Until it is approved, videos upload as private and you can switch them to public by hand.
 7. Optional: a free API key (Credentials > API key) saved as `YOUTUBE_API_KEY` lets the idea step see what is trending.
 
-### 4. Optional faster writing (free tiers)
-Without these the AI writer runs on the GitHub machine's CPU (free, slower). With them it is faster:
-- `GROQ_API_KEY` from console.groq.com (free tier)
-- `GEMINI_API_KEY` from aistudio.google.com (free tier; Google may use free-tier prompts to improve its products)
+### 4. The writer
+Nothing to set up. Scripts are written by a free open model that runs on the GitHub machine itself: no account, no key, no usage limit.
 
 ### 5. Start
 Actions tab > studio > Run workflow (tick "dry" first to see ideas and scripts without using GPU). After that it runs by itself.

@@ -1,0 +1,48 @@
+name: compare writers
+# Plans two films with each candidate model (no GPU, no upload) and saves logs and scripts to the branch "bench".
+on:
+  push:
+    paths:
+      - bench_now.txt
+permissions:
+  contents: write
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { name: gpt-oss-20b, repo: ggml-org/gpt-oss-20b-GGUF, file: gpt-oss-20b-MXFP4.gguf }
+          - { name: gemma-4-26b, repo: unsloth/gemma-4-26B-A4B-it-GGUF, file: gemma-4-26B-A4B-it-UD-Q3_K_M.gguf }
+          - { name: qwen3.6-35b, repo: unsloth/Qwen3.6-35B-A3B-GGUF, file: Qwen3.6-35B-A3B-UD-Q2_K_XL.gguf }
+          - { name: qwen3.5-9b, repo: unsloth/Qwen3.5-9B-GGUF, file: Qwen3.5-9B-Q4_K_M.gguf }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -q numpy opencv-python-headless pillow imageio-ffmpeg huggingface_hub
+      - name: Plan two films
+        env:
+          LLM_REPO: ${{ matrix.repo }}
+          LLM_FILE: ${{ matrix.file }}
+          KEEP_LLM: "1"
+          PYTHONUNBUFFERED: "1"
+        run: |
+          mkdir -p /tmp/out; nproc > /tmp/out/log.txt; free -g >> /tmp/out/log.txt
+          for i in 1 2; do timeout 1700 python run.py --dry --channel owlmanac 2>&1 | grep -v WARN >> /tmp/out/log.txt || true; done
+          i=0; for f in $(find work -name plan.json); do i=$((i+1)); cp $f /tmp/out/plan$i.json; done
+          tail -c 3000 ~/llm/server.log > /tmp/out/server_tail.txt || true
+      - name: Save to branch bench
+        if: always()
+        env:
+          NAME: ${{ matrix.name }}
+        run: |
+          git config user.name studio-bot; git config user.email studio-bot@users.noreply.github.com
+          for n in 1 2 3 4 5 6; do
+            rm -rf /tmp/b; git fetch -q origin bench && git worktree add -f /tmp/b origin/bench -B bench$n -q || { git worktree add -f --detach /tmp/b -q; (cd /tmp/b; git checkout -q --orphan bench$n; git rm -rfq .); }
+            (cd /tmp/b; rm -rf $NAME; mkdir -p $NAME; cp /tmp/out/* $NAME/; git add -A; git commit -qm "$NAME"; git push -q origin HEAD:bench) && break
+            git worktree remove -f /tmp/b; sleep $((RANDOM % 15 + 3))
+          done
