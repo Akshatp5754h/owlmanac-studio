@@ -1,0 +1,131 @@
+4
+               total        used        free      shared  buff/cache   available
+Mem:              15           1          12           0           2          14
+Swap:              2           0           2
+[   0.0 min] === Owlmanac: video 1
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[   1.2 min] writer ready: Qwen3.6-35B-A3B-UD-Q2_K_XL.gguf (69s)
+[   2.4 min] writer 77s (read 345 new words at 60/s, wrote 860 at 12/s)
+[   3.1 min] writer 41s (read 523 new words at 66/s, wrote 393 at 12/s)
+[   3.1 min] guard The Dancing Plague of 1518 True Fits niche: historical event, photoreal style, no modern politics or gore.
+[   3.1 min] guard The Immortal Regiment False Violates rule: features a real living person (General Feng Yuxiang).
+[   3.1 min] guard The Great Emu War True Fits niche: historical event, cinematic potential, no gore or modern politics.
+[   3.1 min] guard The Cadaver Synod False Violates rule: Cadaver Synod involves a corpse and likely graphic violence/gore elements.
+[   3.1 min] guard The Year Without a Summer False Violates rule: Krakatoa eruption occurred in 1883, not 1816 (Year Without Summer was due to Tambora)
+[   3.1 min] guard The Bronze Horseman False Violates rule: Bronze Horseman is a statue, not a buried noble; historical inaccuracy and fantasy el
+[   3.1 min] guard The Haunted Mill False Violates rule: Haunted mill is folklore/ghost story, not a documented historical moment or lost civi
+[   3.1 min] guard The Lost Colony True Fits niche: historical mystery, photoreal style, no modern politics or gore.
+[   3.2 min] research The Dancing Plague of 1518 -> ['Dancing plague of 1518', 'Dancing mania']
+[   5.4 min] writer 131s (read 2712 new words at 71/s, wrote 1025 at 11/s)
+[   5.4 min] script rejected the line of s5 has 6 words, it needs 2 to 5
+[   7.1 min] writer 100s (read 543 new words at 62/s, wrote 1004 at 11/s)
+[   7.1 min] script rejected the line of s1 has 10 words, it needs 4 to 9
+[   8.5 min] writer 85s (read 517 new words at 67/s, wrote 847 at 11/s)
+[   8.5 min] script rejected the line of s5 has 6 words, it needs 2 to 5
+[   8.6 min] research The Great Emu War -> ["Seven Years' War", 'NLE Choppa']
+[  10.6 min] writer 121s (read 2723 new words at 72/s, wrote 925 at 11/s)
+[  11.3 min] writer 41s (read 1948 new words at 73/s, wrote 163 at 11/s)
+[  11.3 min] factcheck False ["The narration states 'Ten Frenchmen fell that day', but the source says the ambush killed ten including commander Joseph Coulon de Jumonville. The film description implies Washington fired a single shot triggering the event, whereas the source describes it as:", "The narration claims 'War began with one fatal mistake', but the source states these were 'the first engagements' of the war, not that the war began with a single shot by Washington.", "The narration says 'Ten Frenchmen fell', but the source says 'killing ten, including commander Joseph Coulon de Jumonville'. The film description implies Washington fired the weapon that killed them, but the source says 'British colonial militia... ambushed a'"]
+[  11.3 min] script rejected ["The narration states 'Ten Frenchmen fell that day', but the source says the ambush killed ten including commander Joseph Coulon de Jumonville. The film description implies Washington fired a single shot triggering the event, whereas the source describes it as:", "The narration claims 'War began with one fatal mistake', but the source states these were 'the first engagements' of the war, not that the war began with a single shot by Washington.", "The narration says 'Ten Frenchmen fell', but the source says 'killing ten, including commander Joseph Coulon de Jumonville'. The film description im
+[  13.0 min] writer 102s (read 1423 new words at 68/s, wrote 894 at 11/s)
+[  13.0 min] script rejected the line of s5 has 6 words, it needs 2 to 5
+[  14.3 min] writer 77s (read 411 new words at 63/s, wrote 805 at 11/s)
+[  14.6 min] writer 17s (read 486 new words at 64/s, wrote 111 at 12/s)
+[  14.6 min] factcheck False ["The film description states the ambush at Jumonville Glen triggered the global Seven Years' War. Source S1 states these were 'the first engagements of what would become the worldwide Seven Years' War', but explicitly notes the war officially began in 1756 with", "The narration says 'Ten men died'. Source S1 states the ambush killed 'ten, including commander Joseph Coulon de Jumonville', which supports this number."]
+[  14.6 min] script rejected ["The film description states the ambush at Jumonville Glen triggered the global Seven Years' War. Source S1 states these were 'the first engagements of what would become the worldwide Seven Years' War', but explicitly notes the war officially began in 1756 with", "The narration says 'Ten men died'. Source S1 states the ambush killed 'ten, including commander Joseph Coulon de Jumonville', which supports this number."]
+[  14.6 min] research The Lost Colony -> ['Roanoke Colony']
+[  16.4 min] writer 103s (read 2264 new words at 74/s, wrote 806 at 11/s)
+[  16.8 min] writer 26s (read 1437 new words at 75/s, wrote 75 at 11/s)
+[  16.8 min] factcheck False ["The film description states 'A single settler discovers the carved message that led his people away from Roanoke Island in 1590.' The sources state that John White found the settlement abandoned and interpreted the carving as meaning the colonists had 'relocat"]
+[  16.8 min] script rejected ["The film description states 'A single settler discovers the carved message that led his people away from Roanoke Island in 1590.' The sources state that John White found the settlement abandoned and interpreted the carving as meaning the colonists had 'relocat"]
+[  18.3 min] writer 89s (read 1409 new words at 70/s, wrote 760 at 11/s)
+[  18.3 min] script rejected the line of s5 has 7 words, it needs 2 to 5
+[  19.7 min] writer 89s (read 477 new words at 67/s, wrote 876 at 11/s)
+[  19.7 min] script rejected the line of s5 has 6 words, it needs 2 to 5
+[  20.8 min] writer 65s (read 4 new words at 15/s, wrote 767 at 12/s)
+[  21.3 min] writer 26s (read 354 new words at 58/s, wrote 237 at 12/s)
+[  21.3 min] guard The Year Without a Summer True Fits niche: historical event with cinematic potential
+[  21.3 min] guard The Bronze Age Collapse True Fits niche: mysterious historical collapse
+[  21.3 min] guard The Voynich Manuscript True Fits niche: lost civilization mystery
+[  21.3 min] guard The Emu War False Violates policy: depicts real living people (soldiers)
+[  21.3 min] guard The Boston Molasses Flood True Fits niche: little-known historical moment
+[  21.3 min] guard Tarrare the Insatiable False Violates policy: depicts real living person (Tarrare)
+[  21.4 min] research The Year Without a Summer -> ['Year Without a Summer', 'American Murder Song']
+[  23.4 min] writer 121s (read 2722 new words at 66/s, wrote 839 at 10/s)
+[  23.4 min] script rejected the line of s5 has 6 words, it needs 2 to 5
+[  25.0 min] writer 97s (read 543 new words at 54/s, wrote 920 at 11/s)
+[  25.7 min] writer 44s (read 1887 new words at 70/s, wrote 191 at 11/s)
+[  25.7 min] factcheck False ["The description mentions 'snow in July' as a defining feature of the Northern Hemisphere's volcanic winter. The sources state that summer snowfall was reported in various locations in Jiangxi (China) and Fort Shuangcheng (Canada), but do not support the claim,", "The narration states 'A volcano changed everything forever.' The sources indicate that the 1815 eruption of Mount Tambora was the primary cause, but also mention that the effect may have been exacerbated by the 1814 eruption of Mayon and other eruptions (La Su", "The description claims the film captures 'global cooling'. The sources state that the 1815 Tambora eruption caused a temporary drop in average land temperature of about one degree Celsius, and smaller drops were recorded from other eruptions, but do not fully"]
+[  25.7 min] script rejected ["The description mentions 'snow in July' as a defining feature of the Northern Hemisphere's volcanic winter. The sources state that summer snowfall was reported in various locations in Jiangxi (China) and Fort Shuangcheng (Canada), but do not support the claim,", "The narration states 'A volcano changed everything forever.' The sources indicate that the 1815 eruption of Mount Tambora was the primary cause, but also mention that the effect may have been exacerbated by the 1814 eruption of Mayon and other eruptions (La Su", "The description claims the film captures 'global cooling'. The sources
+[  27.4 min] writer 101s (read 1443 new words at 68/s, wrote 883 at 11/s)
+[  27.6 min] writer 10s (read 517 new words at 61/s, wrote 17 at 11/s)
+[  27.6 min] factcheck True []
+[  27.6 min] plan Snow in July: The Year Without a Summer ['speech', 'action', 'speech', 'quiet', 'speech']
+[   0.0 min] === Owlmanac: video 1
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[   0.1 min] writer ready: Qwen3.6-35B-A3B-UD-Q2_K_XL.gguf (4s)
+[   1.2 min] writer 66s (read 345 new words at 59/s, wrote 779 at 13/s)
+[   1.6 min] writer 24s (read 467 new words at 67/s, wrote 221 at 13/s)
+[   1.6 min] guard The Dancing Plague of 1518 True Fits niche of little-known historical events
+[   1.6 min] guard The Emu War True Fits niche of obscure historical moments
+[   1.6 min] guard The Year Without a Summer True Fits niche of historic legends and events
+[   1.6 min] guard The Great Train Robbery of 1963 False Modern crime event, not ancient history or lost civilizations
+[   1.6 min] guard The Tanganyika Laughter Epidemic True Fits niche of strange historical occurrences
+[   1.6 min] guard The Phantom Time Hypothesis False Conspiracy theory rather than established historical fact
+[   1.6 min] guard The Voynich Manuscript True Fits niche of historic mysteries and inventions
+[   1.6 min] guard The Dyatlov Pass Incident False Modern mystery often associated with sci-fi/conspiracy, less 'historical story'
+[   1.7 min] research The Dancing Plague of 1518 -> ['Dancing plague of 1518', 'Dancing mania']
+[   3.6 min] writer 114s (read 2702 new words at 73/s, wrote 899 at 12/s)
+[   3.6 min] script rejected the line of s5 has 6 words, it needs 2 to 5
+[   5.1 min] writer 89s (read 543 new words at 65/s, wrote 939 at 12/s)
+[   5.1 min] script rejected the line of s1 has 10 words, it needs 4 to 9
+[   6.4 min] writer 82s (read 517 new words at 69/s, wrote 870 at 12/s)
+[   6.9 min] writer 30s (read 1843 new words at 76/s, wrote 71 at 12/s)
+[   6.9 min] factcheck False ["The narration states 'Death was the only cure', but the sources indicate that physicians prescribed dancing to 'dance themselves free of it' and that participants were led to a shrine of Saint Vitus for absolution, implying these were attempted remedies. The '"]
+[   6.9 min] script rejected ["The narration states 'Death was the only cure', but the sources indicate that physicians prescribed dancing to 'dance themselves free of it' and that participants were led to a shrine of Saint Vitus for absolution, implying these were attempted remedies. The '"]
+[   7.0 min] research The Emu War -> ['Emu War', 'Emu']
+[   8.9 min] writer 114s (read 2627 new words at 73/s, wrote 920 at 12/s)
+[   8.9 min] script rejected s4 must show the same people as s2, because the camera travels from s2 to s4 without a cut
+[  10.5 min] writer 94s (read 550 new words at 65/s, wrote 1005 at 12/s)
+[  11.1 min] writer 33s (read 1927 new words at 76/s, wrote 88 at 12/s)
+[  11.1 min] factcheck False ["The title 'The Emu War: Soldiers vs Flock' implies a direct combat confrontation between soldiers and emus. The sources state that on 2 November 1932, the emus were 'out of range of the guns', so the local settlers attempted to herd them into an ambush, but it"]
+[  11.1 min] script rejected ["The title 'The Emu War: Soldiers vs Flock' implies a direct combat confrontation between soldiers and emus. The sources state that on 2 November 1932, the emus were 'out of range of the guns', so the local settlers attempted to herd them into an ambush, but it"]
+[  12.6 min] writer 93s (read 1292 new words at 70/s, wrote 859 at 12/s)
+[  12.9 min] writer 16s (read 418 new words at 64/s, wrote 103 at 11/s)
+[  12.9 min] factcheck False ["The film description states 'Despite armed soldiers', implying the soldiers were armed with rifles or standard infantry weapons, but the sources specify they were armed with Lewis guns (machine guns), not rifles.", "The picture description mentions the soldier holding a 'rifle' and having his 'rifle lowered', but the sources state the soldiers were armed with two Lewis guns (machine guns), not rifles."]
+[  12.9 min] script rejected ["The film description states 'Despite armed soldiers', implying the soldiers were armed with rifles or standard infantry weapons, but the sources specify they were armed with Lewis guns (machine guns), not rifles.", "The picture description mentions the soldier holding a 'rifle' and having his 'rifle lowered', but the sources state the soldiers were armed with two Lewis guns (machine guns), not rifles."]
+[  13.0 min] research The Year Without a Summer -> ['Year Without a Summer', 'American Murder Song']
+[  15.0 min] writer 124s (read 2677 new words at 71/s, wrote 949 at 11/s)
+[  15.0 min] script rejected the line of s5 has 6 words, it needs 2 to 5
+[  16.5 min] writer 88s (read 543 new words at 58/s, wrote 827 at 11/s)
+[  17.1 min] writer 34s (read 1868 new words at 69/s, wrote 78 at 11/s)
+[  17.1 min] factcheck False ['The description states Geneva experienced heavy snowfall in July 1816; the sources do not mention Geneva or snowfall there, only stating that summer snowfall was reported in various locations in Jiangxi (China) and that New England, Atlantic Canada, and Europe']
+[  17.1 min] script rejected ['The description states Geneva experienced heavy snowfall in July 1816; the sources do not mention Geneva or snowfall there, only stating that summer snowfall was reported in various locations in Jiangxi (China) and that New England, Atlantic Canada, and Europe']
+[  18.6 min] writer 95s (read 1391 new words at 67/s, wrote 796 at 11/s)
+[  18.9 min] writer 15s (read 481 new words at 63/s, wrote 81 at 11/s)
+[  18.9 min] factcheck False ["The film description states 'In July 1816, snow fell in Geneva'. The provided sources do not mention Geneva or snow falling there; they only mention summer snowfall or mixed precipitation in various locations in Jiangxi (China) and frost in Fort Shuangcheng (S"]
+[  18.9 min] script rejected ["The film description states 'In July 1816, snow fell in Geneva'. The provided sources do not mention Geneva or snow falling there; they only mention summer snowfall or mixed precipitation in various locations in Jiangxi (China) and frost in Fort Shuangcheng (S"]
+[  19.0 min] research The Tanganyika Laughter Epidemic -> ['Tanganyika laughter epidemic', 'Tanganyika (1961–1964)']
+[  21.3 min] writer 140s (read 2697 new words at 68/s, wrote 1059 at 11/s)
+[  21.3 min] script rejected the line of s5 has 7 words, it needs 2 to 5
+[  22.8 min] writer 86s (read 543 new words at 61/s, wrote 813 at 10/s)
+[  23.4 min] writer 37s (read 1880 new words at 68/s, wrote 99 at 11/s)
+[  23.4 min] factcheck False ["The narration states 'One hundred schools fell silent', but Source S1 states that '14 schools were shut down'.", "The description claims the epidemic affected 'over 1,000 schoolgirls', but Source S1 states that 1,000 people were affected in total (including villagers and students from various schools), not exclusively schoolgirls."]
+[  23.4 min] script rejected ["The narration states 'One hundred schools fell silent', but Source S1 states that '14 schools were shut down'.", "The description claims the epidemic affected 'over 1,000 schoolgirls', but Source S1 states that 1,000 people were affected in total (including villagers and students from various schools), not exclusively schoolgirls."]
+[  25.2 min] writer 107s (read 1418 new words at 65/s, wrote 907 at 11/s)
+[  25.2 min] script rejected s4 must show the same people as s2, because the camera travels from s2 to s4 without a cut
+[  25.3 min] research The Voynich Manuscript -> ['Voynich manuscript', 'Wilfrid Voynich']
+[  27.3 min] writer 121s (read 2807 new words at 70/s, wrote 855 at 11/s)
+[  27.3 min] script rejected the line of s3 has 8 words, it needs 3 to 7
+[  28.7 min] writer 88s (read 543 new words at 59/s, wrote 792 at 10/s)
+[  29.4 min] writer 39s (read 1975 new words at 70/s, wrote 120 at 11/s)
+[  29.4 min] factcheck False ["The narration states 'Five centuries no one reads it', which contradicts the source stating the manuscript has been studied by professional and amateur cryptographers including codebreakers from WWI and WWII, and was published online in 2020.", "The description claims 'its meaning remains lost to time', but the sources state that scholars currently lack the translation required to entertain or eliminate hypotheses, implying the meaning is not definitively known but the statement implies a finality not"]
+[  29.4 min] script rejected ["The narration states 'Five centuries no one reads it', which contradicts the source stating the manuscript has been studied by professional and amateur cryptographers including codebreakers from WWI and WWII, and was published online in 2020.", "The description claims 'its meaning remains lost to time', but the sources state that scholars currently lack the translation required to entertain or eliminate hypotheses, implying the meaning is not definitively known but the statement implies a finality not"]
+[  31.2 min] writer 109s (read 1454 new words at 69/s, wrote 919 at 11/s)
+[  31.2 min] script rejected the line of s5 has 8 words, it needs 2 to 5
+[  32.3 min] writer 67s (read 4 new words at 5/s, wrote 780 at 12/s)
+[  32.6 min] writer 16s (read 280 new words at 47/s, wrote 129 at 12/s)
+[  32.6 min] guard The Great Emu War True Fits niche of little-known historical moments and legends.
+[  32.6 min] guard The Great Emu War True Fits niche of little-known historical moments and legends.
+[  32.6 min] guard The Great Emu War True Fits niche of little-known historical moments and legends.
+[  32.7 min] research The Great Emu War -> ['Emu War', 'Emu']

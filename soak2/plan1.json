@@ -1,0 +1,115 @@
+{
+ "plan": {
+  "title": "Snow in July: The Year Without a Summer",
+  "look": "Photorealistic, 9:16 vertical portrait, cold blue-grey color grading, soft overcast lighting, 85mm lens sharp focus on subjects, early 19th century atmospheric haze.",
+  "characters": {
+   "owl": "a real great horned owl with tall feathered ear tufts, large orange-amber eyes, a grey hooked beak, mottled brown, cream and black feathers, photographed like a wildlife film, no clothes, no spectacles",
+   "farmer": "Male, late 30s, weathered face, blue wool coat, white linen shirt, muddy boots, holding a frozen plough handle.",
+   "child": "Female, age 8, pale face, thin grey wool shawl, braided brown hair, clutching an empty wooden bowl."
+  },
+  "shots": [
+   {
+    "name": "s1",
+    "kind": "speech",
+    "characters": [
+     "owl"
+    ],
+    "seconds": 3.2,
+    "still": "Close-up portrait of the owl perched on a mossy stone ledge, looking straight into the camera, soft diffused winter light, shallow depth of field.",
+    "move": "Static camera, slight wind movement in owl's feathers.",
+    "line": "Snow fell in July, freezing all hope.",
+    "show": 2.0
+   },
+   {
+    "name": "s2",
+    "kind": "action",
+    "characters": [
+     "farmer"
+    ],
+    "seconds": 4.05,
+    "still": "Extreme close-up of a hand gripping a frozen, icy wooden plough handle, frost coating the wood.",
+    "move": "Camera pulls back and rises slightly from the icy hand to reveal the farmer standing still in heavy snowfall, his face obscured by cold mist.",
+    "line": "",
+    "show": 4.05,
+    "ends_on": "s4"
+   },
+   {
+    "name": "s3",
+    "kind": "speech",
+    "characters": [
+     "owl"
+    ],
+    "seconds": 2.6,
+    "still": "Close-up portrait of the owl perched on the same mossy stone ledge, eyes blinking slowly, dark storm clouds visible in blurred background.",
+    "move": "Static camera, subtle head tilt.",
+    "line": "Tambora’s ash stole the sun.",
+    "show": 0
+   },
+   {
+    "name": "s4",
+    "kind": "quiet",
+    "characters": [
+     "farmer",
+     "child"
+    ],
+    "seconds": 2.55,
+    "still": "Wide shot of a snow-covered New England field, the farmer and child standing amidst frozen crops under a dim, grey sky.",
+    "move": "Static wide shot, snow falls heavily around them; the child steps forward into focus, holding out her empty bowl towards the falling snow.",
+    "line": "",
+    "show": 1.75
+   },
+   {
+    "name": "s5",
+    "kind": "speech",
+    "characters": [
+     "owl"
+    ],
+    "seconds": 2.3,
+    "still": "Close-up portrait of the owl perched on the same mossy stone ledge, direct eye contact, solemn expression.",
+    "move": "Static camera.",
+    "line": "Famine was the true winter.",
+    "show": 2.2
+   }
+  ],
+  "description": "The Year Without a Summer brought snow in July to New England and famine to Europe after Mount Tambora’s eruption. This film depicts the freezing crops and despair of 1816.",
+  "used_sources": [
+   "S1",
+   "S2"
+  ],
+  "tags": [
+   "Year Without a Summer",
+   "Mount Tambora",
+   "1816 history",
+   "Volcanic winter",
+   "Photoreal film"
+  ],
+  "connected": true,
+  "aspect": "9:16",
+  "host": {
+   "id": "owl",
+   "look": "a real great horned owl with tall feathered ear tufts, large orange-amber eyes, a grey hooked beak, mottled brown, cream and black feathers, photographed like a wildlife film, no clothes, no spectacles",
+   "role": "it sits on an old book, a ship's rail or a stone ledge at the scene of the story and looks straight into the camera",
+   "image": "https://raw.githubusercontent.com/Akshatp5754h/owlmanac-studio/main/brand/owl-host-clean.png",
+   "voice": "a warm, deep, unhurried British male narrator's voice"
+  },
+  "idea": {
+   "title": "The Year Without a Summer",
+   "logline": "Snow falls in July as a global ash cloud darkens the sky, freezing crops and driving humanity into winter panic.",
+   "why_viral": "Extreme weather visual spectacle; the contrast of snow in summer creates an immediate, disorienting hook that demands explanation.",
+   "search_terms": [
+    "Year_Without_a_Summer"
+   ],
+   "event": "Year_Without_a_Summer"
+  }
+ },
+ "sources": [
+  {
+   "title": "Year Without a Summer",
+   "url": "https://en.wikipedia.org/wiki/Year_Without_a_Summer"
+  },
+  {
+   "title": "American Murder Song",
+   "url": "https://en.wikipedia.org/wiki/American_Murder_Song"
+  }
+ ]
+}
