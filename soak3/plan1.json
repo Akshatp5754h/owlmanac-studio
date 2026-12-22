@@ -1,0 +1,114 @@
+{
+ "plan": {
+  "title": "The Last Stand: Thermopylae",
+  "look": "Cinematic photorealism, 9:16 vertical, natural daylight, ancient Greek landscape, muted earth tones, shallow depth of field.",
+  "characters": {
+   "owl": "a real great horned owl with tall feathered ear tufts, large orange-amber eyes, a grey hooked beak, mottled brown, cream and black feathers, photographed like a wildlife film, no clothes, no spectacles",
+   "leonidas": "Male Spartan king, 40s, Greek ethnicity, short dark hair, muscular build, bronze cuirass and red cloak, bronze helmet with plume."
+  },
+  "shots": [
+   {
+    "name": "s1",
+    "kind": "speech",
+    "characters": [
+     "owl"
+    ],
+    "seconds": 3.2,
+    "still": "Extreme close-up portrait of the owl sitting on a weathered stone ledge at Thermopylae, wind ruffling feathers, bright natural light, 9:16 framing.",
+    "move": "Static camera, slight wind movement.",
+    "line": "One man against an endless tide.",
+    "show": 2.0
+   },
+   {
+    "name": "s2",
+    "kind": "action",
+    "characters": [
+     "leonidas"
+    ],
+    "seconds": 4.05,
+    "still": "Close-up of a Spartan hand gripping the rim of a bronze shield tightly, knuckles white, morning light.",
+    "move": "Camera pulls back and rises rapidly from the shield to reveal Leonidas standing firm in a phalanx line, facing forward, wind blowing cloak; background shows blurred masses.",
+    "line": "",
+    "show": 4.05,
+    "ends_on": "s4"
+   },
+   {
+    "name": "s3",
+    "kind": "speech",
+    "characters": [
+     "owl"
+    ],
+    "seconds": 2.6,
+    "still": "Close-up portrait of the owl on the same stone ledge, looking directly into camera, soft focus background.",
+    "move": "Static camera, owl blinks slowly.",
+    "line": "They held the narrow pass.",
+    "show": 0
+   },
+   {
+    "name": "s4",
+    "kind": "quiet",
+    "characters": [
+     "leonidas"
+    ],
+    "seconds": 2.55,
+    "still": "Medium shot of Leonidas and his Spartans standing shoulder-to-shoulder in the narrow pass, shields locked tight, facing away from camera towards the unseen enemy.",
+    "move": "Slow push-in on the locked shields as the sun is obscured by distant arrows, creating a dramatic silhouette effect; stillness and tension.",
+    "line": "",
+    "show": 1.75
+   },
+   {
+    "name": "s5",
+    "kind": "speech",
+    "characters": [
+     "owl"
+    ],
+    "seconds": 2.3,
+    "still": "Close-up portrait of the owl on the stone ledge, sunset lighting, warm glow.",
+    "move": "Static camera.",
+    "line": "Defiance outlasts numbers.",
+    "show": 2.2
+   }
+  ],
+  "description": "Witness the legendary stand of King Leonidas and his 300 Spartans at Thermopylae in 480 BC. See how terrain and discipline defied a massive Persian invasion in this historical recreation.",
+  "used_sources": [
+   "S1",
+   "S2"
+  ],
+  "tags": [
+   "Thermopylae",
+   "Leonidas",
+   "Sparta",
+   "Ancient Greece",
+   "Persian Wars",
+   "History"
+  ],
+  "connected": true,
+  "aspect": "9:16",
+  "host": {
+   "id": "owl",
+   "look": "a real great horned owl with tall feathered ear tufts, large orange-amber eyes, a grey hooked beak, mottled brown, cream and black feathers, photographed like a wildlife film, no clothes, no spectacles",
+   "role": "it sits on an old book, a ship's rail or a stone ledge at the scene of the story and looks straight into the camera",
+   "image": "https://raw.githubusercontent.com/Akshatp5754h/owlmanac-studio/main/brand/owl-host-clean.png",
+   "voice": "a warm, deep, unhurried British male narrator's voice"
+  },
+  "idea": {
+   "title": "The Last Stand of the 300",
+   "logline": "Spartan shields locked tight, facing a blurred sea of arrows that darken the sun.",
+   "why_viral": "Ultimate display of bravery and stoicism; visually dense with arrows.",
+   "search_terms": [
+    "Battle_of_Thermopylae"
+   ],
+   "event": "Battle_of_Thermopylae"
+  }
+ },
+ "sources": [
+  {
+   "title": "Battle of Thermopylae",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Thermopylae"
+  },
+  {
+   "title": "Thermopylae",
+   "url": "https://en.wikipedia.org/wiki/Thermopylae"
+  }
+ ]
+}
