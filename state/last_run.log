@@ -1,0 +1,37 @@
+[   0.0 min] === Owlmanac: video 1
+[   0.7 min] writer ready: Qwen3.6-35B-A3B-UD-Q2_K_XL.gguf (39s)
+[   2.4 min] writer 103s (read 345 new words at 25/s, wrote 739 at 8/s)
+[   3.4 min] writer 62s (read 465 new words at 25/s, wrote 362 at 8/s)
+[   3.4 min] guard The Man Who Saved the Christmas Truce True Fits niche: historical moment, cinematic potential, no modern politics
+[   3.4 min] guard The Bronze Horseman's Secret True Fits niche: obscure historical anecdote, cinematic potential
+[   3.4 min] guard The Silent War True Fits niche: WWII history, dramatic survival story, no gore
+[   3.4 min] guard The Day the Sky Fell False Violates rule: Science or medical claims about today (Tunguska is a scientific phenomenon/event, not
+[   3.4 min] guard The Dancing Plague True Fits niche: historic legend/mystery, cinematic potential
+[   3.4 min] guard The Ghost Army True Fits niche: WWII secret history, cinematic potential
+[   3.4 min] guard The Volcano That Stopped War True Fits niche: historical cause-and-effect, cinematic potential
+[   3.4 min] guard The Last Samurai's Duel True Fits niche: historical legend/drama, cinematic potential
+[   3.5 min] research The Man Who Saved the Christmas Truce -> ['Christmas truce', "Snoopy's Christmas"]
+[   7.4 min] writer 230s (read 2650 new words at 28/s, wrote 994 at 7/s)
+[   8.7 min] writer 81s (read 1818 new words at 28/s, wrote 120 at 8/s)
+[   8.7 min] factcheck False ["The description mentions 'First Battle of Ypres stalemate', but the sources state the truce occurred after the 'Race to the Sea and the indecisive result of the First Battle of Ypres', implying the stalemate and truce happened later, not during the battle itself.", "The description says 'under the moonlight', but the sources state men 'openly congregating in daylight was remarkable', contradicting the moonlight setting as the primary mode of interaction."]
+[   8.7 min] script rejected ["The description mentions 'First Battle of Ypres stalemate', but the sources state the truce occurred after the 'Race to the Sea and the indecisive result of the First Battle of Ypres', implying the stalemate and truce happened later, not during the battle itself.", "The description says 'under the moonlight', but the sources state men 'openly congregating in daylight was remarkable', contradicting the moonlight setting as the primary mode of interaction."]
+[  11.8 min] writer 188s (read 1409 new words at 27/s, wrote 997 at 7/s)
+[  19.0 min] writer 430s (read 485 new words at 27/s, wrote 3000 at 7/s)
+[  25.9 min] writer 413s (read 4 new words at 4/s, wrote 3000 at 7/s)
+[  32.8 min] writer 412s (read 4 new words at 7/s, wrote 3000 at 7/s)
+[  32.8 min] ERROR in channel owlmanac Traceback (most recent call last):
+  File "/home/runner/work/owlmanac-studio/owlmanac-studio/run.py", line 60, in main
+    one_video(slug, ch, state, dry)
+  File "/home/runner/work/owlmanac-studio/owlmanac-studio/run.py", line 18, in one_video
+    try: plan, sources = write.plan_video(ch, history)
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/owlmanac-studio/owlmanac-studio/studio/write.py", line 116, in plan_video
+    ok, bad = factcheck(ch, plan, sources)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/owlmanac-studio/owlmanac-studio/studio/write.py", line 92, in factcheck
+    r = ask_json(DESK, _sources(sources) + f"""TASK: check this film against the sources above.
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/owlmanac-studio/owlmanac-studio/studio/llm.py", line 67, in ask_json
+    raise ValueError("text AI gave no valid JSON")
+ValueError: text AI gave no valid JSON
+
