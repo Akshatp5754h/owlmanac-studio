@@ -3,122 +3,132 @@
 Mem:              15           1          12           0           2          14
 Swap:              2           0           2
 [   0.0 min] === Owlmanac: video 1
+[   0.0 min] unusual articles: 323 in the list, 323 not told yet
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-[   1.2 min] writer ready: Qwen3.6-35B-A3B-UD-Q2_K_XL.gguf (75s)
-[   2.6 min] writer 80s (read 444 new words at 44/s, wrote 691 at 10/s)
-[   3.1 min] writer 32s (read 440 new words at 44/s, wrote 216 at 10/s)
-[   3.1 min] guard The Ghost Ship of the Pacific False USS Independence is a real ship; idea implies horror/fiction rather than historical fact
-[   3.1 min] guard The Dancing Plague of 1518 True Fits niche: real historical event, little-known, cinematic potential
-[   3.1 min] guard The Great Stink True Fits niche: real historical event, visual and sensory, fits 'hidden stories'
-[   3.1 min] guard The Emu War True Fits niche: real historical event, legendary nature, fits 'historic legends'
-[   3.1 min] guard The Voynich Manuscript True Fits niche: mystery of lost knowledge, historical artifact, cinematic potential
-[   3.1 min] guard The Tunguska Event False Often associated with sci-fi/UFO claims; ambiguous historical consensus may conflict with strict 're
-[   3.2 min] research The Dancing Plague of 1518 -> ['Dancing plague of 1518', 'Dancing mania']
-[   3.9 min] writer 43s (read 1967 new words at 48/s, wrote 22 at 10/s)
-[   3.9 min] article True Dancing plague of 1518 in Strasbourg
-[   6.0 min] writer 125s (read 1670 new words at 45/s, wrote 780 at 9/s)
-[   7.2 min] writer 69s (read 831 new words at 44/s, wrote 460 at 9/s)
-[   7.2 min] factcheck {'description': '"In 1518 Strasbourg, Frau Troffea began dancing uncontrollably, triggering a deadly epidemic." is contradicted; the sources say: The outbreak began in July 1518 when a woman known as Frau Troffea began to dance fervently and uncontrollably... Somewhere between 50 and 400 people took to dancing for weeks... Historians disagree… "This film explores the historical mystery of the Dancing Plague and the fatal consequences of the era\'s misunderstood remedies." is contradicted; the sources say: There is controversy concerning the number of deaths, but the total is unknown... No one knew what caused this reaction, which meant no one understood how to remedy it.', 's1': '"She danced until her heart burst." is contradicted; the sources say: If the victims did not succumb to a heart attack, they would collapse from extreme exhaustion... There do not appear to be any sources related to the events that make note of any fatalities.', 's5': '"Death was the only cure." is contradicted; the sources say: some so monomaniacally that only death would have the power to intervene... Some sources claim that for a period the plague killed around fifteen people per day, but the sources of the city of Stras-b'}
-[   7.7 min] writer 33s (read 559 new words at 41/s, wrote 183 at 9/s)
-[   7.7 min] repaired {'description': "In July 1518 Strasbourg, Frau Troffea began dancing uncontrollably, triggering an epidemic affecting up to 400 people. This film explores the historical mystery of the Dancing Plague and the era's misunderstood remedies for mass hysteria.", 's1': 'She danced until exhaustion claimed her.', 's5': 'Exhaustion ended the dancing.'}
-[   8.4 min] writer 40s (read 377 new words at 41/s, wrote 286 at 9/s)
-[   8.4 min] factcheck {'s1': '"She danced until exhaustion claimed her." is contradicted; the sources say: Disagreement exists over whether people ultimately danced to death... There do not appear to be any sources related to the events that make note of any fatalities.', 's5': '"Exhaustion ended the dancing." is contradicted; the sources say: By early September, the outbreak began to subside... The Dancing Plague ultimately ceased in September, when the remaining dancers were led to a mountaintop chapel to pray for absolution.'}
-[   8.8 min] writer 23s (read 350 new words at 40/s, wrote 139 at 9/s)
-[   8.8 min] repaired {'s1': 'A woman started dancing uncontrollably in July.', 's5': 'It subsided in September.'}
-[   9.1 min] writer 20s (read 322 new words at 41/s, wrote 113 at 9/s)
-[   9.1 min] factcheck passed
-[   9.8 min] writer 43s (read 430 new words at 43/s, wrote 307 at 9/s)
-[  10.0 min] writer 13s (read 328 new words at 38/s, wrote 48 at 10/s)
-[  10.0 min] lines Hundreds danced until their feet swelled black. / Doctors ordered them to keep moving. / They danced to death. | editor: Version 6 offers the clearest narrative arc with visceral imagery ('swollen black feet') and a shocking, definitive conclusion ('danced to death'), maximizing 1
-[  10.6 min] writer 36s (read 688 new words at 41/s, wrote 176 at 9/s)
-[  10.6 min] factcheck {'s1': '"Hundreds danced until their feet swelled black." is contradicted; the sources say: Blood would pool into their swollen feet and they would eventually bleed into their shoes.', 's5': '"They danced to death." is contradicted; the sources say: Disagreement exists over whether people ultimately danced to death... There do not appear to be any sources related to the events that make note of any fatalities.'}
-[  10.8 min] writer 12s (read 302 new words at 37/s, wrote 40 at 9/s)
-[  10.8 min] lines A woman started dancing uncontrollably in July. / Doctors prescribed more dancing. / It subsided in September. | editor: Version 2 offers the clearest narrative arc with a shocking twist (doctors prescribing dancing) and a definitive resolution, making it instantly understandable,
-[  11.2 min] writer 21s (read 462 new words at 43/s, wrote 94 at 9/s)
-[  11.2 min] review 5.8 REJECTED {'fault': "The visual description of 'swollen bare feet' is historically inaccurate and visually jarring for a 1518 setting where footwear was standard, creating a dissonance that undermines the historical authenticity required for credibility.", 'one_story': True, 'good_english': True, 'hook': 6, 'clear': 7, 'ending': 4}
-[  11.2 min] script rejected The visual description of 'swollen bare feet' is historically inaccurate and visually jarring for a 1518 setting where footwear was standard, creating a dissonance that undermines the historical authenticity required for credibility.
-[  13.9 min] writer 164s (read 1366 new words at 42/s, wrote 1106 at 8/s)
-[  14.9 min] writer 59s (read 748 new words at 43/s, wrote 377 at 9/s)
-[  14.9 min] factcheck {'description': '"This photoreal short film recreates the eerie historical event through the eyes of the Owlmanac owl." is invented; the sources say: nothing', 's1': '"She started dancing and never stopped." is contradicted; the sources say: Troffea kept up the constant dancing for a week only stopping to sleep after which she continued.', 's3': '"Hundreds joined her fatal rhythm." is contradicted; the sources say: Somewhere between 50 and 400 people took to dancing... Historians disagree over whether and how many deaths occurred... There do not appear to be any sources related to the events that make note ofany', 's5': '"Silence finally took them all." is contradicted; the sources say: By early September, the outbreak began to subside.'}
-[  15.6 min] writer 42s (read 626 new words at 41/s, wrote 241 at 9/s)
-[  15.6 min] repaired {'description': 'In July 1518, Strasbourg witnessed a mysterious dancing epidemic affecting hundreds for weeks. This photoreal short film captures the eerie historical event through verified chronicles.', 's1': 'She danced without music or rest.', 's3': 'Dozens joined her frantic pace.', 's5': 'The plague subsided in September.'}
-[  16.3 min] writer 44s (read 425 new words at 42/s, wrote 305 at 9/s)
-[  16.3 min] factcheck passed
-[  17.1 min] writer 44s (read 573 new words at 40/s, wrote 274 at 9/s)
-[  17.3 min] writer 12s (read 315 new words at 37/s, wrote 36 at 10/s)
-[  17.3 min] lines Frau Troffea started on a narrow street. / Hundreds joined the spasmodic frenzy quickly. / The silence returned in September. | editor: Clear narrative arc with specific protagonist, rising action, and definitive resolution; avoids gore or ambiguity while remaining historically accurate and phon
-[  17.7 min] writer 27s (read 313 new words at 39/s, wrote 179 at 9/s)
-[  17.7 min] factcheck {'s5': '"The silence returned in September." is contradicted; the sources say: By early September, the outbreak began to subside.'}
-[  18.0 min] writer 13s (read 285 new words at 36/s, wrote 50 at 10/s)
-[  18.0 min] lines She danced without music or rest. / Dozens joined her frantic pace. / The plague subsided in September. | editor: Version 5 is the only factually accurate option that avoids sensationalist errors (like everyone dying or blood pooling) while maintaining a clear, rhythmic, 3-
-[  18.3 min] writer 21s (read 529 new words at 44/s, wrote 88 at 10/s)
-[  18.3 min] review 6.0 ok {'fault': "The visual description of the camera movement ending 'exactly framing her in the wider shot of s4' is technically nonsensical and implies a continuity error or undefined reference that breaks immersion.", 'one_story': True, 'good_english': True, 'hook': 6, 'clear': 7, 'ending': 5}
-[  18.3 min] story 1 6.0 The Dancing Plague of Strasbourg 1518
-[  18.4 min] research The Great Stink -> []
-[  18.4 min] no article of its own, next idea
-[  18.4 min] research The Emu War -> []
-[  18.4 min] no article of its own, next idea
-[  18.5 min] research The Voynich Manuscript -> ['Voynich manuscript', 'Wilfrid Voynich']
-[  19.3 min] writer 48s (read 2120 new words at 47/s, wrote 22 at 9/s)
-[  19.3 min] article False Voynich manuscript history and analysis
-[  20.6 min] writer 76s (read 394 new words at 45/s, wrote 642 at 10/s)
-[  21.0 min] writer 28s (read 373 new words at 35/s, wrote 163 at 10/s)
-[  21.0 min] guard The Great Stork Derby True Fits niche: obscure historical event with cinematic potential
-[  21.0 min] guard The Man Who Saved the Eiffel Tower False Violates rule: features real living person (Gustave Eiffel)
-[  21.0 min] guard The Year Without a Summer True Fits niche: little-known historical moment with strong visual imagery
-[  21.0 min] guard The Silent War False Violates rule: depicts real living people (soldiers) and is a well-known trope
-[  21.0 min] guard The Emu War True Fits niche: obscure historical event with cinematic potential
-[  21.1 min] research The Great Stork Derby -> ['Great Stork Derby', 'Charles Vance Millar']
-[  21.6 min] writer 32s (read 1136 new words at 38/s, wrote 21 at 9/s)
-[  21.6 min] article False Great Stork Derby in Toronto
-[  21.8 min] research The Year Without a Summer -> ['Year Without a Summer', '1815 eruption of Mount Tambora']
-[  22.5 min] writer 46s (read 1996 new words at 46/s, wrote 17 at 9/s)
-[  22.5 min] article True Year Without a Summer climate event
-[  24.8 min] writer 139s (read 1670 new words at 42/s, wrote 825 at 8/s)
-[  25.8 min] writer 59s (read 843 new words at 42/s, wrote 337 at 9/s)
-[  25.8 min] factcheck {'description': '"In July 1816, New England farmers faced snow and frost due to Mount Tambora\'s eruption." is contradicted; the sources say: Summer temperatures in Europe that year were the coldest... Summer snowfall or otherwise mixed precipitation was reported in various locations in Jiangxi and Anhui. In Taiwan, snow was reported in Hsi'}
-[  26.0 min] writer 12s (read 308 new words at 37/s, wrote 34 at 9/s)
-[  26.0 min] repaired {'description': 'Summer snowfall and frost struck New England, disrupting crops across the Northern Hemisphere. This volcanic winter triggered global famine and economic hardship.'}
-[  26.4 min] writer 26s (read 346 new words at 39/s, wrote 148 at 9/s)
-[  26.4 min] factcheck {'description': '"Summer snowfall and frost struck New England, disrupting crops across the Northern Hemisphere." is contradicted; the sources say: Summer snowfall or otherwise mixed precipitation was reported in various locations in Jiangxi and Anhui. In Taiwan, snow was reported in Hsinchu and Miaoli, and frost was reported in Changhua. "This volcanic winter triggered global famine and economic hardship." is contradicted; the sources say: The Year Without a Summer was an agricultural disaster; historian John D. Post called it \'the last great subsistence crisis in the Western world\'.'}
-[  26.7 min] writer 14s (read 340 new words at 38/s, wrote 43 at 9/s)
-[  26.7 min] repaired {'description': 'Snow fell in July across the Northern Hemisphere, devastating crops and causing famine in Europe and North America. A volcanic eruption altered the global climate, leaving a lasting mark on history.'}
-[  27.0 min] writer 22s (read 364 new words at 39/s, wrote 118 at 9/s)
-[  27.0 min] factcheck passed
-[  27.8 min] writer 47s (read 474 new words at 42/s, wrote 313 at 9/s)
-[  28.0 min] writer 11s (read 300 new words at 36/s, wrote 23 at 10/s)
-[  28.0 min] lines July snow froze the very earth. / Volcanoes stole the summer sun. / One year changed all history. | editor: Strongest imagery and clear cause-effect
-[  28.4 min] writer 22s (read 461 new words at 41/s, wrote 96 at 9/s)
-[  28.4 min] review 5.2 REJECTED {'fault': "The narrative relies on vague poetic abstraction ('stole the summer sun') rather than specific historical causality, failing to explicitly mention the 1815 Mount Tambora eruption which is essential for educational value in a history film.", 'one_story': True, 'good_english': True, 'hook': 6, 'clear': 4, 'ending': 5}
-[  28.4 min] script rejected The narrative relies on vague poetic abstraction ('stole the summer sun') rather than specific historical causality, failing to explicitly mention the 1815 Mount Tambora eruption which is essential for educational value in a history film.
-[  30.2 min] writer 108s (read 572 new words at 38/s, wrote 778 at 8/s)
-[  31.3 min] writer 66s (read 862 new words at 41/s, wrote 389 at 9/s)
-[  31.3 min] factcheck {'description': '"In July 1816, Mount Tambora\'s eruption caused global cooling that brought snow to New England." is contradicted; the sources say: Summer temperatures in Europe that year were the coldest of any on record... In the eastern United States, a persistent \'dry fog\' dimmed the sunlight, causing unusual cold and frost throughout the the', 's1': '"July snow buried New England crops in 1816" is contradicted; the sources say: causing unusual cold and frost throughout the summer months'}
-[  31.6 min] writer 21s (read 367 new words at 39/s, wrote 99 at 9/s)
-[  31.6 min] repaired {'description': 'Volcanic ash from Mount Tambora blocked sunlight, causing global cooling and crop failures. This disaster triggered the last great subsistence crisis in the Western world.', 's1': 'Unusual cold and frost struck New England'}
-[  32.1 min] writer 31s (read 350 new words at 39/s, wrote 196 at 9/s)
-[  32.1 min] factcheck passed
-[  32.8 min] writer 43s (read 451 new words at 43/s, wrote 286 at 9/s)
-[  33.1 min] writer 12s (read 283 new words at 33/s, wrote 34 at 10/s)
-[  33.1 min] lines July brought snow and frost / the volcano stole the sun / famine consumed the land | editor: Version 5 is instantly clear, uses strong active verbs, and ends with the highest stakes.
-[  33.4 min] writer 23s (read 343 new words at 39/s, wrote 126 at 9/s)
-[  33.4 min] factcheck passed
-[  33.8 min] writer 21s (read 450 new words at 40/s, wrote 92 at 10/s)
-[  33.8 min] review 7.0 ok {'fault': "The visual of 'frozen, dead wheat stalks' is historically inaccurate for the Year Without a Summer (1816), as crops failed to grow or were killed by frost before reaching maturity; depicting harvested but frozen grain misrepresents the subs", 'one_story': True, 'good_english': True, 'hook': 7, 'clear': 8, 'ending': 6}
-[  33.8 min] story 2 7.0 Snow in July: The Year Without a Summer
-[  33.9 min] research The Emu War -> ['Emu War']
-[  34.5 min] writer 37s (read 1600 new words at 46/s, wrote 18 at 9/s)
-[  34.5 min] article True Emu War
-[  36.7 min] writer 135s (read 1670 new words at 44/s, wrote 829 at 9/s)
-[  37.8 min] writer 64s (read 934 new words at 44/s, wrote 379 at 9/s)
-[  37.8 min] factcheck passed
-[  38.7 min] writer 55s (read 920 new words at 45/s, wrote 307 at 9/s)
-[  38.9 min] writer 12s (read 322 new words at 36/s, wrote 29 at 10/s)
-[  38.9 min] lines Two Lewis guns faced twenty thousand emus. / The birds split and ran like tanks. / No one won. | editor: Strongest hook with absurd contrast, clear imagery, punchy ending
-[  39.5 min] writer 32s (read 686 new words at 43/s, wrote 141 at 9/s)
+[   0.7 min] writer ready: Qwen3.6-35B-A3B-UD-Q2_K_XL.gguf (39s)
+[   2.9 min] writer 130s (read 1267 new words at 27/s, wrote 642 at 8/s)
+[   3.6 min] writer 42s (read 451 new words at 27/s, wrote 214 at 8/s)
+[   3.6 min] guard The Boy Who Drew War True Fits niche of little-known historical moments and cinematic style
+[   3.6 min] guard The Watermelon Betrayal False Violates no allowed rule but lacks historical depth or significance; feels like generic drama
+[   3.6 min] guard The Only Conclave False Contains graphic violence (cracking ribs) which violates the 'Gore, blood or graphic violence' restr
+[   3.6 min] guard The Invisible Emperor True Fits niche of historic legends and lost figures with cinematic potential
+[   3.6 min] guard The Sausage Schism True Fits niche of little-known historical anecdotes and inventions/cultural moments
+[   3.6 min] guard The Toilet Defeat False Violates no allowed rule but is historically inaccurate/fabricated; the 'Toilet Defeat' is not a rea
+[   3.7 min] research The Boy Who Drew War -> ['Onfim', 'Doodle']
+[   5.1 min] writer 86s (read 2184 new words at 27/s, wrote 40 at 8/s)
+[   5.1 min] article True Onfim, a 7-year-old Novgorod boy who wrote on birch bark in the 13th century
+[   8.4 min] writer 196s (read 1670 new words at 26/s, wrote 929 at 7/s)
+[   9.8 min] writer 83s (read 950 new words at 26/s, wrote 351 at 7/s)
+[   9.8 min] factcheck passed
+[  11.0 min] writer 75s (read 890 new words at 26/s, wrote 292 at 7/s)
+[  11.3 min] writer 17s (read 317 new words at 23/s, wrote 28 at 8/s)
+[  11.3 min] lines A child scratched war into bark. / He drew knights and slain foes. / History remembers his drawings. | editor: Version 5 is instantly clear, active, and ends with a strong thematic hook.
+[  11.8 min] writer 33s (read 561 new words at 28/s, wrote 91 at 7/s)
+[  11.8 min] review 4.2 REJECTED {'fault': "The visual narrative fails to establish the subject's identity or age within the first two seconds; the 'small hand' and 'Onfim's face' are ambiguous without immediate context, causing a disconnect with the title's specific claim of a '7-YE", 'one_story': True, 'good_english': True, 'hook': 4, 'clear': 3, 'ending': 6}
+[  11.8 min] script rejected The visual narrative fails to establish the subject's identity or age within the first two seconds; the 'small hand' and 'Onfim's face' are ambiguous without immediate context, causing a disconnect with the title's specific claim of a '7-YE
+[  14.0 min] writer 132s (read 577 new words at 24/s, wrote 748 at 7/s)
+[  15.5 min] writer 88s (read 851 new words at 26/s, wrote 394 at 7/s)
+[  15.5 min] factcheck passed
+[  16.5 min] writer 59s (read 428 new words at 24/s, wrote 303 at 7/s)
+[  16.8 min] writer 19s (read 310 new words at 23/s, wrote 37 at 6/s)
+[  16.8 min] lines A seven year old boy drew war on bark / He hid his battle in plain sight / History was written in bark | editor: Version 2 is instantly clear, uses strong active verbs, avoids awkward phrasing, and ends with a powerful thematic punchline.
+[  17.3 min] writer 29s (read 473 new words at 26/s, wrote 85 at 8/s)
+[  17.3 min] review 5.2 REJECTED {'fault': 'The script claims Onfim is a 7-year-old boy, but historical evidence identifies him as an adult monk or scribe; this factual error undermines the entire narrative premise.', 'one_story': True, 'good_english': True, 'hook': 6, 'clear': 4, 'ending': 5}
+[  17.3 min] script rejected The script claims Onfim is a 7-year-old boy, but historical evidence identifies him as an adult monk or scribe; this factual error undermines the entire narrative premise.
+[  17.4 min] research The Invisible Emperor -> ['Kinjirō Ashiwara', 'Chūnibyō']
+[  18.6 min] writer 76s (read 1988 new words at 27/s, wrote 29 at 8/s)
+[  18.6 min] article True Kinjirō Ashiwara, self-proclaimed emperor of Japan
+[  21.9 min] writer 194s (read 1670 new words at 26/s, wrote 890 at 7/s)
+[  23.1 min] writer 76s (read 845 new words at 25/s, wrote 300 at 7/s)
+[  23.1 min] factcheck {'s1': '"He was called emperor of nothing." is invented; the sources say: nothing'}
+[  23.5 min] writer 20s (read 252 new words at 23/s, wrote 71 at 8/s)
+[  23.5 min] repaired {'s1': 'Self-proclaimed Emperor Ashiwara captured national attention.'}
+[  23.9 min] writer 24s (read 328 new words at 24/s, wrote 65 at 6/s)
+[  23.9 min] factcheck passed
+[  24.9 min] writer 62s (read 484 new words at 26/s, wrote 308 at 7/s)
+[  25.3 min] writer 21s (read 330 new words at 22/s, wrote 44 at 8/s)
+[  25.3 min] lines He disrupted Emperor Meiji's grand procession. / Madness turned him into a star. / Only madness remained alive. | editor: Version 2 offers the clearest historical anchor (Emperor Meiji) while maintaining a compelling narrative arc from disruption to stardom to tragic isolation, all
+[  26.0 min] writer 47s (read 673 new words at 25/s, wrote 136 at 7/s)
+[  26.0 min] factcheck {'s5': '"Only madness remained alive." is invented; the sources say: nothing'}
+[  26.4 min] writer 19s (read 304 new words at 23/s, wrote 41 at 8/s)
+[  26.4 min] lines Self-proclaimed Emperor Ashiwara captured national attention. / His madness became a national spectacle. / History remembered the delusion. | editor: Version 3 provides immediate context ('Self-proclaimed Emperor Ashiwara') ensuring clarity for a zero-knowledge viewer, maintains a cohesive narrative arc from 
+[  26.9 min] writer 31s (read 481 new words at 25/s, wrote 84 at 7/s)
+[  26.9 min] review 5.8 REJECTED {'fault': "The visual of a paper crown slipping contradicts the 'decades' and 'psychiatric hospital' context, implying a fragile prop rather than the sustained grandiose delusion described; additionally, the owl's direct address is redundant given the", 'one_story': True, 'good_english': True, 'hook': 6, 'clear': 7, 'ending': 4}
+[  26.9 min] script rejected The visual of a paper crown slipping contradicts the 'decades' and 'psychiatric hospital' context, implying a fragile prop rather than the sustained grandiose delusion described; additionally, the owl's direct address is redundant given the
+[  30.0 min] writer 190s (read 1398 new words at 25/s, wrote 918 at 7/s)
+[  30.6 min] writer 31s (read 323 new words at 23/s, wrote 125 at 7/s)
+[  30.6 min] repaired {'s3': 'He sold edicts for decades.', 's5': 'A king in a cell.'}
+[  31.8 min] writer 74s (read 577 new words at 23/s, wrote 346 at 7/s)
+[  31.8 min] factcheck passed
+[  32.9 min] writer 66s (read 535 new words at 25/s, wrote 315 at 7/s)
+[  33.2 min] writer 18s (read 307 new words at 22/s, wrote 35 at 8/s)
+[  33.2 min] lines The self-proclaimed emperor who ruled from a madhouse. / He sold edicts for decades. / A king in a cell. | editor: Version 4 is instantly clear, concise, and ends with a strong, evocative image.
+[  33.7 min] writer 33s (read 532 new words at 25/s, wrote 88 at 8/s)
+[  33.7 min] review 4.2 REJECTED {'fault': "The script lacks a concrete historical anchor or specific detail beyond the generic 'madhouse' premise, relying on vague grandiosity rather than the unique, verifiable facts of Ashiwara's decades-long self-styled reign, resulting in a story", 'one_story': True, 'good_english': True, 'hook': 4, 'clear': 6, 'ending': 3}
+[  33.7 min] script rejected The script lacks a concrete historical anchor or specific detail beyond the generic 'madhouse' premise, relying on vague grandiosity rather than the unique, verifiable facts of Ashiwara's decades-long self-styled reign, resulting in a story
+[  33.8 min] research The Sausage Schism -> ['Affair of the Sausages', 'Zollikon']
+[  34.8 min] writer 60s (read 1525 new words at 27/s, wrote 18 at 7/s)
+[  34.8 min] article True Affair of the Sausages
+[  37.9 min] writer 185s (read 1670 new words at 26/s, wrote 816 at 7/s)
+[  39.5 min] writer 93s (read 853 new words at 26/s, wrote 422 at 7/s)
 [  39.5 min] factcheck passed
-[  39.9 min] writer 25s (read 588 new words at 40/s, wrote 85 at 9/s)
-[  39.9 min] review 8.0 ok {'fault': "The visual description of the Lewis gun being 'jammed' contradicts historical records which state the primary failure was mechanical overheating and ammunition jams due to rapid firing, but more importantly, the prompt's description of the枪", 'one_story': True, 'good_english': True, 'hook': 8, 'clear': 9, 'ending': 7}
-[  39.9 min] story 3 8.0 The Emu War: Soldiers vs Birds
-[  39.9 min] best of 3 stories: 8.0 The Emu War: Soldiers vs Birds
-[  39.9 min] plan The Emu War: Soldiers vs Birds ['speech', 'action', 'speech', 'quiet', 'speech']
+[  40.5 min] writer 61s (read 473 new words at 24/s, wrote 301 at 7/s)
+[  40.8 min] writer 16s (read 279 new words at 21/s, wrote 27 at 8/s)
+[  40.8 min] lines One sausage changed history forever. / He defied the Church's fast. / Faith became a personal choice. | editor: Version 6 is concise, clear, and ends with a strong thematic statement.
+[  41.3 min] writer 31s (read 479 new words at 24/s, wrote 84 at 8/s)
+[  41.3 min] review 3.0 REJECTED {'fault': 'The visual narrative is entirely static and fails to dramatize the historical event described in the title and voiceover, relying on generic stock footage of a sausage and actors rather than depicting the actual 1522 Zürich incident or Zing', 'one_story': False, 'good_english': True, 'hook': 3, 'clear': 4, 'ending': 2}
+[  41.3 min] script rejected The visual narrative is entirely static and fails to dramatize the historical event described in the title and voiceover, relying on generic stock footage of a sausage and actors rather than depicting the actual 1522 Zürich incident or Zing
+[  44.0 min] writer 166s (read 573 new words at 24/s, wrote 950 at 7/s)
+[  45.5 min] writer 87s (read 881 new words at 26/s, wrote 368 at 7/s)
+[  45.5 min] factcheck passed
+[  46.6 min] writer 67s (read 496 new words at 25/s, wrote 337 at 7/s)
+[  47.1 min] writer 31s (read 502 new words at 24/s, wrote 82 at 8/s)
+[  47.1 min] review 4.8 REJECTED {'fault': 'The visual of Zwingli holding a raw sausage slice in a kitchen contradicts the historical context of him preaching publicly; the narrative is fragmented and lacks a clear beginning, middle, and end for a 10-second format.', 'one_story': False, 'good_english': True, 'hook': 6, 'clear': 4, 'ending': 3}
+[  47.1 min] script rejected The visual of Zwingli holding a raw sausage slice in a kitchen contradicts the historical context of him preaching publicly; the narrative is fragmented and lacks a clear beginning, middle, and end for a 10-second format.
+[  47.1 min] unusual articles: 323 in the list, 320 not told yet
+[  49.4 min] writer 137s (read 1236 new words at 26/s, wrote 613 at 7/s)
+[  50.1 min] writer 43s (read 412 new words at 24/s, wrote 170 at 7/s)
+[  50.1 min] guard The Last Shot True Fits niche of little-known historical moments
+[  50.1 min] guard The Copper Review True Fits niche of lost civilisations and history
+[  50.1 min] guard The Bat Bomb True Fits niche of historic inventions and lesser-known events
+[  50.1 min] guard The Dancing Plague True Fits niche of historic legends and strange moments
+[  50.1 min] guard The Buddhist General True Fits niche of real historical figures and little-known stories
+[  50.1 min] guard The Single Switch True Fits niche of historic moments and inventions
+[  50.2 min] research The Last Shot -> ['Henry Gunther']
+[  51.2 min] writer 61s (read 1453 new words at 25/s, wrote 22 at 6/s)
+[  51.2 min] article True Henry Gunther's death at the end of WWI
+[  55.1 min] writer 229s (read 1670 new words at 25/s, wrote 975 at 6/s)
+[  56.6 min] writer 95s (read 946 new words at 24/s, wrote 331 at 6/s)
+[  56.6 min] factcheck passed
+[  58.1 min] writer 88s (read 903 new words at 23/s, wrote 296 at 6/s)
+[  58.5 min] writer 23s (read 310 new words at 19/s, wrote 44 at 6/s)
+[  58.5 min] lines One minute before peace arrived. / He charged alone into silence. / War ended. He did not. | editor: Version 5 creates immediate dramatic irony and emotional impact by contrasting the end of the war with the soldier's death in a single, punchy sentence. It is j
+[  59.2 min] writer 41s (read 571 new words at 22/s, wrote 88 at 6/s)
+[  59.2 min] review 6.8 REJECTED {'fault': 'The visual description contradicts historical fact by placing Sergeant Powell in the foreground with Gunther; Powell was not present at the specific location where Gunther was killed and did not witness the charge.', 'one_story': False, 'good_english': True, 'hook': 8, 'clear': 4, 'ending': 7}
+[  59.2 min] script rejected The visual description contradicts historical fact by placing Sergeant Powell in the foreground with Gunther; Powell was not present at the specific location where Gunther was killed and did not witness the charge.
+[  62.1 min] writer 174s (read 564 new words at 21/s, wrote 830 at 6/s)
+[  63.8 min] writer 104s (read 849 new words at 22/s, wrote 365 at 6/s)
+[  63.8 min] factcheck {'description': '"Henry Gunther became the last American killed in WWI, firing at German machine gunners just minutes before the Armistice." is contradicted; the sources say: last American killed in the war', 's3': '"The war ended seconds later." is contradicted; the sources say: killed at 10:59 a.m., about one minute before the Armistice was to take effect at 11:00 a.m.'}
+[  64.4 min] writer 38s (read 343 new words at 21/s, wrote 121 at 6/s)
+[  64.4 min] repaired {'description': 'Henry Gunther fired at German machine gunners just before the Armistice took effect on November 11, 1918. This film depicts his final charge through the fog of Lorraine.', 's3': 'The Armistice took effect one minute later.'}
+[  65.3 min] writer 50s (read 377 new words at 21/s, wrote 171 at 5/s)
+[  65.3 min] factcheck {'description': '"This film depicts his final charge through the fog of Lorraine." is invented; the sources say: nothing'}
+[  65.7 min] writer 24s (read 255 new words at 19/s, wrote 58 at 5/s)
+[  65.7 min] repaired {'description': 'Henry Gunther fired at German machine gunners just before the Armistice took effect on November 11, 1918. He was killed at 10:59 a.m., about one minute before the ceasefire began.'}
+[  66.4 min] writer 44s (read 380 new words at 21/s, wrote 144 at 6/s)
+[  66.4 min] factcheck passed
+[  67.6 min] writer 75s (read 489 new words at 23/s, wrote 312 at 6/s)
+[  68.1 min] writer 25s (read 309 new words at 18/s, wrote 47 at 6/s)
+[  68.1 min] lines A sergeant charged machine guns alone in the fog. / The ceasefire started one minute later. / He died before the silence. | editor: Version 5 is the most cinematic and instantly understandable. It establishes the protagonist (sergeant), the action (charged machine guns alone in fog), and the
+[  68.9 min] writer 47s (read 302 new words at 20/s, wrote 172 at 5/s)
+[  68.9 min] factcheck {'s1': '"A sergeant charged machine guns alone in the fog." is contradicted; the sources say: Gunther got up, against the orders of his close friend and sergeant Ernest Powell, and charged the position with a Browning automatic rifle.'}
+[  69.2 min] writer 19s (read 281 new words at 18/s, wrote 19 at 5/s)
+[  69.2 min] lines He advanced toward German machine gun positions alone. / The war ended one minute later. / A single life was lost. | editor: strongest narrative arc and emotional punch
+[  70.0 min] writer 49s (read 301 new words at 21/s, wrote 193 at 6/s)
+[  70.0 min] factcheck {'s5': '"A single life was lost." is contradicted; the sources say: The failure to declare a truce... caused about 11,000 additional men to be wounded or killed'}
+[  70.6 min] writer 37s (read 490 new words at 21/s, wrote 79 at 6/s)
+[  70.6 min] review 5.2 REJECTED {'fault': 'The visual depiction of Henry Gunther charging alone through thick fog towards machine gun positions is historically inaccurate and misleading; he was not alone but part of a larger assault that had already been halted by the ceasefire, and', 'one_story': False, 'good_english': True, 'hook': 6, 'clear': 4, 'ending': 5}
+[  70.6 min] script rejected The visual depiction of Henry Gunther charging alone through thick fog towards machine gun positions is historically inaccurate and misleading; he was not alone but part of a larger assault that had already been halted by the ceasefire, and
+[  70.7 min] research The Copper Review -> ['Complaint tablet to Ea-nāṣir']
+[  71.7 min] writer 62s (read 1278 new words at 22/s, wrote 26 at 5/s)
+[  71.7 min] article True Complaint tablet to Ea-nāṣir
