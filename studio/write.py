@@ -13,6 +13,7 @@ FILM_RULES = """Rules for shots (learned the hard way, follow exactly):
 - kind "quiet": a reaction, a look, hands at work, landscape. Small movement, may have no speech.
 - Two people may share a shot only if neither turns much. No readable signs or text in the frame (they come out as fake letters).
 - Every person is a defined character with a fixed look and costume, re-used in every shot they appear in.
+  No scars, wounds, tattoos, face paint or markings on skin (the image model draws them as odd symbols).
 - Hook in the first second: the first shot must already be intense or intriguing. End on an emotional beat.
 - "still": a photographic description of the first frame (who, where, pose, light, lens). "move": what happens over the shot, camera behaviour, and
   "Audio: ..." with the sounds and the exact spoken line in double quotes for speech shots.

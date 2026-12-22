@@ -1,6 +1,6 @@
 """Free text AI. Tries, in order: Groq free tier (GROQ_API_KEY), Gemini free tier (GEMINI_API_KEY),
 then a local open model on CPU (Qwen3-8B GGUF via llama.cpp, Apache 2.0): always free, never rate-limited."""
-import os, json, re, time, urllib.request
+import os, json, re, time, random, urllib.request
 from . import log
 
 LOCAL_REPO = os.environ.get("LOCAL_LLM_REPO", "Qwen/Qwen3-8B-GGUF")
@@ -36,7 +36,7 @@ def _localllm(system, user, temp):
         p = hf_hub_download(LOCAL_REPO, LOCAL_FILE, cache_dir=os.environ.get("HF_HOME"))
         _local = Llama(model_path=p, n_ctx=16384, n_threads=os.cpu_count(), verbose=False)
     r = _local.create_chat_completion(messages=[{"role": "system", "content": system}, {"role": "user", "content": user + "\n/no_think"}],
-                                      temperature=temp, max_tokens=4096)
+                                      temperature=temp, max_tokens=4096, seed=random.randint(1, 2**31 - 1))  # fixed default seed repeated ideas
     return r["choices"][0]["message"]["content"]
 
 def ask(system, user, temp=0.7):
