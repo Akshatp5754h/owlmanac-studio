@@ -1,0 +1,114 @@
+{
+ "plan": {
+  "title": "The Fire That Burned Turku",
+  "look": "Vertical 9:16 photorealism. 35mm lens, shallow depth of field, dramatic chiaroscuro lighting, 1827 period colors, grainy film stock texture.",
+  "characters": {
+   "owl": "a real great horned owl with tall feathered ear tufts, large orange-amber eyes, a grey hooked beak, mottled brown, cream and black feathers, photographed like a wildlife film, no clothes, no spectacles",
+   "Carl": "Male, 40s, Swedish burgher, worn wool coat, messy hair, fearful expression, standing in a wooden house."
+  },
+  "shots": [
+   {
+    "name": "s1",
+    "kind": "speech",
+    "characters": [
+     "owl"
+    ],
+    "seconds": 3.2,
+    "still": "Close-up of the Owl sitting on an ancient open book on a stone ledge inside a burning wooden house, flames reflecting in its amber eyes, looking straight at camera.",
+    "move": "Static close-up. Audio: The year was 1827, and Turku burned.",
+    "line": "The year was 1827, and Turku burned.",
+    "show": 2.0
+   },
+   {
+    "name": "s2",
+    "kind": "action",
+    "characters": [
+     "Carl"
+    ],
+    "seconds": 4.05,
+    "still": "Extreme close-up of a trembling hand holding a lit candle, smoke rising, face partially visible in the background.",
+    "move": "Slow push-in on the hand as the candle flame flickers wildly against the heat, then a rapid pull-back reveals Carl running toward the window. Audio: Dry winds fed the fire.",
+    "line": "",
+    "show": 4.05,
+    "ends_on": "s4"
+   },
+   {
+    "name": "s3",
+    "kind": "speech",
+    "characters": [
+     "owl"
+    ],
+    "seconds": 2.6,
+    "still": "Close-up of the Owl on the same stone ledge, feathers ruffled by heat, looking intense.",
+    "move": "Static shot. Audio: The Academy's archives turned to ash.",
+    "line": "The Academy's archives turned to ash.",
+    "show": 0
+   },
+   {
+    "name": "s4",
+    "kind": "quiet",
+    "characters": [
+     "Carl"
+    ],
+    "seconds": 2.55,
+    "still": "Wide shot of Carl standing alone in the center of a charred, empty room, looking at the blackened skeleton of a bookshelf, smoke filling the air.",
+    "move": "Slow pan right, revealing the scale of the destruction outside the window. Audio: Only silence remained.",
+    "line": "",
+    "show": 1.75
+   },
+   {
+    "name": "s5",
+    "kind": "speech",
+    "characters": [
+     "owl"
+    ],
+    "seconds": 2.3,
+    "still": "Close-up of the Owl on the stone ledge, eyes soft, looking directly at camera, embers glowing in the background.",
+    "move": "Static shot. Audio: History remembers the smoke.",
+    "line": "History remembers the smoke.",
+    "show": 2.2
+   }
+  ],
+  "connected": true,
+  "description": "Witness the devastation of the Great Fire of Turku in 1827, which destroyed 75% of the city and the Imperial Academy archives. Hosted by the Owlmanac, this film explores the profound loss of Finnish history in a single night.",
+  "used_sources": [
+   "S2"
+  ],
+  "tags": [
+   "history",
+   "finland",
+   "fire",
+   "turku",
+   "1827",
+   "disaster",
+   "owlmanac",
+   "cinematic"
+  ],
+  "aspect": "9:16",
+  "host": {
+   "id": "owl",
+   "look": "a real great horned owl with tall feathered ear tufts, large orange-amber eyes, a grey hooked beak, mottled brown, cream and black feathers, photographed like a wildlife film, no clothes, no spectacles",
+   "role": "it sits on an old book, a ship's rail or a stone ledge at the scene of the story and looks straight into the camera",
+   "image": "https://raw.githubusercontent.com/Akshatp5754h/owlmanac-studio/main/brand/owl-host-clean.png",
+   "voice": "a warm, deep, unhurried British male narrator's voice"
+  },
+  "idea": {
+   "title": "The Last Signal of the Lighthouse",
+   "logline": "An owl watches a lone keeper blow the final whistle on a lighthouse before the Great Storm of 1827, evoking profound solitude.",
+   "why_viral": "Combines atmospheric history with a universally understood fear of the dark and isolation, perfect for short-form retention.",
+   "search_terms": [
+    "Great Storm of 1827"
+   ]
+  }
+ },
+ "sources": [
+  {
+   "title": "1827",
+   "url": "https://en.wikipedia.org/wiki/1827"
+  },
+  {
+   "title": "Great Fire of Turku",
+   "url": "https://en.wikipedia.org/wiki/Great_Fire_of_Turku"
+  }
+ ]
+}

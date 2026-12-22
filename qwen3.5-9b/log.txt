@@ -1,26 +1,36 @@
 4
                total        used        free      shared  buff/cache   available
-Mem:              15           1          11           0           2          13
+Mem:              15           1          12           0           2          14
 Swap:              2           0           2
-[   0.0 min] ERROR in channel owlmanac Traceback (most recent call last):
-  File "/home/runner/work/owlmanac-studio/owlmanac-studio/run.py", line 53, in main
-    for vid, s in youtube.stats(ch, ids).items():          # feedback loop: views go back into the idea prompt
-                  ^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/owlmanac-studio/owlmanac-studio/studio/youtube.py", line 39, in stats
-    c = _creds(ch)
-        ^^^^^^^^^^
-  File "/home/runner/work/owlmanac-studio/owlmanac-studio/studio/youtube.py", line 11, in _creds
-    from google.oauth2.credentials import Credentials
-ModuleNotFoundError: No module named 'google'
-
-[   0.0 min] ERROR in channel owlmanac Traceback (most recent call last):
-  File "/home/runner/work/owlmanac-studio/owlmanac-studio/run.py", line 53, in main
-    for vid, s in youtube.stats(ch, ids).items():          # feedback loop: views go back into the idea prompt
-                  ^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/owlmanac-studio/owlmanac-studio/studio/youtube.py", line 39, in stats
-    c = _creds(ch)
-        ^^^^^^^^^^
-  File "/home/runner/work/owlmanac-studio/owlmanac-studio/studio/youtube.py", line 11, in _creds
-    from google.oauth2.credentials import Credentials
-ModuleNotFoundError: No module named 'google'
-
+[   0.0 min] === Owlmanac: video 1
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[   0.7 min] writer ready: Qwen3.5-9B-Q4_K_M.gguf (43s)
+[   3.2 min] writer 146s (read 345 new words at 23/s, wrote 841 at 6/s)
+[   3.6 min] writer 25s (read 451 new words at 24/s, wrote 39 at 6/s)
+[   3.6 min] guard The Last Breath of the Titanic False Titanic is a well-known modern event, not a little-known historical moment.
+[   3.6 min] guard The Library of Alexandria Burning False no verdict
+[   3.6 min] guard The First Step on Mars False no verdict
+[   3.6 min] guard Genghis Khan's Secret Message False no verdict
+[   3.6 min] guard The Fall of Constantinople False no verdict
+[   3.6 min] guard The Lost City of Atlantis False no verdict
+[   3.6 min] guard The Printing Press Revolution False no verdict
+[   3.6 min] guard The Viking Longship Voyage False no verdict
+[   3.6 min] no video: no idea passed the niche guard, research and fact check
+[   0.0 min] === Owlmanac: video 1
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[   0.1 min] writer ready: Qwen3.5-9B-Q4_K_M.gguf (4s)
+[   2.2 min] writer 126s (read 345 new words at 23/s, wrote 718 at 6/s)
+[   2.6 min] writer 27s (read 493 new words at 24/s, wrote 43 at 6/s)
+[   2.6 min] guard The Last Signal of the Lighthouse True Fits niche: historical event, little-known moment, photoreal cinematic style, no forbidden elements.
+[   2.6 min] guard The Silent Auction of Rome False no verdict
+[   2.6 min] guard The Inventor's Final Breath False no verdict
+[   2.6 min] guard The Silent Scream of Tenochtitlan False no verdict
+[   2.6 min] guard The Last Toast of the Library False no verdict
+[   2.6 min] guard The Navigator's False North False no verdict
+[   2.6 min] guard The Weaver's Last Thread False no verdict
+[   2.6 min] guard The General's Empty Shield False no verdict
+[   2.7 min] research The Last Signal of the Lighthouse -> ['1827', 'Great Fire of Turku']
+[   7.2 min] writer 266s (read 2746 new words at 24/s, wrote 882 at 6/s)
+[   8.5 min] writer 80s (read 1871 new words at 24/s, wrote 11 at 6/s)
+[   8.5 min] factcheck True []
+[   8.5 min] plan The Fire That Burned Turku ['speech', 'action', 'speech', 'quiet', 'speech']
