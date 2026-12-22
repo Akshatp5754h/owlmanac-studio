@@ -74,8 +74,11 @@ def edit(cfg, chosen, work, length):
         c = {"file": str(up), "audio": str(aud), "in": 0.0, "out": round(dur, 2), "gain": 0}
         if s.get("host"): c["aout"] = s["seconds"]                 # the owl keeps narrating over the next picture
         elif cfg["shots"][0].get("host"): c["gain"] = round(max(-20, min(22, -32 - loudness(aud))), 1) if probe(f) else 0   # story sound: clearly there, but under the voice (about -18 dB)
-        if told and clips: c["join"] = "back" if s.get("host") else "into" if clips[-1].get("owl") else "flow"
+        if told and clips: c["join"] = "back" if s.get("host") else "into" if clips[-1].get("owl") else "same" if cfg["shots"][1].get("ends_on") else "flow"
         c["owl"] = bool(s.get("host")); c["shot"] = s["name"]; clips.append(c); t += dur
+    if voice and clips[-1].get("owl"):                             # the middle line ends just before the owl is back and speaks again
+        end = t - (clips[-1]["out"] - clips[-1]["in"]); first = clips[0].get("aout", clips[0]["out"])
+        for v in voice: v["at"] = round(max(first + 0.1, end - v["out"] - 0.05), 2); v["out"] = round(min(v["out"], end - v["at"]), 2)
     plan = {"clips": clips, "bed": bed, "bed_db": -13 if cfg["shots"][0].get("host") else -14, "bed_even": bool(cfg["shots"][0].get("host")), "voice": voice, "xfade": 0.7 if told else 0, "length": length,
             "grade": "eq=contrast=1.04:saturation=1.04,vignette=PI/6,noise=alls=4:allf=t"}
     save_json(work / "cut.json", plan); film = work / "film.mp4"

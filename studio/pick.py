@@ -62,7 +62,17 @@ def look_steady(video):
         h = cv2.calcHist([cv2.cvtColor(im, cv2.COLOR_BGR2HSV)], [0, 1], (im.max(axis=2) > 0).astype(np.uint8), [24, 16], [0, 180, 0, 256]); H.append(cv2.normalize(h, h).flatten())
     return float(min(cv2.compareHist(H[0], h, cv2.HISTCMP_CORREL) for h in H[1:])) if len(H) > 1 else 0.0
 
+def arrives(video, target):
+    """How well the last frame of a camera move matches the picture the next shot starts from (1 = same). A miss would show as a jump."""
+    F = fc.frames(str(video), 8); im = F[-1]; ys, xs = np.where(im.max(axis=2) > 8); im = im[ys.min():ys.max() + 1, xs.min():xs.max() + 1]
+    t = cv2.imread(str(target)); r = im.shape[1] / im.shape[0]; w = min(t.shape[1], round(t.shape[0] * r)); l = (t.shape[1] - w) // 2
+    g = lambda x: cv2.GaussianBlur(cv2.cvtColor(cv2.resize(x, (90, 160)), cv2.COLOR_BGR2GRAY), (0, 0), 2).astype(np.float32).ravel()
+    return float(np.corrcoef(g(im), g(t[:, l:l + w]))[0, 1])
+
 def score_take(video, shot):
+    if shot.get("target"):
+        a = arrives(video, shot["target"])
+        if a < 0.85: return -1, {"p10": round(a, 2), "verdict": "MISSES THE NEXT PICTURE"}, ""
     if shot.get("host"):
         c = look_steady(video); r = {"p10": round(c, 2), "verdict": "HOST OK" if c >= 0.5 else "HOST SCENE CHANGES"}
         if c < 0.5: return -1, r, ""

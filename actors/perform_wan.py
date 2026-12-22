@@ -46,6 +46,7 @@ cells.append("""PICK = CFG['pick']
 found = {Path(p).name: p for p in glob.glob('/kaggle/input/**/still_*.png', recursive=True)}
 for s in CFG['shots']:
     n = s['name']; a = PICK[n]; shutil.copy(found[a if isinstance(a, str) else f'still_{n}_{a}.png'], f'start_{n}.png')
+    if s.get('ends_on'): e = PICK[s['ends_on']]; shutil.copy(found[e if isinstance(e, str) else f"still_{s['ends_on']}_{e}.png"], f'start_{n}_end.png')   # the picture this shot must arrive at
 while dl.poll() is None: time.sleep(20)
 print('download exit', dl.returncode, open('/tmp/dl.log').read()[-1500:]); lap('downloads', t_dl)
 """)
@@ -78,7 +79,9 @@ def shot_graph(s, img, seed, tag, w=832, h=464):
     hi = expert('hi.gguf', 'lhi.safetensors'); lo = expert('lo.gguf', 'llo.safetensors')
     pos = g.add('CLIPTextEncode', clip=L(te), text=s['move']); neg = g.add('CLIPTextEncode', clip=L(te), text=NEG)
     im = g.add('LoadImage', image=img)
-    i2v = g.add('WanImageToVideo', positive=L(pos), negative=L(neg), vae=L(vae), width=w, height=h, length=s.get('wan_frames', 49), batch_size=1, start_image=L(im))
+    base = dict(positive=L(pos), negative=L(neg), vae=L(vae), width=w, height=h, length=s.get('wan_frames', 49), batch_size=1, start_image=L(im))
+    if s.get('ends_on'): i2v = g.add('WanFirstLastFrameToVideo', **base, end_image=L(g.add('LoadImage', image=img.replace('.png', '_end.png'))))   # one continuous move from picture to picture
+    else: i2v = g.add('WanImageToVideo', **base)
     k1 = g.add('KSamplerAdvanced', model=L(hi), add_noise='enable', noise_seed=seed, steps=S, cfg=1.0, sampler_name='euler', scheduler='simple',
                positive=L(i2v, 0), negative=L(i2v, 1), latent_image=L(i2v, 2), start_at_step=0, end_at_step=S // 2, return_with_leftover_noise='enable')
     k2 = g.add('KSamplerAdvanced', model=L(lo), add_noise='disable', noise_seed=seed, steps=S, cfg=1.0, sampler_name='euler', scheduler='simple',

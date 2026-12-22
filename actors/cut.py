@@ -10,13 +10,15 @@ FF = imageio_ffmpeg.get_ffmpeg_exe(); plan = json.load(open(sys.argv[1], encodin
 def join_pictures(clips, dst, X, fps=24):
     """Transitions that feel like one camera, not a cut:
     into = the camera pushes in on the owl's eyes and arrives, still moving, inside the story
-    flow = one story picture melts slowly into the next moment of the same scene
+    same = the camera move was FILMED from one picture to the next: nothing to join, only 4 frames hide the seam. The focus pull belongs to
+           owl <-> story, where the storyteller hands over to another world; inside the story it looks wrong (user, 2026-12-22)
+    flow = fallback for story scenes that were not filmed that way: melts into the next moment of the same scene
     back = the story settles and the camera eases back out to the owl
     Every join is also a focus pull: the old picture goes soft before the new one appears and the new one sharpens as it arrives,
     so there is never a sharp double exposure (a hand floating over the owl). Blended in linear light, as film does."""
     import re, numpy as np, cv2
     size = tuple(map(int, re.search(r", (\d{3,4})x(\d{3,4})", sp.run([FF, "-i", clips[0]["file"]], capture_output=True, text=True).stderr).groups())); W, H_ = size
-    XF = round(X * fps); PRE = round(0.55 * fps); lut = ((np.arange(256) / 255) ** 2.2).astype(np.float32)
+    XF = round(X * fps); xf = lambda i: 4 if clips[i].get("join") == "same" else XF; PRE = round(0.55 * fps); lut = ((np.arange(256) / 255) ** 2.2).astype(np.float32)
     ease = lambda u: (lambda v: v * v * v * (v * (6 * v - 15) + 10))(min(max(u, 0), 1))
     def frames(c):
         p = sp.Popen([FF, "-v", "error", "-ss", str(c.get("in", 0)), "-i", c["file"], "-vf", f"fps={fps},scale={W}:{H_}", "-f", "rawvideo", "-pix_fmt", "bgr24", "-"], stdout=sp.PIPE, stderr=sp.DEVNULL); last = None
@@ -31,12 +33,13 @@ def join_pictures(clips, dst, X, fps=24):
     def look(i, k):                                          # zoom of clip i at its own frame k: entering move x leaving move
         j = clips[i].get("join"); z = 1.0; tail = XF + round(0.5 * fps)
         if j == "into": z = 1 + 0.07 * (1 - (1 - min(k / tail, 1)) ** 3)
+        elif j == "same": z = 1 + 0.07 * (1 - ease(k / max(N[i], 1)))      # carries on from the push-in and settles slowly
         elif j == "back": z = 1 + 0.12 * (1 - min(k / tail, 1)) ** 3
         nx = clips[i + 1].get("join") if i + 1 < len(clips) else None
         if nx == "into": z *= 1 + 0.38 * max(0, (k - (N[i] - PRE)) / (PRE + XF)) ** 2.2
         elif nx == "back": z *= 1 + 0.05 * ease((k - (N[i] - PRE)) / (PRE + XF))
         return z
-    SOFT = {"into": 0.040, "back": 0.040, "flow": 0.026}; OUT = round(0.35 * fps); IN = round(0.45 * fps)
+    SOFT = {"into": 0.040, "back": 0.040, "flow": 0.026, "same": 0.0}; OUT = round(0.35 * fps); IN = round(0.45 * fps)
     def soften(im, s):                                       # lens blur, done small for speed; s = share of the picture width
         s *= W
         if s < 0.6: return im
@@ -53,8 +56,8 @@ def join_pictures(clips, dst, X, fps=24):
         g = frames(c)
         for k in range(N[i]):
             im = soften(zoom(next(g), look(i, k), 0.36 if c.get("owl") else 0.45), blur(i, k))
-            if prev and k < XF:
-                old = soften(zoom(next(prev), look(i - 1, N[i - 1] + k), 0.36 if clips[i - 1].get("owl") else 0.45), blur(i - 1, N[i - 1] + k)); w = ease((k + 1 - XF * 0.2) / (XF * 0.75))
+            if prev and k < xf(i):
+                old = soften(zoom(next(prev), look(i - 1, N[i - 1] + k), 0.36 if clips[i - 1].get("owl") else 0.45), blur(i - 1, N[i - 1] + k)); w = (k + 1) / (xf(i) + 1) if xf(i) < XF else ease((k + 1 - XF * 0.2) / (XF * 0.75))
                 im = (((1 - w) * lut[old] + w * lut[im]) ** (1 / 2.2) * 255 + 0.5).astype(np.uint8)
             wr.stdin.write(im.tobytes())
         prev = g

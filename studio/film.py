@@ -48,7 +48,7 @@ def scene(plan, key, prefix):
         mv = s["move"] if s["kind"] == "action" else ltx_move(s, hs)
         shots.append({"name": s["name"], "kind": s["kind"], "refs": s.get("characters", []), "seed": random.randint(1, 10**6),
                       "frames": _frames_ltx(s["seconds"]), "wan_frames": _frames_wan(s["seconds"]), "steps": 4,
-                      "size": st, "ltx_size": lx, "wan_size": wn, "host": bool(hs), "show": s.get("show", s["seconds"]),
+                      "size": st, "ltx_size": lx, "wan_size": wn, "host": bool(hs), "ends_on": s.get("ends_on"), "show": s.get("show", s["seconds"]),
                       "still": f"{s['still']} {look}", "move": mv, "line": s.get("line", ""), "seconds": s["seconds"]})
         if hs:                                                 # every owl shot starts from the same picture and seed: same bird, same place, closest voice
             shots[-1]["seed"] = owl_seed
@@ -70,7 +70,7 @@ def make(plan, key, prefix, work):
     for s in cfg["shots"]:
         if s["name"] in cfg["pick"]: continue
         cfg["pick"][s["name"]] = cfg["pick"][s["same_as"]] if s.get("same_as") else best_still(work / "stills", s["name"], [] if s["host"] else s["refs"])
-    save_json(work / "scene.json", cfg)
+    arrival(cfg, work); save_json(work / "scene.json", cfg)
     return cfg, shoot(cfg, cfg["shots"], key, prefix, work)
 
 def shoot(cfg, shots, key, prefix, work, tag=""):
@@ -80,7 +80,7 @@ def shoot(cfg, shots, key, prefix, work, tag=""):
     jobs = []
     for group, script, name, slug in ((talk, "perform.py", "ltx", "perform"), (act, "perform_wan.py", "wan", "wan")):
         if not group: continue
-        c = dict(cfg, key=runkey, stills_from=src, shots=group, pick={s["name"]: cfg["pick"][s["name"]] for s in group})
+        c = dict(cfg, key=runkey, stills_from=src, shots=group, pick={n: cfg["pick"][n] for s in group for n in (s["name"], s.get("ends_on")) if n})
         save_json(work / f"{name}{tag}.json", c)
         if kaggle.push(script, work / f"{name}{tag}.json"): jobs.append(f"{prefix}-{slug}-{runkey}")
     if len(jobs) < (bool(talk) + bool(act)): raise RuntimeError("filming push failed (GPU quota?)")
@@ -92,6 +92,11 @@ def shoot(cfg, shots, key, prefix, work, tag=""):
             if f.suffix == ".mp4" and "_t" in f.stem:
                 takes.setdefault(f.stem.split("_t")[0], []).append(f)
     log("takes", {k: len(v) for k, v in takes.items()}); return takes
+
+def arrival(cfg, work):
+    """Tells the take check which picture each camera move has to arrive at."""
+    for s in cfg["shots"]:
+        if s.get("ends_on"): s["target"] = str(pathlib.Path(work) / "stills" / cfg["pick"][s["ends_on"]])
 
 def retake(cfg, names, key, prefix, work):
     """One more round for shots that failed the gate: new seeds, same stills."""

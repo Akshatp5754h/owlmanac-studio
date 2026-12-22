@@ -51,12 +51,13 @@ def script(ch, idea, sources, problem=None):
     if h:   # the channel's mascot: the same brand owl opens every film and speaks the hook
         rule += (f"\nThe channel host is character \"{h['id']}\": {h['look']}. It is the storyteller: it opens and closes the film, and its voice tells the story over the pictures. Write exactly 5 shots in this order:\n"
                  f"s1 owl: kind \"speech\", characters [\"{h['id']}\"], close-up ({h.get('role', 'it looks into the camera')}). It sits in the SAME PLACE, light and weather as the story. Line of 6 to 8 words: the hook, people must need to know what happens next. Never a greeting.\n"
-                 f"s2 story: the event begins. No line. characters: the people of the story, never \"{h['id']}\".\n"
+                 f"s2 story: starts on a CLOSE DETAIL of the scene (a hand, an object, a face). No line. characters: the people of the story, never \"{h['id']}\". "
+                 f"Its \"still\" is that close detail. Its \"move\" is ONE continuous camera move with no cut that travels from this detail to the picture of s4 (pulls back, rises, or follows the hand or the look) and says what comes into view.\n"
                  f"s3 owl: kind \"speech\". Line of 4 to 6 words: the turn of the story. Normally only its VOICE is heard here, over s2 and s4.\n"
-                 f"s4 story: the same scene moments later, its most striking moment: same place, same people, same clothes, same light as s2, so the picture flows on from s2. No line.\n"
+                 f"s4 story: what that camera move reveals: the SAME place at the same moment seen wider, with the detail of s2 still visible in it, same people, clothes and light. Then its most striking moment happens. No line.\n"
                  f"s5 owl again, same place as s1, kind \"speech\". Line of 3 to 5 words: the ending that stays with you.\n"
                  f"Set \"connected\": true when s4 continues the scene of s2. Choose an event where it can. Only if s4 absolutely must be another place or time, set \"connected\": false (then the owl is shown in s3 to bridge them).\n"
-                 f"Exactly one of s2 and s4 is kind \"quiet\", the other is \"action\". The three lines, read one after another, must tell one clear true story.")
+                 f"s2 is kind \"action\", s4 is kind \"quiet\". The three lines, read one after another, must tell one clear true story.")
     if ch.get("aspect") == "9:16": rule += "\nThe film is VERTICAL (9:16, for phones): every still is a tall portrait framing with the subject large and centred."
     if problem: rule += f"\nYour last version was rejected, fix this: {problem}"
     return ask_json("You are a film director writing a shot list for a photoreal AI short film. " + FILM_RULES.format(shots="Exactly 5 shots, as described below." if h else f"3 or 4 shots, total {ch.get('length_s', 10)} seconds, each shot 2.0-3.5 s."),
@@ -106,18 +107,21 @@ def plan_video(ch, history):
             why = bad if ok else f"{why}"[:600]; log("script rejected", why)
     return None, "no idea passed the niche guard, research and fact check"
 
+MOVE = 4.05      # seconds of the camera move inside the story: 65 Wan frames (3 s was too rushed for a real move), all of them used so it arrives exactly on the next picture
+
 def _shape(p, length):
     """Owl films: owl, story, owl, story, owl. Code sets the timing, the AI only writes content.
     show = seconds on screen; seconds = seconds filmed. The owl is filmed longer than it is shown: its voice runs on over the story picture."""
     sh = p.get("shots") or []; h = p["host"]["id"]
     if len(sh) != 5: return
     joined = p["connected"] = p.get("connected") is not False
-    if joined: story = round((length - 4.2) / 2, 2); show = [2.0, story, 0, story, 2.2]          # owl, story flowing on, owl
+    if joined: story = round(length - 4.2 - MOVE, 2); show = [2.0, MOVE, 0, story, 2.2]          # owl, one unbroken story shot (filmed in two parts), owl
     else: story = round((length - 5.6) / 2, 2); show = [1.9, story, 1.6, story, 2.1]             # owl bridges two separate scenes
     for i, s in enumerate(sh):
         s["name"] = f"s{i + 1}"; s["show"] = show[i]
         if i % 2 == 0: s["kind"] = "speech"; s["characters"] = [h]; s["seconds"] = [3.2, 0, 2.6, 0, 2.3][i]
         else: s["line"] = ""; s["characters"] = [c for c in s.get("characters", []) if c != h]; s["seconds"] = round(story + 0.8, 2); s["kind"] = "action" if s.get("kind") == "action" else "quiet"
+    if joined: sh[1]["kind"], sh[3]["kind"] = "action", "quiet"; sh[1]["seconds"] = MOVE; sh[1]["ends_on"] = "s4"
     if sh[1]["kind"] == sh[3]["kind"] == "action": sh[3]["kind"] = "quiet"     # one story shot must bring real sound (Wan films are silent)
 
 def _problem(p):
