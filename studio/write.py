@@ -226,30 +226,44 @@ JSON: {"versions": [{"nr": 1, "understood": "...", "whole": true}]}""", temp=0.0
     for k in LINES: sh[k]["line"] = old[k]                       # those were checked already
 
 def review(plan):
-    """The last look at the whole film. Returns (score 0-10, {part: fault}). It must quote what clashes: asked for "the biggest fault" it always
-    found one, mostly wrong history from its own memory, and threw away good films (bench run 7)."""
-    say = []; h = (plan.get("host") or {}).get("id"); mark = {"type": "integer", "minimum": 1, "maximum": 10}
-    for s in plan["shots"]:
-        if s.get("line"): say.append(f'{s["name"]}: ' + ("the owl looks into the camera and says" if s.get("show", 1) and h in s["characters"] else "voice over the pictures") + f': "{s["line"]}"')
-        else: say.append(f"{s['name']}: picture: {s['still']} {s['move']}")
-    names = [s["name"] for s in plan["shots"]]; lines = [s["name"] for s in plan["shots"] if s.get("line")]
-    r = ask_json("You check a finished 10 second film before it goes out. You report only what is really in the text in front of you, never what you remember about history: that was checked by someone else.",
-        f"""Title: {plan['title']}
-Description: {plan.get('description')}
-The film, in order (the owl is the channel's storyteller, that is intended; s4 shows the same place as s2, seen wider):
-""" + "\n".join(say) + """
-1. "retell": what a stranger who only sees and hears s1 to s5 thinks happened, one sentence.
-2. "clash": two short quotes from above that cannot both be true in this one film (the voice says the king died alone, but the picture shows his family around his bed). A picture that shows less than the voice tells, another moment of the story, or a detail that is only left out is NOT a clash. Most films have none: then write "none".
-3. "clash_in": the part to change because of that clash, or "none".
-4. "broken_line": the spoken line that is not a complete, correct English sentence when said aloud (a missing verb, "a" or "the"), or "none". A short ending such as "Nobody came back." is fine.
-5. Marks from 1 to 10, where 5 is average: "hook" (does s1 stop people from swiping?), "clear" (is your retelling the story of the description?), "ending" (does s5 stay with you?).
-JSON: {"retell": "...", "clash": "none", "clash_in": "none", "broken_line": "none", "hook": 5, "clear": 5, "ending": 5}""", temp=0.0, max_tokens=300,
-        schema=_obj(retell={"type": "string", "maxLength": 220}, clash={"type": "string", "maxLength": 260}, clash_in={"type": "string", "enum": ["none"] + names}, broken_line={"type": "string", "enum": ["none"] + lines}, hook=mark, clear=mark, ending=mark))
-    bad = {}
-    if r["clash_in"] != "none" and r["clash"].strip().lower().strip('."') != "none": bad[r["clash_in"]] = "these two contradict each other: " + r["clash"]
-    if r["broken_line"] != "none": bad[r["broken_line"]] = (bad.get(r["broken_line"], "") + " it is not a complete, natural English sentence").strip()
-    score = round((r["hook"] * 2 + r["clear"] + r["ending"]) / 4, 1); log("review", score, "FAULT" if bad else "ok", r)
+    """The last look at the whole film. Returns (score 0-10, {part: fault}, good enough). Every part is judged on its own, evidence first, like the fact check:
+    asked for "the biggest fault" of the whole film it threw away good ones (bench run 7), asked whether anything clashes it saw nothing (run 8)."""
+    sh = plan["shots"]; h = (plan.get("host") or {}).get("id"); mark = {"type": "integer", "minimum": 1, "maximum": 10}; bad = {}
+    part = lambda s: (f'the owl says: "{s["line"]}"' if h in s["characters"] else f'spoken: "{s["line"]}"') if s.get("line") else f"picture: {s['still']} {s['move']}"
+    item = _obj(part={"type": "string", "enum": [s["name"] for s in sh]}, shows={"type": "string", "maxLength": 130}, story={"type": "string", "maxLength": 130}, verdict={"type": "string", "enum": ["fits", "opposite"]})
+    r = ask_json("You compare the parts of a short film with its story. You use only the text in front of you, never what you remember about history: that was checked by someone else.",
+        f"""THE STORY: {plan['title']}. {plan.get('description')}
+THE FILM (the owl is the storyteller and is not part of the story):
+""" + "\n".join(f"{s['name']}: {part(s)}" for s in sh) + """
+For every part: "shows": who or what is in it and what happens, a few words. "story": what the story above says about exactly that (who is it, which animal or person, how old, how many, alive or dead, what happened), or "nothing". Then the verdict:
+"fits": it can be true together with the story and the other parts. Showing less, another moment, or details the story leaves out also fits.
+"opposite": it cannot be true together with the story or another part: another kind of person or animal in the main role, people where there are none, alive where someone died, the wrong winner.
+JSON: {"parts": [{"part": "s1", "shows": "...", "story": "...", "verdict": "fits"}]}""", temp=0.0, max_tokens=130 * len(sh) + 100, schema=_obj(parts=_arr(item, len(sh), len(sh))))
+    for x in r["parts"]:
+        if x["verdict"] == "opposite": bad[x["part"]] = f"it shows: {x['shows']}; but the story is: {x['story']}"
+    talk = [s for s in sh if s.get("line")]
+    if talk:                                                     # a line is broken when a careful speaker would have to change it
+        r = ask_json("You correct English. You change as little as possible.", "\n".join(f"{s['name']}: {s['line']}" for s in talk) + """
+Write each line again as one complete, correct English sentence with a subject and a verb. If it already is one, repeat it exactly, word for word; do not improve the style. Add a missing "a", "the" or verb, correct a wrong verb form, and turn a fragment such as "The king who never ruled." into a sentence.
+JSON: {"lines": [{"part": "s1", "correct": "..."}]}""", temp=0.0, max_tokens=60 * len(talk) + 60, schema=_obj(lines=_arr(_obj(part={"type": "string", "enum": [s["name"] for s in talk]}, correct={"type": "string", "maxLength": 100}), len(talk), len(talk))))
+        plain = lambda x: re.sub(r"[^a-z0-9' ]", "", x.lower().replace("\u2019", "'").replace("-", " ")).split(); new = {x["part"]: _clean(x["correct"]) for x in r["lines"]}
+        for s in talk:
+            if s["name"] in new and plain(new[s["name"]]) != plain(s["line"]): bad[s["name"]] = (bad.get(s["name"], "") + f" it is not a complete, correct sentence; correct would be \"{new[s['name']]}\"").strip()
+    r = ask_json("You are the editor of a very successful channel of 10 second history films. You are honest and hard to please.", f"The film, as a stranger hears it: " + " / ".join(s["line"] for s in talk) + f"""
+The true story: {plan.get('description')}
+Marks from 1 to 10, where 5 is average and 8 is rare: "hook" (does the first line stop people from swiping?), "clear" (does a stranger understand what happened, to whom?), "ending" (does the last line stay with you?).
+JSON: {{"hook": 5, "clear": 5, "ending": 5}}""", temp=0.0, max_tokens=60, schema=_obj(hook=mark, clear=mark, ending=mark))
+    score = round((r["hook"] * 2 + r["clear"] + r["ending"]) / 4, 1); log("review", score, bad or "ok", r)
     return score, bad, min(r["hook"], r["clear"]) >= 5
+
+def favourite(good):
+    """Marks are nearly always the same, so the finished stories are compared side by side."""
+    if len(good) < 2: return good[0]
+    good = random.sample(good, len(good))
+    r = ask_json("You run a very successful channel of 10 second history films. You choose which film is made today.", "\n".join(f"{i + 1}. {p['title']}. {p.get('description')} The storyteller says: " + " / ".join(s["line"] for s in p["shots"] if s.get("line")) for i, (_, p, _) in enumerate(good)) + """
+Which one would most people watch to the end and send to a friend? It must be surprising, clear at once without knowing anything about it, and a sight worth seeing. Not cruel, not about a people or religion being made fun of.
+JSON: {"why": "a few words", "best": 1}""", temp=0.0, max_tokens=150, schema=_obj(why={"type": "string", "maxLength": 160}, best={"type": "integer", "minimum": 1, "maximum": len(good)}))
+    x = good[min(max(int(r["best"]), 1), len(good)) - 1]; log("favourite", x[1]["title"], "|", r.get("why")); return x
 
 def plan_video(ch, history, rounds=4, want=3, minutes=40):
     """Returns (plan, sources) or (None, reason): the best of `want` finished stories, or the best so far when the time is up.
@@ -298,7 +312,9 @@ def plan_video(ch, history, rounds=4, want=3, minutes=40):
                 except Exception as e: log("try failed:", repr(e)[:200]); why = None
     good = good or spare                                         # true and in good English, only not exciting enough for the first choice
     if not good: return None, "no idea passed the niche guard, research, fact check and review"
-    score, plan, sources = max(good, key=lambda x: x[0]); log("best of", len(good), "stories:", score, plan["title"]); return plan, sources
+    try: score, plan, sources = favourite(good)
+    except Exception as e: log("favourite failed:", repr(e)[:150]); score, plan, sources = max(good, key=lambda x: x[0])
+    log("best of", len(good), "stories:", score, plan["title"]); return plan, sources
 
 MOVE = 4.05      # seconds of the camera move inside the story: 65 Wan frames (3 s was too rushed for a real move), all of them used so it arrives exactly on the next picture
 

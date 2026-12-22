@@ -1,6 +1,6 @@
 """Automatic choices on CPU: best still per shot (face matches the cast portrait, sharp), best take per shot
 (face stays the same person, spoken line is heard), and the quality gate (no passing take -> no video)."""
-import sys, re, difflib, pathlib, subprocess
+import itertools, sys, re, difflib, pathlib, subprocess
 import numpy as np, cv2
 from . import ROOT, log
 sys.path.insert(0, str(ROOT / "actors"))
@@ -84,6 +84,32 @@ def arrives(video, target):
     g = lambda x: cv2.GaussianBlur(cv2.cvtColor(cv2.resize(x, (90, 160)), cv2.COLOR_BGR2GRAY), (0, 0), 2).astype(np.float32).ravel()
     return float(np.corrcoef(g(im), g(t[:, l:l + w]))[0, 1])
 
+def voice_print(video):
+    """What a voice sounds like, for comparing takes: (pitch in semitones, tone colour in 20 bands). None if nobody speaks. Only loud frames count, so wind does not."""
+    a = audio16k(video)
+    if len(a) < 4000: return None
+    X = np.lib.stride_tricks.sliding_window_view(a, 1024)[::256]; X = X - X.mean(1, keepdims=True); p = (X ** 2).mean(1); X = X[p > 0.1 * np.percentile(p, 95)]
+    F = []; S = []
+    for x in X:
+        c = np.correlate(x, x, "full")[1023:]; k = 50 + int(np.argmax(c[50:270]))                      # 60 to 320 Hz
+        if c[k] > 0.5 * c[0]: F.append(12 * np.log2(16000 / k / 100)); S.append(np.abs(np.fft.rfft(x * np.hanning(1024))) ** 2)
+    if len(F) < 8: return None
+    e = np.geomspace(150, 7000, 21) * 1024 / 16000; m = np.mean(S, 0); b = np.array([10 * np.log10(m[int(l):max(int(l) + 1, int(h))].mean() + 1e-9) for l, h in zip(e, e[1:])])
+    return float(np.median(F)), b - b.mean()
+
+def voice_gap(a, b):
+    """0 = the same voice; about 1 = clearly another speaker or mood (3 semitones, or 6 dB of tone colour)."""
+    return 1.0 if a is None or b is None else abs(a[0] - b[0]) / 3 + float(np.sqrt(((a[1] - b[1]) ** 2).mean())) / 6
+
+def acting(video):
+    """How much the subjects themselves move (the camera's own move is taken out). 0 = a photo with a zoom."""
+    F = [cv2.cvtColor(cv2.resize(x, None, fx=320 / max(x.shape[:2]), fy=320 / max(x.shape[:2])), cv2.COLOR_BGR2GRAY) for x in fc.frames(str(video), 4)]; out = []
+    for a, b in zip(F, F[1:]):
+        fl = cv2.calcOpticalFlowFarneback(a, b, None, 0.5, 3, 21, 3, 5, 1.1, 0); h, w = a.shape; y, x = np.mgrid[0:h:8, 0:w:8].reshape(2, -1).astype(np.float32); d = fl[::8, ::8].reshape(-1, 2)
+        M, _ = cv2.estimateAffinePartial2D(np.stack([x, y], 1), np.stack([x, y], 1) + d)
+        if M is not None: out.append(float(np.percentile(np.linalg.norm(np.stack([x, y], 1) + d - (np.stack([x, y], 1) @ M[:, :2].T + M[:, 2]), axis=1), 95)))
+    return float(np.mean(out)) if out else 0.0
+
 def score_take(video, shot):
     if shot.get("target"):
         a = arrives(video, shot["target"])
@@ -110,11 +136,21 @@ def score_take(video, shot):
 
 def best_takes(cfg, takes):
     """Returns {shot: (file, info)}; a shot with no passing take is missing (quality gate)."""
-    out = {}
+    ok = {}
     for s in cfg["shots"]:
-        best = None; s["last"] = s["name"] == "s5" and bool(s.get("host"))
+        s["last"] = s["name"] == "s5" and bool(s.get("host")); L = []
         for f in takes.get(s["name"], []):
             sc, r, said = score_take(f, s); log("take", f.name, round(sc, 2), r.get("verdict"), repr(said)[:60])
-            if sc >= 0 and (best is None or sc > best[0]): best = (sc, f, r)
-        if best: out[s["name"]] = (best[1], best[2])
-    return out
+            if sc >= 0: L.append([sc, f, r])
+        if L and s["kind"] == "quiet" and not s.get("line"):       # a face that clearly holds (0.65) is good enough: then the take in which something happens wins
+            m = [acting(x[1]) for x in L]
+            for x, y in zip(L, m): x[0] = min(x[0], 0.65) + 0.4 * y / (max(m) or 1)
+            log("acting", s["name"], {x[1].name[:5]: (round(y, 1), round(x[0], 2)) for x, y in zip(L, m)})
+        if L: ok[s["name"]] = L
+    out = {n: max(L, key=lambda x: x[0])[1:] for n, L in ok.items()}; talk = [s["name"] for s in cfg["shots"] if s.get("host") and s.get("line") and s["name"] in ok]
+    if len(talk) > 1:                                             # every take has a slightly different voice: use the set that sounds like one narrator
+        V = {x[1]: voice_print(x[1]) for n in talk for x in ok[n]}
+        gap = lambda c: max(voice_gap(V[a[1]], V[b[1]]) for a, b in itertools.combinations(c, 2)) - 0.5 * sum(x[0] for x in c) / len(c)
+        best = min(itertools.product(*[ok[n] for n in talk]), key=gap); out.update({n: x[1:] for n, x in zip(talk, best)})
+        log("one voice", [x[1].name[:5] for x in best], "pitch", [V[x[1]] and round(100 * 2 ** (V[x[1]][0] / 12)) for x in best], "Hz")
+    return {k: tuple(v) for k, v in out.items()}
