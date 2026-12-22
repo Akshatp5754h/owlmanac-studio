@@ -1,4 +1,4 @@
-bench run 9
+bench run 10
 4
                total        used        free      shared  buff/cache   available
 Mem:              15           1          12           0           2          14
@@ -6,98 +6,104 @@ Swap:              2           0           2
 [   0.0 min] === Owlmanac: video 1
 [   0.0 min] unusual articles: 323 in the list, 322 not told yet
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-[   0.7 min] writer ready: Qwen3.6-35B-A3B-UD-Q2_K_XL.gguf (39s)
-[   2.6 min] writer 116s (read 1377 new words at 28/s, wrote 512 at 8/s)
-[   3.4 min] writer 49s (read 419 new words at 26/s, wrote 261 at 8/s)
-[   3.4 min] guard The War That Never Fought True Fits niche: historical anomaly with encyclopedia article.
-[   3.4 min] guard The Pope Who Wasn't False Violates rule: Mocking a religion (Papacy) and lacks serious historical gravity.
-[   3.4 min] guard The 20-Minute King True Fits niche: obscure historical legend/event with encyclopedia article.
-[   3.4 min] guard The Toyotastrophe True Fits niche: real historical military event (Toyota War) with encyclopedia article.
-[   3.4 min] guard The 38-Minute War True Fits niche: short historic war with encyclopedia article.
-[   3.4 min] guard The Dolphin Spies True Fits niche: little-known historical invention/program (Sea Lion Project) with encyclopedia article.
-[   3.5 min] research The War That Never Fought -> ["Three Hundred and Thirty Five Years' War"]
-[   4.5 min] writer 59s (read 1567 new words at 28/s, wrote 26 at 8/s)
-[   4.5 min] article True Three Hundred and Thirty Five Years' War between Netherlands and Isles of Scilly
-[   7.9 min] writer 205s (read 1685 new words at 26/s, wrote 1017 at 7/s)
-[   8.7 min] writer 43s (read 670 new words at 26/s, wrote 128 at 8/s)
-[   8.7 min] repaired {'s3': 'Records showed no peace treaty existed.', 's5': 'Peace ended the war officially.'}
-[  10.0 min] writer 82s (read 878 new words at 27/s, wrote 363 at 7/s)
-[  10.0 min] factcheck {'s2': '"Picture: Extreme close-up of a hand slamming a parchment document onto a rough wooden table in a ship\'s cabin, dim candlelight casting long shadows. The camera " is invented; the sources say: nothing', 's4': '"Picture: Wide shot of Roy Duncan and Ambassador Jonkheer Rein Huydecoper standing together on a grassy hill overlooking the Isles of Scilly, sunny day, blue sky" is invented; the sources say: nothing'}
-[  10.9 min] writer 53s (read 812 new words at 26/s, wrote 166 at 8/s)
-[  10.9 min] repaired {'s2': 'picture', 's4': 'picture'}
-[  11.6 min] writer 45s (read 720 new words at 25/s, wrote 127 at 8/s)
-[  11.6 min] factcheck {'s4': '"Picture: Close-up of an official document titled \'Peace Treaty\' or similar diplomatic text, held by two pairs of hands. In the middle of the picture, seen full " is contradicted; the sources say: no peace treaty had ever been signed... peace was finally declared in 1986'}
-[  12.1 min] writer 29s (read 396 new words at 25/s, wrote 105 at 8/s)
-[  12.1 min] repaired {'s4': 'picture'}
-[  12.5 min] writer 24s (read 465 new words at 25/s, wrote 45 at 8/s)
-[  12.5 min] factcheck passed
-[  13.6 min] writer 65s (read 604 new words at 26/s, wrote 311 at 7/s)
-[  14.1 min] writer 31s (read 275 new words at 23/s, wrote 163 at 8/s)
-[  14.4 min] writer 18s (read 309 new words at 22/s, wrote 35 at 8/s)
-[  14.4 min] lines Two fleets faced each other without drawing swords. / The conflict lasted three centuries. / It ended with a handshake. | editor: Version 3 uses strong visual imagery and clear narrative arc, making it the most engaging and understandable for a quick scroll.
-[  15.0 min] writer 35s (read 372 new words at 25/s, wrote 156 at 8/s)
-[  15.0 min] factcheck passed
-[  16.2 min] writer 73s (read 587 new words at 26/s, wrote 411 at 8/s)
-[  16.5 min] writer 17s (read 168 new words at 18/s, wrote 62 at 8/s)
-[  16.7 min] writer 13s (read 227 new words at 21/s, wrote 19 at 9/s)
-[  16.7 min] review 7.2 {'s4': 'it shows: Jonkheer Rein Huydecoper and Maarten Harpertszoon Tromp shaking hands over a peace declaration document; but the story is: The war was formally ended in 1986; Tromp died in 1653, so he cannot be alive to shake hands in 1986 with the 1980s ambassador'} {'hook': 8, 'clear': 6, 'ending': 7}
-[  18.2 min] writer 87s (read 1856 new words at 27/s, wrote 147 at 8/s)
-[  18.2 min] repaired {'s4': 'picture'}
-[  18.7 min] writer 32s (read 538 new words at 25/s, wrote 82 at 8/s)
-[  18.7 min] factcheck {'s4': '"Picture: Close-up of an official diplomatic letter titled \'Official Declaration of Peace\' or similar text, held by two pairs of hands. In the middle of the pict" is invented; the sources say: Roy Duncan, a local historian and chairman of the Isles of Scilly Council... invited the Dutch ambassador to Britain, Jonkheer Rein Huydecoper, to visit the islands and officially end the \'conflict\'.'}
-[  19.4 min] writer 42s (read 544 new words at 26/s, wrote 152 at 7/s)
-[  19.4 min] repaired {'s4': 'picture'}
-[  19.9 min] writer 29s (read 473 new words at 26/s, wrote 88 at 8/s)
-[  19.9 min] factcheck passed
-[  21.1 min] writer 71s (read 629 new words at 26/s, wrote 379 at 8/s)
-[  21.4 min] writer 17s (read 168 new words at 20/s, wrote 62 at 7/s)
-[  21.6 min] writer 13s (read 227 new words at 21/s, wrote 19 at 8/s)
-[  21.6 min] review 7.2 ok {'hook': 8, 'clear': 6, 'ending': 7}
-[  21.6 min] story 7.2 The 335 Year War That Never Fought
-[  21.7 min] research The 20-Minute King -> ['Louis Antoine, Duke of Angoulême', 'Marie Thérèse of France']
-[  23.0 min] writer 81s (read 2188 new words at 28/s, wrote 22 at 8/s)
-[  23.0 min] article False Louis Antoine Duke of Angoulême
-[  23.1 min] research The Toyotastrophe -> ['Toyota War', 'Chadian–Libyan War']
-[  24.3 min] writer 75s (read 2045 new words at 28/s, wrote 24 at 7/s)
-[  24.3 min] article True Toyota War (Chadian-Libyan War)
-[  27.4 min] writer 185s (read 1685 new words at 26/s, wrote 839 at 7/s)
-[  28.8 min] writer 83s (read 923 new words at 27/s, wrote 351 at 7/s)
-[  28.8 min] factcheck {'s1': '"Trucks defeated an army in one day." is invented; the sources say: nothing'}
-[  29.4 min] writer 34s (read 607 new words at 25/s, wrote 74 at 7/s)
-[  29.4 min] repaired {'s1': 'Pickup trucks became decisive weapons in 1987.'}
-[  29.9 min] writer 33s (read 620 new words at 25/s, wrote 61 at 7/s)
-[  29.9 min] factcheck passed
-[  31.0 min] writer 67s (read 693 new words at 25/s, wrote 295 at 7/s)
-[  31.6 min] writer 32s (read 314 new words at 23/s, wrote 138 at 8/s)
-[  31.9 min] writer 20s (read 372 new words at 25/s, wrote 41 at 8/s)
-[  31.9 min] lines Libya lost one tenth of its army. / Trucks brought the surprise. / They vanished in the dust. | editor: Version 4 uses active voice, clear cause-and-effect, and a strong visual ending. It avoids ambiguity while maintaining narrative flow.
-[  32.4 min] writer 33s (read 352 new words at 25/s, wrote 129 at 7/s)
-[  32.4 min] factcheck passed
-[  33.4 min] writer 60s (read 496 new words at 26/s, wrote 326 at 8/s)
-[  33.7 min] writer 16s (read 166 new words at 20/s, wrote 62 at 8/s)
-[  33.9 min] writer 12s (read 210 new words at 21/s, wrote 19 at 8/s)
-[  33.9 min] review 6.0 ok {'hook': 7, 'clear': 6, 'ending': 4}
-[  33.9 min] story 6.0 The Toyota War: Trucks That Saved a Nation
-[  34.0 min] research The 38-Minute War -> ['Anglo-Zanzibar War', 'Heligoland–Zanzibar Treaty']
-[  35.2 min] writer 75s (read 2036 new words at 28/s, wrote 17 at 8/s)
-[  35.2 min] article True Anglo-Zanzibar War
-[  38.3 min] writer 185s (read 1685 new words at 26/s, wrote 854 at 7/s)
-[  39.0 min] writer 45s (read 671 new words at 25/s, wrote 139 at 8/s)
-[  39.0 min] repaired {'s1': "History's shortest war lasted under an hour.", 's5': 'He fled the burning palace.'}
-[  40.4 min] writer 81s (read 824 new words at 26/s, wrote 354 at 7/s)
-[  40.4 min] factcheck passed
-[  41.6 min] writer 71s (read 770 new words at 26/s, wrote 299 at 7/s)
-[  42.2 min] writer 36s (read 293 new words at 23/s, wrote 193 at 8/s)
-[  42.5 min] writer 22s (read 366 new words at 24/s, wrote 54 at 8/s)
-[  42.5 min] lines The sultan ignored the British warning. / Cruisers bombarded the timber palace. / He escaped to German soil. | editor: Version 3 offers clear cause-and-effect with strong verbs and a definitive ending. Version 5 has a factual error (he didn't take the throne). Versions 1, 2, and
-[  43.3 min] writer 44s (read 577 new words at 25/s, wrote 166 at 8/s)
-[  43.3 min] factcheck passed
-[  44.2 min] writer 58s (read 546 new words at 25/s, wrote 304 at 8/s)
-[  44.5 min] writer 17s (read 169 new words at 18/s, wrote 64 at 8/s)
-[  44.8 min] writer 14s (read 220 new words at 21/s, wrote 27 at 9/s)
-[  44.8 min] review 5.8 ok {'hook': 6, 'clear': 7, 'ending': 4}
-[  44.8 min] story 5.8 The 38-Minute War: Zanzibar's Last Stand
-[  45.0 min] writer 18s (read 380 new words at 25/s, wrote 22 at 8/s)
-[  45.0 min] favourite The Toyota War: Trucks That Saved a Nation | unexpected trucks vs tanks visual is instantly clear and surprising
-[  45.0 min] best of 3 stories: 6.0 The Toyota War: Trucks That Saved a Nation
-[  45.1 min] plan The Toyota War: Trucks That Saved a Nation ['speech', 'action', 'speech', 'quiet', 'speech']
+[   1.2 min] writer ready: Qwen3.6-35B-A3B-UD-Q2_K_XL.gguf (70s)
+[   2.6 min] writer 82s (read 1276 new words at 48/s, wrote 546 at 10/s)
+[   3.0 min] writer 27s (read 420 new words at 44/s, wrote 179 at 10/s)
+[   3.0 min] guard The Penguin General False Fantasy/anthropomorphic animal, not a real historical event
+[   3.0 min] guard The Invincible Nurse True Depicts Florence Nightingale during the Crimean War
+[   3.0 min] guard The Submarine in the Net False No known historical event matches this specific scenario
+[   3.0 min] guard The Sky Tank False Fantasy/impossible technology, not a real historical event
+[   3.0 min] guard The Silent Invasion True Depicts the Battle of Prestonpans (1745)
+[   3.0 min] guard The Landed Warlord False No specific historical event matches this description
+[   3.1 min] research The Invincible Nurse -> ['Violet Jessop', 'Thomas Andrews']
+[   3.9 min] writer 46s (read 2120 new words at 48/s, wrote 19 at 10/s)
+[   3.9 min] article True Violet Jessop
+[   4.9 min] writer 63s (read 833 new words at 44/s, wrote 406 at 9/s)
+[   5.2 min] writer 17s (read 368 new words at 41/s, wrote 87 at 10/s)
+[   5.5 min] writer 16s (read 315 new words at 45/s, wrote 95 at 10/s)
+[   5.7 min] writer 12s (read 170 new words at 31/s, wrote 64 at 10/s)
+[   6.2 min] writer 33s (read 410 new words at 43/s, wrote 216 at 9/s)
+[   6.2 min] telling 3.0 weak She held a child as the water rose. / No parent stepped forward to claim him. / The boy died long after. | wrong: Violet Jessop lived through the Titanic and Britannic sinkings while holding a baby that was later confirmed to have died alone. (contradicted: Records indicate that the only baby on lifeboat 16 was As'ad Tannūs, also known as Assad Thomas... However, Tannūs died on 12 June 1931); She held a child as the water rose. (invented: nothing); No parent stepped forward to claim him. (contradicted: a woman, presumably the baby's mother, grabbed the baby she was holding and ran off crying)
+[   6.4 min] writer 12s (read 170 new words at 31/s, wrote 64 at 10/s)
+[   7.0 min] writer 35s (read 410 new words at 43/s, wrote 233 at 9/s)
+[   7.0 min] telling 3.0 weak A woman held a baby on the ice. / The mother never returned to take him. / The child died alone later. | wrong: Violet Jessop lived through the Titanic and Britannic sinkings while holding a baby that was later confirmed to have died alone. (contradicted: Records indicate that the only baby on lifeboat 16 was As'ad Tannūs, also known as Assad Thomas, and later reunited with his mother on Carpathia. However, Tannūs died on 12 June 1931); A woman held a baby on the ice. (invented: nothing); The mother never returned to take him. (contradicted: a woman, presumably the baby's mother, grabbed the baby she was holding and ran off crying, without saying a word); The child died alone later. (invented: Tannūs died on 12 June 1931)
+[   7.0 min] research The Silent Invasion -> ['Battle of Fishguard', 'Fishguard']
+[   7.8 min] writer 43s (read 1997 new words at 50/s, wrote 24 at 9/s)
+[   7.8 min] article True Battle of Fishguard 1797
+[   8.7 min] writer 59s (read 833 new words at 45/s, wrote 371 at 9/s)
+[   9.1 min] writer 21s (read 443 new words at 43/s, wrote 110 at 10/s)
+[   9.4 min] writer 20s (read 390 new words at 47/s, wrote 115 at 10/s)
+[   9.6 min] writer 11s (read 164 new words at 31/s, wrote 58 at 10/s)
+[  10.1 min] writer 32s (read 385 new words at 42/s, wrote 217 at 9/s)
+[  10.1 min] telling 10.0 strong French troops landed on the Welsh coast / Women chased them off with stones / The invaders surrendered quickly | wrong: Women chased them off with stones (invented: nothing)
+[  10.3 min] writer 11s (read 163 new words at 31/s, wrote 57 at 10/s)
+[  10.9 min] writer 33s (read 384 new words at 43/s, wrote 224 at 9/s)
+[  10.9 min] telling 8.9 strong French troops landed near Fishguard / Locals fought back fiercely / They laid down their guns | wrong: Locals fought back fiercely (contradicted: After brief clashes with hastily assembled British forces and the local civilian population); They laid down their guns (contradicted: All were well-armed... 2,000 stands of arms)
+[  11.0 min] writer 11s (read 164 new words at 31/s, wrote 58 at 10/s)
+[  11.6 min] writer 35s (read 385 new words at 43/s, wrote 249 at 9/s)
+[  11.6 min] telling 7.2 strong French soldiers landed in a Welsh village / A farmer drove them back / They gave up the fight | wrong: A farmer drove them back (invented: confronted a quickly assembled group of around 500 reservists, militia, and sailors under the command of John Campbell, 1st Baron Cawdor... local civilians also organised and armed themselves)
+[  11.6 min] unusual articles: 323 in the list, 320 not told yet
+[  13.1 min] writer 91s (read 1313 new words at 48/s, wrote 604 at 10/s)
+[  13.8 min] writer 38s (read 452 new words at 45/s, wrote 287 at 10/s)
+[  13.8 min] guard The Flood of Stout True Fits niche: The Stout's Flood of 1847 is a real historical event.
+[  13.8 min] guard The Sky Pirate's Shadow False Violates rule: No modern politics or news; Zeppelins dropping crates implies modern warfare context.
+[  13.8 min] guard The Island Ship True Fits niche: Operation Taxable is a real WWII deception operation.
+[  13.8 min] guard The Dance of Death True Fits niche: References the real historical legend of Anna Marie Catherina van Rensburg.
+[  13.8 min] guard The Bridge Landing True Fits niche: References the real 1960 incident involving a Soviet pilot landing on a bridge.
+[  13.8 min] guard The Crossword Escape False Violates rule: No modern politics or news; implies contemporary military intelligence context.
+[  13.9 min] research The Flood of Stout -> ['London Beer Flood']
+[  14.5 min] writer 39s (read 1770 new words at 48/s, wrote 24 at 10/s)
+[  14.5 min] article False London Beer Flood of 1814
+[  14.6 min] research The Island Ship -> ['HNLMS Abraham Crijnssen (1936)']
+[  15.3 min] writer 41s (read 1861 new words at 49/s, wrote 29 at 10/s)
+[  15.3 min] article True HNLMS Abraham Crijnssen camouflaged as an island
+[  16.3 min] writer 62s (read 833 new words at 44/s, wrote 405 at 9/s)
+[  16.7 min] writer 20s (read 432 new words at 44/s, wrote 99 at 10/s)
+[  16.9 min] writer 15s (read 379 new words at 48/s, wrote 78 at 10/s)
+[  17.1 min] writer 12s (read 168 new words at 31/s, wrote 62 at 10/s)
+[  17.7 min] writer 32s (read 393 new words at 42/s, wrote 215 at 9/s)
+[  17.7 min] telling 8.8 strong The ship wore fake trees on its deck / Planes thought it was a real island / It escaped safely to Australia 
+[  17.7 min] research The Dance of Death -> ['Dancing plague of 1518', 'Dancing mania']
+[  18.4 min] writer 41s (read 1917 new words at 50/s, wrote 26 at 9/s)
+[  18.4 min] article False Dancing plague of 1518 in Strasbourg
+[  18.5 min] research The Bridge Landing -> ['Mathias Rust', 'Bolshoy Moskvoretsky Bridge']
+[  19.2 min] writer 43s (read 2017 new words at 50/s, wrote 23 at 9/s)
+[  19.2 min] article True Mathias Rust's 1987 flight to Moscow
+[  20.2 min] writer 62s (read 833 new words at 45/s, wrote 400 at 9/s)
+[  20.6 min] writer 21s (read 434 new words at 44/s, wrote 114 at 10/s)
+[  20.9 min] writer 18s (read 381 new words at 48/s, wrote 101 at 10/s)
+[  21.1 min] writer 11s (read 168 new words at 31/s, wrote 62 at 10/s)
+[  21.7 min] writer 38s (read 405 new words at 42/s, wrote 263 at 9/s)
+[  21.7 min] telling 10.0 strong Mathias Rust flew his small plane east / Controllers mistook him for a friendly craft / He landed safely in Moscow 
+[  21.9 min] writer 11s (read 241 new words at 35/s, wrote 45 at 10/s)
+[  21.9 min] favourite The Bridge Landing | Moscow landing is visually iconic and shocking; fake trees are clever but less visually striking than a plane in Red Square.
+[  24.2 min] writer 135s (read 1467 new words at 45/s, wrote 917 at 9/s)
+[  24.9 min] writer 47s (read 629 new words at 42/s, wrote 297 at 9/s)
+[  24.9 min] factcheck {'s2': '"Picture: Extreme close-up of a Soviet air traffic controller\'s hand slamming a red button on a radar console. Camera pulls back smoothly and rises slightly to r" is invented; the sources say: nothing', 's4': '"Picture: Wide vertical frame of the Bolshoy Moskvoretsky Bridge spanning the Moskva River near Red Square, with Mathias Rust standing on the bridge beside his w" is contradicted; the sources say: Rust was greeted by curious passersby ... A British doctor videotaped Rust circling over Red Square and landing on the bridge. Rust was arrested two hours later.'}
+[  25.4 min] writer 30s (read 604 new words at 42/s, wrote 146 at 9/s)
+[  25.4 min] repaired {'s2': 'picture', 's4': 'picture'}
+[  25.7 min] writer 15s (read 267 new words at 38/s, wrote 69 at 9/s)
+[  25.7 min] repaired {'s2': 'picture'}
+[  26.1 min] writer 24s (read 525 new words at 44/s, wrote 114 at 9/s)
+[  26.1 min] factcheck {'s4': '"Picture: Low angle shot of Mathias Rust standing beside his white Cessna on the Bolshoy Moskvoretsky Bridge, surrounded by curious bystanders looking on. In the" is invented; the sources say: Mathias Rust (born 1 June 1968)... landed on Bolshoy Moskvoretsky Bridge... greeted by curious passersby... St. Basil\'s Cathedral'}
+[  26.4 min] writer 19s (read 446 new words at 44/s, wrote 86 at 9/s)
+[  26.4 min] repaired {'s4': 'picture'}
+[  26.7 min] writer 15s (read 467 new words at 44/s, wrote 44 at 9/s)
+[  26.7 min] factcheck {'s4': '"Picture: Still image of Mathias Rust standing beside his white Cessna on the Bolshoy Moskvoretsky Bridge, surrounded by curious bystanders looking on. In the mi" is invented; the sources say: nothing'}
+[  27.0 min] writer 19s (read 409 new words at 43/s, wrote 87 at 9/s)
+[  27.0 min] repaired {'s4': 'picture'}
+[  27.3 min] writer 21s (read 468 new words at 44/s, wrote 93 at 9/s)
+[  27.3 min] factcheck {'s4': '"Picture: Still image of a white Reims Cessna F172P parked on the Bolshoy Moskvoretsky Bridge, with St. Basil\'s Cathedral visible in the background. In the middl" is contradicted; the sources say: Rust said he wanted to create an \'imaginary bridge\'... He landed on Bolshoy Moskvoretsky Bridge, next to Red Square near the Kremlin... After taxiing past the cathedral, he stopped about 100 metres (3'}
+[  27.3 min] script rejected s4: "Picture: Still image of a white Reims Cessna F172P parked on the Bolshoy Moskvoretsky Bridge, with St. Basil's Cathedral visible in the background. In the middl" is contradicted; the sources say: Rust said he wanted to create an 'imaginary bridge'... He landed on Bolshoy Moskvoretsky Bridge, next to Red Square near the Kremlin... After taxiing past the cathedral, he stopped about 100 metres (3
+[  29.5 min] writer 132s (read 1575 new words at 44/s, wrote 852 at 9/s)
+[  30.1 min] writer 37s (read 577 new words at 42/s, wrote 218 at 9/s)
+[  30.1 min] factcheck {'s2': '"Picture: Extreme close-up of the pilot\'s hand gripping a wooden yoke, knuckles white, background blurred cockpit instruments. Camera pulls back slowly and rises" is invented; the sources say: nothing', 's4': '"Picture: The pilot stands near the wing of his white Reims Cessna F172P on the Bolshoy Moskvoretsky Bridge, St. Basil\'s Cathedral visible in the background; a S" is invented; the sources say: nothing'}
+[  30.7 min] writer 30s (read 477 new words at 45/s, wrote 185 at 9/s)
+[  30.7 min] repaired {'s2': 'picture', 's4': 'picture'}
+[  31.0 min] writer 22s (read 452 new words at 44/s, wrote 115 at 9/s)
+[  31.0 min] factcheck passed
+[  32.0 min] writer 56s (read 513 new words at 46/s, wrote 446 at 10/s)
+[  32.1 min] writer 11s (read 168 new words at 31/s, wrote 62 at 10/s)
+[  32.1 min] review ok
+[  32.1 min] best of 4 stories: 10.0 Teen Pilot Lands in Red Square
+[  32.2 min] plan Teen Pilot Lands in Red Square ['speech', 'action', 'speech', 'quiet', 'speech']

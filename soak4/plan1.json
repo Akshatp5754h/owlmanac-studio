@@ -1,12 +1,12 @@
 {
  "plan": {
-  "title": "The Toyota War: Trucks That Saved a Nation",
-  "look": "1980s photorealistic military documentary, high contrast, dusty atmosphere, vertical portrait framing, cinematic lighting.",
+  "title": "Teen Pilot Lands in Red Square",
+  "look": "Photorealistic 1987 film stock, vertical 9:16, desaturated greens and greys, high contrast shadows, slight grain.",
   "characters": {
    "owl": "a real great horned owl with tall feathered ear tufts, large orange-amber eyes, a grey hooked beak, mottled brown, cream and black feathers, photographed like a wildlife film, no clothes, no spectacles",
-   "chad_soldier_1": "Chadian soldier, male, 20s, wearing olive drab uniform, helmet, tactical vest, no face paint or markings.",
-   "libyans_group": "Group of Libyan soldiers, 3-5 men, wearing camouflage uniforms and helmets, standing near vehicles.",
-   "fanti_commander": "Chadian commander, male, 30s, wearing olive drab uniform, helmet, holding binoculars, no face paint or markings."
+   "pilot": "Mathias Rust, 18 years old, slender build, short blonde hair, wearing a white short-sleeved shirt and dark trousers.",
+   "soldier": "Soviet officer, 40s, clean-shaven, wearing a khaki field uniform with peaked cap.",
+   "bystander": "Elderly Russian woman, 60s, wearing a dark wool coat and headscarf."
   },
   "shots": [
    {
@@ -16,20 +16,20 @@
      "owl"
     ],
     "seconds": 3.2,
-    "still": "Close-up of the owl sitting on a weathered stone ledge at dusk, looking straight into the camera, sharp focus on eyes and feathers.",
-    "move": "Static shot, slight wind ruffling feathers.",
-    "line": "Libya lost one tenth of its army.",
+    "still": "Close-up portrait of the owl perched on a rough stone ledge, looking straight into the camera, soft daylight, shallow depth of field.",
+    "move": "Static shot, slight wind ruffle on feathers.",
+    "line": "Mathias Rust flew his small plane east",
     "show": 2.0
    },
    {
     "name": "s2",
     "kind": "action",
     "characters": [
-     "chad_soldier_1"
+     "pilot"
     ],
     "seconds": 4.05,
-    "still": "Extreme close-up of hands gripping the steering wheel of a Toyota pickup truck, dusty interior.",
-    "move": "Camera pulls back rapidly and rises, revealing the truck speeding across the arid desert landscape towards a distant base, maintaining vertical framing.",
+    "still": "Close-up of the pilot's hand gripping a metal control yoke, knuckles white, background blurred cockpit instruments.",
+    "move": "Camera pulls back slowly and rises, revealing the pilot's tense face as he steers, continuing to pull back until it frames the entire aircraft on the bridge.",
     "line": "",
     "show": 4.05,
     "ends_on": "s4"
@@ -41,22 +41,22 @@
      "owl"
     ],
     "seconds": 2.6,
-    "still": "Close-up of the owl sitting on the same stone ledge at dusk, looking straight into the camera.",
-    "move": "Static shot, slight head tilt.",
-    "line": "Trucks brought the surprise.",
+    "still": "Close-up portrait of the owl perched on the same stone ledge as s1, looking straight into the camera.",
+    "move": "Static shot.",
+    "line": "Controllers mistook him for a friendly craft",
     "show": 0
    },
    {
     "name": "s4",
     "kind": "quiet",
     "characters": [
-     "chad_soldier_1",
-     "fanti_commander",
-     "libyans_group"
+     "pilot",
+     "soldier",
+     "bystander"
     ],
     "seconds": 2.55,
-    "still": "Wide shot of the FANT commander standing beside a Toyota technical with mounted weapons, observing the scene, Libyan garrison visible in background. In the middle of the picture, seen full length: Chadian soldier, male, 20s, wearing olive drab uniform, helmet, tactical vest, no face paint or markings.",
-    "move": "Static wide shot, focusing on the contrast between the mobile Chadian force and the stationary Libyan position.",
+    "still": "The pilot stands near the wing of his white Reims Cessna F172P on the Bolshoy Moskvoretsky Bridge, St. Basil's Cathedral visible in the background; a Soviet officer approaches from the left and a bystander looks on from the right.",
+    "move": "Static wide shot, the pilot looks up with surprise as the officer gestures for him to stop, the bystander points silently.",
     "line": "",
     "show": 1.75
    },
@@ -67,22 +67,25 @@
      "owl"
     ],
     "seconds": 2.3,
-    "still": "Close-up of the owl sitting on the same stone ledge at dusk, looking straight into the camera.",
+    "still": "Close-up portrait of the owl perched on the same stone ledge as s1 and s3, looking straight into the camera.",
     "move": "Static shot.",
-    "line": "They vanished in the dust.",
+    "line": "He landed safely in Moscow",
     "show": 2.2
    }
   ],
-  "description": "The 1987 Toyota War saw Chadian forces use modified pickup trucks to defeat Libyan troops in Northern Chad. A historic moment of asymmetric warfare defined by mobility and strategy.",
+  "description": "In 1987, teenage pilot Mathias Rust bypassed Soviet air defenses and landed his Cessna on a bridge near Red Square. This rare footage captures the moment he exited his plane amid shocked onlookers.",
   "used_sources": [
-   "S1"
+   "S1",
+   "S2"
   ],
   "tags": [
-   "Toyota War",
-   "Chadian-Libyan War",
-   "Military History",
+   "Mathias Rust",
+   "Soviet Union",
+   "Red Square",
    "1987",
-   "Photoreal Film"
+   "Cold War",
+   "Aviation History",
+   "Owlmanac"
   ],
   "connected": true,
   "aspect": "9:16",
@@ -94,24 +97,30 @@
    "voice": "a warm, deep, unhurried British male narrator's voice"
   },
   "idea": {
-   "title": "The Toyotastrophe",
-   "logline": "Toyota pickup trucks, modified with anti-aircraft guns, dominate a battlefield against Libyan forces.",
-   "why_viral": "Unexpected military hardware; the image of civilian trucks as war machines is visually striking and ironic.",
+   "title": "The Bridge Landing",
+   "logline": "Mathias Rust, an inexperienced pilot, bypassed Soviet air defenses and landed his plane in central Moscow, shocking the military.",
+   "why_viral": "Sheer audacity and tension; a civilian landing in the heart of enemy capital is a visual paradox that demands an ending.",
    "search_terms": [
-    "Toyota War"
+    "Mathias Rust"
    ],
-   "event": "Toyota War"
+   "event": "Mathias Rust",
+   "lines": {
+    "s1": "Mathias Rust flew his small plane east",
+    "s3": "Controllers mistook him for a friendly craft",
+    "s5": "He landed safely in Moscow"
+   },
+   "points": 10.0
   },
-  "score": 6.0
+  "score": 10.0
  },
  "sources": [
   {
-   "title": "Toyota War",
-   "url": "https://en.wikipedia.org/wiki/Toyota_War"
+   "title": "Mathias Rust",
+   "url": "https://en.wikipedia.org/wiki/Mathias_Rust"
   },
   {
-   "title": "Chadian–Libyan War",
-   "url": "https://en.wikipedia.org/wiki/Chadian%E2%80%93Libyan_War"
+   "title": "Bolshoy Moskvoretsky Bridge",
+   "url": "https://en.wikipedia.org/wiki/Bolshoy_Moskvoretsky_Bridge"
   }
  ]
 }
