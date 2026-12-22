@@ -20,7 +20,7 @@
  ],
  "language": "en",
  "length_s": 10,
- "youtube_secret": "YT_TOKEN_MYTHOLOGY",
+ "youtube_secret": "YT_TOKEN_CHANNEL2",
  "visibility": "public",
  "prefix": "myth",
  "videos_per_run": 1,

@@ -41,7 +41,14 @@ jobs:
           pip install -q llama-cpp-python --extra-index-url https://abetlen.github.io/llama-cpp-python/whl/cpu || echo "local LLM unavailable"
       - name: Make videos
         env:
-          ALL_SECRETS: ${{ toJSON(secrets) }}
+          KAGGLE_TOKEN: ${{ secrets.KAGGLE_TOKEN }}
+          KAGGLE_USER: ${{ secrets.KAGGLE_USER }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          YT_TOKEN_OWLMANAC: ${{ secrets.YT_TOKEN_OWLMANAC }}
+          YT_TOKEN_CHANNEL2: ${{ secrets.YT_TOKEN_CHANNEL2 }}
+          YT_TOKEN_CHANNEL3: ${{ secrets.YT_TOKEN_CHANNEL3 }}
           HF_HOME: /home/runner/.cache/huggingface
           CHANNEL: ${{ github.event.inputs.channel }}
           DRY: ${{ github.event.inputs.dry }}

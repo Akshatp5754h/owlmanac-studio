@@ -44,7 +44,7 @@ Without these the AI writer runs on the GitHub machine's CPU (free, slower). Wit
 Actions tab > studio > Run workflow (tick "dry" first to see ideas and scripts without using GPU). After that it runs by itself.
 
 ## Add a channel
-Copy `channels/owlmanac.json`, change `name`, `niche`, `must`, `never`, `research` ("facts" for factual niches, "story" for original fiction), `sources`, `prefix` (short, unique), `youtube_secret`, and set `enabled` to true. Do step 3 for its YouTube account.
+Copy `channels/owlmanac.json`, change `name`, `niche`, `must`, `never`, `research` ("facts" for factual niches, "story" for original fiction), `sources`, `prefix` (short, unique), `youtube_secret`, and set `enabled` to true. Use `YT_TOKEN_CHANNEL2` or `YT_TOKEN_CHANNEL3` as its `youtube_secret` (a 4th channel needs one more line in .github/workflows/studio.yml). Do step 3 for its YouTube account.
 
 ## Budget
 One 10 s film is about 1.2-1.5 Kaggle GPU hours (stills, then LTX and Wan in parallel on the two GPU slots). Set `videos_per_run` per channel so the total stays inside your weekly Kaggle hours.
