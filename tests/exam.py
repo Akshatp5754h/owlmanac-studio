@@ -27,6 +27,11 @@ def but(x, i, new): x = list(x); x[i] = new; return x
 FILMS = [("", SHIP), ("", BEAR), ("", BOY), ("", LAST), ("s2 s4 s1", but(SHIP, 5, "Wide view of the deck, twenty sailors pull ropes and laugh, the captain stands at the wheel.")), ("s2 s4", but(BEAR, 5, "Wide view of a human soldier in uniform carrying the crate, no animal anywhere.")),
          ("s4", but(BOY, 5, "An old bearded monk at a table scratches a rider into birch bark.")), ("s5 s1", but(LAST, 6, "He lived to be ninety.")), ("s3", but(SHIP, 4, "Lifeboat were gone from ship.")), ("s3", but(BEAR, 4, "Bear turned into soldier of army.")),
          ("s1", but(BOY, 2, "The small boy who drew a war.")), ("s5", but(LAST, 6, "The peace that came too late."))]
+# Three spoken lines each: good = worth filming, flat = really written by our AI in bench runs 7 to 9 and not worth it.
+TELL = [("good", ("The army sent soldiers to fight the birds.", "The birds could not be beaten.", "The soldiers went home.")), ("good", ("The Polish army once enlisted a bear.", "He carried shells under fire.", "They made him a corporal.")),
+        ("good", ("This ship sailed on without her crew.", "Only the lifeboat was gone.", "Nobody was ever found.")), ("good", ("A soldier fought on for thirty years.", "Nobody told him the war was over.", "His old commander came himself.")),
+        ("flat", ("Darwin was tilted head over heels.", "He was drenched in water.", "History remembers the wetness.")), ("flat", ("Antony Beevor included the tale in his book.", "He cited no sources.", "It remains unverified.")),
+        ("flat", ("Libya lost one tenth of its army.", "Trucks brought the surprise.", "They vanished in the dust.")), ("flat", ("Lent brought fish to the front.", "The barrels were the wall.", "Debate continues."))]
 if __name__ == "__main__":
     missed = []; strict = []; n = {"ok": 0, "bad": 0}
     for title, items in EXAM.items():
@@ -39,6 +44,12 @@ if __name__ == "__main__":
     print(f"EXAM: errors let through {len(missed)} of {n['bad']} {missed}; good statements stopped {len(strict)} of {n['ok']} {strict}")
     wrong = 0
     for want, x in FILMS:
-        score, bad, strong = write.review(film(*x)); right = set(bad) <= set(want.split()) and bool(bad) == bool(want); wrong += not right
-        print("RIGHT" if right else "WRONG", "film", x[0], "| expected fault in:", want or "none", "| found:", bad or "none", "| marks", score, strong)
+        bad = write.review(film(*x)); right = set(bad) <= set(want.split()) and bool(bad) == bool(want); wrong += not right
+        print("RIGHT" if right else "WRONG", "film", x[0], "| expected fault in:", want or "none", "| found:", bad or "none")
     print(f"FILM EXAM: {wrong} of {len(FILMS)} judged wrong")
+
+    wrong = 0
+    for want, x in TELL:
+        points, strong = write.rank([x])[0]; right = strong == (want == "good"); wrong += not right
+        print("RIGHT" if right else "WRONG", want, points, strong, "|", " / ".join(x))
+    print(f"TELLING EXAM: {wrong} of {len(TELL)} judged wrong")
