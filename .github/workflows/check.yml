@@ -1,0 +1,23 @@
+name: check youtube
+# Read-only: confirms each channel's YouTube token works. Uploads nothing. Run by hand from the Actions tab.
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - tools/yt_check.py
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -q google-api-python-client google-auth
+      - run: python tools/yt_check.py
+        env:
+          YT_TOKEN_OWLMANAC: ${{ secrets.YT_TOKEN_OWLMANAC }}
+          YT_TOKEN_CHANNEL2: ${{ secrets.YT_TOKEN_CHANNEL2 }}
+          YT_TOKEN_CHANNEL3: ${{ secrets.YT_TOKEN_CHANNEL3 }}
