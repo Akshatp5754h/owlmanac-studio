@@ -1,46 +1,168 @@
 4
                total        used        free      shared  buff/cache   available
-Mem:              15           1          12           0           2          14
+Mem:              15           1          11           0           2          14
 Swap:              2           0           2
 [   0.0 min] === Owlmanac: video 1
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-[   1.1 min] writer ready: Qwen3.6-35B-A3B-UD-Q2_K_XL.gguf (68s)
-[   2.2 min] writer 61s (read 421 new words at 45/s, wrote 534 at 10/s)
-[   2.6 min] writer 24s (read 361 new words at 41/s, wrote 159 at 10/s)
-[   2.6 min] guard The Man Who Stopped the Sun False Religious miracle rather than historical event
-[   2.6 min] guard The Silent War of the Cats True Historical legend of the Cat War
-[   2.6 min] guard The Ghost Fleet of the Yellow River False No known historical record of this event
-[   2.6 min] guard The Brazilian Skydiver True Real historical figure Joseph Kittinger
-[   2.6 min] guard The Ice Monks of Tibet False Scientific impossibility and no historical basis
-[   2.6 min] guard The Ottoman Miracle False Misinterpretation of the Chain Shot legend
-[   2.6 min] research The Silent War of the Cats -> ['Battle of Pelusium', 'Pelusium']
-[   5.3 min] writer 158s (read 3176 new words at 47/s, wrote 824 at 9/s)
-[   6.8 min] writer 91s (read 2359 new words at 49/s, wrote 397 at 9/s)
-[   6.8 min] factcheck {'description': '"Herodotus recounts how Cambyses II allegedly used sacred cats to break Egyptian resolve at Pelusium." is contradicted; the sources say: Polyaenus... claims that, according to legend, Cambyses captured Pelusium by using a clever strategy. The Egyptians regarded certain animals, especially cats, as being sacred... Polyaenus claims that,', 's1': '"Cats stopped an army cold." is contradicted; the sources say: Polyaenus claims that Cambyses had his men carry the "sacred" animals in front of them to the attack. The Egyptians did not dare to shoot their arrows'}
-[   7.1 min] writer 21s (read 385 new words at 42/s, wrote 110 at 9/s)
-[   7.1 min] repaired {'description': 'Polyaenus attributes the capture of Pelusium to Cambyses II using sacred cats in battle. This legendary stratagem highlights how religious reverence influenced the Egyptian defense.', 's1': 'Persians marched with sacred cats forward.'}
-[   7.6 min] writer 28s (read 366 new words at 42/s, wrote 184 at 9/s)
-[   7.6 min] factcheck passed
-[   7.6 min] plan The Cats That Saved Egypt's Fall ['speech', 'action', 'speech', 'quiet', 'speech']
-[   0.0 min] === Owlmanac: video 1
-Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-[   0.0 min] writer ready: Qwen3.6-35B-A3B-UD-Q2_K_XL.gguf (2s)
-[   1.2 min] writer 71s (read 424 new words at 45/s, wrote 635 at 10/s)
-[   1.7 min] writer 31s (read 394 new words at 43/s, wrote 227 at 10/s)
-[   1.7 min] guard The Man Who Stopped The War True Historical event (Christmas truce) fits niche
-[   1.7 min] guard The Whale That Survived The Explosion False Contains fantasy elements not grounded in real history
-[   1.7 min] guard The Dog That Saved A City True Historical legend fits niche
-[   1.7 min] guard The Secret Of The Mayan Calendar True Historical mystery fits niche
-[   1.7 min] guard The Lost City Of Atlantis False Atlantis is mythological, not a real historical moment
-[   1.7 min] guard The First Flight Of The Wright Brothers True Historical event fits niche
-[   1.9 min] research The Man Who Stopped The War -> ['Christmas truce', '2023 Russian Christmas truce proposal']
-[   4.7 min] writer 169s (read 3012 new words at 48/s, wrote 991 at 9/s)
-[   5.6 min] writer 54s (read 2023 new words at 50/s, wrote 131 at 10/s)
-[   5.6 min] repaired {'s1': 'Frozen trenches fell silent on Christmas Eve.', 's5': 'Christmas peace ended quickly.'}
-[   6.5 min] writer 55s (read 785 new words at 44/s, wrote 360 at 10/s)
-[   6.5 min] factcheck {'s1': '"Frozen trenches fell silent on Christmas Eve." is invented; the sources say: nothing'}
-[   6.9 min] writer 20s (read 451 new words at 45/s, wrote 99 at 10/s)
-[   6.9 min] repaired {'s1': 'Unofficial ceasefires broke out around Christmas 1914.'}
-[   7.2 min] writer 19s (read 527 new words at 45/s, wrote 67 at 10/s)
-[   7.2 min] factcheck passed
-[   7.2 min] plan The Christmas Truce of 1914: When Enemies Became Brothers ['speech', 'action', 'speech', 'quiet', 'speech']
+[   1.1 min] writer ready: Qwen3.6-35B-A3B-UD-Q2_K_XL.gguf (64s)
+[   2.7 min] writer 100s (read 430 new words at 45/s, wrote 661 at 7/s)
+[   3.6 min] writer 53s (read 486 new words at 40/s, wrote 293 at 7/s)
+[   3.6 min] guard The West African Hoax that Fooled the World: The Fatimid Caliph's Golden Bird True Fits niche: historical legend/hoax, photoreal cinematic potential, no modern politics or gore.
+[   3.6 min] guard The Persian Mystery of the Seven Sleepers' Cave True Fits niche: historic legend/myth, cinematic cave setting, no living people or gore.
+[   3.6 min] guard The Accidental Discovery of Chocolate: The Maya Resin Jar False Too mundane/culinary; lacks the 'hidden story' or dramatic historical weight required for cinematic 
+[   3.6 min] guard The American Frontier Trick: The Oregon Trail Map Forged by a Scout True Fits niche: real historical moment, dramatic tension, no modern politics or gore.
+[   3.6 min] guard The Lone Survivor of the French Alpine Disaster True Fits niche: historic legend/survival story, cinematic blizzard setting, no gore or living people.
+[   3.6 min] guard The Lost Expedition of the Xuanzang's Western Regions True Fits niche: real historical voyage, dramatic desert survival, no modern politics or gore.
+[   3.7 min] research The West African Hoax that Fooled the World: The Fatimid Caliph's Golden Bird -> []
+[   3.7 min] no article of its own, next idea
+[   3.7 min] research The Persian Mystery of the Seven Sleepers' Cave -> ['Seven Sleepers', 'Cave of the Seven Sleepers']
+[   4.5 min] writer 46s (read 2257 new words at 52/s, wrote 15 at 7/s)
+[   4.5 min] article True Seven Sleepers legend
+[   7.6 min] writer 184s (read 1627 new words at 48/s, wrote 973 at 6/s)
+[   8.9 min] writer 81s (read 908 new words at 49/s, wrote 420 at 7/s)
+[   8.9 min] factcheck passed
+[   9.9 min] writer 58s (read 812 new words at 49/s, wrote 284 at 7/s)
+[  10.1 min] writer 13s (read 299 new words at 41/s, wrote 42 at 8/s)
+[  10.1 min] lines Seven men slept for three centuries. / They woke to a changed world. / Time had forgotten them completely. | editor: Version 6 provides immediate clarity on the core event (7 men sleeping for 3 centuries) without requiring prior knowledge or complex metaphors, ensuring instant
+[  10.4 min] writer 21s (read 481 new words at 48/s, wrote 82 at 7/s)
+[  10.4 min] review 5.2 REJECTED {'fault': "The script fails to mention the Cave of the Seven Sleepers or Ephesus, relying on vague 'changed world' imagery that could be any historical event, and the owl narrator is completely absent from the visual description despite being central.", 'one_story': True, 'good_english': True, 'hook': 6, 'clear': 4, 'ending': 5}
+[  10.4 min] script rejected The script fails to mention the Cave of the Seven Sleepers or Ephesus, relying on vague 'changed world' imagery that could be any historical event, and the owl narrator is completely absent from the visual description despite being central.
+[  12.8 min] writer 142s (read 572 new words at 42/s, wrote 837 at 6/s)
+[  14.0 min] writer 73s (read 889 new words at 50/s, wrote 376 at 7/s)
+[  14.0 min] factcheck {'s1': '"Seven slept for three hundred years inside." is contradicted; the sources say: The precise number of sleepers is not stated... it has been suggested to have been seven... unanimously agreed by most exegetes in Sunni Islam as the number being seven sleepers with the dog being the'}
+[  14.4 min] writer 22s (read 617 new words at 46/s, wrote 62 at 7/s)
+[  14.4 min] repaired {'s1': 'Seven youths slept for three hundred years.'}
+[  14.7 min] writer 19s (read 543 new words at 48/s, wrote 54 at 7/s)
+[  14.7 min] factcheck passed
+[  15.6 min] writer 56s (read 680 new words at 47/s, wrote 290 at 7/s)
+[  15.8 min] writer 12s (read 303 new words at 38/s, wrote 28 at 8/s)
+[  15.8 min] lines Seven youths slept for three hundred years. / They woke to a changed world. / Faith outlasted emperors. | editor: Version 7 provides immediate context, clarity, and a strong thematic conclusion without ambiguity.
+[  16.2 min] writer 20s (read 477 new words at 47/s, wrote 76 at 7/s)
+[  16.2 min] review 5.2 REJECTED {'fault': 'The visual description of the youths emerging into a world with crosses contradicts the historical premise of Roman persecution; if they woke to a Christianized world, the initial persecution context is undermined or requires significant nu', 'one_story': False, 'good_english': True, 'hook': 6, 'clear': 4, 'ending': 5}
+[  16.2 min] script rejected The visual description of the youths emerging into a world with crosses contradicts the historical premise of Roman persecution; if they woke to a Christianized world, the initial persecution context is undermined or requires significant nu
+[  16.2 min] research The American Frontier Trick: The Oregon Trail Map Forged by a Scout -> []
+[  16.2 min] no article of its own, next idea
+[  16.3 min] research The Lone Survivor of the French Alpine Disaster -> []
+[  16.3 min] no article of its own, next idea
+[  16.3 min] research The Lost Expedition of the Xuanzang's Western Regions -> []
+[  16.3 min] no article of its own, next idea
+[  17.8 min] writer 92s (read 384 new words at 52/s, wrote 623 at 7/s)
+[  18.4 min] writer 34s (read 416 new words at 39/s, wrote 173 at 7/s)
+[  18.4 min] guard The Last Stand of the Valiant True Fits niche of historical conflict and indigenous history
+[  18.4 min] guard The Ghost Ship of the Caribbean False Ghost ship is folklore, not a real historical moment
+[  18.4 min] guard The Bronze Bird Trap False Yeti is mythological, not a real historical event
+[  18.4 min] guard The Silent Messenger of the Tundra True Fits niche of historic voyages and survival stories
+[  18.4 min] guard The Forgotten Treasure of Venice True Fits niche of lost treasures and historical legends
+[  18.4 min] guard The Siege of the Stone Tower True Fits niche of historic battles and little-known moments
+[  18.4 min] research The Last Stand of the Valiant -> []
+[  18.4 min] no article of its own, next idea
+[  18.5 min] research The Silent Messenger of the Tundra -> []
+[  18.5 min] no article of its own, next idea
+[  18.5 min] research The Forgotten Treasure of Venice -> []
+[  18.5 min] no article of its own, next idea
+[  18.6 min] research The Siege of the Stone Tower -> ['Battle of Xiangyang', 'Battle of Xiangyang (191)']
+[  19.3 min] writer 46s (read 2093 new words at 52/s, wrote 34 at 6/s)
+[  19.3 min] article False Yuan-Song siege of Xiangyang (1267-1273)
+[  21.0 min] writer 99s (read 386 new words at 51/s, wrote 655 at 7/s)
+[  21.8 min] writer 51s (read 433 new words at 43/s, wrote 286 at 7/s)
+[  21.8 min] guard The Dancing Plague of 1518 True Fits niche: historical event, cinematic potential, no modern politics or gore.
+[  21.8 min] guard The Great Stink True Fits niche: historical event, cinematic potential, no modern politics or gore.
+[  21.8 min] guard The Tunguska Event False Violates rule: involves 'scientific mysteries' and implies science claims about today's understandin
+[  21.8 min] guard The Voynich Manuscript True Fits niche: historical mystery, cinematic potential, no modern politics or gore.
+[  21.8 min] guard The Emu War False Violates rule: involves 'real living people' (soldiers) and is often considered a meme/joke rather t
+[  21.8 min] guard The Year Without a Summer True Fits niche: historical event, cinematic potential, no modern politics or gore.
+[  21.9 min] research The Dancing Plague of 1518 -> ['Dancing plague of 1518', 'Dancing mania']
+[  22.6 min] writer 43s (read 1965 new words at 49/s, wrote 22 at 6/s)
+[  22.6 min] article True Dancing plague of 1518 in Strasbourg
+[  25.5 min] writer 173s (read 1627 new words at 46/s, wrote 840 at 6/s)
+[  27.0 min] writer 91s (read 851 new words at 44/s, wrote 450 at 6/s)
+[  27.0 min] factcheck {'s1': '"Hundreds danced until they died." is contradicted; the sources say: Disagreement exists over whether people ultimately danced to death... There do not appear to be any sources related to the events that make note of any fatalities.'}
+[  27.3 min] writer 18s (read 274 new words at 36/s, wrote 67 at 6/s)
+[  27.3 min] repaired {'s1': 'Centuries later, we still debate their fate.'}
+[  27.6 min] writer 18s (read 317 new words at 40/s, wrote 62 at 6/s)
+[  27.6 min] factcheck passed
+[  28.6 min] writer 61s (read 442 new words at 44/s, wrote 329 at 6/s)
+[  28.9 min] writer 16s (read 314 new words at 36/s, wrote 48 at 7/s)
+[  28.9 min] lines Five hundred souls danced until shoes filled with blood. / Doctors ordered more frantic spinning. / Silence claimed them all. | editor: Version 6 offers visceral imagery ('shoes filled with blood') and a clear narrative arc from cause to tragic end, maximizing emotional impact in 10 seconds.
+[  29.6 min] writer 41s (read 669 new words at 41/s, wrote 152 at 6/s)
+[  29.6 min] factcheck {'s5': '"Silence claimed them all." is contradicted; the sources say: There is controversy concerning the number of deaths, but the total is unknown.'}
+[  29.8 min] writer 15s (read 288 new words at 33/s, wrote 38 at 6/s)
+[  29.8 min] lines Ergot fungus turned bread into a deadly trance. / Holy rituals failed to stop the convulsions. / The plague simply vanished. | editor: Version 3 offers the clearest cause-and-effect narrative with a strong mystery hook, avoiding ambiguity while remaining concise and grammatically sound.
+[  30.6 min] writer 45s (read 520 new words at 44/s, wrote 200 at 6/s)
+[  30.6 min] factcheck {'s3': '"Holy rituals failed to stop the convulsions." is contradicted; the sources say: Word soon spread that participants had been \'forgiven by Vitus,\' suggesting the ritual\'s success. The Dancing Plague ultimately ceased in September, when the remaining dancers were led to a mountainto'}
+[  31.0 min] writer 26s (read 434 new words at 38/s, wrote 94 at 6/s)
+[  31.0 min] review 5.5 REJECTED {'fault': "The opening voiceover 'Centuries later, we still debate their fate' is a cliché that fails to hook the viewer in the first second; it should start with the immediate action of the dancing to maximize retention.", 'one_story': True, 'good_english': True, 'hook': 4, 'clear': 8, 'ending': 6}
+[  31.0 min] script rejected The opening voiceover 'Centuries later, we still debate their fate' is a cliché that fails to hook the viewer in the first second; it should start with the immediate action of the dancing to maximize retention.
+[  33.9 min] writer 175s (read 1346 new words at 42/s, wrote 831 at 6/s)
+[  34.2 min] writer 19s (read 263 new words at 33/s, wrote 67 at 6/s)
+[  34.2 min] repaired {'s3': 'Council ordered them to dance more.'}
+[  35.6 min] writer 81s (read 538 new words at 38/s, wrote 389 at 6/s)
+[  35.6 min] factcheck {'s2': '"Picture: Extreme close-up of Frau Troffea\'s bare feet pounding violently against the wet, uneven cobblestones of a narrow Strasbourg street. Camera pulls back r" is invented; the sources say: nothing', 's4': '"Picture: Wider shot of the same street scene, cobblestones slick with rain, dozens of figures dancing erratically in the distance, Guildsman standing frozen hol" is invented; the sources say: nothing', 's5': '"Hundreds danced. None survived." is contradicted; the sources say: Disagreement exists over whether people ultimately danced to death... There do not appear to be any sources related to the events that make note of any fatalities.'}
+[  36.3 min] writer 43s (read 539 new words at 38/s, wrote 165 at 6/s)
+[  36.3 min] repaired {'s2': 'picture', 's4': 'picture', 's5': 'Deaths remain unknown.'}
+[  36.9 min] writer 36s (read 582 new words at 37/s, wrote 114 at 6/s)
+[  36.9 min] factcheck passed
+[  37.9 min] writer 61s (read 515 new words at 43/s, wrote 286 at 6/s)
+[  38.2 min] writer 17s (read 284 new words at 29/s, wrote 45 at 6/s)
+[  38.2 min] lines Her frantic arms started the frenzy / Musicians played to cure the plague / No one knows why | editor: Version 6 offers the clearest narrative arc (cause, action, mystery) with strong active verbs and a compelling hook, making it instantly understandable and most
+[  38.8 min] writer 34s (read 342 new words at 36/s, wrote 137 at 6/s)
+[  38.8 min] factcheck passed
+[  39.2 min] writer 27s (read 396 new words at 32/s, wrote 86 at 6/s)
+[  39.2 min] review 5.2 REJECTED {'fault': "The voiceover 'Musicians played to cure the plague' is historically inaccurate; musicians were hired to dance with the victims to exhaust them, not to cure a disease called plague. The description also mislabels the event as a 'deadly fever", 'one_story': False, 'good_english': True, 'hook': 6, 'clear': 4, 'ending': 5}
+[  39.2 min] script rejected The voiceover 'Musicians played to cure the plague' is historically inaccurate; musicians were hired to dance with the victims to exhaust them, not to cure a disease called plague. The description also mislabels the event as a 'deadly fever
+[  39.3 min] research The Great Stink -> ['Great Stink', 'Joseph Bazalgette']
+[  40.3 min] writer 57s (read 2038 new words at 39/s, wrote 24 at 5/s)
+[  40.3 min] article True Great Stink of 1858 and sewerage system
+[  43.8 min] writer 209s (read 1627 new words at 38/s, wrote 901 at 5/s)
+[  45.3 min] writer 95s (read 890 new words at 36/s, wrote 380 at 5/s)
+[  45.3 min] factcheck {'description': '"The Owlmanac recounts this pivotal moment in Victorian history." is invented; the sources say: nothing', 's4': '"Picture: Wide shot of the Thames embankment, hazy heat distortion, dark murky water, men standing at the edge. Slow pan left to right, showing Faraday dropping " is contradicted; the sources say: Michael Faraday... dropped pieces of white paper into the river... feculence rolled up in clouds so dense that they were visible at the surface'}
+[  46.0 min] writer 38s (read 390 new words at 33/s, wrote 137 at 5/s)
+[  46.0 min] repaired {'description': "In the summer of 1858, unbearable heat intensified the Thames' stench into the Great Stink, halting government and inspiring Joseph Bazalgette's revolutionary sewer system.", 's4': 'picture'}
+[  46.5 min] writer 34s (read 386 new words at 33/s, wrote 115 at 5/s)
+[  46.5 min] factcheck {'description': '"In the summer of 1858, unbearable heat intensified the Thames\' stench into the Great Stink, halting government and inspiring Joseph Bazalgette\'s revolutionary s" is contradicted; the sources say: Great Stink was an event in Central London during July and August 1858 in which the hot weather exacerbated the smell... prompted action by the national and local administrators... authorities... had'}
+[  46.8 min] writer 18s (read 276 new words at 29/s, wrote 44 at 5/s)
+[  46.8 min] repaired {'description': "The Great Stink of 1858 saw the Thames' stench halt Parliament under intense heat. Joseph Bazalgette's new sewer system transformed the city."}
+[  47.4 min] writer 33s (read 310 new words at 31/s, wrote 119 at 5/s)
+[  47.4 min] factcheck {'description': '"The Great Stink of 1858 saw the Thames\' stench halt Parliament under intense heat." is invented; the sources say: nothing'}
+[  47.7 min] writer 17s (read 217 new words at 26/s, wrote 46 at 5/s)
+[  47.7 min] repaired {'description': "The Great Stink of 1858 exposed London's failing sewer system to intense heat. Joseph Bazalgette's new sewers ended the stench and protected the city."}
+[  48.3 min] writer 38s (read 316 new words at 30/s, wrote 140 at 5/s)
+[  48.3 min] factcheck passed
+[  49.4 min] writer 67s (read 422 new words at 36/s, wrote 305 at 6/s)
+[  49.7 min] writer 18s (read 299 new words at 25/s, wrote 32 at 5/s)
+[  49.7 min] lines London boiled in July 1858. / Parliament suspended its business. / Bazalgette built a new London. | editor: Strongest hook with 'boiled', clear cause-effect, no jargon, ends with lasting impact
+[  50.3 min] writer 32s (read 450 new words at 30/s, wrote 85 at 5/s)
+[  50.3 min] review 4.8 REJECTED {'fault': "The voiceover line 'Bazalgette built a new London' is historically inaccurate and hyperbolic; he built a sewer system, not a new city. This contradicts the visual of specific infrastructure work and overstates the achievement.", 'one_story': False, 'good_english': True, 'hook': 6, 'clear': 4, 'ending': 3}
+[  50.3 min] script rejected The voiceover line 'Bazalgette built a new London' is historically inaccurate and hyperbolic; he built a sewer system, not a new city. This contradicts the visual of specific infrastructure work and overstates the achievement.
+[  53.3 min] writer 180s (read 575 new words at 30/s, wrote 826 at 5/s)
+[  55.2 min] writer 114s (read 879 new words at 34/s, wrote 433 at 5/s)
+[  55.2 min] factcheck {'s2': '"Picture: Extreme close-up of a hand dropping white paper into dark, cloudy water on the River Thames bridge. The camera pulls back and rises continuously from t" is contradicted; the sources say: The scientist Michael Faraday described the situation in a letter to The Times in July 1855: shocked at the state of the Thames, he dropped pieces of white paper into the river to "test the degree of"'}
+[  55.7 min] writer 30s (read 362 new words at 27/s, wrote 81 at 5/s)
+[  55.7 min] repaired {'s2': 'picture'}
+[  56.2 min] writer 30s (read 354 new words at 32/s, wrote 87 at 5/s)
+[  56.2 min] factcheck passed
+[  57.3 min] writer 70s (read 437 new words at 35/s, wrote 301 at 5/s)
+[  57.7 min] writer 25s (read 301 new words at 21/s, wrote 52 at 5/s)
+[  57.7 min] lines The river became a sewer of death. / Heat unleashed a toxic miasma. / One man built the future. | editor: Version 2 creates immediate high stakes with visceral imagery ('sewer of death', 'toxic miasma') and resolves with a strong, heroic character arc ('One man'), p
+[  58.3 min] writer 35s (read 454 new words at 29/s, wrote 93 at 5/s)
+[  58.3 min] review 5.2 REJECTED {'fault': 'The visual description features scientist Michael Faraday, who died in 1865, but the Great Stink occurred in 1858; while he was alive, attributing this specific iconic reaction to him is historically inaccurate as Joseph Bazalgette and the]', 'one_story': False, 'good_english': True, 'hook': 7, 'clear': 4, 'ending': 3}
+[  58.3 min] script rejected The visual description features scientist Michael Faraday, who died in 1865, but the Great Stink occurred in 1858; while he was alive, attributing this specific iconic reaction to him is historically inaccurate as Joseph Bazalgette and the]
+[  58.4 min] research The Voynich Manuscript -> ['Voynich manuscript', 'Wilfrid Voynich']
+[  59.6 min] writer 74s (read 2112 new words at 30/s, wrote 15 at 3/s)
+[  59.6 min] article True Voynich manuscript
+[  63.1 min] writer 207s (read 1627 new words at 28/s, wrote 696 at 5/s)
+[  64.9 min] writer 108s (read 848 new words at 26/s, wrote 376 at 5/s)
+[  64.9 min] factcheck {'s1': '"This book holds no secret word." is contradicted; the sources say: The Voynich manuscript has never been demonstrably deciphered... Hypotheses range from a script for a natural language or constructed language, an unreadable code, cipher, or other form of cryptograph', 's3': '"Centuries of code remain broken." is contradicted; the sources say: The Voynich manuscript has never been demonstrably deciphered'}
+[  65.5 min] writer 39s (read 361 new words at 26/s, wrote 130 at 5/s)
+[  65.5 min] repaired {'s1': 'Undeciphered script baffles scholars still.', 's3': 'Never deciphered, it stays obscure.'}
+[  66.1 min] writer 36s (read 350 new words at 28/s, wrote 111 at 5/s)
+[  66.1 min] factcheck passed
+[  67.4 min] writer 74s (read 439 new words at 30/s, wrote 310 at 5/s)
+[  67.9 min] writer 32s (read 320 new words at 15/s, wrote 49 at 4/s)
+[  67.9 min] lines Iron gall ink outlines fantastical plants. / No cipher broke the code yet. / Pages turn. | editor: Version 2 uses strong visual verbs ('outlines', 'turn') and concrete imagery ('fantastical plants', 'iron gall ink') that immediately grab attention in the 10s,
+[  68.7 min] writer 48s (read 353 new words at 25/s, wrote 154 at 4/s)
+[  68.7 min] factcheck passed
+[  69.4 min] writer 42s (read 409 new words at 15/s, wrote 63 at 4/s)
+[  69.4 min] review 4.2 REJECTED {'fault': 'The owl storyteller premise is completely absent from the script and visuals, creating a disconnect between the intended narrative device and the actual content.', 'one_story': False, 'good_english': True, 'hook': 4, 'clear': 6, 'ending': 3}
+[  69.4 min] script rejected The owl storyteller premise is completely absent from the script and visuals, creating a disconnect between the intended narrative device and the actual content.
+[  73.7 min] writer 255s (read 1332 new words at 27/s, wrote 952 at 5/s)
