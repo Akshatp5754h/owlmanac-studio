@@ -4,41 +4,143 @@ Mem:              15           1          12           0           2          14
 Swap:              2           0           2
 [   0.0 min] === Owlmanac: video 1
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-[   1.2 min] writer ready: Qwen3.6-35B-A3B-UD-Q2_K_XL.gguf (73s)
-[   2.1 min] writer 53s (read 425 new words at 66/s, wrote 588 at 13/s)
-[   2.5 min] writer 21s (read 323 new words at 59/s, wrote 205 at 13/s)
-[   2.5 min] guard The Dancing Plague of 1518 True Fits niche: historical event, little-known moment, no modern politics or gore.
-[   2.5 min] guard The Yutian Horsehead Bridge True Fits niche: lost civilization/mystery, historical engineering, no science claims about today.
-[   2.5 min] guard The Great Stink of 1858 True Fits niche: historical event, cinematic potential, no gore or modern politics.
-[   2.5 min] guard The Emu War False Violates rule: Emu War is widely known and often treated as a meme/joke rather than a hidden story; 
-[   2.5 min] research The Dancing Plague of 1518 -> ['Dancing mania', 'The Dancing Mania, an epidemic of the Middle Ages']
-[   4.6 min] writer 124s (read 3157 new words at 74/s, wrote 925 at 11/s)
-[   5.6 min] writer 64s (read 2412 new words at 74/s, wrote 368 at 12/s)
-[   5.6 min] factcheck {'s1': '"She danced until her soul left her body." is invented; the sources say: dancers seemed to be in a state of unconsciousness and unable to control themselves ... collapsed from exhaustion and injuries, and sometimes died'}
-[   6.2 min] writer 35s (read 2131 new words at 75/s, wrote 82 at 12/s)
-[   6.2 min] repaired {'s1': 'She danced until her body collapsed from exhaustion.'}
-[   6.5 min] writer 14s (read 563 new words at 64/s, wrote 60 at 12/s)
-[   6.5 min] factcheck passed
-[   6.5 min] plan Strasbourg Dancing Plague 1518: The Ecstatic Horror ['speech', 'action', 'speech', 'quiet', 'speech']
-[   0.0 min] === Owlmanac: video 1
-Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-[   0.0 min] writer ready: Qwen3.6-35B-A3B-UD-Q2_K_XL.gguf (2s)
-[   0.8 min] writer 48s (read 430 new words at 68/s, wrote 536 at 13/s)
-[   1.3 min] writer 25s (read 380 new words at 64/s, wrote 260 at 13/s)
-[   1.3 min] guard The Ghost Ship of the Pacific False SS Central City is a museum ship on land, not a ghost ship mystery; factual error.
-[   1.3 min] guard The Lost City of the Jaguar True Fits lost civilizations and historical discovery niche perfectly.
-[   1.3 min] guard The Volcanologist Who Survived Lava False Harry Glicken is a real living person (or recently deceased) and involves gore/violence.
-[   1.3 min] guard The Mystery of the Mary Celeste True Classic historic legend and mystery fitting the niche.
-[   1.3 min] guard The Dancing Plague of 1518 True Little-known historical moment fitting the storytelling style.
-[   1.3 min] guard The Man Who Saved the Ballet False Sergei Diaghilev is a real living person; violates restriction.
-[   1.3 min] research The Lost City of the Jaguar -> []
-[   1.3 min] no article of its own, next idea
-[   1.4 min] research The Mystery of the Mary Celeste -> ['Mary Celeste']
-[   3.5 min] writer 127s (read 2847 new words at 74/s, wrote 1029 at 12/s)
-[   4.5 min] writer 58s (read 2119 new words at 73/s, wrote 334 at 12/s)
-[   4.5 min] factcheck {'s1': '""A whole crew vanished in seconds."" is invented; the sources say: nothing'}
-[   5.0 min] writer 30s (read 1779 new words at 73/s, wrote 65 at 12/s)
-[   5.0 min] repaired {'s1': 'The Mary Celeste drifted alone.'}
-[   5.2 min] writer 14s (read 586 new words at 62/s, wrote 50 at 12/s)
-[   5.2 min] factcheck passed
-[   5.2 min] plan The Mary Celeste Mystery: Crew Vanished ['speech', 'action', 'speech', 'quiet', 'speech']
+[   1.2 min] writer ready: Qwen3.6-35B-A3B-UD-Q2_K_XL.gguf (72s)
+[   2.4 min] writer 69s (read 452 new words at 45/s, wrote 596 at 10/s)
+[   2.8 min] writer 27s (read 439 new words at 44/s, wrote 173 at 10/s)
+[   2.8 min] guard The Viking Who Outran a Bear True Fits niche of historic legends and little-known moments
+[   2.8 min] guard The Girl Who Saved a King True Fits niche of historic legends and cinematic storytelling
+[   2.8 min] guard The Sledge That Never Stopped True Fits niche of historic voyages and lesser-known events
+[   2.8 min] guard The Monkey Who Ruled a Kingdom True Fits niche of historic legends and lost civilisations
+[   2.8 min] guard The Lost City of the Balkans True Fits niche of lost civilisations and hidden history
+[   2.8 min] guard The Queen's Silent Trick True Fits niche of historic legends and cinematic storytelling
+[   2.9 min] research The Viking Who Outran a Bear -> []
+[   2.9 min] no article of its own, next idea
+[   3.0 min] research The Girl Who Saved a King -> []
+[   3.0 min] no article of its own, next idea
+[   3.0 min] research The Sledge That Never Stopped -> []
+[   3.0 min] no article of its own, next idea
+[   4.2 min] research The Monkey Who Ruled a Kingdom -> []
+[   4.2 min] no article of its own, next idea
+[   4.2 min] research The Lost City of the Balkans -> []
+[   4.2 min] no article of its own, next idea
+[   5.4 min] research The Queen's Silent Trick -> []
+[   5.4 min] no article of its own, next idea
+[   6.5 min] writer 69s (read 387 new words at 49/s, wrote 601 at 10/s)
+[   7.1 min] writer 34s (read 446 new words at 45/s, wrote 243 at 10/s)
+[   7.1 min] guard The Man Who Invented the Modern Traffic Light True Fits niche of historical invention and cinematic storytelling
+[   7.1 min] guard The Great Emu War Defeat True Fits niche of little-known historical events and legends
+[   7.1 min] guard The Dancing Plague of 1518 True Fits niche of historic legends and mysterious past events
+[   7.1 min] guard The Phantom Time Hypothesis: Charlemagne False Pseudohistorical conspiracy theory not grounded in factual history
+[   7.1 min] guard The Lost Expedition of Franklin True Fits niche of historic voyages and lost expeditions
+[   7.1 min] guard The Great Stink of 1858 True Fits niche of little-known historical moments and events
+[   7.1 min] research The Man Who Invented the Modern Traffic Light -> []
+[   7.1 min] no article of its own, next idea
+[   7.2 min] research The Great Emu War Defeat -> ['Emu War']
+[   7.8 min] writer 35s (read 1605 new words at 48/s, wrote 18 at 9/s)
+[   7.8 min] article True Emu War
+[  10.1 min] writer 136s (read 1627 new words at 45/s, wrote 911 at 9/s)
+[  11.0 min] writer 56s (read 867 new words at 46/s, wrote 347 at 9/s)
+[  11.0 min] factcheck passed
+[  11.7 min] writer 39s (read 435 new words at 45/s, wrote 288 at 10/s)
+[  11.9 min] writer 12s (read 296 new words at 37/s, wrote 42 at 10/s)
+[  11.9 min] lines Two thousand rounds fired useless. / Birds split into small groups. / The army lost badly. | editor: Version 3 provides specific stakes (2000 rounds), clear cause-and-effect, and a definitive outcome without ambiguity or repetition.
+[  12.4 min] writer 31s (read 674 new words at 44/s, wrote 150 at 10/s)
+[  12.4 min] factcheck {'s1': '"Two thousand rounds fired useless." is contradicted; the sources say: By 8 November, six days after the first engagement, 2,500 rounds of ammunition had been fired.'}
+[  12.6 min] writer 12s (read 274 new words at 36/s, wrote 45 at 10/s)
+[  12.6 min] lines Lewis guns failed against emus. / Birds used guerrilla tactics. / Humans were defeated. | editor: Version 4 uses specific historical details (Lewis guns) and a strong metaphor (guerrilla tactics) to create intrigue and clarity without ambiguity, ending with 
+[  13.1 min] writer 28s (read 516 new words at 47/s, wrote 161 at 9/s)
+[  13.1 min] factcheck passed
+[  13.4 min] writer 19s (read 436 new words at 41/s, wrote 84 at 10/s)
+[  13.4 min] review 6.5 REJECTED {'fault': 'The visual description of Sergeant McMurray aiming at the horizon contradicts the voiceover stating birds used guerrilla tactics and the subsequent scene of emus walking away; furthermore, the Lewis gun is historically inaccurate for this 1', 'one_story': False, 'good_english': True, 'hook': 8, 'clear': 6, 'ending': 4}
+[  13.4 min] script rejected The visual description of Sergeant McMurray aiming at the horizon contradicts the voiceover stating birds used guerrilla tactics and the subsequent scene of emus walking away; furthermore, the Lewis gun is historically inaccurate for this 1
+[  15.6 min] writer 135s (read 1330 new words at 45/s, wrote 928 at 9/s)
+[  16.6 min] writer 56s (read 754 new words at 43/s, wrote 354 at 9/s)
+[  16.6 min] factcheck {'s1': '"The army lost a war against birds." is contradicted; the sources say: attempted cull was abandoned... alternative solutions... were utilised'}
+[  16.8 min] writer 17s (read 452 new words at 44/s, wrote 69 at 9/s)
+[  16.8 min] repaired {'s1': 'Soldiers struggled against a flock of emus.'}
+[  17.2 min] writer 19s (read 512 new words at 45/s, wrote 70 at 9/s)
+[  17.2 min] factcheck passed
+[  17.9 min] writer 46s (read 666 new words at 43/s, wrote 283 at 9/s)
+[  18.2 min] writer 14s (read 296 new words at 37/s, wrote 52 at 9/s)
+[  18.2 min] lines Lewis guns fought two-legged tanks. / Birds split and vanished. / War ended in dust. | editor: Version 5 uses strong active verbs ('fought', 'split', 'vanished') and the 'two-legged tanks' metaphor instantly clarifies the absurdity and scale. It avoids cl
+[  18.5 min] writer 24s (read 333 new words at 41/s, wrote 146 at 9/s)
+[  18.5 min] factcheck passed
+[  18.9 min] writer 22s (read 472 new words at 44/s, wrote 104 at 9/s)
+[  18.9 min] review 7.0 ok {'fault': "The script claims the army deployed to cull 20,000 emus but the visual description shows only 'small, scattered groups' and later 'thousands', which is visually inconsistent with the specific large-scale culling goal mentioned in the voice.", 'one_story': True, 'good_english': True, 'hook': 7, 'clear': 8, 'ending': 6}
+[  18.9 min] story 1 7.0 The Emu War: Australia's Humiliating Defeat
+[  19.0 min] research The Dancing Plague of 1518 -> ['Dancing plague of 1518', 'Dancing mania']
+[  19.7 min] writer 44s (read 1966 new words at 48/s, wrote 22 at 9/s)
+[  19.7 min] article True Dancing plague of 1518 in Strasbourg
+[  22.2 min] writer 150s (read 1627 new words at 44/s, wrote 995 at 9/s)
+[  22.5 min] writer 19s (read 587 new words at 41/s, wrote 45 at 9/s)
+[  22.5 min] repaired {'s5': 'Dance to the end.'}
+[  23.5 min] writer 58s (read 804 new words at 44/s, wrote 365 at 9/s)
+[  23.5 min] factcheck {'s3': '"Then fifty joined her frantic rhythm." is contradicted; the sources say: within days more than thirty choreomaniacs were in motion... Soon, three dozen others joined in. By August, the \'dancing plague\' afflicted between 50 and 400 people'}
+[  23.7 min] writer 14s (read 264 new words at 36/s, wrote 62 at 9/s)
+[  23.7 min] repaired {'s3': 'Within days, dozens joined her.'}
+[  23.9 min] writer 13s (read 294 new words at 39/s, wrote 54 at 9/s)
+[  23.9 min] factcheck passed
+[  24.7 min] writer 43s (read 439 new words at 43/s, wrote 305 at 9/s)
+[  24.9 min] writer 12s (read 296 new words at 35/s, wrote 36 at 10/s)
+[  24.9 min] lines Ergot fungi turned bread into poison / Council ordered them dance it out / Shoes filled with blood | editor: Clear narrative arc from cause to effect; avoids jargon; strong visceral imagery with 'blood' ending.
+[  25.5 min] writer 35s (read 669 new words at 41/s, wrote 176 at 9/s)
+[  25.5 min] factcheck passed
+[  25.8 min] writer 18s (read 457 new words at 43/s, wrote 75 at 10/s)
+[  25.8 min] review 7.2 REJECTED {'fault': "The third beat 'Shoes filled with blood' is visually and historically unsupported; the prompt describes feet kicking but never mentions shoes filling with blood, creating a contradiction between voiceover and visual description.", 'one_story': False, 'good_english': True, 'hook': 8, 'clear': 7, 'ending': 6}
+[  25.8 min] script rejected The third beat 'Shoes filled with blood' is visually and historically unsupported; the prompt describes feet kicking but never mentions shoes filling with blood, creating a contradiction between voiceover and visual description.
+[  27.9 min] writer 131s (read 1317 new words at 44/s, wrote 886 at 9/s)
+[  28.4 min] writer 27s (read 423 new words at 39/s, wrote 151 at 9/s)
+[  28.4 min] repaired {'s1': 'Frau Troffea danced uncontrollably.', 's3': 'Dozens joined the frantic dance.', 's5': 'The cause remains unknown.'}
+[  29.4 min] writer 59s (read 704 new words at 41/s, wrote 366 at 9/s)
+[  29.4 min] factcheck {'s1': '"Frau Troffea danced uncontrollably." is invented; the sources say: identity of the initial dancer (either an unnamed woman or \'Frau Troffea\')... four support Lady Troffea as the first dancer'}
+[  29.6 min] writer 14s (read 258 new words at 36/s, wrote 64 at 9/s)
+[  29.6 min] repaired {'s1': 'An unnamed woman began dancing uncontrollably.'}
+[  29.9 min] writer 16s (read 299 new words at 38/s, wrote 76 at 9/s)
+[  29.9 min] factcheck passed
+[  30.6 min] writer 43s (read 414 new words at 42/s, wrote 299 at 9/s)
+[  30.8 min] writer 13s (read 306 new words at 36/s, wrote 39 at 9/s)
+[  30.8 min] lines Hundreds danced until their feet bled. / Doctors ordered more frantic movement. / Silence claimed the streets. | editor: Strongest visceral imagery and narrative arc; 'feet bled' hooks instantly while maintaining clarity and grammatical correctness.
+[  31.2 min] writer 25s (read 333 new words at 39/s, wrote 144 at 9/s)
+[  31.2 min] factcheck {'s5': '"Silence claimed the streets." is invented; the sources say: nothing'}
+[  31.5 min] writer 14s (read 282 new words at 32/s, wrote 47 at 9/s)
+[  31.5 min] lines An unnamed woman began dancing uncontrollably. / Dozens joined the frantic dance. / The cause remains unknown. | editor: Version 3 offers the clearest narrative arc (one woman starts, many join, mystery remains) with accessible language, avoiding the confusing or overly dramatic/错
+[  31.8 min] writer 19s (read 431 new words at 42/s, wrote 83 at 10/s)
+[  31.8 min] review 5.2 REJECTED {'fault': "The script introduces 'Troffea' as a specific character without prior context or explanation, creating a jarring narrative inconsistency for a general audience unfamiliar with this name, while the voiceover refers only to an 'unnamed woman'", 'one_story': False, 'good_english': True, 'hook': 6, 'clear': 4, 'ending': 5}
+[  31.8 min] script rejected The script introduces 'Troffea' as a specific character without prior context or explanation, creating a jarring narrative inconsistency for a general audience unfamiliar with this name, while the voiceover refers only to an 'unnamed woman'
+[  31.9 min] research The Lost Expedition of Franklin -> ["Franklin's lost expedition", 'Owen Beattie']
+[  32.6 min] writer 45s (read 1967 new words at 46/s, wrote 16 at 10/s)
+[  32.6 min] article True Franklin's lost expedition
+[  34.8 min] writer 131s (read 1627 new words at 44/s, wrote 807 at 9/s)
+[  35.1 min] writer 20s (read 605 new words at 40/s, wrote 46 at 9/s)
+[  35.1 min] repaired {'s5': 'Secrets remain frozen.'}
+[  36.1 min] writer 60s (read 765 new words at 42/s, wrote 371 at 9/s)
+[  36.1 min] factcheck passed
+[  36.8 min] writer 41s (read 432 new words at 42/s, wrote 274 at 9/s)
+[  37.1 min] writer 14s (read 288 new words at 34/s, wrote 44 at 9/s)
+[  37.1 min] lines Two ships, one hundred twenty-nine men, vanished forever. / Lead poisoning and starvation silenced them all. / Secrets remain frozen. | editor: Version 7 provides complete context (ships, men, cause) in 10 seconds, ensuring clarity and a strong narrative arc without ambiguity.
+[  37.4 min] writer 19s (read 419 new words at 39/s, wrote 77 at 9/s)
+[  37.4 min] review 5.2 REJECTED {'fault': "The visual narrative contradicts the premise of total disappearance by featuring a living man standing on the ice, undermining the 'vanished forever' hook and failing to utilize the owl storyteller persona specified in the prompt.", 'one_story': False, 'good_english': True, 'hook': 6, 'clear': 4, 'ending': 5}
+[  37.4 min] script rejected The visual narrative contradicts the premise of total disappearance by featuring a living man standing on the ice, undermining the 'vanished forever' hook and failing to utilize the owl storyteller persona specified in the prompt.
+[  39.5 min] writer 126s (read 567 new words at 38/s, wrote 910 at 8/s)
+[  39.8 min] writer 20s (read 608 new words at 41/s, wrote 41 at 9/s)
+[  39.8 min] repaired {'s5': 'Preserved forever.'}
+[  40.8 min] writer 61s (read 785 new words at 42/s, wrote 348 at 8/s)
+[  40.8 min] factcheck {'s1': '"129 men vanished in the ice forever." is contradicted; the sources say: disappeared, presumably having perished', 's3': '"Lead poisoning and starvation ended them." is contradicted; the sources say: Hypothermia, starvation, lead poisoning or zinc deficiency and diseases including scurvy... killed everyone on the expedition'}
+[  41.2 min] writer 25s (read 316 new words at 37/s, wrote 146 at 9/s)
+[  41.2 min] repaired {'s1': 'Hundreds vanished into the Arctic ice.', 's3': 'Cold, hunger, and poison claimed them all.'}
+[  41.6 min] writer 21s (read 324 new words at 39/s, wrote 109 at 9/s)
+[  41.6 min] factcheck {'s1': '"Hundreds vanished into the Arctic ice." is contradicted; the sources say: a total of 129 officers and men'}
+[  41.9 min] writer 17s (read 250 new words at 36/s, wrote 90 at 9/s)
+[  41.9 min] repaired {'s1': '129 officers and men vanished into the ice.'}
+[  42.1 min] writer 14s (read 316 new words at 38/s, wrote 54 at 9/s)
+[  42.1 min] factcheck passed
+[  42.9 min] writer 44s (read 428 new words at 41/s, wrote 286 at 8/s)
+[  43.1 min] writer 14s (read 280 new words at 31/s, wrote 41 at 9/s)
+[  43.1 min] lines Two ships trapped in ice forever / Survivors crossed broken land / Never reached safety | editor: Strongest hook with 'trapped' and 'ice', clear narrative arc, no jargon, ends on dramatic finality.
+[  43.6 min] writer 32s (read 347 new words at 32/s, wrote 155 at 7/s)
+[  43.6 min] factcheck passed
+[  44.0 min] writer 22s (read 430 new words at 34/s, wrote 66 at 7/s)
+[  44.0 min] review 6.0 ok {'fault': 'The owl storyteller is never visually established or mentioned, creating a disconnect between the intended narrative device and the visual script which features only Franklin and ships.', 'one_story': True, 'good_english': True, 'hook': 6, 'clear': 7, 'ending': 5}
+[  44.0 min] story 2 6.0 Franklin's Frozen Fate: The Lost Expedition
+[  44.0 min] best of 2 stories: 7.0 The Emu War: Australia's Humiliating Defeat
+[  44.0 min] plan The Emu War: Australia's Humiliating Defeat ['speech', 'action', 'speech', 'quiet', 'speech']

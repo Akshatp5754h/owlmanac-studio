@@ -1,11 +1,11 @@
 {
  "plan": {
-  "title": "The Mary Celeste Mystery: Crew Vanished",
-  "look": "Cinematic photorealism, vertical 9:16 framing, atmospheric oceanic lighting, deep blues and greys, 50mm lens aesthetic.",
+  "title": "The Emu War: Australia's Humiliating Defeat",
+  "look": "1932 Western Australia, dusty sepia tones, high contrast natural sunlight, 50mm lens, photorealistic archival style, vertical 9:16 framing.",
   "characters": {
    "owl": "a real great horned owl with tall feathered ear tufts, large orange-amber eyes, a grey hooked beak, mottled brown, cream and black feathers, photographed like a wildlife film, no clothes, no spectacles",
-   "briggs": "Benjamin Briggs, mid-30s, clean-shaven, blue eyes, dark brown hair, 5'10\", wearing a dark navy captain's coat with brass buttons, white shirt, black tie.",
-   "crew_member": "Generic male sailor, 20s, weathered face, short brown hair, wearing a striped wool sweater and dark trousers."
+   "soldier_1": "Royal Australian Artillery soldier, male, 30s, clean shaven, wearing standard khaki WWI-era uniform and Brodie helmet, holding a Lewis gun.",
+   "soldier_2": "Royal Australian Artillery soldier, male, 20s, clean shaven, wearing standard khaki uniform, assisting with the weapon."
   },
   "shots": [
    {
@@ -15,21 +15,20 @@
      "owl"
     ],
     "seconds": 3.2,
-    "still": "Close-up of the Owlmanac owl perched on a weathered stone ledge beside a rusted ship's rail, looking straight into the camera. Soft, diffused daylight highlights its orange-amber eyes and mottled feathers. The background is a blurred, foggy Atlantic horizon.",
-    "move": "Static shot, slight natural breathing movement of the owl's chest. Camera holds steady.",
-    "line": "The Mary Celeste drifted alone.",
+    "still": "Close-up of the owl perched on a stone ledge, looking directly into the camera, harsh midday sunlight casting sharp shadows on its feathers.",
+    "move": "Static shot, slight focus pull from beak to eyes. Audio: \"The army lost a war against birds.\" line: \"The army lost a war against birds.",
+    "line": "Lewis guns fought two-legged tanks.",
     "show": 2.0
    },
    {
     "name": "s2",
     "kind": "action",
     "characters": [
-     "briggs",
-     "crew_member"
+     "soldier_1"
     ],
     "seconds": 4.05,
-    "still": "Extreme close-up of a hand gripping a rough rope tightly, knuckles white with tension. The rope is part of the ship's rigging, glistening with sea spray. The lighting is overcast and dramatic.",
-    "move": "The camera pulls back slowly and rises, revealing Benjamin Briggs shouting orders while the crew member scrambles up the deck. The movement is continuous, transitioning from the tight detail to a wider view of the deck chaos.",
+    "still": "Close-up of soldier_1's eye and the barrel of the Lewis gun, dusty and tense.",
+    "move": "Camera pulls back rapidly from the gun barrel to reveal soldier_1 standing aimlessly in a wide, dusty plain as small, scattered groups of emus run quickly out of range, demonstrating their guerrilla tactics. Audio: \"Heavy machine-gun fire echoes across the wheatbelt.\" line:",
     "line": "",
     "show": 4.05,
     "ends_on": "s4"
@@ -41,21 +40,21 @@
      "owl"
     ],
     "seconds": 2.6,
-    "still": "Close-up of the Owlmanac owl perched on the same stone ledge, head slightly tilted, eyes intense and focused. The background remains the blurred ocean.",
-    "move": "Static shot. Only the owl's head moves slightly.",
-    "line": "\"No signs of fight or fear.\"",
+    "still": "Close-up of the owl on the stone ledge, head tilted slightly, amber eyes intense.",
+    "move": "Static shot. Audio: \"They split into small groups.\" line: \"They split into small groups.",
+    "line": "Birds split and vanished.",
     "show": 0
    },
    {
     "name": "s4",
     "kind": "quiet",
     "characters": [
-     "briggs",
-     "crew_member"
+     "soldier_1",
+     "soldier_2"
     ],
     "seconds": 2.55,
-    "still": "Wide shot of the deck of the Mary Celeste. It is calm but eerie. Benjamin Briggs stands frozen on the main deck, looking out at the horizon with a confused, terrified expression. The crew member is gone. The table below has plates set for dinner, untouched. The lifeboat is missing.",
-    "move": "Slow pan across the empty deck, emphasizing the silence and the intact cargo. The camera lingers on the captain's bewildered face as he looks around at the deserted ship.",
+    "still": "Wide shot of the dusty Campion district, same location as s2.",
+    "move": "Camera pans slowly across the scene showing soldier_1 and soldier_2 standing defeated with their Lewis guns, looking on helplessly as thousands of emus graze calmly nearby, ignoring the futile military presence. Audio: \"Silence falls as ammunition runs out.\" line:",
     "line": "",
     "show": 1.75
    },
@@ -66,22 +65,22 @@
      "owl"
     ],
     "seconds": 2.3,
-    "still": "Close-up of the Owlmanac owl on the stone ledge, staring directly at the viewer with an enigmatic look. The lighting is slightly darker than in s1, suggesting dusk.",
-    "move": "Static shot. The owl blinks slowly.",
-    "line": "\"The sea kept their secrets.\"",
+    "still": "Close-up of the owl on the stone ledge, same lighting as s1.",
+    "move": "Static shot. Audio: \"Birds won. History forgot.\" line: \"Birds won. History forgot.",
+    "line": "War ended in dust.",
     "show": 2.2
    }
   ],
-  "description": "The Mary Celeste was found drifting in the Atlantic, fully provisioned but completely deserted. Explore the enduring mystery of Captain Briggs and his crew's unexplained disappearance in 1872.",
+  "description": "In 1932, the Australian Army deployed Lewis guns to cull 20,000 emus destroying crops in Western Australia. The birds' guerrilla tactics rendered the military ineffective, leading to a humiliating withdrawal.",
   "used_sources": [
    "S1"
   ],
   "tags": [
-   "Mary Celeste",
-   "Historical Mystery",
-   "Sailing",
-   "Ocean",
-   "True Story"
+   "Emu War",
+   "Australian History",
+   "Funny Historical Events",
+   "Western Australia",
+   "Military Defeat"
   ],
   "connected": true,
   "aspect": "9:16",
@@ -93,19 +92,20 @@
    "voice": "a warm, deep, unhurried British male narrator's voice"
   },
   "idea": {
-   "title": "The Mystery of the Mary Celeste",
-   "logline": "A pristine ship found drifting empty in the Atlantic, with meals still on the table and logs intact, implying a vanished crew.",
-   "why_viral": "Classic unsolved mystery with high visual drama of an abandoned vessel.",
+   "title": "The Great Emu War Defeat",
+   "logline": "A soldier in Western Australia stands defeated among thousands of emus, holding a broken rifle as the birds calmly walk away, ignoring the military's futile machine-gun fire.",
+   "why_viral": "Absurdist historical fact; unexpected animal victory over human military force.",
    "search_terms": [
-    "Mary Celeste"
+    "Great Emu War"
    ],
-   "event": "Mary Celeste"
-  }
+   "event": "Emu War"
+  },
+  "score": 7.0
  },
  "sources": [
   {
-   "title": "Mary Celeste",
-   "url": "https://en.wikipedia.org/wiki/Mary_Celeste"
+   "title": "Emu War",
+   "url": "https://en.wikipedia.org/wiki/Emu_War"
   }
  ]
 }
