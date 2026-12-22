@@ -1,11 +1,11 @@
 {
  "plan": {
-  "title": "Pope Celestine V: The Pope Who Quit",
-  "look": "Photorealistic 9:16 vertical video, cinematic lighting, historical drama aesthetic, cool blue and grey tones for winter scenes, warm amber for owl shots.",
+  "title": "The Prince Trapped in a Rice Chest",
+  "look": "Vertical 9:16, photorealistic 18th-century Joseon period drama, chiaroscuro lighting, rich silk textures, high fidelity.",
   "characters": {
    "owl": "a real great horned owl with tall feathered ear tufts, large orange-amber eyes, a grey hooked beak, mottled brown, cream and black feathers, photographed like a wildlife film, no clothes, no spectacles",
-   "peter": "Pietro Angelerio (Celestine V), elderly man, thin beard, wearing simple white Benedictine monk habit with black scapular, weathered face.",
-   "cardinal": "Cardinal, 60s, balding, wearing red velvet zucchetto and red silk tunic, stern expression."
+   "Sado": "Crown Prince Sado, age 27, Korean male, pale face, wide panicked eyes, wearing voluminous white and grey layered royal hanbok robes.",
+   "Yeongjo": "King Yeongjo, age 68, Korean male, stern expression, wearing dark royal court robes with distinct official insignia."
   },
   "shots": [
    {
@@ -15,20 +15,20 @@
      "owl"
     ],
     "seconds": 3.2,
-    "still": "Close-up of the owl perched on a rough stone ledge, snow falling softly in background, moonlight illuminating its orange eyes, 85mm lens.",
-    "move": "Camera slowly pushes in slightly on the owl's face as it blinks once. Audio: Ambient wind, soft owl hoot.",
-    "line": "The pope who quit his crown.",
+    "still": "Close-up portrait of the Owlmanac owl perched on a rough stone ledge, large orange-amber eyes staring directly into the lens, soft twilight lighting.",
+    "move": "Static close-up, slight head twitch to focus. Audio: ambient low drone and soft feather rustle,",
+    "line": "King Yeongjo ordered the chest shut.",
     "show": 2.0
    },
    {
     "name": "s2",
     "kind": "action",
     "characters": [
-     "peter"
+     "Sado"
     ],
     "seconds": 4.05,
-    "still": "Extreme close-up of a hand in a white sleeve gripping a heavy gold papal ring on a stone floor covered in snow.",
-    "move": "Camera pulls back and rises, following the hand as it slowly slides off the ring and pushes it away into the snow. Only the camera moves; the hand retreats slightly. Audio: Crunching snow, heavy breathing.",
+    "still": "Extreme close-up detail of Sado's hand gripping the rough wooden edge of a large rice chest, fingers straining, skin pale.",
+    "move": "Continuous camera pull-back and rise from the hand to reveal Sado's upper body pressed against the lid, eyes wide with panic. Audio: frantic scratching sounds and heavy, ragged breathing.",
     "line": "",
     "show": 4.05,
     "ends_on": "s4"
@@ -40,20 +40,20 @@
      "owl"
     ],
     "seconds": 2.6,
-    "still": "Close-up of the owl perched on the same stone ledge, snow falling, moonlight illuminating its orange eyes, 85mm lens.",
-    "move": "Camera holds steady. Audio: Wind howling slightly louder.",
-    "line": "He chose silence over power.",
+    "still": "Close-up portrait of the Owlmanac owl in the same stone ledge setting, eyes narrowing slightly as if delivering a hard truth.",
+    "move": "Static close-up. Audio: wind howling faintly,",
+    "line": "Panic rose in his chest.",
     "show": 0
    },
    {
     "name": "s4",
     "kind": "quiet",
     "characters": [
-     "peter"
+     "Sado"
     ],
     "seconds": 2.55,
-    "still": "Wide shot of Pietro Angelerio standing alone in a snowy courtyard at night, wearing his simple white monk habit, the gold ring discarded in snow nearby, same lighting as s2. In the middle of the picture, seen full length: Pietro Angelerio (Celestine V), elderly man, thin beard, wearing simple white Benedictine monk habit with black scapular, weathered face.",
-    "move": "Camera remains static as Pietro turns his back to the camera and walks slowly away into the dark, foggy distance. Audio: Footsteps in snow fading.",
+    "still": "Medium shot of Sado inside the confined wooden space, wearing voluminous white and grey hanbok robes, hands pressed against the lid, face turned upward in silent despair.",
+    "move": "Static camera, slight handheld shake to emphasize confinement. Sado's movements are minimal, just a slow head tilt and blinking. Audio: muffled ambient room tone, silence. Source: S1.",
     "line": "",
     "show": 1.75
    },
@@ -64,23 +64,24 @@
      "owl"
     ],
     "seconds": 2.3,
-    "still": "Close-up of the owl perched on the same stone ledge, snow falling softly, moonlight illuminating its orange eyes, 85mm lens.",
-    "move": "Camera slowly pulls back slightly. Audio: Wind fades to silence.",
-    "line": "Peace found in humility.",
+    "still": "Close-up portrait of the Owlmanac owl on the stone ledge, looking down slightly with a solemn expression.",
+    "move": "Static close-up. Audio: single soft owl hoot,",
+    "line": "Thirst claimed the prince.",
     "show": 2.2
    }
   ],
-  "description": "In 1294, Pope Celestine V became the first pontiff in history to abdicate the papacy after only five months. This film depicts his quiet departure from power to return to a life of monastic silence.",
+  "description": "Crown Prince Sado was confined in a rice chest by King Yeongjo in 1762, dying of dehydration and starvation. This film depicts the tragic final hours of the prince.",
   "used_sources": [
-   "S1"
+   "S1",
+   "S2"
   ],
   "tags": [
-   "Pope Celestine V",
-   "history",
-   "papal abdication",
-   "medieval history",
-   "Catholic Church",
-   "monk"
+   "Crown Prince Sado",
+   "King Yeongjo",
+   "Joseon Dynasty",
+   "Historical Tragedy",
+   "Rice Chest Execution",
+   "Korean History"
   ],
   "connected": true,
   "aspect": "9:16",
@@ -92,24 +93,24 @@
    "voice": "a warm, deep, unhurried British male narrator's voice"
   },
   "idea": {
-   "title": "The Pope Who Quitted",
-   "logline": "Celestine V abandons his papal regalia in the snow, stepping into the frozen darkness to escape the office he never wanted.",
-   "why_viral": "Visually striking contrast of white snow and black robes; taps into modern 'burnout' and 'quiet quitting' sentiment with",
+   "title": "The Starving Prince",
+   "logline": "A young man in royal silks frantically paws at the lid of a massive wooden rice chest, eyes filled with panic and thirst.",
+   "why_viral": "High stakes, claustrophobic visuals, and the shocking historical fact of a prince locked in a chest for days creates awe",
    "search_terms": [
-    "Pope Celestine V"
+    "Crown Prince Sado"
    ],
-   "event": "Pope Celestine V"
+   "event": "Crown Prince Sado"
   },
-  "score": 6.2
+  "score": 8.0
  },
  "sources": [
   {
-   "title": "Pope Celestine V",
-   "url": "https://en.wikipedia.org/wiki/Pope_Celestine_V"
+   "title": "Crown Prince Sado",
+   "url": "https://en.wikipedia.org/wiki/Crown_Prince_Sado"
   },
   {
-   "title": "Pope Celestine III",
-   "url": "https://en.wikipedia.org/wiki/Pope_Celestine_III"
+   "title": "Yeongjo of Joseon",
+   "url": "https://en.wikipedia.org/wiki/Yeongjo_of_Joseon"
   }
  ]
 }

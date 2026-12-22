@@ -1,3 +1,4 @@
+bench run 8
 4
                total        used        free      shared  buff/cache   available
 Mem:              15           1          12           0           2          14
@@ -5,87 +6,88 @@ Swap:              2           0           2
 [   0.0 min] === Owlmanac: video 1
 [   0.0 min] unusual articles: 323 in the list, 323 not told yet
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-[   0.7 min] writer ready: Qwen3.6-35B-A3B-UD-Q2_K_XL.gguf (38s)
-[   2.7 min] writer 120s (read 1307 new words at 27/s, wrote 554 at 8/s)
-[   3.3 min] writer 36s (read 381 new words at 25/s, wrote 180 at 8/s)
-[   3.3 min] guard The Pope Who Quitted True Fits niche of little-known historical moments and legends
-[   3.3 min] guard The Bat Bomb Fail True Fits niche of obscure historical inventions and events
-[   3.3 min] guard The Tricycle Tank True Fits niche of lost or unusual historical inventions
-[   3.3 min] guard The Bucket War False Historical legend likely fabricated or apocryphal, not a verified real moment
-[   3.3 min] guard The Emu Victory True Fits niche of little-known historical events and legends
-[   3.3 min] guard The Smelly Summer True Fits niche of obscure historical moments and daily life
-[   3.4 min] research The Pope Who Quitted -> ['Pope Celestine V', 'Pope Celestine III']
-[   4.7 min] writer 83s (read 2181 new words at 27/s, wrote 21 at 8/s)
-[   4.7 min] article True Pope Celestine V abdication and imprisonment
-[   7.7 min] writer 181s (read 1670 new words at 26/s, wrote 816 at 7/s)
-[   8.5 min] writer 45s (read 664 new words at 25/s, wrote 127 at 7/s)
-[   8.5 min] repaired {'s3': 'His reign lasted only five months.', 's5': 'He found peace in solitude.'}
-[  10.0 min] writer 92s (read 741 new words at 26/s, wrote 456 at 7/s)
-[  10.0 min] factcheck {'description': '"Watch how he slipped away into the snow, leaving power behind." is contradicted; the sources say: He was subsequently imprisoned by Boniface in the castle of Fumone ... He died in prison on 19 May 1296.', 's4': '"Picture: Wide vertical shot of the snowy courtyard outside Castel Fumone. Celestine stands small and white against the dark stone walls, turning his back to the" is contradicted; the sources say: He was subsequently imprisoned by Boniface in the castle of Fumone ... He died in prison on 19 May 1296.'}
-[  10.6 min] writer 35s (read 431 new words at 25/s, wrote 124 at 7/s)
-[  10.6 min] repaired {'description': 'Pope Celestine V abdicated after five months and was imprisoned by Boniface VIII at Castel Fumone, where he died in captivity.', 's4': 'picture'}
-[  11.1 min] writer 33s (read 374 new words at 25/s, wrote 133 at 7/s)
-[  11.1 min] factcheck passed
-[  12.1 min] writer 58s (read 444 new words at 25/s, wrote 303 at 8/s)
-[  12.4 min] writer 19s (read 313 new words at 23/s, wrote 34 at 6/s)
-[  12.4 min] lines The pope abandoned the world for winter / Solitude became a cage / Chill took his breath | editor: Strongest hook with 'abandoned' and 'winter', clear narrative arc, natural phrasing, powerful ending
-[  13.2 min] writer 43s (read 673 new words at 25/s, wrote 126 at 8/s)
-[  13.2 min] factcheck passed
-[  13.7 min] writer 31s (read 475 new words at 25/s, wrote 99 at 8/s)
-[  13.7 min] review 4.8 REJECTED {'fault': "The narrative arc is fundamentally broken by the final voiceover 'Chill took his breath', which implies death or suffocation, yet the video ends on a static shot of him alive in captivity, creating a jarring contradiction between audio and;", 'one_story': False, 'good_english': True, 'hook': 6, 'clear': 4, 'ending': 3}
-[  13.7 min] script rejected The narrative arc is fundamentally broken by the final voiceover 'Chill took his breath', which implies death or suffocation, yet the video ends on a static shot of him alive in captivity, creating a jarring contradiction between audio and;
-[  17.0 min] writer 198s (read 1355 new words at 25/s, wrote 990 at 7/s)
-[  18.3 min] writer 76s (read 787 new words at 25/s, wrote 328 at 7/s)
-[  18.3 min] factcheck passed
-[  19.5 min] writer 72s (read 739 new words at 25/s, wrote 303 at 7/s)
-[  19.7 min] writer 16s (read 306 new words at 23/s, wrote 27 at 8/s)
-[  19.7 min] lines The pope who quit his crown. / He chose silence over power. / Peace found in humility. | editor: Strongest hook with 'quit' and clear narrative arc ending on 'legacy'
-[  20.3 min] writer 34s (read 557 new words at 26/s, wrote 96 at 7/s)
-[  20.3 min] review 6.2 ok {'fault': 'The visual narrative of discarding the ring in the snow is historically inaccurate and misleading; Celestine V abdicated in Rome and retired to a monastery, not a snowy courtyard, making the imagery purely decorative rather than truthful to', 'one_story': True, 'good_english': True, 'hook': 7, 'clear': 6, 'ending': 5}
-[  20.3 min] story 1 6.2 Pope Celestine V: The Pope Who Quit
-[  20.4 min] research The Bat Bomb Fail -> ['Bat bomb', 'Animal-borne bomb attacks']
-[  21.7 min] writer 78s (read 2007 new words at 27/s, wrote 18 at 7/s)
-[  21.7 min] article False Bat bomb project
-[  21.8 min] research The Tricycle Tank -> ['Tsar Tank', 'Nikolay Lebedenko']
-[  22.6 min] writer 49s (read 1257 new words at 27/s, wrote 17 at 8/s)
-[  22.6 min] article True Tsar Tank development and testing
-[  25.7 min] writer 189s (read 1670 new words at 27/s, wrote 848 at 7/s)
-[  27.2 min] writer 88s (read 901 new words at 25/s, wrote 344 at 7/s)
-[  27.2 min] factcheck {'s1': '"A nine-meter wheel trapped in mud forever." is contradicted; the sources say: tank was finally dismantled for scrap', 's2': '"Picture: Extreme close-up of the soldier\'s muddy hand gripping a large metal lever on the side of the massive tank chassis. The camera pulls back and rises stea" is invented; the sources say: nothing', 's4': '"Picture: Wide vertical shot showing the soldier standing on the lower hull platform of the massive Lebedenko tank, dwarfed by the gigantic front wheels. The mud" is invented; the sources say: nothing'}
-[  28.1 min] writer 51s (read 517 new words at 25/s, wrote 209 at 7/s)
-[  28.1 min] repaired {'s1': 'The colossal tank was dismantled for scrap.', 's2': 'picture', 's4': 'picture'}
-[  28.7 min] writer 41s (read 393 new words at 24/s, wrote 168 at 7/s)
-[  28.7 min] factcheck passed
-[  29.7 min] writer 57s (read 426 new words at 26/s, wrote 276 at 7/s)
-[  30.0 min] writer 17s (read 296 new words at 22/s, wrote 27 at 8/s)
-[  30.0 min] lines Spoked wheels nearly thirty feet high. / The machine froze. / Forest swallowed it. | editor: Strong visual imagery, clear narrative arc, punchy ending
-[  30.7 min] writer 46s (read 692 new words at 25/s, wrote 135 at 8/s)
-[  30.7 min] factcheck {'s3': '"The machine froze." is contradicted; the sources say: got stuck in soft ground'}
-[  31.0 min] writer 18s (read 275 new words at 22/s, wrote 45 at 8/s)
-[  31.0 min] lines The colossal tank was dismantled for scrap. / It was built to cross trenches. / History left it behind. | editor: Version 2 offers the clearest narrative arc with high stakes and irony, making it instantly understandable and emotionally resonant for a viewer about to swipe.
-[  31.5 min] writer 31s (read 468 new words at 25/s, wrote 86 at 7/s)
-[  31.5 min] review 4.0 REJECTED {'fault': 'The opening claim that the tank was dismantled for scrap is factually incorrect; it was abandoned in a field and later recovered by the Red Army, not scrapped immediately. Furthermore, the visual sequence contradicts the narrative flow: the', 'one_story': False, 'good_english': True, 'hook': 4, 'clear': 3, 'ending': 5}
-[  31.5 min] script rejected The opening claim that the tank was dismantled for scrap is factually incorrect; it was abandoned in a field and later recovered by the Red Army, not scrapped immediately. Furthermore, the visual sequence contradicts the narrative flow: the
-[  34.4 min] writer 170s (read 1340 new words at 26/s, wrote 834 at 7/s)
-[  35.6 min] writer 73s (read 677 new words at 25/s, wrote 339 at 7/s)
-[  35.6 min] factcheck {'s2': '"Picture: Extreme close-up of muddy hands gripping a heavy brass steering lever on the tank\'s hull. Camera pulls back and rises rapidly from the hands to reveal " is invented; the sources say: nothing', 's4': '"Picture: Wide vertical shot of the Tsar Tank\'s lower hull and massive wheels embedded in a muddy field, soldier_1 standing small beside the rear roller, looking" is invented; the sources say: nothing'}
-[  36.2 min] writer 35s (read 467 new words at 26/s, wrote 127 at 8/s)
-[  36.2 min] repaired {'s2': 'picture', 's4': 'picture'}
-[  36.7 min] writer 31s (read 425 new words at 24/s, wrote 106 at 8/s)
-[  36.7 min] factcheck {'s4': '"Picture: Wide vertical shot of the Tsar Tank\'s lower hull and massive wheels embedded in a muddy field, soldier_1 standing small beside the rear roller, looking" is invented; the sources say: nothing'}
-[  37.2 min] writer 27s (read 349 new words at 25/s, wrote 100 at 7/s)
-[  37.2 min] repaired {'s4': 'picture'}
-[  37.6 min] writer 28s (read 405 new words at 24/s, wrote 87 at 7/s)
-[  37.6 min] factcheck passed
-[  38.7 min] writer 61s (read 494 new words at 27/s, wrote 307 at 7/s)
-[  39.0 min] writer 20s (read 331 new words at 23/s, wrote 45 at 8/s)
-[  39.0 min] lines Two hundred thousand rubles bought a dream. / The test track became a grave. / Nature claimed the tricycle. | editor: Version 2 uses strong emotional stakes ('dream', 'grave') and clear narrative progression from cost to failure to abandonment, making it instantly gripping and聽
-[  39.6 min] writer 34s (read 308 new words at 24/s, wrote 148 at 7/s)
-[  39.6 min] factcheck {'s1': '"Two hundred thousand rubles bought a dream." is contradicted; the sources say: ordered 210,000 rubles to be allocated from his own funds for the project'}
-[  39.8 min] writer 17s (read 304 new words at 23/s, wrote 32 at 8/s)
-[  39.8 min] lines This tank was too big for war. / It never finished its first test. / History left it there. | editor: Version 6 is instantly clear, concise, and ends with a strong narrative punch.
-[  40.4 min] writer 31s (read 487 new words at 25/s, wrote 90 at 8/s)
-[  40.4 min] review 5.2 REJECTED {'fault': "The visual description of the Tsar Tank is factually incorrect and misleading; it describes a rusted, corroded machine stuck in mud, whereas historical footage shows a pristine, operational vehicle during its test, and the 'stuck in mud' is", 'one_story': False, 'good_english': True, 'hook': 6, 'clear': 4, 'ending': 5}
-[  40.4 min] script rejected The visual description of the Tsar Tank is factually incorrect and misleading; it describes a rusted, corroded machine stuck in mud, whereas historical footage shows a pristine, operational vehicle during its test, and the 'stuck in mud' is
-[  40.4 min] best of 1 stories: 6.2 Pope Celestine V: The Pope Who Quit
-[  40.4 min] plan Pope Celestine V: The Pope Who Quit ['speech', 'action', 'speech', 'quiet', 'speech']
+[   1.2 min] writer ready: Qwen3.6-35B-A3B-UD-Q2_K_XL.gguf (72s)
+[   2.4 min] writer 67s (read 1278 new words at 71/s, wrote 592 at 12/s)
+[   2.8 min] writer 29s (read 421 new words at 65/s, wrote 286 at 13/s)
+[   2.8 min] guard The Emperor Who Was a Merchant True Fits niche: historical figure (Emperor Xiong Yizhi) with cinematic potential.
+[   2.8 min] guard The Penguin General False Violates rule: features a real living animal (penguin), not human history.
+[   2.8 min] guard The Emperor's Last Breath True Fits niche: generic historical death scene fits lost moments/inventions theme.
+[   2.8 min] guard The Starving Prince True Fits niche: dramatic historical moment (starvation/famine) fits cinematic style.
+[   2.8 min] guard The One-Star Review False Violates rule: 'One-Star Review' is a modern concept; ancient Romans did not write reviews in this m
+[   2.8 min] guard The Invisible Emperor True Fits niche: historical legend (Edward II or similar impostors) fits hidden stories theme.
+[   2.9 min] research The Emperor Who Was a Merchant -> ['Khalid Sheldrake']
+[   3.3 min] writer 22s (read 1418 new words at 72/s, wrote 31 at 12/s)
+[   3.3 min] article True Khalid Sheldrake's brief claim to kingship of Islamestan
+[   5.0 min] writer 102s (read 1670 new words at 69/s, wrote 895 at 12/s)
+[   5.7 min] writer 40s (read 886 new words at 71/s, wrote 329 at 12/s)
+[   5.7 min] factcheck {'s1': '"This pickle king ruled a dust empire." is contradicted; the sources say: dust empire', 's3': '"He sought jade, not power." is contradicted; the sources say: rumours... alleged that he wanted to steal Xinjiang\'s jade deposits'}
+[   5.9 min] writer 16s (read 283 new words at 58/s, wrote 129 at 12/s)
+[   5.9 min] repaired {'s1': 'One English man claimed kingship.', 's3': 'Rumors accused him of stealing jade.'}
+[   6.2 min] writer 14s (read 339 new words at 64/s, wrote 104 at 12/s)
+[   6.2 min] factcheck passed
+[   6.7 min] writer 31s (read 475 new words at 70/s, wrote 302 at 12/s)
+[   7.1 min] writer 23s (read 319 new words at 57/s, wrote 223 at 13/s)
+[   7.2 min] writer 10s (read 417 new words at 64/s, wrote 43 at 13/s)
+[   7.2 min] lines A pickle maker accepted a crown in the desert. / Spy rumors scared his new subjects away. / He fled home empty handed. | editor: Version 5 uses strong active verbs, clear cause-and-effect, and a punchy ending that fits the 10-second limit perfectly.
+[   7.6 min] writer 20s (read 351 new words at 66/s, wrote 179 at 12/s)
+[   7.6 min] factcheck {'s3': '"Spy rumors scared his new subjects away." is contradicted; the sources say: It was alleged that he wanted to steal Xinjiang\'s jade deposits, or that he was a British spy... China and Japan also opposed the intended coronation'}
+[   7.7 min] writer 10s (read 382 new words at 61/s, wrote 50 at 13/s)
+[   7.7 min] lines An Englishman sat on a saddle. / Coalition leaders abandoned the cause. / Power remained an illusion. | editor: Version 5 uses strong active verbs ('sat', 'abandoned') and a powerful thematic conclusion ('illusion') that fits the 10s format perfectly, avoiding the vaguen2
+[   8.0 min] writer 17s (read 346 new words at 65/s, wrote 138 at 12/s)
+[   8.0 min] factcheck passed
+[   8.3 min] writer 17s (read 612 new words at 65/s, wrote 92 at 13/s)
+[   8.3 min] review 5.2 ok {'retell': 'An Englishman named Khalid sat on a camel saddle with determination but ultimately fled because coalition leaders abandoned the cause and power proved to be an illusion.', 'clash': 'none', 'clash_in': 'none', 'broken_line': 'none', 'hook': 6, 'clear': 4, 'ending': 5}
+[   8.3 min] second choice 5.2 The Pickle King Who Became an Emperor
+[   8.4 min] research The Emperor's Last Breath -> ['Charles II of Spain', 'Philip V of Spain']
+[   8.8 min] writer 29s (read 1980 new words at 73/s, wrote 19 at 12/s)
+[   8.8 min] article True Charles II of Spain
+[  10.5 min] writer 102s (read 1670 new words at 68/s, wrote 886 at 11/s)
+[  11.3 min] writer 44s (read 926 new words at 70/s, wrote 361 at 12/s)
+[  11.3 min] factcheck passed
+[  11.8 min] writer 35s (read 876 new words at 68/s, wrote 263 at 12/s)
+[  12.2 min] writer 22s (read 276 new words at 54/s, wrote 223 at 13/s)
+[  12.3 min] writer 8s (read 333 new words at 58/s, wrote 26 at 13/s)
+[  12.3 min] lines The last Habsburg king held his final breath. / Europe waited for his death. / War followed his silence. | editor: Version 2 connects the personal death to the geopolitical consequence clearly and naturally.
+[  12.6 min] writer 16s (read 648 new words at 66/s, wrote 82 at 13/s)
+[  12.6 min] review 5.5 ok {'retell': 'The owl narrates the death of Charles II while showing his final moments in bed with ministers present, implying his death triggered a war.', 'clash': 'none', 'clash_in': 'none', 'broken_line': 'none', 'hook': 6, 'clear': 5, 'ending': 5}
+[  12.6 min] story 5.5 Charles II: The Last Habsburg King's Final Breath
+[  12.7 min] research The Starving Prince -> ['Crown Prince Sado', 'Yeongjo of Joseon']
+[  13.2 min] writer 33s (read 2198 new words at 71/s, wrote 28 at 12/s)
+[  13.2 min] article True Crown Prince Sado's confinement and death in a rice chest
+[  15.1 min] writer 112s (read 1670 new words at 67/s, wrote 985 at 11/s)
+[  15.3 min] writer 14s (read 604 new words at 62/s, wrote 57 at 12/s)
+[  15.3 min] repaired {'s5': 'His fear trapped him.'}
+[  16.0 min] writer 42s (read 835 new words at 67/s, wrote 339 at 12/s)
+[  16.0 min] factcheck {'s1': '"He was buried alive by his own father." is contradicted; the sources say: confined in a rice chest ... died, most likely of dehydration and possibly of starvation'}
+[  16.3 min] writer 14s (read 522 new words at 66/s, wrote 76 at 12/s)
+[  16.3 min] repaired {'s1': 'Crown Prince Sado was confined in a rice chest.'}
+[  16.5 min] writer 16s (read 608 new words at 63/s, wrote 72 at 12/s)
+[  16.5 min] factcheck passed
+[  17.1 min] writer 37s (read 697 new words at 63/s, wrote 300 at 12/s)
+[  17.4 min] writer 16s (read 318 new words at 56/s, wrote 138 at 13/s)
+[  17.6 min] writer 11s (read 417 new words at 63/s, wrote 51 at 13/s)
+[  17.6 min] lines King Yeongjo ordered the chest shut. / Panic rose in his chest. / Thirst claimed the prince. | editor: Version 4 uses active voice, clear cause-and-effect, and strong verbs like 'ordered' and 'claimed' to create immediate dramatic tension within the 10-second lim
+[  17.9 min] writer 17s (read 351 new words at 60/s, wrote 131 at 12/s)
+[  17.9 min] factcheck passed
+[  18.2 min] writer 17s (read 652 new words at 63/s, wrote 79 at 12/s)
+[  18.2 min] review 8.0 ok {'retell': 'The Crown Prince is trapped in a rice chest by his father and dies from thirst.', 'clash': 'none', 'clash_in': 'none', 'broken_line': 'none', 'hook': 8, 'clear': 9, 'ending': 7}
+[  18.2 min] story 8.0 The Prince Trapped in a Rice Chest
+[  18.2 min] research The Invisible Emperor -> ['Emperor Norton', 'The Emperor Norton Trust']
+[  18.7 min] writer 31s (read 2086 new words at 71/s, wrote 18 at 12/s)
+[  18.7 min] article True Emperor Norton
+[  20.6 min] writer 108s (read 1670 new words at 66/s, wrote 912 at 11/s)
+[  20.8 min] writer 14s (read 608 new words at 62/s, wrote 52 at 12/s)
+[  20.8 min] repaired {'s5': 'An emperor with no power.'}
+[  21.5 min] writer 43s (read 807 new words at 65/s, wrote 355 at 12/s)
+[  21.5 min] factcheck passed
+[  22.0 min] writer 33s (read 469 new words at 65/s, wrote 299 at 12/s)
+[  22.4 min] writer 23s (read 300 new words at 55/s, wrote 223 at 13/s)
+[  22.6 min] writer 10s (read 375 new words at 59/s, wrote 50 at 12/s)
+[  22.6 min] lines He signed papers as Emperor Norton / Ferry rides were free for him / The city played along | editor: Version 6 uses active verbs, concrete details, and a strong closing that implies the collective whimsy of the city, making it the most engaging and clear for a 
+[  22.9 min] writer 19s (read 336 new words at 60/s, wrote 162 at 12/s)
+[  22.9 min] factcheck passed
+[  23.2 min] writer 17s (read 619 new words at 65/s, wrote 91 at 13/s)
+[  23.2 min] review 6.2 ok {'retell': 'An owl narrator explains that Joshua Norton was treated as a beloved emperor by San Francisco merchants who honored his decrees and gave him free ferry rides.', 'clash': 'none', 'clash_in': 'none', 'broken_line': 'none', 'hook': 6, 'clear': 8, 'ending': 5}
+[  23.2 min] story 6.2 The Emperor Who Ruled With Bow
+[  23.2 min] best of 3 stories: 8.0 The Prince Trapped in a Rice Chest
+[  23.2 min] plan The Prince Trapped in a Rice Chest ['speech', 'action', 'speech', 'quiet', 'speech']
