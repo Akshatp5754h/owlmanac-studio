@@ -31,11 +31,11 @@ def wiki_search(query, site="en.wikipedia.org", n=4):
 
 def wiki_page(title, site="en.wikipedia.org", chars=6500):
     """(real title, text) of an article, following redirects; ("", "") if there is none or it is not about something real."""
-    q = urllib.parse.urlencode({"action": "query", "prop": "extracts", "explaintext": 1, "titles": title, "format": "json", "redirects": 1})
+    q = urllib.parse.urlencode({"action": "query", "prop": "extracts|pageprops", "ppprop": "disambiguation", "explaintext": 1, "titles": title, "format": "json", "redirects": 1})
     try: page = next(iter(_get(f"https://{site}/w/api.php?{q}")["query"]["pages"].values()))
     except Exception as e: log("wiki text failed", title, repr(e)[:100]); return "", ""
     name, text = page.get("title", ""), re.sub(r"\n{3,}", "\n\n", page.get("extract") or "")[:chars]
-    bad = len(text) < 1200 or BAD_TITLE.search(name) or "may refer to" in text[:300] or FICTION.search(text[:500])
+    bad = len(text) < 1200 or BAD_TITLE.search(name) or "pageprops" in page or re.search(r"may (also )?refer to|(given|first|family) name|surname", text[:300]) or FICTION.search(text[:500])
     return ("", "") if bad else (name, text)
 
 def gather(topic, queries, max_sources=2):

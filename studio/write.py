@@ -1,6 +1,6 @@
 """Topic -> niche guard -> research -> script (shot list) -> fact check -> title/description.
 All steps use our own free text AI (llm.py). A failed guard or fact check means no video."""
-import random, re
+import random, re, time
 from . import log
 from .llm import ask_json
 from . import research
@@ -159,9 +159,9 @@ Spoken by the storyteller: s1 (hook) "{sh['s1']['line']}", s3 (turn) "{sh.get('s
 Every spoken line is a complete, clear sentence that fits the other lines. Answer in JSON with exactly these keys: """ + ", ".join(props), temp=0.7, max_tokens=250 + 250 * len(bad), schema=_obj(**props))
     for k in bad:
         if k in LINES:
-            good = [x.strip() for x in r[k] if LINES[k][0] <= len(x.split()) <= LINES[k][1]]
+            good = [x for x in map(_clean, r[k]) if LINES[k][0] <= len(x.split()) <= LINES[k][1]]
             if good: sh[k]["line"] = good[0]
-        elif k in sh: sh[k]["still"], sh[k]["move"] = r[k]["still"], r[k]["move"]
+        elif k in sh: sh[k]["still"], sh[k]["move"] = _clean(r[k]["still"]), _clean(r[k]["move"])
         else: plan[k] = r[k][:100] if k == "title" else r[k]
     log("repaired", {k: (sh[k]["line"] if k in LINES else "picture" if k in sh else plan[k]) for k in bad})
 
@@ -179,10 +179,61 @@ def finished(ch, plan, sources, rounds=5):
         if i < rounds - 1: _rewrite(plan, sources, bad)
     return "; ".join(f"{k}: {v}" for k, v in bad.items())[:600]
 
-def plan_video(ch, history, rounds=2):
-    """Returns (plan, sources) or (None, reason). No single bad answer of the AI may end the run: it costs one try, then one idea."""
+def about(idea, sources):
+    """Is the article really about the idea? Once a spy story got the article of a fantasy author with the same first name, and every line was "true"."""
+    r = ask_json(DESK, _sources(sources) + f"""TASK: a colleague wants to make a film from the first source [S1]. The idea: {idea['title']}: {idea['logline']}
+Is [S1] about that same event, person, place or legend? Small mistakes in the idea do not matter, another subject with a similar name does.
+JSON: {{"subject": "what [S1] is about, a few words", "same": true or false}}""", temp=0.0, max_tokens=120, schema=_obj(subject={"type": "string", "maxLength": 120}, same=YES))
+    log("article", r.get("same"), r.get("subject")); return r.get("same") is True
+
+def polish(ch, plan, sources):
+    """The three spoken lines decide whether people keep watching: write six sets, let the editor pick the best, keep it only if it is true."""
+    sh = {s["name"]: s for s in plan["shots"]}; old = {k: sh[k]["line"] for k in LINES}
+    r = ask_json(DESK, _sources(sources) + f"""TASK: write 6 different sets of the three lines the storyteller speaks in this 10 second film. True to the sources above.
+Film: {plan['title']}. {plan.get('description')}
+Pictures: {sh['s2']['still']} {sh['s2']['move']} Then: {sh['s4']['still']} {sh['s4']['move']}
+Lines now: "{old['s1']}" / "{old['s3']}" / "{old['s5']}"
+s1, 5 to 8 words: a concrete, surprising fact that makes people need to know more. s3, 4 to 6 words: the turn, something new. s5, 3 or 4 words: an ending that gives a chill.
+Simple spoken words, correct and complete sentences, one story from s1 to s5, never the same fact or word twice, no dates, no lecture, no "history remembers".
+The tone (from another story): "This ship sailed on without her crew." / "Only the lifeboat was gone." / "Nobody was ever found."
+JSON: {{"sets": [{{"s1": "...", "s3": "...", "s5": "..."}}]}}""", temp=0.9, max_tokens=900, schema=_obj(sets=_arr(_obj(**{k: {"type": "string", "maxLength": 70} for k in LINES}), 6, 6)))
+    sets = [old] + [x for x in ({k: _clean(v) for k, v in s.items()} for s in r["sets"]) if all(LINES[k][0] <= len(x[k].split()) <= LINES[k][1] for k in LINES)]
+    random.shuffle(sets)                                         # the editor must not simply like the first one
+    for _ in range(2):
+        if len(sets) < 2: break
+        r = ask_json("You are the editor of a very successful channel of 10 second history films. You judge like a viewer who is about to swipe away.",
+            f"Film: {plan['title']}\nThe storyteller's three lines, {len(sets)} versions:\n" + "\n".join(f"{i + 1}. {x['s1']} / {x['s3']} / {x['s5']}" for i, x in enumerate(sets)) +
+            "\nWhich version hooks most, is instantly clear to someone who knows nothing about it, is correct English, tells one story without repeating itself, and ends strongest?\nJSON: {\"why\": \"a few words\", \"best\": 1}",
+            temp=0.0, max_tokens=150, schema=_obj(why={"type": "string", "maxLength": 160}, best={"type": "integer", "minimum": 1, "maximum": len(sets)}))
+        best = sets[min(max(int(r["best"]), 1), len(sets)) - 1]
+        for k in LINES: sh[k]["line"] = best[k]
+        log("lines", " / ".join(best.values()), "| editor:", r.get("why"))
+        if best == old or not factcheck(ch, plan, sources, {k for k in LINES if best[k] != old[k]}): return
+        sets.remove(best)
+    for k in LINES: sh[k]["line"] = old[k]                       # those were checked already
+
+def review(plan):
+    """The last look at the whole film. Returns (score 0-10, fault or None)."""
+    sh = plan["shots"]; h = (plan.get("host") or {}).get("id"); say = [f'Voice: "{s["line"]}"' if s.get("line") else f"Picture: {s['still']} {s['move']}" for s in sh]; n = {"type": "integer", "minimum": 1, "maximum": 10}
+    r = ask_json("You are the editor of a very successful channel of 10 second history films. You are honest and hard to please.",
+        f"""Title: {plan['title']}
+Description: {plan.get('description')}
+The film, in order (an owl is the storyteller, that is intended):
+""" + "\n".join(say) + """
+First name the biggest fault. Then: "one_story": do title, voice and pictures all tell the same story, with nothing that contradicts it (for example a person on a ship that is said to be empty)? "good_english": is every spoken line correct and natural?
+Then marks from 1 to 10, where 5 is average: "hook" (does the first line stop people from swiping?), "clear" (does a stranger understand the story?), "ending" (does it stay with you?).
+JSON: {"fault": "...", "one_story": true, "good_english": true, "hook": 5, "clear": 5, "ending": 5}""", temp=0.0, max_tokens=250,
+        schema=_obj(fault={"type": "string", "maxLength": 240}, one_story=YES, good_english=YES, hook=n, clear=n, ending=n))
+    score = round((r["hook"] * 2 + r["clear"] + r["ending"]) / 4, 1); bad = not r["one_story"] or not r["good_english"] or min(r["hook"], r["clear"], r["ending"]) < 5
+    log("review", score, "REJECTED" if bad else "ok", r); return score, r["fault"] if bad else None
+
+def plan_video(ch, history, rounds=4, want=3, minutes=40):
+    """Returns (plan, sources) or (None, reason): the best of `want` finished stories, or the best so far when the time is up.
+    No single bad answer of the AI may end the run: it costs one try, then one idea."""
     told = {str(x).lower() for h in history for x in (h["title"], h.get("event")) if x}; event = lambda x: str((x.get("search_terms") or [x.get("title")])[0])
-    for _ in range(rounds):                                      # a second list of ideas if none of the first survives
+    good = []; t0 = time.time(); late = lambda: good and time.time() - t0 > 60 * minutes
+    for _ in range(rounds):                                      # a new list of ideas while there are not enough good stories
+        if len(good) >= want or late(): break
         try:
             new = []
             for x in ideas(ch, history):
@@ -190,23 +241,38 @@ def plan_video(ch, history, rounds=2):
             todo = guard(ch, new) if new else []
         except Exception as e: log("no usable ideas:", repr(e)[:150]); continue
         for idea in todo:
-            facts = ch.get("research") == "facts"; sources = research.gather(idea["title"], idea.get("search_terms", [])) if facts else []
-            if facts and not sources: log("no article of its own, next idea"); continue
-            idea["event"] = sources[0]["title"] if sources else event(idea)            # the article's name: one event is told once, whatever the title
-            if idea["event"].lower() in told: log("already told, next idea"); continue
-            told |= {idea["event"].lower(), event(idea).lower()}; why = None
+            if len(good) >= want or late(): break
+            facts = ch.get("research") == "facts"
+            try:
+                sources = research.gather(idea["title"], idea.get("search_terms", [])) if facts else []
+                if facts and not sources: log("no article of its own, next idea"); continue
+                idea["event"] = sources[0]["title"] if sources else event(idea)        # the article's name: one event is told once, whatever the title
+                if idea["event"].lower() in told: log("already told, next idea"); continue
+                told |= {idea["event"].lower(), event(idea).lower()}
+                if facts and not about(idea, sources): continue
+            except Exception as e: log("idea failed:", repr(e)[:200]); continue
+            why = None
             for attempt in range(2):
                 try:
                     plan = _tidy(script(ch, idea, sources, why)); plan["aspect"] = ch.get("aspect", "16:9")
                     if ch.get("host"):                           # fixed brand look and picture, never the LLM's
                         plan["characters"][ch["host"]["id"]] = ch["host"]["look"]; plan["host"] = ch["host"]; _shape(plan, ch.get("length_s", 10))
-                    why = finished(ch, plan, sources)
-                    if not why: plan["idea"] = idea; return plan, sources
+                    why = finished(ch, plan, sources); score = 0
+                    if not why:
+                        if ch.get("host"): polish(ch, plan, sources)
+                        score, why = review(plan)
+                    if not why: plan["idea"] = idea; plan["score"] = score; good.append((score, plan, sources)); log("story", len(good), score, plan["title"]); break
                     log("script rejected", why)
                 except Exception as e: log("try failed:", repr(e)[:200]); why = None
-    return None, "no idea passed the niche guard, research and fact check"
+    if not good: return None, "no idea passed the niche guard, research, fact check and review"
+    score, plan, sources = max(good, key=lambda x: x[0]); log("best of", len(good), "stories:", score, plan["title"]); return plan, sources
 
 MOVE = 4.05      # seconds of the camera move inside the story: 65 Wan frames (3 s was too rushed for a real move), all of them used so it arrives exactly on the next picture
+
+def _clean(x):
+    """Quote marks around a line and notes to the crew are not part of the film."""
+    x = re.sub(r"\b(No (spoken )?(line|dialogue|speech|voice)|Connected: ?(true|false))\b[.,]?", "", str(x or ""), flags=re.I)
+    return re.sub(r"\s{2,}", " ", x).strip().strip('"\u201c\u201d').strip()
 
 def _tidy(p):
     """Models sometimes return a list where an object was asked. Raises if the plan cannot be used."""
@@ -215,7 +281,7 @@ def _tidy(p):
     p["characters"] = {str(k): v if isinstance(v, str) else str(v) for k, v in c.items()}
     for s in p["shots"]:
         s["characters"] = [str(x) for x in (s.get("characters") or [])] if not isinstance(s.get("characters"), str) else [s["characters"]]
-        for k in ("still", "move", "line"): s[k] = str(s.get(k) or "")
+        for k in ("still", "move", "line"): s[k] = _clean(s.get(k))
     p["title"] = str(p["title"])[:100]; p["look"] = str(p.get("look") or "35mm film, natural light"); p["tags"] = [str(x) for x in p.get("tags") or []]
     return p
 
