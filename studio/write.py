@@ -61,7 +61,8 @@ JSON: {{"ideas": [{{"title": "...", "logline": "...", "why_viral": "...", "searc
 def guard(ch, idea_list):
     """Niche guard: strict yes/no for every idea, in one question. Off-niche ideas never get made."""
     r = ask_json("You check that video ideas fit a YouTube channel's niche. Be strict.",
-        f"""Niche: {ch['niche']}\nNever allowed: {ch.get('never')}\nIdeas:
+        f"""Niche: {ch['niche']}\nNever allowed: {ch.get('never')}\nEvery idea is about a real event with its own encyclopedia article: judge only whether it fits, not whether it happened or how well known it is.
+Ideas:
 """ + "\n".join(f"{i + 1}. {x['title']}: {x['logline']}" for i, x in enumerate(idea_list)) + """
 JSON: {"verdicts": [{"idea": 1, "fits": true or false, "reason": "a few words"}]}""", temp=0.0, max_tokens=900,
         schema=_obj(verdicts=_arr(_obj(idea={"type": "integer"}, fits=YES, reason={"type": "string", "maxLength": 120}), len(idea_list), len(idea_list))))
@@ -125,8 +126,8 @@ STATEMENTS:
 """ + "\n".join(f"{i + 1}. {x}" for i, x in enumerate(statements)) + """
 For each statement first give the evidence: the few words of the sources about it (or "nothing"). Then the verdict:
 "supported": the sources say this, in any words, also when it is shortened, rounded or simplified.
-"harmless": it claims no fact: a feeling, a question, an image of speech, a general remark. For a "Picture": staging the sources do not mention (faces, clothes, weather, light, camera, gestures, an ordinary unnamed person).
-"contradicted": the sources say something different: another number, date, place, person, cause or outcome, or a certainty where the sources say it is unknown or disputed.
+"harmless": it claims no fact: a feeling, a question, a general remark, an image of speech that leaves a true impression. For a "Picture": staging the sources do not mention (faces, clothes, weather, light, camera, gestures, an ordinary unnamed person).
+"contradicted": the sources say something different: another number, date, place, person, cause or outcome, a certainty where the sources say it is unknown or disputed, or an image of speech that leaves a false impression (calling a thing poison that harmed nobody by poison, a happy end for someone who died in prison).
 "invented": a definite historical fact that is not in the sources.
 JSON: {"checks": [{"nr": 1, "evidence": "...", "verdict": "..."}]}""", temp=0.0, max_tokens=150 + 110 * n, schema=_obj(checks=_arr(item, n, n)))
     return [(c["verdict"], c["evidence"]) for c in r["checks"]]
@@ -170,9 +171,9 @@ Every spoken line is a complete, clear sentence that fits the other lines. Answe
         else: plan[k] = r[k][:100] if k == "title" else r[k]
     log("repaired", {k: (sh[k]["line"] if k in LINES else "picture" if k in sh else plan[k]) for k in bad})
 
-def finished(ch, plan, sources, rounds=5):
+def finished(ch, plan, sources, rounds=5, todo=None):
     """Checks and repairs a script until everything fits. None if it is good, else what is still wrong."""
-    todo = None; bad = {}
+    bad = {}
     for i in range(rounds):
         bad = _short(plan) if ch.get("host") else {}
         if not bad:
@@ -181,7 +182,9 @@ def finished(ch, plan, sources, rounds=5):
             bad = factcheck(ch, plan, sources, todo)
             if not bad: return None
             todo = set(bad)
-        if i < rounds - 1: _rewrite(plan, sources, bad)
+        if i < rounds - 1:
+            _rewrite(plan, sources, bad)
+            if ch.get("host"): _shape(plan, ch.get("length_s", 10))
     return "; ".join(f"{k}: {v}" for k, v in bad.items())[:600]
 
 def about(idea, sources):
@@ -199,44 +202,60 @@ Film: {plan['title']}. {plan.get('description')}
 Pictures: {sh['s2']['still']} {sh['s2']['move']} Then: {sh['s4']['still']} {sh['s4']['move']}
 Lines now: "{old['s1']}" / "{old['s3']}" / "{old['s5']}"
 s1, 5 to 8 words: a concrete, surprising fact that makes people need to know more. s3, 4 to 6 words: the turn, something new. s5, 3 or 4 words: an ending that gives a chill.
-Say it the way you would tell a friend: simple words, whole sentences with a subject, a verb and "a" or "the" where they belong (never telegram style like "Sewers carried effluent away"), one story from s1 to s5, never the same fact or word twice, no dates, no lecture, no "history remembers".
+Say it the way you would tell a friend: simple words, whole sentences with a subject, a verb and "a" or "the" where they belong (never telegram style like "Sewers carried effluent away"), one story from s1 to s5, never the same fact or word twice, no dates, no lecture, no "history remembers". Plain facts people can picture: say who and what, no riddles, no metaphors, no big empty words (silence, power, peace, destiny).
 The tone (from another story): "This ship sailed on without her crew." / "Only the lifeboat was gone." / "Nobody was ever found."
 JSON: {{"sets": [{{"s1": "...", "s3": "...", "s5": "..."}}]}}""", temp=0.9, max_tokens=900, schema=_obj(sets=_arr(_obj(**{k: {"type": "string", "maxLength": 70} for k in LINES}), 6, 6)))
     sets = [old] + [x for x in ({k: _clean(v) for k, v in s.items()} for s in r["sets"]) if all(LINES[k][0] <= len(x[k].split()) <= LINES[k][1] for k in LINES)]
     random.shuffle(sets)                                         # the editor must not simply like the first one
+    n = len(sets); heard = ask_json("You know nothing about history. You hear three lines of a very short film and say what you understood. You are honest when it makes no sense to you.",
+        "\n".join(f"{i + 1}. {x['s1']} / {x['s3']} / {x['s5']}" for i, x in enumerate(sets)) + """
+For each version: "understood": what happened, to whom, in a few words, or "unclear". "whole": are all three lines complete English sentences, each with a verb and no missing "a" or "the"?
+JSON: {"versions": [{"nr": 1, "understood": "...", "whole": true}]}""", temp=0.0, max_tokens=100 + 70 * n, schema=_obj(versions=_arr(_obj(nr={"type": "integer"}, understood={"type": "string", "maxLength": 130}, whole=YES), n, n)))["versions"]
+    sets = [dict(x, heard=v["understood"]) for x, v in zip(sets, heard) if v["whole"]] or [dict(x, heard=v["understood"]) for x, v in zip(sets, heard)]
     for _ in range(2):
         if len(sets) < 2: break
         r = ask_json("You are the editor of a very successful channel of 10 second history films. You judge like a viewer who is about to swipe away.",
-            f"Film: {plan['title']}\nThe storyteller's three lines, {len(sets)} versions:\n" + "\n".join(f"{i + 1}. {x['s1']} / {x['s3']} / {x['s5']}" for i, x in enumerate(sets)) +
-            "\nWhich version hooks most, is instantly clear to someone who knows nothing about it, sounds like natural correct English when said aloud (no missing words), tells one story without repeating itself, and ends strongest?\nJSON: {\"why\": \"a few words\", \"best\": 1}",
+            f"Film: {plan['title']}\nThe true story: {plan.get('description')}\nThe storyteller's three lines, {len(sets)} versions, each with what a stranger understood:\n" + "\n".join(f"{i + 1}. {x['s1']} / {x['s3']} / {x['s5']} (understood: {x['heard']})" for i, x in enumerate(sets)) +
+            "\nA version the stranger misunderstood or found unclear cannot win. Which of the others hooks most, sounds like natural correct English when said aloud (no missing words), tells one story without repeating itself, and ends strongest?\nJSON: {\"why\": \"a few words\", \"best\": 1}",
             temp=0.0, max_tokens=150, schema=_obj(why={"type": "string", "maxLength": 160}, best={"type": "integer", "minimum": 1, "maximum": len(sets)}))
-        best = sets[min(max(int(r["best"]), 1), len(sets)) - 1]
+        pick = sets[min(max(int(r["best"]), 1), len(sets)) - 1]; best = {k: pick[k] for k in LINES}
         for k in LINES: sh[k]["line"] = best[k]
         log("lines", " / ".join(best.values()), "| editor:", r.get("why"))
         if best == old or not factcheck(ch, plan, sources, {k for k in LINES if best[k] != old[k]}): return
-        sets.remove(best)
+        sets.remove(pick)
     for k in LINES: sh[k]["line"] = old[k]                       # those were checked already
 
 def review(plan):
-    """The last look at the whole film. Returns (score 0-10, fault or None)."""
-    sh = plan["shots"]; h = (plan.get("host") or {}).get("id"); say = [(f'The owl looks into the camera and says: "{s["line"]}"' if s.get("show", 1) else f'The owl\'s voice over the pictures: "{s["line"]}"') if s.get("line") else f"Picture: {s['still']} {s['move']}" for s in sh]; n = {"type": "integer", "minimum": 1, "maximum": 10}
-    r = ask_json("You are the editor of a very successful channel of 10 second history films. You are honest and hard to please.",
+    """The last look at the whole film. Returns (score 0-10, {part: fault}). It must quote what clashes: asked for "the biggest fault" it always
+    found one, mostly wrong history from its own memory, and threw away good films (bench run 7)."""
+    say = []; h = (plan.get("host") or {}).get("id"); mark = {"type": "integer", "minimum": 1, "maximum": 10}
+    for s in plan["shots"]:
+        if s.get("line"): say.append(f'{s["name"]}: ' + ("the owl looks into the camera and says" if s.get("show", 1) and h in s["characters"] else "voice over the pictures") + f': "{s["line"]}"')
+        else: say.append(f"{s['name']}: picture: {s['still']} {s['move']}")
+    names = [s["name"] for s in plan["shots"]]; lines = [s["name"] for s in plan["shots"] if s.get("line")]
+    r = ask_json("You check a finished 10 second film before it goes out. You report only what is really in the text in front of you, never what you remember about history: that was checked by someone else.",
         f"""Title: {plan['title']}
 Description: {plan.get('description')}
-The facts were checked by someone else against the sources: do NOT judge history, only the film. The film, in order (the owl is the channel's storyteller, that is intended):
+The film, in order (the owl is the channel's storyteller, that is intended; s4 shows the same place as s2, seen wider):
 """ + "\n".join(say) + """
-First name the biggest fault. Then: "one_story": do title, voice and pictures all tell the same story, with nothing that contradicts it (for example a person on a ship that is said to be empty)? "good_english": is every spoken line natural, complete and correct when said aloud, with no missing words?
-Then marks from 1 to 10, where 5 is average: "hook" (does the first line stop people from swiping?), "clear" (does a stranger understand the story?), "ending" (does it stay with you?).
-JSON: {"fault": "...", "one_story": true, "good_english": true, "hook": 5, "clear": 5, "ending": 5}""", temp=0.0, max_tokens=250,
-        schema=_obj(fault={"type": "string", "maxLength": 240}, one_story=YES, good_english=YES, hook=n, clear=n, ending=n))
-    score = round((r["hook"] * 2 + r["clear"] + r["ending"]) / 4, 1); bad = not r["one_story"] or not r["good_english"] or min(r["hook"], r["clear"], r["ending"]) < 5
-    log("review", score, "REJECTED" if bad else "ok", r); return score, r["fault"] if bad else None
+1. "retell": what a stranger who only sees and hears s1 to s5 thinks happened, one sentence.
+2. "clash": two short quotes from above that cannot both be true in this one film (the voice says the king died alone, but the picture shows his family around his bed). A picture that shows less than the voice tells, another moment of the story, or a detail that is only left out is NOT a clash. Most films have none: then write "none".
+3. "clash_in": the part to change because of that clash, or "none".
+4. "broken_line": the spoken line that is not a complete, correct English sentence when said aloud (a missing verb, "a" or "the"), or "none". A short ending such as "Nobody came back." is fine.
+5. Marks from 1 to 10, where 5 is average: "hook" (does s1 stop people from swiping?), "clear" (is your retelling the story of the description?), "ending" (does s5 stay with you?).
+JSON: {"retell": "...", "clash": "none", "clash_in": "none", "broken_line": "none", "hook": 5, "clear": 5, "ending": 5}""", temp=0.0, max_tokens=300,
+        schema=_obj(retell={"type": "string", "maxLength": 220}, clash={"type": "string", "maxLength": 260}, clash_in={"type": "string", "enum": ["none"] + names}, broken_line={"type": "string", "enum": ["none"] + lines}, hook=mark, clear=mark, ending=mark))
+    bad = {}
+    if r["clash_in"] != "none" and r["clash"].strip().lower().strip('."') != "none": bad[r["clash_in"]] = "these two contradict each other: " + r["clash"]
+    if r["broken_line"] != "none": bad[r["broken_line"]] = (bad.get(r["broken_line"], "") + " it is not a complete, natural English sentence").strip()
+    score = round((r["hook"] * 2 + r["clear"] + r["ending"]) / 4, 1); log("review", score, "FAULT" if bad else "ok", r)
+    return score, bad, min(r["hook"], r["clear"]) >= 5
 
 def plan_video(ch, history, rounds=4, want=3, minutes=40):
     """Returns (plan, sources) or (None, reason): the best of `want` finished stories, or the best so far when the time is up.
     No single bad answer of the AI may end the run: it costs one try, then one idea."""
     told = {str(x).lower() for h in history for x in (h["title"], h.get("event")) if x}; event = lambda x: str((x.get("search_terms") or [x.get("title")])[0])
-    good = []; t0 = time.time(); late = lambda: good and time.time() - t0 > 60 * minutes
+    good = []; spare = []; t0 = time.time(); late = lambda: time.time() - t0 > 60 * minutes * (1 if good else 1.5 if spare else 99)
     for _ in range(rounds):                                      # a new list of ideas while there are not enough good stories
         if len(good) >= want or late(): break
         try:
@@ -262,13 +281,22 @@ def plan_video(ch, history, rounds=4, want=3, minutes=40):
                     plan = _tidy(script(ch, idea, sources, why)); plan["aspect"] = ch.get("aspect", "16:9")
                     if ch.get("host"):                           # fixed brand look and picture, never the LLM's
                         plan["characters"][ch["host"]["id"]] = ch["host"]["look"]; plan["host"] = ch["host"]; _shape(plan, ch.get("length_s", 10))
-                    why = finished(ch, plan, sources); score = 0
+                    why = finished(ch, plan, sources)
                     if not why:
                         if ch.get("host"): polish(ch, plan, sources)
-                        score, why = review(plan)
-                    if not why: plan["idea"] = idea; plan["score"] = score; good.append((score, plan, sources)); log("story", len(good), score, plan["title"]); break
+                        score, bad, strong = review(plan)
+                        for _ in range(2):                       # repair the faulty part (under a minute), not a new script (five)
+                            if not bad or why: break
+                            _rewrite(plan, sources, bad)
+                            if ch.get("host"): _shape(plan, ch.get("length_s", 10))
+                            why = finished(ch, plan, sources, 3, set(bad))
+                            if not why: score, bad, strong = review(plan)
+                        if bad and not why: why = "; ".join(f"{k}: {v}" for k, v in bad.items())
+                    if not why:
+                        plan["idea"] = idea; plan["score"] = score; (good if strong else spare).append((score, plan, sources)); log("story" if strong else "second choice", score, plan["title"]); break
                     log("script rejected", why)
                 except Exception as e: log("try failed:", repr(e)[:200]); why = None
+    good = good or spare                                         # true and in good English, only not exciting enough for the first choice
     if not good: return None, "no idea passed the niche guard, research, fact check and review"
     score, plan, sources = max(good, key=lambda x: x[0]); log("best of", len(good), "stories:", score, plan["title"]); return plan, sources
 

@@ -1,6 +1,6 @@
 """Free research source: Wikipedia (Wikimedia API, CC BY-SA: cite it), and YouTube search
 (YouTube Data API, free key, optional) to see what is doing well in the niche."""
-import os, json, re, random, urllib.request, urllib.parse
+import os, json, re, random, pathlib, urllib.request, urllib.parse
 from . import log
 
 UA = {"User-Agent": "OwlmanacStudio/1.0 (automatic research for short films)"}
@@ -59,6 +59,7 @@ def gather(topic, queries, max_sources=2):
     log("research", topic, "->", [s["title"] for s in out]); return out
 
 _strange = None
+SAVED = pathlib.Path(__file__).with_name("strange_events.json")      # a copy of the list (Wikipedia, CC BY-SA 4.0) for days when the site does not answer
 def strange_events(told=(), n=30):
     """Real, odd and little-known events: a random part of Wikipedia's own list of unusual articles (history and military), {article title: note}.
     The AI alone proposes the same five famous events every time or invents some."""
@@ -68,7 +69,7 @@ def strange_events(told=(), n=30):
         for page in ("History", "Military"):
             q = urllib.parse.urlencode({"action": "parse", "page": f"Wikipedia:Unusual articles/{page}", "prop": "wikitext", "redirects": 1, "format": "json"})
             try: text = _get(f"https://en.wikipedia.org/w/api.php?{q}")["parse"]["wikitext"]["*"]
-            except Exception as e: log("list of unusual articles failed", page, repr(e)[:100]); continue
+            except Exception as e: log("list of unusual articles failed", page, repr(e)[:100]); _strange = json.loads(SAVED.read_text(encoding="utf-8")); break
             text = re.split(r"\n===? ?(21st century|Weapons)", text)[0] if page == "History" else text
             for row in re.split(r"\n\|-", text):
                 m = re.search(r"'''\[\[([^\]|#]+)(?:\|[^\]]*)?\]\]'''[^\n]*\n\|(.*)", row, flags=re.S)

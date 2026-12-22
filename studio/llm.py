@@ -26,8 +26,8 @@ def _start():
         tgz.unlink(); exe = next(DIR.rglob("llama-server"))
     from huggingface_hub import hf_hub_download
     model = hf_hub_download(REPO, FILE, local_dir=DIR / "model")
-    out = open(DIR / "server.log", "w")
-    _srv = subprocess.Popen([str(exe), "-m", model, "-c", "12288", "-np", "1", "-t", str(os.cpu_count()), "--jinja", "--host", "127.0.0.1", "--port", str(PORT)],
+    out = open(DIR / "server.log", "w")      # --cache-ram: its default keeps 8 GB of old prompts; with a 12 GB model that filled the 15 GB runner, slowed it down and killed one (2026-12-22)
+    _srv = subprocess.Popen([str(exe), "-m", model, "-c", "12288", "-np", "1", "--cache-ram", "1024", "-t", str(os.cpu_count()), "--jinja", "--host", "127.0.0.1", "--port", str(PORT)],
                             stdout=out, stderr=subprocess.STDOUT, env=dict(os.environ, LD_LIBRARY_PATH=str(exe.parent)))
     for _ in range(300):
         time.sleep(2)
