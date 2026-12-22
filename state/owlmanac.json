@@ -1,3 +1,19 @@
 {
- "videos": []
+ "videos": [
+  {
+   "title": "Australia Lost a War to Birds",
+   "event": "Emu War",
+   "status": "made",
+   "id": null,
+   "key": "owlmanac12221848",
+   "date": "2026-12-22",
+   "kinds": [
+    "speech",
+    "action",
+    "speech",
+    "quiet",
+    "speech"
+   ]
+  }
+ ]
 }

@@ -1,0 +1,102 @@
+{
+ "title": "Australia Lost a War to Birds",
+ "look": "1932 Western Australia, colour film photograph, harsh midday sun, dusty earth tones, 35mm lens",
+ "characters": {
+  "owl": "a real great horned owl with tall feathered ear tufts, large orange-amber eyes, a grey hooked beak, mottled brown, cream and black feathers, photographed like a wildlife film, no clothes, no spectacles",
+  "soldier": "Australian soldier, 30s, tanned clean-shaven face, brown hair, khaki wool army uniform, slouch hat, brown leather boots"
+ },
+ "shots": [
+  {
+   "name": "s1",
+   "kind": "speech",
+   "characters": [
+    "owl"
+   ],
+   "seconds": 3.2,
+   "still": "Close-up portrait of the owl perched on a weathered wooden fence post, looking straight into the camera, dry golden wheat field and blue sky softly blurred behind it, hard sunlight.",
+   "move": "The camera is almost still.",
+   "line": "Australia once lost a war to birds.",
+   "show": 2.0
+  },
+  {
+   "name": "s2",
+   "kind": "action",
+   "characters": [
+    "soldier"
+   ],
+   "seconds": 4.05,
+   "still": "Extreme close-up of a soldier's dusty brown leather boot standing on dry cracked earth and wheat stubble, the wheel of an old 1930s truck beside it.",
+   "move": "One smooth continuous camera move without a cut: the camera rises from the boot along the khaki uniform and pulls back, until the whole soldier is seen standing still beside the old truck with the machine gun in his arms, a flock of tall emus behind him in the dry wheat field.",
+   "line": "",
+   "show": 4.05,
+   "ends_on": "s4"
+  },
+  {
+   "name": "s3",
+   "kind": "speech",
+   "characters": [
+    "owl"
+   ],
+   "seconds": 2.6,
+   "still": "Close-up portrait of the owl perched on a weathered wooden fence post, looking straight into the camera, dry golden wheat field and blue sky softly blurred behind it, hard sunlight.",
+   "move": "The camera is almost still.",
+   "line": "Even machine guns failed.",
+   "show": 0
+  },
+  {
+   "name": "s4",
+   "kind": "quiet",
+   "characters": [
+    "soldier"
+   ],
+   "seconds": 2.55,
+   "still": "Wide vertical shot in the same place: the soldier stands beside the same old 1930s truck, seen full length from the front, a machine gun in his arms, his boots on the cracked earth in the lower part of the picture, a flock of tall emus standing in the dry wheat field behind him, all looking at him.",
+   "move": "The soldier slowly lowers the gun and lets out a tired breath, while the emus behind him calmly walk on. The camera is still. Audio: dry wind over the field, soft footsteps of big birds, a low emu drumming call.",
+   "line": "",
+   "show": 1.75
+  },
+  {
+   "name": "s5",
+   "kind": "speech",
+   "characters": [
+    "owl"
+   ],
+   "seconds": 2.3,
+   "still": "Close-up portrait of the owl perched on a weathered wooden fence post, looking straight into the camera, dry golden wheat field and blue sky softly blurred behind it, hard sunlight.",
+   "move": "The camera is almost still.",
+   "line": "The birds won.",
+   "show": 2.2
+  }
+ ],
+ "description": "In 1932, Australian soldiers with machine guns were sent to stop some 20,000 emus from ruining the wheat farms of Western Australia. The emus split up and ran, and the army gave up.",
+ "used_sources": [
+  "S1"
+ ],
+ "tags": [
+  "Emu War",
+  "Australian History",
+  "Great Emu War",
+  "1930s Australia",
+  "Military Failure",
+  "Owlmanac"
+ ],
+ "connected": true,
+ "aspect": "9:16",
+ "host": {
+  "id": "owl",
+  "look": "a real great horned owl with tall feathered ear tufts, large orange-amber eyes, a grey hooked beak, mottled brown, cream and black feathers, photographed like a wildlife film, no clothes, no spectacles",
+  "role": "it sits on an old book, a ship's rail or a stone ledge at the scene of the story and looks straight into the camera",
+  "image": "https://raw.githubusercontent.com/Akshatp5754h/owlmanac-studio/main/brand/owl-host-clean.png",
+  "voice": "a warm, deep, unhurried British male narrator's voice"
+ },
+ "idea": {
+  "title": "The Great Emu War",
+  "logline": "Soldiers with rifles chase emus across the Australian outback, losing the battle to the birds.",
+  "why_viral": "Absurd historical conflict where humans are defeated by animals, providing dark humor and shock value.",
+  "search_terms": [
+   "Great Emu War"
+  ],
+  "event": "Emu War"
+ },
+ "score": 8.0
+}
