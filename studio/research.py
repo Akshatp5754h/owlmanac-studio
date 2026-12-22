@@ -1,4 +1,4 @@
-"""Free research sources: Wikipedia and Wikisource (Wikimedia API, CC BY-SA: cite them), and YouTube search
+"""Free research source: Wikipedia (Wikimedia API, CC BY-SA: cite it), and YouTube search
 (YouTube Data API, free key, optional) to see what is doing well in the niche."""
 import os, json, re, urllib.request, urllib.parse
 from . import log
@@ -17,29 +17,45 @@ def _get(url, timeout=40):
 
 BAD_TITLE = re.compile(r"\((\d{4} )?(film|TV series|television series|video game|novel|album|song|web series)\)|^List of|disambiguation", re.I)
 
+# "X is a 2003 American epic period action drama film": made-up stories and pop culture are not history sources
+FICTION = re.compile(r"\b(is|was|are) (a|an|the) ([\w'\u2019,.&-]+ ){0,9}?(film|films|album|song|single|EP|band|rapper|singer|musical|novel|sitcom|television|TV|video game|web series|podcast|comic|manga|anime|season|episode|short story|poem|play)\b")
+def _words(x): return {w for w in re.findall(r"[^\W_]{3,}", x.lower()) if w not in ("the", "and", "for", "who", "that", "with")}
+def _related(a, b): return len(_words(a) & _words(b)) >= 0.6 * max(1, len(_words(a)))
+
 def wiki_search(query, site="en.wikipedia.org", n=4):
     q = urllib.parse.urlencode({"action": "query", "list": "search", "srsearch": query, "srlimit": n, "format": "json"})
-    try: return [h["title"] for h in _get(f"https://{site}/w/api.php?{q}")["query"]["search"]]
-    except Exception as e: log("wiki search failed", site, repr(e)[:100]); return []
+    for i in range(2):
+        try: return [h["title"] for h in _get(f"https://{site}/w/api.php?{q}")["query"]["search"]]
+        except Exception as e: log("wiki search failed", site, repr(e)[:100])
+    return []
 
-def wiki_text(title, site="en.wikipedia.org", chars=6000):
+def wiki_page(title, site="en.wikipedia.org", chars=6500):
+    """(real title, text) of an article, following redirects; ("", "") if there is none or it is not about something real."""
     q = urllib.parse.urlencode({"action": "query", "prop": "extracts", "explaintext": 1, "titles": title, "format": "json", "redirects": 1})
-    try:
-        pages = _get(f"https://{site}/w/api.php?{q}")["query"]["pages"]
-        text = next(iter(pages.values())).get("extract", "")
-    except Exception as e: log("wiki text failed", title, repr(e)[:100]); text = ""
-    return re.sub(r"\n{3,}", "\n\n", text)[:chars]
+    try: page = next(iter(_get(f"https://{site}/w/api.php?{q}")["query"]["pages"].values()))
+    except Exception as e: log("wiki text failed", title, repr(e)[:100]); return "", ""
+    name, text = page.get("title", ""), re.sub(r"\n{3,}", "\n\n", page.get("extract") or "")[:chars]
+    bad = len(text) < 1200 or BAD_TITLE.search(name) or "may refer to" in text[:300] or FICTION.search(text[:500])
+    return ("", "") if bad else (name, text)
 
-def gather(topic, queries, max_sources=3):
-    """Returns a list of {title, url, text}: the event's own article first, then related ones. Few and relevant: the AI reads slowly."""
-    out, seen = [], set()
-    for q in [str(x) for x in list(queries)[:3]] or [topic]:     # a catchy film title finds the wrong articles
-        for site in ("en.wikipedia.org", "en.wikisource.org"):
-            for t in wiki_search(q, site, n=2 if site == "en.wikipedia.org" else 1):
-                if (site, t) in seen or len(out) >= max_sources or BAD_TITLE.search(t): continue   # no films/series/lists as sources
-                seen.add((site, t)); text = wiki_text(t, site)
-                if len(text) > 400:
-                    out.append({"title": t, "url": f"https://{site}/wiki/" + urllib.parse.quote(t.replace(" ", "_")), "text": text, "site": site})
+def gather(topic, queries, max_sources=2):
+    """Returns a list of {title, url, text}: the event's own article first, then at most one related one. Without its own article the idea is dropped:
+    a loose search once gave a rapper and a TV season as sources for a war (soak test, 2026-12-22)."""
+    out = []; names = [str(x) for x in list(queries)[:3]] or [topic]
+    def add(name, text): out.append({"title": name, "url": "https://en.wikipedia.org/wiki/" + urllib.parse.quote(name.replace(" ", "_")), "text": text, "site": "en.wikipedia.org"})
+    for q in names:
+        name, text = wiki_page(q)
+        if not name:
+            for t in wiki_search(q, n=3):
+                if _related(q, t): name, text = wiki_page(t)
+                if name: break
+        if name: add(name, text); break
+    if out:
+        for t in wiki_search(out[0]["title"], n=4):
+            if len(out) >= max_sources: break
+            if t == out[0]["title"]: continue
+            name, text = wiki_page(t)
+            if name and name != out[0]["title"] and (_related(out[0]["title"], name) or out[0]["title"].lower() in text.lower()): add(name, text)
     log("research", topic, "->", [s["title"] for s in out]); return out
 
 def youtube_top(query, n=15):
