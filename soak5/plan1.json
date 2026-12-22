@@ -1,10 +1,11 @@
 {
  "plan": {
-  "title": "Snow in July: The Year Without a Summer",
-  "look": "Photoreal 9:16 vertical, muted 1816 palette of grey-blue and white, high contrast, sharp textures.",
+  "title": "The Boy Emperor's Abduction: 1908",
+  "look": "Photorealistic cinematic, 9:16 vertical portrait, moody candlelight and dust motes, 35mm lens, historical drama style, muted gold and crimson palette.",
   "characters": {
    "owl": "a real great horned owl with tall feathered ear tufts, large orange-amber eyes, a grey hooked beak, mottled brown, cream and black feathers, photographed like a wildlife film, no clothes, no spectacles",
-   "farmer": "Male, 30s, pale face, frostbite-red cheeks, worn wool coat buttoned tight, linen shirt, rough trousers, bare hands gripping snow."
+   "pu yi": "2-year-old Manchu boy, wide terrified eyes, short black hair, wearing elaborate crimson and yellow silk imperial robes with dragon motifs, small hands gripping the fabric.",
+   "cixi": "Empress Dowager Cixi, aged face, emaciated features, severe black hair in complex updo, wearing dark jade green and purple layered silks, seated behind sheer drab curtain."
   },
   "shots": [
    {
@@ -14,23 +15,22 @@
      "owl"
     ],
     "seconds": 3.2,
-    "still": "Close-up of owl on stone ledge, fog swirling, orange eyes staring into camera.",
-    "move": "Static close-up, slight head tilt.",
-    "line": "Snow fell in July, killing the harvest.",
-    "show": 2.0
+    "still": "Close-up of the owl perched on a rough stone ledge in a dim, dusty Forbidden City corridor, looking straight into the camera with intense orange-amber eyes.",
+    "move": "Static shot, slight camera micro-shake for handheld realism.",
+    "line": "They took the two-year-old boy at night.",
+    "show": 1.9
    },
    {
     "name": "s2",
     "kind": "action",
     "characters": [
-     "farmer"
+     "pu yi"
     ],
-    "seconds": 4.05,
-    "still": "Extreme close-up of farmer's gloved hands clenching a lump of snow, frost on eyelashes.",
-    "move": "Camera pulls back and rises slowly from the snow-lump to reveal the farmer standing in a blizzard, coat heavy with ice.",
+    "seconds": 3.0,
+    "still": "Still: Night scene at the Northern Mansion residence, shadowy figures of eunuchs and guardsmen approaching a small figure.",
+    "move": "Camera captures the toddler Puyi screaming and resisting as officials order eunuch attendants to pick him up and force him into a palanquin.",
     "line": "",
-    "show": 4.05,
-    "ends_on": "s4"
+    "show": 2.2
    },
    {
     "name": "s3",
@@ -39,22 +39,23 @@
      "owl"
     ],
     "seconds": 2.6,
-    "still": "Close-up of owl on stone ledge, fog swirling, orange eyes staring into camera.",
-    "move": "Static close-up, slight head tilt.",
-    "line": "Tambora erased the summer warmth.",
-    "show": 0
+    "still": "Close-up of the owl on the same stone ledge, head tilted slightly, eyes blinking slowly.",
+    "move": "Static shot.",
+    "line": "She died two days after his arrival.",
+    "show": 1.6
    },
    {
     "name": "s4",
     "kind": "quiet",
     "characters": [
-     "farmer"
+     "pu yi",
+     "cixi"
     ],
-    "seconds": 2.55,
-    "still": "Wide shot of farmer standing alone in a whiteout New England field, snow falling heavily, holding frozen crops.",
-    "move": "Slow push-in on the farmer's frozen expression as he looks at his ruined crops.",
+    "seconds": 3.0,
+    "still": "Still: Interior of Forbidden City, drab curtain hung before an emaciated face visible through the fabric.",
+    "move": "Static shot focusing on Puyi's reaction as he bursts into loud howls and trembles uncontrollably at the sight of Cixi behind the curtain.",
     "line": "",
-    "show": 1.75
+    "show": 2.2
    },
    {
     "name": "s5",
@@ -63,25 +64,26 @@
      "owl"
     ],
     "seconds": 2.3,
-    "still": "Close-up of owl on stone ledge, fog swirling, orange eyes staring into camera.",
-    "move": "Static close-up, slight head tilt.",
-    "line": "Famine became the lasting legacy.",
-    "show": 2.2
+    "still": "Close-up of the owl on the stone ledge, gaze steady and solemn.",
+    "move": "Static shot.",
+    "line": "Emperor of nothing.",
+    "show": 2.1
    }
   ],
-  "description": "In 1816, Mount Tambora's eruption caused global cooling so severe that snow fell in July, destroying crops and causing famine across the Northern Hemisphere. This film depicts the 'Year Without a Summer' through the eyes of those who survived it.",
+  "description": "In 1908, two-year-old Puyi was taken from his parents to become China's last emperor. This short film captures his terror and the ominous presence of Empress Dowager Cixi, who died just days after their meeting.",
   "used_sources": [
    "S1"
   ],
   "tags": [
-   "Year Without a Summer",
-   "Mount Tambora",
-   "1816 history",
-   "Climate anomaly",
-   "New England history",
-   "Volcanic winter"
+   "Puyi",
+   "Last Emperor",
+   "Qing Dynasty",
+   "History",
+   "Forbidden City",
+   "Cixi",
+   "Chinese History"
   ],
-  "connected": true,
+  "connected": false,
   "aspect": "9:16",
   "host": {
    "id": "owl",
@@ -91,24 +93,24 @@
    "voice": "a warm, deep, unhurried British male narrator's voice"
   },
   "idea": {
-   "title": "The Year Without a Summer",
-   "logline": "In 1816, after the eruption of Mount Tambora, snow falls in July in New England, forcing people to wear coats in midsummer.",
-   "why_viral": "Extreme weather contrast; visually striking with snow in summer scenes.",
+   "title": "The Last Emperor",
+   "logline": "A young boy in elaborate imperial robes stands frozen in a massive, empty throne room, dwarfed by the scale of history.",
+   "why_viral": "Emotional weight of a child bearing immense power; visually rich costume and setting.",
    "search_terms": [
-    "Year Without a Summer"
+    "Puyi"
    ],
-   "event": "Year Without a Summer"
+   "event": "Puyi"
   },
-  "score": 8.0
+  "score": 7.0
  },
  "sources": [
   {
-   "title": "Year Without a Summer",
-   "url": "https://en.wikipedia.org/wiki/Year_Without_a_Summer"
+   "title": "Puyi",
+   "url": "https://en.wikipedia.org/wiki/Puyi"
   },
   {
-   "title": "1815 eruption of Mount Tambora",
-   "url": "https://en.wikipedia.org/wiki/1815_eruption_of_Mount_Tambora"
+   "title": "Family of Puyi",
+   "url": "https://en.wikipedia.org/wiki/Family_of_Puyi"
   }
  ]
 }

@@ -3,111 +3,129 @@
 Mem:              15           1          12           0           2          14
 Swap:              2           0           2
 [   0.0 min] === Owlmanac: video 1
+[   0.0 min] unusual articles: 323 in the list, 323 not told yet
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-[   1.3 min] writer ready: Qwen3.6-35B-A3B-UD-Q2_K_XL.gguf (76s)
-[   2.9 min] writer 97s (read 434 new words at 46/s, wrote 595 at 7/s)
-[   3.7 min] writer 52s (read 408 new words at 44/s, wrote 291 at 7/s)
-[   3.7 min] guard The Battle of the实际需求 False Factually impossible and historically inaccurate; kangaroo rats do not exist in Australia and did no
-[   3.7 min] guard The Dancing Plague of 1518 True Fits niche: real historical event, little-known moment, suitable for cinematic storytelling
-[   3.7 min] guard The Great Emu War True Fits niche: real historical event, little-known moment, suitable for cinematic storytelling
-[   3.7 min] guard The Year Without a Summer True Fits niche: real historical event, little-known moment, suitable for cinematic storytelling
-[   3.7 min] guard The Tangible Cloud False Factually inaccurate; fog does not solidify into a tangible cloud, making it unsuitable for 'real' h
-[   3.7 min] guard The Voynich Manuscript True Fits niche: real historical mystery, little-known aspect, suitable for cinematic storytelling
-[   3.8 min] research The Dancing Plague of 1518 -> ['Dancing plague of 1518', 'Dancing mania']
-[   4.5 min] writer 42s (read 1956 new words at 50/s, wrote 22 at 7/s)
-[   4.5 min] article True Dancing plague of 1518 in Strasbourg
-[   7.8 min] writer 200s (read 1670 new words at 46/s, wrote 992 at 6/s)
-[   8.2 min] writer 22s (read 606 new words at 42/s, wrote 45 at 6/s)
-[   8.2 min] repaired {'s5': 'History never solved this.'}
-[   9.5 min] writer 79s (read 803 new words at 47/s, wrote 396 at 6/s)
-[   9.5 min] factcheck {'s2': '"Picture: Extreme close-up of Frau\'s bare feet stomping rhythmically on narrow cobblestones, dust rising. Camera pulls back smoothly and rises from the feet to r" is invented; the sources say: nothing', 's4': '"Picture: Wide vertical shot of the cobblestone street, crowd of dancers visible in background, healer standing near Frau who is collapsing. Static shot. The dan" is invented; the sources say: nothing'}
-[  10.2 min] writer 39s (read 466 new words at 47/s, wrote 185 at 6/s)
-[  10.2 min] repaired {'s2': 'picture', 's4': 'picture'}
-[  10.8 min] writer 34s (read 429 new words at 44/s, wrote 161 at 6/s)
-[  10.8 min] factcheck passed
-[  11.7 min] writer 57s (read 476 new words at 47/s, wrote 302 at 6/s)
-[  11.9 min] writer 11s (read 309 new words at 41/s, wrote 25 at 7/s)
-[  11.9 min] lines She danced until blood pooled in her shoes / Doctors told them to dance it free / Nobody knows why | editor: Clear narrative arc, visceral imagery, strong hook
-[  12.5 min] writer 39s (read 686 new words at 46/s, wrote 159 at 7/s)
-[  12.5 min] factcheck passed
-[  13.0 min] writer 25s (read 514 new words at 48/s, wrote 98 at 7/s)
-[  13.0 min] review 7.2 ok {'fault': 'The claim that the woman danced until blood pooled in her shoes is a gross exaggeration and historically inaccurate; victims suffered from exhaustion, heatstroke, and heart attacks, but there is no evidence of blood pooling in shoes as a普遍状', 'one_story': True, 'good_english': True, 'hook': 8, 'clear': 7, 'ending': 6}
-[  13.0 min] story 1 7.2 1518 Strasbourg: The Dancing Plague That Killed
-[  13.1 min] research The Great Emu War -> ['Emu War']
-[  13.6 min] writer 35s (read 1596 new words at 50/s, wrote 15 at 7/s)
-[  13.6 min] article True Great Emu War
-[  16.3 min] writer 161s (read 1670 new words at 48/s, wrote 780 at 6/s)
-[  17.5 min] writer 72s (read 845 new words at 47/s, wrote 347 at 6/s)
-[  17.5 min] factcheck passed
-[  18.4 min] writer 52s (read 477 new words at 49/s, wrote 275 at 6/s)
-[  18.6 min] writer 14s (read 277 new words at 37/s, wrote 47 at 7/s)
-[  18.6 min] lines The army lost a war to birds. / Guerrilla tactics defeated them. / They built fences instead. | editor: Version 7 is the only one that functions as a complete narrative arc with a clear beginning, middle, and end. It explicitly states the outcome ('army lost'), so
-[  19.0 min] writer 24s (read 465 new words at 44/s, wrote 86 at 6/s)
-[  19.0 min] review 5.8 REJECTED {'fault': "The visual sequence contradicts the narrative timeline and factual reality; showing soldiers holding rifles in a defeated stance immediately after the 'guerrilla tactics' voiceover implies they were outmaneuvered by emus, whereas the actual", 'one_story': False, 'good_english': True, 'hook': 8, 'clear': 4, 'ending': 3}
-[  19.0 min] script rejected The visual sequence contradicts the narrative timeline and factual reality; showing soldiers holding rifles in a defeated stance immediately after the 'guerrilla tactics' voiceover implies they were outmaneuvered by emus, whereas the actual
-[  22.1 min] writer 188s (read 572 new words at 32/s, wrote 1007 at 6/s)
-[  23.3 min] writer 72s (read 934 new words at 44/s, wrote 316 at 6/s)
-[  23.3 min] factcheck passed
-[  24.4 min] writer 63s (read 567 new words at 43/s, wrote 308 at 6/s)
-[  24.6 min] writer 12s (read 325 new words at 38/s, wrote 22 at 7/s)
-[  24.6 min] lines Soldiers faced twenty thousand feathered tanks. / Small groups scattered the advancing troops. / The military surrendered. | editor: Strong imagery, clear narrative arc, punchy ending
-[  25.1 min] writer 30s (read 265 new words at 39/s, wrote 148 at 6/s)
-[  25.1 min] factcheck {'s3': '"Small groups scattered the advancing troops." is contradicted; the sources say: the emus split into small, alert and highly mobile groups'}
-[  25.3 min] writer 15s (read 301 new words at 35/s, wrote 48 at 7/s)
-[  25.3 min] lines The army deployed machine guns against the flock. / Guerrilla tactics outsmarted the heavy weapons. / The birds walked away. | editor: Version 5 uses active voice, clear imagery ('deployed machine guns'), and a punchy, ironic ending ('walked away') that perfectly fits the 10-second format.
-[  25.8 min] writer 29s (read 270 new words at 39/s, wrote 139 at 6/s)
-[  25.8 min] factcheck {'s5': '"The birds walked away." is contradicted; the sources say: the attempted cull was abandoned'}
-[  26.3 min] writer 28s (read 555 new words at 45/s, wrote 100 at 6/s)
-[  26.3 min] review 4.8 REJECTED {'fault': "The visual sequence contradicts the narrative timeline and logic: the first image shows active combat (gunner aiming, emu running) while the voiceover describes post-combat guerrilla tactics ('They split into small, alert groups'), and the ", 'one_story': False, 'good_english': True, 'hook': 6, 'clear': 4, 'ending': 3}
-[  26.3 min] script rejected The visual sequence contradicts the narrative timeline and logic: the first image shows active combat (gunner aiming, emu running) while the voiceover describes post-combat guerrilla tactics ('They split into small, alert groups'), and the 
-[  26.4 min] research The Year Without a Summer -> ['Year Without a Summer', '1815 eruption of Mount Tambora']
-[  27.1 min] writer 46s (read 2046 new words at 48/s, wrote 20 at 6/s)
-[  27.1 min] article True Year Without a Summer 1816
-[  30.0 min] writer 171s (read 1670 new words at 43/s, wrote 772 at 6/s)
-[  31.3 min] writer 80s (read 861 new words at 44/s, wrote 364 at 6/s)
-[  31.3 min] factcheck passed
-[  32.2 min] writer 54s (read 462 new words at 43/s, wrote 262 at 6/s)
-[  32.5 min] writer 15s (read 284 new words at 34/s, wrote 42 at 6/s)
-[  32.5 min] lines Snow fell in July, killing the harvest. / Tambora erased the summer warmth. / Famine became the lasting legacy. | editor: Strongest narrative arc with active verbs and clear cause-effect; 'erased' and 'lasting legacy' create emotional impact and clarity.
-[  32.9 min] writer 24s (read 472 new words at 43/s, wrote 87 at 6/s)
-[  32.9 min] review 8.0 ok {'fault': "The film depicts the 'Year Without a Summer' through the eyes of survivors, yet the visuals show a lone farmer in New England; while geographically plausible for some affected areas, the description implies a broader scope, and the visual叙事", 'one_story': True, 'good_english': True, 'hook': 8, 'clear': 9, 'ending': 7}
-[  32.9 min] story 2 8.0 Snow in July: The Year Without a Summer
-[  32.9 min] research The Voynich Manuscript -> ['Voynich manuscript', 'Wilfrid Voynich']
-[  33.7 min] writer 46s (read 2110 new words at 48/s, wrote 15 at 6/s)
-[  33.7 min] article True Voynich manuscript
-[  37.3 min] writer 215s (read 1670 new words at 45/s, wrote 1025 at 6/s)
-[  38.9 min] writer 97s (read 998 new words at 47/s, wrote 460 at 6/s)
-[  38.9 min] factcheck {'s1': '"A book no one has ever read." is contradicted; the sources say: The mystery of its meaning and origin has excited speculation... The manuscript has never been demonstrably deciphered', 's4': '"Picture: Medium shot of the female reader in a modern university library (Yale Beinecke Library style). She stands holding the open Voynich manuscript. The ligh" is contradicted; the sources say: Since 1969, it has been held in Yale University\'s Beinecke Rare Book and Manuscript Library... The manuscript measures 23.5 by 16.2 by 5 cm... The total number of pages is around 240', 's5': '"Some secrets stay lost forever." is contradicted; the sources say: none of the proposed hypotheses have been independently verified'}
-[  40.0 min] writer 66s (read 976 new words at 46/s, wrote 276 at 6/s)
-[  40.0 min] repaired {'s1': 'No one has ever deciphered its meaning.', 's4': 'picture', 's5': 'Hypotheses remain unverified.'}
-[  40.7 min] writer 39s (read 806 new words at 45/s, wrote 127 at 6/s)
-[  40.7 min] factcheck passed
-[  41.8 min] writer 67s (read 672 new words at 44/s, wrote 315 at 6/s)
-[  42.0 min] writer 13s (read 279 new words at 36/s, wrote 34 at 7/s)
-[  42.0 min] lines Foldable sheets hold unknown plant sketches. / Digital scans reveal no new clues. / Time has swallowed it whole. | editor: strongest hook with 'foldable' visual, clear narrative arc, natural flow, no repetition, powerful ending
-[  42.7 min] writer 41s (read 705 new words at 44/s, wrote 153 at 6/s)
-[  42.7 min] factcheck {'s3': '"Digital scans reveal no new clues." is contradicted; the sources say: In 2020, Yale University published the entire manuscript online in its digital library.'}
-[  42.8 min] writer 10s (read 253 new words at 36/s, wrote 18 at 7/s)
-[  42.8 min] lines Iron gall ink outlines strange green drawings. / Modern codebreakers finally admitted defeat. / The mystery remains unsolved. | editor: Strongest imagery and narrative arc
-[  43.5 min] writer 41s (read 517 new words at 45/s, wrote 183 at 6/s)
-[  43.5 min] factcheck {'s3': '"Modern codebreakers finally admitted defeat." is contradicted; the sources say: The Voynich manuscript has been studied by both professional and amateur cryptographers... Codebreakers Prescott Currier, William Friedman, Elizebeth Friedman, and John Tiltman were unsuccessful. The'}
-[  44.0 min] writer 31s (read 619 new words at 42/s, wrote 100 at 6/s)
-[  44.0 min] review 5.2 REJECTED {'fault': "The visual of a scribe actively writing and coloring in the 15th century contradicts the established fact that the manuscript's origin is unknown and undeciphered, as this implies a known authorial intent and process rather than a mystery.", 'one_story': False, 'good_english': True, 'hook': 6, 'clear': 4, 'ending': 5}
-[  44.0 min] script rejected The visual of a scribe actively writing and coloring in the 15th century contradicts the established fact that the manuscript's origin is unknown and undeciphered, as this implies a known authorial intent and process rather than a mystery.
-[  47.3 min] writer 199s (read 1440 new words at 44/s, wrote 936 at 6/s)
-[  49.0 min] writer 99s (read 743 new words at 41/s, wrote 469 at 6/s)
-[  49.0 min] factcheck passed
-[  50.2 min] writer 70s (read 682 new words at 40/s, wrote 313 at 6/s)
-[  50.4 min] writer 12s (read 311 new words at 34/s, wrote 18 at 6/s)
-[  50.4 min] lines A scribe painted greens on torn parchment. / He drew plants that never grew. / The script defies all speech. | editor: strongest imagery and clear hook
-[  51.1 min] writer 46s (read 418 new words at 40/s, wrote 203 at 6/s)
-[  51.1 min] factcheck {'s5': '"The script defies all speech." is contradicted; the sources say: undeciphered script referred to as \'Voynichese\'. ... Hypotheses range from a script for a natural language or constructed language, an unreadable code, cipher, or other form of cryptography'}
-[  51.3 min] writer 12s (read 283 new words at 32/s, wrote 18 at 6/s)
-[  51.3 min] lines Calf skin bore drawings of alien worlds. / The scribe worked in quiet solitude. / Only the silence speaks. | editor: strongest imagery and emotional resonance
-[  51.9 min] writer 31s (read 417 new words at 39/s, wrote 116 at 6/s)
-[  51.9 min] factcheck {'s1': '"Calf skin bore drawings of alien worlds." is contradicted; the sources say: unidentified plants', 's3': '"The scribe worked in quiet solitude." is invented; the sources say: nothing'}
-[  52.4 min] writer 31s (read 529 new words at 38/s, wrote 98 at 6/s)
-[  52.4 min] review 5.8 REJECTED {'fault': 'The title claims the manuscript is from 1404, but the visual and audio content only references the 15th century generally; this specific date is historically inaccurate (Carbon-14 dating places it between 1404 and 1445, but attributing it *', 'one_story': True, 'good_english': True, 'hook': 6, 'clear': 7, 'ending': 4}
-[  52.4 min] script rejected The title claims the manuscript is from 1404, but the visual and audio content only references the 15th century generally; this specific date is historically inaccurate (Carbon-14 dating places it between 1404 and 1445, but attributing it *
-[  52.4 min] best of 2 stories: 8.0 Snow in July: The Year Without a Summer
-[  52.4 min] plan Snow in July: The Year Without a Summer ['speech', 'action', 'speech', 'quiet', 'speech']
+[   1.2 min] writer ready: Qwen3.6-35B-A3B-UD-Q2_K_XL.gguf (70s)
+[   2.7 min] writer 92s (read 1199 new words at 49/s, wrote 448 at 7/s)
+[   3.3 min] writer 32s (read 350 new words at 43/s, wrote 160 at 7/s)
+[   3.3 min] guard The Pope Who Quit True Fits niche of little-known historical moments
+[   3.3 min] guard The Boy Who Stayed False Unclear historical reference and lacks specific context
+[   3.3 min] guard The Welsh Surrender False Historically inaccurate and vague
+[   3.3 min] guard The Pastry War False Anachronistic and comedic rather than serious history
+[   3.3 min] guard The One Word False Abstract concept not a specific historical event
+[   3.3 min] guard The King's Distance False Vague and lacks clear historical narrative
+[   3.3 min] research The Pope Who Quit -> ['Pope Celestine V', 'Pope Celestine III']
+[   4.1 min] writer 46s (read 2175 new words at 50/s, wrote 21 at 6/s)
+[   4.1 min] article True Pope Celestine V abdication and imprisonment
+[   7.3 min] writer 192s (read 1670 new words at 46/s, wrote 913 at 6/s)
+[   8.8 min] writer 87s (read 895 new words at 47/s, wrote 425 at 6/s)
+[   8.8 min] factcheck {'description': '"Pope Celestine V was the only pontiff in history to abdicate." is contradicted; the sources say: No subsequent pope has taken the name Celestine. "This short film depicts his final walk from the Papal States into solitude at Fumone Castle, a moment of humility lost to time." is contradicted; the sources say: He was subsequently imprisoned by Boniface in the castle of Fumone... He died in prison on 19 May 1296.', 's1': '"He ruled for five months then vanished forever." is contradicted; the sources say: He died in prison on 19 May 1296.'}
+[   9.2 min] writer 28s (read 366 new words at 41/s, wrote 121 at 6/s)
+[   9.2 min] repaired {'description': 'Pope Celestine V abdicated after five months to return to his hermit life. He was imprisoned by his successor and died in captivity at Fumone Castle.', 's1': 'He abdicated the throne to return to solitude.'}
+[   9.9 min] writer 40s (read 331 new words at 40/s, wrote 204 at 6/s)
+[   9.9 min] factcheck passed
+[  10.9 min] writer 58s (read 457 new words at 46/s, wrote 304 at 6/s)
+[  11.1 min] writer 14s (read 300 new words at 39/s, wrote 42 at 7/s)
+[  11.1 min] lines He abdicated the throne to return to solitude. / He chose solitude over the throne. / History remembers only his silence. | editor: Version 2 is the only one that clearly explains the historical event (abdication) while maintaining a strong narrative arc from choice to consequence. It avoids
+[  11.5 min] writer 22s (read 491 new words at 47/s, wrote 83 at 7/s)
+[  11.5 min] review 4.8 REJECTED {'fault': 'The narrative ignores the historical tragedy of his imprisonment and death, presenting only a romanticized exit that contradicts the provided description and misleads the audience about the outcome.', 'one_story': True, 'good_english': True, 'hook': 6, 'clear': 4, 'ending': 3}
+[  11.5 min] script rejected The narrative ignores the historical tragedy of his imprisonment and death, presenting only a romanticized exit that contradicts the provided description and misleads the audience about the outcome.
+[  13.9 min] writer 145s (read 559 new words at 42/s, wrote 773 at 6/s)
+[  14.2 min] writer 22s (read 615 new words at 44/s, wrote 49 at 6/s)
+[  14.2 min] repaired {'s5': 'Two years later he died.'}
+[  15.6 min] writer 79s (read 775 new words at 46/s, wrote 388 at 6/s)
+[  15.6 min] factcheck {'description': '"Pope Celestine V was the only pope in history to voluntarily abdicate." is contradicted; the sources say: No subsequent pope has taken the name Celestine.', 's5': '"Two years later he died." is contradicted; the sources say: five months from 5 July to 13 December 1294... died in prison on 19 May 1296.'}
+[  16.0 min] writer 26s (read 334 new words at 43/s, wrote 118 at 6/s)
+[  16.0 min] repaired {'description': 'Pope Celestine V served for just five months before abdicating to return to his hermit life. He was imprisoned by Boniface VIII and died in captivity at the Castle of Fumone.', 's5': 'Five months later he died.'}
+[  16.6 min] writer 36s (read 360 new words at 42/s, wrote 170 at 6/s)
+[  16.6 min] factcheck {'s5': '"Five months later he died." is contradicted; the sources say: He died in prison on 19 May 1296'}
+[  16.8 min] writer 16s (read 259 new words at 35/s, wrote 56 at 6/s)
+[  16.8 min] repaired {'s5': 'Two years later he died.'}
+[  17.1 min] writer 17s (read 313 new words at 42/s, wrote 58 at 6/s)
+[  17.1 min] factcheck passed
+[  18.1 min] writer 57s (read 463 new words at 47/s, wrote 294 at 6/s)
+[  18.3 min] writer 11s (read 291 new words at 38/s, wrote 27 at 7/s)
+[  18.3 min] lines His papal reign lasted only five months. / He chose prison over power. / The cell waited. | editor: Strongest hook with specific number, clear cause-and-effect, dramatic finality
+[  18.8 min] writer 35s (read 311 new words at 42/s, wrote 172 at 6/s)
+[  18.8 min] factcheck {'s3': '"He chose prison over power." is contradicted; the sources say: Celestine resigned, stating his desire to return to his humble, pre-papal life. He was subsequently imprisoned by Boniface in the castle of Fumone'}
+[  19.1 min] writer 13s (read 267 new words at 38/s, wrote 43 at 7/s)
+[  19.1 min] lines He was the last non-conclave pope. / He abdicated, then was imprisoned forever. / Two years later he died. | editor: Version 5 is the only one that provides complete factual clarity without ambiguity or poetic vagueness. It explicitly states he was the last non-conclave pope, 
+[  19.4 min] writer 23s (read 476 new words at 46/s, wrote 87 at 7/s)
+[  19.4 min] review 2.8 REJECTED {'fault': "The narrative structure is disjointed and chronologically confusing; the owl's first statement about being the 'last non-conclave pope' is a dry trivia fact that fails to hook the viewer, while the subsequent voiceover jumps abruptly to his", 'one_story': False, 'good_english': True, 'hook': 2, 'clear': 4, 'ending': 3}
+[  19.4 min] script rejected The narrative structure is disjointed and chronologically confusing; the owl's first statement about being the 'last non-conclave pope' is a dry trivia fact that fails to hook the viewer, while the subsequent voiceover jumps abruptly to his
+[  19.4 min] unusual articles: 323 in the list, 322 not told yet
+[  21.2 min] writer 107s (read 1188 new words at 49/s, wrote 547 at 7/s)
+[  21.9 min] writer 42s (read 342 new words at 49/s, wrote 234 at 7/s)
+[  21.9 min] guard The Pig That Started a War True Historical event (Pig War) fits niche
+[  21.9 min] guard The Snowmen Protest False Snowmen protest is not a known historical event
+[  21.9 min] guard The Recluse's Maze False Generic scene lacks specific historical narrative
+[  21.9 min] guard The Glider Tank True Historical invention (Glider Tank) fits niche
+[  21.9 min] guard The Last Emperor True Historical figure (Last Emperor) fits niche
+[  21.9 min] guard The Volcano King False No specific historical legend or event identified
+[  22.0 min] research The Pig That Started a War -> ['Pig War (1859)']
+[  22.6 min] writer 36s (read 1610 new words at 50/s, wrote 23 at 6/s)
+[  22.6 min] article True Pig War (1859)
+[  25.7 min] writer 185s (read 1670 new words at 48/s, wrote 895 at 6/s)
+[  26.9 min] writer 70s (read 884 new words at 48/s, wrote 325 at 6/s)
+[  26.9 min] factcheck passed
+[  27.9 min] writer 59s (read 469 new words at 49/s, wrote 312 at 6/s)
+[  28.0 min] writer 11s (read 315 new words at 39/s, wrote 20 at 7/s)
+[  28.0 min] lines Two generals nearly started a war over a border / One pig changed everything / Only livestock died here | editor: strongest narrative arc and punchiest ending
+[  28.7 min] writer 42s (read 683 new words at 45/s, wrote 174 at 6/s)
+[  28.7 min] factcheck {'s5': '"Only livestock died here" is contradicted; the sources say: there were no human casualties on either side, only a pig'}
+[  29.0 min] writer 15s (read 293 new words at 36/s, wrote 46 at 6/s)
+[  29.0 min] lines British troops faced American soldiers over a strait map / A pig caused the standoff / No human lives were lost | editor: Version 2 is instantly clear, uses strong active verbs, avoids cliché phrasing, and ends with a surprising, punchy fact that resolves the tension without being啰
+[  29.6 min] writer 35s (read 519 new words at 49/s, wrote 155 at 6/s)
+[  29.6 min] factcheck passed
+[  30.0 min] writer 26s (read 503 new words at 47/s, wrote 104 at 7/s)
+[  30.0 min] review 3.8 REJECTED {'fault': "The opening line 'British troops faced American soldiers over a strait map' is nonsensical and factually misleading; they faced each other on an island, not 'over a map', and the visual of a single soldier pair does not represent 'troops'.", 'one_story': True, 'good_english': True, 'hook': 3, 'clear': 4, 'ending': 5}
+[  30.0 min] script rejected The opening line 'British troops faced American soldiers over a strait map' is nonsensical and factually misleading; they faced each other on an island, not 'over a map', and the visual of a single soldier pair does not represent 'troops'.
+[  33.0 min] writer 178s (read 1365 new words at 46/s, wrote 882 at 6/s)
+[  34.2 min] writer 72s (read 703 new words at 47/s, wrote 359 at 6/s)
+[  34.2 min] factcheck passed
+[  35.2 min] writer 59s (read 465 new words at 47/s, wrote 310 at 6/s)
+[  35.4 min] writer 14s (read 338 new words at 40/s, wrote 36 at 7/s)
+[  35.4 min] lines A single pig nearly started a war. / Zero casualties, only one dead pig. / History hinges on a slurp. | editor: Strongest hook with 'single pig nearly started a war', clear narrative arc, natural phrasing, and punchiest ending
+[  35.8 min] writer 24s (read 484 new words at 44/s, wrote 85 at 6/s)
+[  35.8 min] review 4.8 REJECTED {'fault': "The visual sequence is logically incoherent and contradicts the narrative flow; specifically, the first image shows a soldier standing firm while pulling back to reveal a standoff, but the second image describes a static wide shot with no '", 'one_story': False, 'good_english': True, 'hook': 6, 'clear': 4, 'ending': 3}
+[  35.8 min] script rejected The visual sequence is logically incoherent and contradicts the narrative flow; specifically, the first image shows a soldier standing firm while pulling back to reveal a standoff, but the second image describes a static wide shot with no '
+[  35.8 min] research The Glider Tank -> ['Baynes Bat', 'Slingsby Aviation']
+[  36.4 min] writer 32s (read 1425 new words at 49/s, wrote 18 at 7/s)
+[  36.4 min] article False Baynes Bat experimental glider prototype
+[  36.4 min] research The Last Emperor -> ['Puyi', 'Family of Puyi']
+[  37.3 min] writer 52s (read 2329 new words at 48/s, wrote 23 at 6/s)
+[  37.3 min] article True Puyi, last emperor of China
+[  40.5 min] writer 193s (read 1670 new words at 45/s, wrote 885 at 6/s)
+[  42.1 min] writer 93s (read 881 new words at 46/s, wrote 447 at 6/s)
+[  42.1 min] factcheck {'s3': '"He cried until Cixi died." is contradicted; the sources say: Cixi died on 15 November, less than two days after the meeting. Puyi later wrote: I remember suddenly finding myself surrounded by strangers... Cixi told someone to give me some sweets, but I threw on'}
+[  42.3 min] writer 16s (read 291 new words at 40/s, wrote 56 at 6/s)
+[  42.3 min] repaired {'s3': 'His cries echoed in her absence.'}
+[  42.6 min] writer 14s (read 310 new words at 40/s, wrote 40 at 6/s)
+[  42.6 min] factcheck passed
+[  43.6 min] writer 60s (read 466 new words at 46/s, wrote 304 at 6/s)
+[  43.8 min] writer 14s (read 321 new words at 40/s, wrote 41 at 7/s)
+[  43.8 min] lines He was two years old when they took him. / His cries echoed in her absence. / The last emperor, alone. | editor: Version 2 is instantly clear, emotionally resonant, and grammatically perfect. It establishes age, action, and consequence without jargon or ambiguity.
+[  44.2 min] writer 26s (read 487 new words at 45/s, wrote 96 at 6/s)
+[  44.2 min] review 5.2 REJECTED {'fault': "The narrative claims Cixi's death was immediate and central to the abduction, but visually places her present behind a curtain during the throne ceremony, creating a direct contradiction between the voiceover ('cries echoed in her absence')", 'one_story': False, 'good_english': True, 'hook': 6, 'clear': 4, 'ending': 5}
+[  44.2 min] script rejected The narrative claims Cixi's death was immediate and central to the abduction, but visually places her present behind a curtain during the throne ceremony, creating a direct contradiction between the voiceover ('cries echoed in her absence')
+[  47.5 min] writer 198s (read 1360 new words at 43/s, wrote 923 at 6/s)
+[  47.8 min] writer 14s (read 265 new words at 38/s, wrote 41 at 6/s)
+[  47.8 min] repaired {'s5': 'Emperor of nothing.'}
+[  49.3 min] writer 92s (read 567 new words at 41/s, wrote 457 at 6/s)
+[  49.3 min] factcheck {'description': '"This short film captures his terror and the ominous presence of Empress Dowager Cixi, who died just days after his coronation, leaving him alone in the Forbidde" is contradicted; the sources say: Cixi died on 15 November, less than two days after the meeting... Puyi did not see his biological mother... for the next seven years', 's2': '"Picture: Extreme close-up of small hands in silk sleeves gripping the fabric tightly, fingers trembling. Camera pulls back and rises smoothly from the hands to " is invented; the sources say: The toddler Puyi screamed and resisted as the officials ordered the eunuch attendants to pick him up... forced into a palanquin', 's4': '"Picture: Wide shot inside the Forbidden City anteroom: Puyi stands frozen in crimson robes, dwarfed by the scale of the empty hall; Cixi sits behind a drab curt" is invented; the sources say: Before me was hung a drab curtain through which I could see an emaciated and terrifying, hideous face... Puyi was taken to see Cixi'}
+[  50.2 min] writer 54s (read 661 new words at 40/s, wrote 217 at 6/s)
+[  50.2 min] repaired {'description': "In 1908, two-year-old Puyi was taken from his parents to become China's last emperor. This short film captures his terror and the ominous presence of Empress Dowager Cixi, who died just days after their meeting.", 's2': 'picture', 's4': 'picture'}
+[  50.9 min] writer 42s (read 488 new words at 44/s, wrote 187 at 6/s)
+[  50.9 min] factcheck passed
+[  51.9 min] writer 60s (read 477 new words at 44/s, wrote 295 at 6/s)
+[  52.1 min] writer 12s (read 298 new words at 38/s, wrote 27 at 6/s)
+[  52.1 min] lines Eunuchs seized the toddler at night / She died two days later / Empty throne remains | editor: Version 6 uses active verbs, specific details, and a strong final image.
+[  52.7 min] writer 38s (read 333 new words at 41/s, wrote 174 at 6/s)
+[  52.7 min] factcheck {'s5': '"Empty throne remains" is invented; the sources say: nothing'}
+[  53.0 min] writer 18s (read 278 new words at 36/s, wrote 59 at 6/s)
+[  53.0 min] lines They took the two-year-old boy at night. / She died two days after his arrival. / Emperor of nothing. | editor: Version 6 is the only one that correctly identifies the subject as a 'two-year-old boy' (Puyi was ~2, not just 'boy' or 'child'), uses active voice for the hook
+[  53.5 min] writer 26s (read 499 new words at 43/s, wrote 89 at 6/s)
+[  53.5 min] review 7.0 ok {'fault': "The visual description of the toddler screaming and resisting contradicts historical accounts and the film's own narrative tone; Puyi was reportedly silent and terrified, not actively fighting, making the 'screaming' detail a melodramatic,史", 'one_story': True, 'good_english': True, 'hook': 7, 'clear': 8, 'ending': 6}
+[  53.5 min] story 1 7.0 The Boy Emperor's Abduction: 1908
+[  53.5 min] best of 1 stories: 7.0 The Boy Emperor's Abduction: 1908
+[  53.5 min] plan The Boy Emperor's Abduction: 1908 ['speech', 'action', 'speech', 'quiet', 'speech']
