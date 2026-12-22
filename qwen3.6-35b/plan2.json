@@ -1,0 +1,115 @@
+{
+ "plan": {
+  "title": "She Started Dancing in the Street",
+  "look": "16th century Strasbourg, vertical 9:16, photorealistic, natural overcast daylight, muted earth tones, handheld documentary feel",
+  "characters": {
+   "owl": "a real great horned owl with tall feathered ear tufts, large orange-amber eyes, a grey hooked beak, mottled brown, cream and black feathers, photographed like a wildlife film, no clothes, no spectacles",
+   "frau": "Frau Troffea, 40s, pale face, drenched in sweat, wearing a simple brown linen dress and white head covering, no jewelry"
+  },
+  "shots": [
+   {
+    "name": "s1",
+    "kind": "speech",
+    "characters": [
+     "owl"
+    ],
+    "seconds": 3.2,
+    "still": "Close-up portrait of the owl on a stone ledge, grey stone background, sharp focus on eyes, natural overcast light.",
+    "move": "Static camera, slight wind ruffling ear tufts.",
+    "Audio": "She danced until her feet bled into her shoes.",
+    "line": "She danced until her feet bled into her shoes.",
+    "show": 2.0
+   },
+   {
+    "name": "s2",
+    "kind": "action",
+    "characters": [
+     "frau"
+    ],
+    "seconds": 4.05,
+    "still": "Close detail: Frau Troffea's feet in leather shoes, sweat dripping, cobblestones visible.",
+    "move": "Camera pulls back and rises continuously from the feet to reveal her upper body thrashing, arms waving, eyes vacant.",
+    "Audio": "Spasmatic movements, heavy breathing.",
+    "line": "",
+    "show": 4.05,
+    "ends_on": "s4"
+   },
+   {
+    "name": "s3",
+    "kind": "speech",
+    "characters": [
+     "owl"
+    ],
+    "seconds": 2.6,
+    "still": "Close-up portrait of the owl on the same stone ledge, identical framing to s1.",
+    "move": "Static camera, owl blinks slowly.",
+    "Audio": "Within days, thirty joined the frenzy.",
+    "line": "Within days, thirty joined the frenzy.",
+    "show": 0
+   },
+   {
+    "name": "s4",
+    "kind": "quiet",
+    "characters": [
+     "frau"
+    ],
+    "seconds": 2.55,
+    "still": "Medium shot of Frau Troffea dancing, narrow cobbled street, half-timbered houses in background, overcast light.",
+    "move": "Static wide shot holding on her as she continues to dance, showing the isolation of her movement in the empty street.",
+    "Audio": "Distant wind, rhythmic thudding of feet.",
+    "line": "",
+    "show": 1.75
+   },
+   {
+    "name": "s5",
+    "kind": "speech",
+    "characters": [
+     "owl"
+    ],
+    "seconds": 2.3,
+    "still": "Close-up portrait of the owl on the same stone ledge, identical framing to s1 and s3.",
+    "move": "Static camera, owl looks directly into lens.",
+    "Audio": "Some danced until death intervened.",
+    "line": "Some danced until death intervened.",
+    "show": 2.2
+   }
+  ],
+  "connected": true,
+  "description": "In 1518 Strasbourg, one woman started dancing uncontrollably, soon joined by dozens. The Dancing Plague left many exhausted and some dead.",
+  "used_sources": [
+   "S1"
+  ],
+  "tags": [
+   "Dancing Plague 1518",
+   "Strasbourg History",
+   "Historical Mystery",
+   "Mass Hysteria"
+  ],
+  "aspect": "9:16",
+  "host": {
+   "id": "owl",
+   "look": "a real great horned owl with tall feathered ear tufts, large orange-amber eyes, a grey hooked beak, mottled brown, cream and black feathers, photographed like a wildlife film, no clothes, no spectacles",
+   "role": "it sits on an old book, a ship's rail or a stone ledge at the scene of the story and looks straight into the camera",
+   "image": "https://raw.githubusercontent.com/Akshatp5754h/owlmanac-studio/main/brand/owl-host-clean.png",
+   "voice": "a warm, deep, unhurried British male narrator's voice"
+  },
+  "idea": {
+   "title": "The Dancing Plague of 1518",
+   "logline": "A woman in Strasbourg begins dancing uncontrollably, soon joined by thousands, until some danced to death.",
+   "why_viral": "Visually bizarre and mesmerizing; triggers curiosity and disbelief about human psychology and history.",
+   "search_terms": [
+    "Dancing_plague_of_1518"
+   ]
+  }
+ },
+ "sources": [
+  {
+   "title": "Dancing plague of 1518",
+   "url": "https://en.wikipedia.org/wiki/Dancing_plague_of_1518"
+  },
+  {
+   "title": "Dancing mania",
+   "url": "https://en.wikipedia.org/wiki/Dancing_mania"
+  }
+ ]
+}

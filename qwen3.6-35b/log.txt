@@ -2,25 +2,56 @@
                total        used        free      shared  buff/cache   available
 Mem:              15           1          12           0           2          14
 Swap:              2           0           2
-[   0.0 min] ERROR in channel owlmanac Traceback (most recent call last):
-  File "/home/runner/work/owlmanac-studio/owlmanac-studio/run.py", line 53, in main
-    for vid, s in youtube.stats(ch, ids).items():          # feedback loop: views go back into the idea prompt
-                  ^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/owlmanac-studio/owlmanac-studio/studio/youtube.py", line 39, in stats
-    c = _creds(ch)
-        ^^^^^^^^^^
-  File "/home/runner/work/owlmanac-studio/owlmanac-studio/studio/youtube.py", line 11, in _creds
-    from google.oauth2.credentials import Credentials
-ModuleNotFoundError: No module named 'google'
-
-[   0.0 min] ERROR in channel owlmanac Traceback (most recent call last):
-  File "/home/runner/work/owlmanac-studio/owlmanac-studio/run.py", line 53, in main
-    for vid, s in youtube.stats(ch, ids).items():          # feedback loop: views go back into the idea prompt
-                  ^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/owlmanac-studio/owlmanac-studio/studio/youtube.py", line 39, in stats
-    c = _creds(ch)
-        ^^^^^^^^^^
-  File "/home/runner/work/owlmanac-studio/owlmanac-studio/studio/youtube.py", line 11, in _creds
-    from google.oauth2.credentials import Credentials
-ModuleNotFoundError: No module named 'google'
-
+[   0.0 min] === Owlmanac: video 1
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[   1.2 min] writer ready: Qwen3.6-35B-A3B-UD-Q2_K_XL.gguf (73s)
+[   2.5 min] writer 79s (read 345 new words at 40/s, wrote 713 at 10/s)
+[   3.3 min] writer 44s (read 440 new words at 44/s, wrote 345 at 10/s)
+[   3.3 min] guard The Dancing Plague of 1518 True Fits niche: historical event, cinematic potential, no modern politics
+[   3.3 min] guard The Year Without a Summer True Fits niche: historical event, cinematic potential, no modern politics
+[   3.3 min] guard The Great Emu War True Fits niche: historical event, cinematic potential, no modern politics
+[   3.3 min] guard The Phantom Time Hypothesis True Fits niche: historical legend/theory, cinematic potential, no modern politics
+[   3.3 min] guard The Lead Idyllic Trial True Fits niche: historical event, cinematic potential, no modern politics
+[   3.3 min] guard The Cadaver Synod True Fits niche: historical event, cinematic potential, no modern politics
+[   3.3 min] guard The Boston Molasses Flood True Fits niche: historical event, cinematic potential, no modern politics
+[   3.3 min] guard The Tang dynasty's Silk Road Spy True Fits niche: historical legend, cinematic potential, no modern politics
+[   3.3 min] research The Dancing Plague of 1518 -> ['Dancing plague of 1518', 'Dancing mania']
+[   6.2 min] writer 169s (read 2657 new words at 48/s, wrote 1045 at 9/s)
+[   6.2 min] script rejected the line of s5 has 7 words, it needs 2 to 5
+[   8.3 min] writer 131s (read 543 new words at 43/s, wrote 1093 at 9/s)
+[   9.2 min] writer 51s (read 1861 new words at 49/s, wrote 124 at 10/s)
+[   9.2 min] factcheck False ["Narration statement 'They danced until their hearts exploded' contradicts source [S1] which states victims collapsed from 'extreme exhaustion, hunger, and thirst' or 'heart attack' (implying cardiac arrest due to strain, not explosion), and 'Death was the only cure' contradicts source [S1] which states physicians prescribed they 'dance themselves free of it' and guild halls were refurbished to accommodate dancing, indicating the prescribed remedy was continued dancing, not death as a cure."]
+[   9.2 min] script rejected ["Narration statement 'They danced until their hearts exploded' contradicts source [S1] which states victims collapsed from 'extreme exhaustion, hunger, and thirst' or 'heart attack' (implying cardiac arrest due to strain, not explosion), and 'Death was the only cure' contradicts source [S1] which states physicians prescribed they 'dance themselves free of it' and guild halls were refurbished to accommodate dancing, indicating the prescribed remedy was continued dancing, not death as a cure."]
+[  11.8 min] writer 159s (read 1379 new words at 46/s, wrote 1183 at 9/s)
+[  11.8 min] script rejected the line of s5 has 6 words, it needs 2 to 5
+[  11.9 min] research The Year Without a Summer -> ['Year Without a Summer', 'American Murder Song']
+[  14.6 min] writer 158s (read 2653 new words at 48/s, wrote 940 at 9/s)
+[  15.2 min] writer 40s (read 1837 new words at 48/s, wrote 17 at 9/s)
+[  15.2 min] factcheck True []
+[  15.2 min] plan Snow in July: The Year Without a Summer ['speech', 'action', 'speech', 'quiet', 'speech']
+[   0.0 min] === Owlmanac: video 1
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[   0.1 min] writer ready: Qwen3.6-35B-A3B-UD-Q2_K_XL.gguf (3s)
+[   1.4 min] writer 80s (read 345 new words at 42/s, wrote 741 at 10/s)
+[   2.1 min] writer 43s (read 446 new words at 44/s, wrote 339 at 10/s)
+[   2.1 min] guard The Dancing Plague of 1518 True Fits niche: historical event, little-known, cinematic potential.
+[   2.1 min] guard The War of the Bucket True Fits niche: historical legend, unique angle, cinematic potential.
+[   2.1 min] guard The Emu War True Fits niche: historical event, little-known, cinematic potential.
+[   2.1 min] guard The Year Without a Summer True Fits niche: historical event, cinematic potential.
+[   2.1 min] guard The Great Molasses Flood True Fits niche: historical event, little-known, cinematic potential.
+[   2.1 min] guard The Cadaver Symphony True Fits niche: historical event, little-known, cinematic potential.
+[   2.1 min] guard The Tarrare Appetite False Violates policy: Gore or graphic violence (eating infants/live cat).
+[   2.1 min] guard The Ghost Ship Poltava False Violates policy: Copying existing films/characters (Polarev/Dead Cat trope).
+[   2.2 min] research The Dancing Plague of 1518 -> ['Dancing plague of 1518', 'Dancing mania']
+[   4.7 min] writer 152s (read 2653 new words at 48/s, wrote 910 at 9/s)
+[   5.7 min] writer 58s (read 1829 new words at 49/s, wrote 206 at 10/s)
+[   5.7 min] factcheck False ["The narration states 'They thought music was the cure.' The sources indicate that the Strasbourg city council initially prescribed the afflicted to 'dance themselves free of it' (which involved music and dancing), but this tactic 'backfired' by encouraging more to join in. The sources do not support the idea that the victims or the general populace believed music was the cure; rather, it was a prescribed remedy by authorities that failed.", "The description states the plague 'afflicted hundreds.' The sources state 'Somewhere between 50 and 400 people took to dancing,' which is a range that includes numbers below 100 (e.g., 50-99), making 'hundreds' potentially inaccurate or at least not strictly supported as a definitive count, though the upper bound allows for it. However, the more critical error is the narration claim about music being the cure."]
+[   5.7 min] script rejected ["The narration states 'They thought music was the cure.' The sources indicate that the Strasbourg city council initially prescribed the afflicted to 'dance themselves free of it' (which involved music and dancing), but this tactic 'backfired' by encouraging more to join in. The sources do not support the idea that the victims or the general populace believed music was the cure; rather, it was a prescribed remedy by authorities that failed.", "The description states the plague 'afflicted hundreds.' The sources state 'Somewhere between 50 and 400 people took to dancing,' which is a range that i
+[   7.7 min] writer 119s (read 649 new words at 41/s, wrote 965 at 9/s)
+[   8.9 min] writer 72s (read 518 new words at 47/s, wrote 586 at 10/s)
+[   8.9 min] factcheck False ["The narration states 'She danced until her feet bled.' The sources state that 'Blood would pool into their swollen feet and they would eventually bleed into their shoes,' indicating bleeding occurred into the shoes, not necessarily that the feet themselves bled as a primary descriptor, but more importantly, the description of the woman as 'pale face' contradicts the source which describes victims as 'drenched in sweat' and implies physical exertion/stress rather than pallor as a defining trait, though this is minor. The main issue is the narration 'Some never stopped dancing.' The sources state the outbreak 'began to subside' by early September and victims 'collapsed from extreme exhaustion' or 'succumb[ed] to a heart attack', implying they did stop, either by death or collapse. The sources do not support the idea that anyone 'never stopped' in the sense of indefinite duration without cessation; they stopped due to death or the end of the plague.", "The description says 'soon joined by hundreds'. The sources state 'Somewhere between 50 and 400 people took to dancing'. While 400 is close to hundreds, the source specifies a range of 50-400, and 'hundreds' might be considered an exaggeration if interpreted as multiple hundreds (e.g. 200+), but 400 is technically hundreds. However, the narration 'She danced until her feet bled' is a specific claim. The source says 'bleed into their shoes'. This is a slight contradiction in phrasing but acceptable. The bigger issue is 'Some never stopped dancing.' The source says 'By early September, the outbreak began to subside.' It does not say anyone danced forever. It says 'only death would have the power to intervene' for some, implying they danced until death. 'Never stopped' is ambiguous but could imply they didn't die or stop, which contradicts the 'collapse' and 'death' outcomes described. Let's look closer. 'Some never stopped dancing' could mean they danced until they died. But the source says 'The outbreak began to subside'. If 'some never stopped', the outbreak wouldn't subside. The source says 'Historians disagree over whether and how many deaths occurred'. But it also says 'collapse from extreme exhaustion'. So they did stop. Therefore 'Some never stopped dancing' is contradicted by the fact that they collapsed or died, which are forms of stopping.", "The narration 'The council ordered them to dance.' The source says 'the council gave up authority to the physicians, who prescribed the afflicted to dance themselves free of it.' The council did not order it; the physicians prescribed it. This is a factual error."]
+[   8.9 min] script rejected ["The narration states 'She danced until her feet bled.' The sources state that 'Blood would pool into their swollen feet and they would eventually bleed into their shoes,' indicating bleeding occurred into the shoes, not necessarily that the feet themselves bled as a primary descriptor, but more importantly, the description of the woman as 'pale face' contradicts the source which describes victims as 'drenched in sweat' and implies physical exertion/stress rather than pallor as a defining trait, though this is minor. The main issue is the narration 'Some never stopped dancing.' The sources st
+[  10.6 min] writer 105s (read 512 new words at 45/s, wrote 870 at 9/s)
+[  10.8 min] writer 12s (read 430 new words at 45/s, wrote 17 at 9/s)
+[  10.8 min] factcheck True []
+[  10.8 min] plan She Started Dancing in the Street ['speech', 'action', 'speech', 'quiet', 'speech']

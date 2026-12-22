@@ -1,0 +1,118 @@
+{
+ "plan": {
+  "title": "Snow in July: The Year Without a Summer",
+  "look": "1816 photorealistic film grain, cold blue-grey palette, natural diffused overcast lighting, 50mm lens, handheld documentary style",
+  "characters": {
+   "owl": "a real great horned owl with tall feathered ear tufts, large orange-amber eyes, a grey hooked beak, mottled brown, cream and black feathers, photographed like a wildlife film, no clothes, no spectacles",
+   "farmer_1": "Male, 30s, pale exhausted face, linen shirt stained with mud, wool vest, rough trousers, holding a wooden pitchfork",
+   "farmer_2": "Female, 20s, gaunt features, grey shawl wrapped tightly, dark bonnet, faded blue dress, hands clutching chest"
+  },
+  "shots": [
+   {
+    "name": "s1",
+    "kind": "speech",
+    "characters": [
+     "owl"
+    ],
+    "seconds": 3.2,
+    "still": "Close-up portrait of the owl sitting on a grey stone ledge, looking straight into the camera, background blurred with grey mist, natural overcast light",
+    "move": "Static shot, shallow depth of field focuses on owl's eyes",
+    "Audio": "Snow falls in July, killing the crops.",
+    "line": "Snow falls in July, killing the crops.",
+    "show": 2.0
+   },
+   {
+    "name": "s2",
+    "kind": "action",
+    "characters": [
+     "farmer_1"
+    ],
+    "seconds": 4.05,
+    "still": "Extreme close-up of a hand gripping a frozen, muddy pitchfork tines, frost covering the wood, cold blue lighting",
+    "move": "Camera pulls back and rises smoothly from the frozen tines to reveal the farmer's exhausted face and the snowy field behind him",
+    "Audio": "Wind howls, distant thunder.",
+    "line": "",
+    "show": 4.05,
+    "ends_on": "s4"
+   },
+   {
+    "name": "s3",
+    "kind": "speech",
+    "characters": [
+     "owl"
+    ],
+    "seconds": 2.6,
+    "still": "Close-up portrait of the owl in the same position, eyes blinking slowly, grey mist swirling slightly in background",
+    "move": "Static shot, subtle parallax shift in background mist",
+    "Audio": "The dry fog brought frost all summer.",
+    "line": "The dry fog brought frost all summer.",
+    "show": 0
+   },
+   {
+    "name": "s4",
+    "kind": "quiet",
+    "characters": [
+     "farmer_2"
+    ],
+    "seconds": 2.55,
+    "still": "Medium wide shot of the woman standing in the snow-covered field, the frozen pitchfork from s2 visible in foreground left, her face turned to sky",
+    "move": "Static shot, she slowly raises her head to watch snow fall on her face, eyes wide with despair",
+    "Audio": "Soft wind, faint whimper.",
+    "line": "",
+    "show": 1.75
+   },
+   {
+    "name": "s5",
+    "kind": "speech",
+    "characters": [
+     "owl"
+    ],
+    "seconds": 2.3,
+    "still": "Close-up portrait of the owl in the same position, head tilted slightly, intense gaze",
+    "move": "Static shot, slight focus pull on eyes",
+    "Audio": "Famine forced them west.",
+    "line": "Famine forced them west.",
+    "show": 2.2
+   }
+  ],
+  "connected": true,
+  "description": "In 1816, Mount Tambora's eruption caused a volcanic winter. Snow fell in July in New England, freezing crops and triggering famine and westward expansion.",
+  "used_sources": [
+   "S1",
+   "S2"
+  ],
+  "tags": [
+   "Year Without a Summer",
+   "1816 history",
+   "Mount Tambora",
+   "historical weather",
+   "American history"
+  ],
+  "aspect": "9:16",
+  "host": {
+   "id": "owl",
+   "look": "a real great horned owl with tall feathered ear tufts, large orange-amber eyes, a grey hooked beak, mottled brown, cream and black feathers, photographed like a wildlife film, no clothes, no spectacles",
+   "role": "it sits on an old book, a ship's rail or a stone ledge at the scene of the story and looks straight into the camera",
+   "image": "https://raw.githubusercontent.com/Akshatp5754h/owlmanac-studio/main/brand/owl-host-clean.png",
+   "voice": "a warm, deep, unhurried British male narrator's voice"
+  },
+  "idea": {
+   "title": "The Year Without a Summer",
+   "logline": "Snow falls in July on the American coast as farmers watch their crops freeze, ushering in a year of global famine.",
+   "why_viral": "Extreme weather paradox that feels like fantasy but is historically documented, evoking dread.",
+   "search_terms": [
+    "Year Without a Summer"
+   ]
+  }
+ },
+ "sources": [
+  {
+   "title": "Year Without a Summer",
+   "url": "https://en.wikipedia.org/wiki/Year_Without_a_Summer"
+  },
+  {
+   "title": "American Murder Song",
+   "url": "https://en.wikipedia.org/wiki/American_Murder_Song"
+  }
+ ]
+}
