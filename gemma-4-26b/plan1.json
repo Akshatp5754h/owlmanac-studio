@@ -1,0 +1,112 @@
+{
+ "plan": {
+  "title": "The Madness of Strasbourg: The 1518 Dancing Plague",
+  "look": "Cinematic photorealism, 35mm lens, natural sunlight, warm earthy tones, 16th-century Strasbourg atmosphere.",
+  "characters": {
+   "owl": "a real great horned owl with tall feathered ear tufts, large orange-amber eyes, a grey hooked beak, mottled brown, cream and black feathers, photographed like a wildlife film, no clothes, no spectacles",
+   "frau_troffea": "Middle-aged woman, Alsatian features, pale skin, weary eyes, wearing a simple linen kirtle and a heavy dark wool bodice, hair tucked under a linen cap."
+  },
+  "shots": [
+   {
+    "name": "s1",
+    "kind": "speech",
+    "characters": [
+     "owl"
+    ],
+    "seconds": 3.2,
+    "still": "Vertical 9:16 close-up of owl sitting on a weathered stone ledge in a sun-drenched cobblestone street, looking directly into camera, soft morning light.",
+    "move": "Static camera. Audio: (Deep, wise, gravelly voice) \"In 1518, a dance became a death trap.\"",
+    "line": "In 1518, a dance became a death trap.",
+    "show": 2.0
+   },
+   {
+    "name": "s2",
+    "kind": "action",
+    "characters": [
+     "frau_troffea"
+    ],
+    "seconds": 4.05,
+    "still": "Vertical 9:16 extreme close-up of Frau Troffea's feet, bare and dusty, standing on narrow grey cobblestones.",
+    "move": "The camera pulls back and rises rapidly from the feet to reveal her whole body thrashing in a frantic, spasmodic dance on the street. Audio: (The sound of heavy, rhythmic breathing and feet slapping stone)",
+    "line": "",
+    "show": 4.05,
+    "ends_on": "s4"
+   },
+   {
+    "name": "s3",
+    "kind": "speech",
+    "characters": [
+     "owl"
+    ],
+    "seconds": 2.6,
+    "still": "Vertical 9:16 close-up of owl on the stone ledge, eyes blinking slowly.",
+    "move": "Static camera. Audio: (Deep, wise, gravelly voice) \"The mania spread like wildfire.\"",
+    "line": "The mania spread like wildfire.",
+    "show": 0
+   },
+   {
+    "name": "s4",
+    "kind": "quiet",
+    "characters": [
+     "frau_troffea"
+    ],
+    "seconds": 2.55,
+    "still": "Vertical 9:16 wide shot of the narrow cobbled street outside a half-timbered house, Frau Troffea in the center, looking vacant and expressionless.",
+    "move": "The camera remains still as a few more people in 16th-century peasant clothing begin to mimic her movements in the background. Audio: (Low, rhythmic shuffling of feet and distant, eerie murmurs)",
+    "line": "",
+    "show": 1.75
+   },
+   {
+    "name": "s5",
+    "kind": "speech",
+    "characters": [
+     "owl"
+    ],
+    "seconds": 2.3,
+    "still": "Vertical 9:16 close-up of owl on the stone ledge, soft light fading.",
+    "move": "Static camera. Audio: (Deep, wise, gravelly voice) \"No one could stop them.\"",
+    "line": "No one could stop them.",
+    "show": 2.2
+   }
+  ],
+  "connected": true,
+  "description": "In the summer of 1518, a single woman's dance in Strasbourg spiraled into a terrifying epidemic. Discover the true story of the dancing plague that gripped the Holy Roman Empire.",
+  "used_sources": [
+   "S1"
+  ],
+  "tags": [
+   "history",
+   "dancing plague",
+   "Strasbourg",
+   "1518",
+   "mystery",
+   "documentary"
+  ],
+  "aspect": "9:16",
+  "host": {
+   "id": "owl",
+   "look": "a real great horned owl with tall feathered ear tufts, large orange-amber eyes, a grey hooked beak, mottled brown, cream and black feathers, photographed like a wildlife film, no clothes, no spectacles",
+   "role": "it sits on an old book, a ship's rail or a stone ledge at the scene of the story and looks straight into the camera",
+   "image": "https://raw.githubusercontent.com/Akshatp5754h/owlmanac-studio/main/brand/owl-host-clean.png",
+   "voice": "a warm, deep, unhurried British male narrator's voice"
+  },
+  "idea": {
+   "title": "The Dancing Plague of 1518",
+   "logline": "In a sun-drenched Strasbourg square, a woman begins to dance uncontrollably, her face a mask of exhaustion and terror as a crowd joins her rhythmic madness.",
+   "why_viral": "Visualizes a surreal, unsettling historical phenomenon that triggers curiosity and 'uncanny valley' vibes.",
+   "search_terms": [
+    "Dancing plague of 1518"
+   ]
+  }
+ },
+ "sources": [
+  {
+   "title": "Dancing plague of 1518",
+   "url": "https://en.wikipedia.org/wiki/Dancing_plague_of_1518"
+  },
+  {
+   "title": "Dancing mania",
+   "url": "https://en.wikipedia.org/wiki/Dancing_mania"
+  }
+ ]
+}

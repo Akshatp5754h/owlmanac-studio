@@ -1,0 +1,113 @@
+{
+ "plan": {
+  "title": "The Unstoppable Dance of 1518",
+  "look": "Cinematic 35mm film, natural sunlight, high contrast, warm earthy tones, 16th-century Strasbourg aesthetic.",
+  "characters": {
+   "owl": "a real great horned owl with tall feathered ear tufts, large orange-amber eyes, a grey hooked beak, mottled brown, cream and black feathers, photographed like a wildlife film, no clothes, no spectacles",
+   "frau_troffea": "Middle-aged woman, Alsatian, weary face, pale skin, simple linen chemise and dark bodice, hair in a messy bun.",
+   "townsman": "Adult man, sturdy build, short dark hair, coarse wool tunic and brown breeches."
+  },
+  "shots": [
+   {
+    "name": "s1",
+    "kind": "speech",
+    "characters": [
+     "owl"
+    ],
+    "seconds": 3.2,
+    "still": "Vertical close-up of owl sitting on a weathered stone ledge in a sun-drenched cobblestone street, looking directly into lens. 50mm lens, shallow depth of field.",
+    "move": "Static shot. Audio: (Deep, wise, gravelly voice) \"In 1518, the dancing would not stop.\"",
+    "line": "In 1518, the dancing would not stop.",
+    "show": 2.0
+   },
+   {
+    "name": "s2",
+    "kind": "action",
+    "characters": [
+     "frau_troffea"
+    ],
+    "seconds": 4.05,
+    "still": "Extreme close-up of Frau Troffea's feet in worn leather shoes, stepping rhythmically on uneven cobblestones. Low angle.",
+    "move": "The camera pulls back and rises to reveal Frau Troffea dancing erratically in the middle of a narrow street. Audio: (Sound of rhythmic, heavy footsteps and labored breathing)",
+    "line": "",
+    "show": 4.05,
+    "ends_on": "s4"
+   },
+   {
+    "name": "s3",
+    "kind": "speech",
+    "characters": [
+     "owl"
+    ],
+    "seconds": 2.6,
+    "still": "Vertical close-up of owl on the stone ledge, same lighting as s1.",
+    "move": "Static shot. Audio: (Owl's voice over the scene) \"A madness took the city.\"",
+    "line": "A madness took the city.",
+    "show": 0
+   },
+   {
+    "name": "s4",
+    "kind": "quiet",
+    "characters": [
+     "frau_troffea",
+     "townsman"
+    ],
+    "seconds": 2.55,
+    "still": "Wide vertical shot of the narrow street. Frau Troffea is in the center, drenched in sweat with vacant eyes. A townsman stands nearby, staring in a trance-like state.",
+    "move": "Slow zoom into Frau Troffea's expressionless face. Audio: (Distant, frantic shuffling and heavy breathing)",
+    "line": "",
+    "show": 1.75
+   },
+   {
+    "name": "s5",
+    "kind": "speech",
+    "characters": [
+     "owl"
+    ],
+    "seconds": 2.3,
+    "still": "Vertical close-up of owl on the stone ledge, looking into camera.",
+    "move": "Static shot. Audio: (Owl's voice, somber) \"They danced until they fell.\"",
+    "line": "They danced until they fell.",
+    "show": 2.2
+   }
+  ],
+  "connected": true,
+  "description": "In the summer of 1518, a mysterious epidemic gripped the streets of Strasbourg. What began with one woman turned into a rhythmic madness that no one could control.",
+  "used_sources": [
+   "S1"
+  ],
+  "tags": [
+   "history",
+   "dancing plague",
+   "1518",
+   "Strasbourg",
+   "mystery"
+  ],
+  "aspect": "9:16",
+  "host": {
+   "id": "owl",
+   "look": "a real great horned owl with tall feathered ear tufts, large orange-amber eyes, a grey hooked beak, mottled brown, cream and black feathers, photographed like a wildlife film, no clothes, no spectacles",
+   "role": "it sits on an old book, a ship's rail or a stone ledge at the scene of the story and looks straight into the camera",
+   "image": "https://raw.githubusercontent.com/Akshatp5754h/owlmanac-studio/main/brand/owl-host-clean.png",
+   "voice": "a warm, deep, unhurried British male narrator's voice"
+  },
+  "idea": {
+   "title": "The Dancing Plague of 1518",
+   "logline": "In a sun-drenched Strasbourg square, a woman begins to dance uncontrollably, her face a mask of terror as a crowd joins her in a rhythmic, exhausted trance.",
+   "why_viral": "Unsettling psychological horror elements and the visual of a crowd moving in eerie unison creates high click-through rates.",
+   "search_terms": [
+    "Dancing plague of 1518"
+   ]
+  }
+ },
+ "sources": [
+  {
+   "title": "Dancing plague of 1518",
+   "url": "https://en.wikipedia.org/wiki/Dancing_plague_of_1518"
+  },
+  {
+   "title": "Dancing mania",
+   "url": "https://en.wikipedia.org/wiki/Dancing_mania"
+  }
+ ]
+}

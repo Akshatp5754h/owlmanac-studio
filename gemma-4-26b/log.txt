@@ -2,25 +2,39 @@
                total        used        free      shared  buff/cache   available
 Mem:              15           1          12           0           2          14
 Swap:              2           0           2
-[   0.0 min] ERROR in channel owlmanac Traceback (most recent call last):
-  File "/home/runner/work/owlmanac-studio/owlmanac-studio/run.py", line 53, in main
-    for vid, s in youtube.stats(ch, ids).items():          # feedback loop: views go back into the idea prompt
-                  ^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/owlmanac-studio/owlmanac-studio/studio/youtube.py", line 39, in stats
-    c = _creds(ch)
-        ^^^^^^^^^^
-  File "/home/runner/work/owlmanac-studio/owlmanac-studio/studio/youtube.py", line 11, in _creds
-    from google.oauth2.credentials import Credentials
-ModuleNotFoundError: No module named 'google'
-
-[   0.0 min] ERROR in channel owlmanac Traceback (most recent call last):
-  File "/home/runner/work/owlmanac-studio/owlmanac-studio/run.py", line 53, in main
-    for vid, s in youtube.stats(ch, ids).items():          # feedback loop: views go back into the idea prompt
-                  ^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/owlmanac-studio/owlmanac-studio/studio/youtube.py", line 39, in stats
-    c = _creds(ch)
-        ^^^^^^^^^^
-  File "/home/runner/work/owlmanac-studio/owlmanac-studio/studio/youtube.py", line 11, in _creds
-    from google.oauth2.credentials import Credentials
-ModuleNotFoundError: No module named 'google'
-
+[   0.0 min] === Owlmanac: video 1
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[   1.6 min] writer ready: gemma-4-26B-A4B-it-UD-Q3_K_M.gguf (94s)
+[   3.2 min] writer 97s (read 350 new words at 32/s, wrote 768 at 9/s)
+[   3.9 min] writer 42s (read 474 new words at 44/s, wrote 283 at 9/s)
+[   3.9 min] guard The Dancing Plague of 1518 True Fits historical mystery niche.
+[   3.9 min] guard The Great Emu War True Fits little-known historical event.
+[   3.9 min] guard The Voynich Manuscript True Fits historical mystery/lost knowledge.
+[   3.9 min] guard The Siege of the Dead True Fits lost civilizations/legends.
+[   3.9 min] guard The Lost Colony of Roanoke True Fits lost civilization/mystery.
+[   3.9 min] guard The Antikythera Mechanism True Fits ancient inventions/discovery.
+[   3.9 min] guard The Year Without a Summer True Fits historical climate event.
+[   3.9 min] guard The Siege of Masada True Fits historic legend/moment.
+[   4.0 min] research The Dancing Plague of 1518 -> ['Dancing plague of 1518', 'Dancing mania']
+[   6.9 min] writer 177s (read 2626 new words at 44/s, wrote 949 at 8/s)
+[   7.6 min] writer 43s (read 1790 new words at 44/s, wrote 22 at 8/s)
+[   7.6 min] factcheck True []
+[   7.7 min] plan The Madness of Strasbourg: The 1518 Dancing Plague ['speech', 'action', 'speech', 'quiet', 'speech']
+[   0.0 min] === Owlmanac: video 1
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[   0.3 min] writer ready: gemma-4-26B-A4B-it-UD-Q3_K_M.gguf (18s)
+[   2.0 min] writer 104s (read 350 new words at 29/s, wrote 772 at 8/s)
+[   2.8 min] writer 44s (read 472 new words at 44/s, wrote 286 at 9/s)
+[   2.8 min] guard The Dancing Plague of 1518 True Fits historical mystery niche.
+[   2.8 min] guard The Great Emu War True Fits little-known historical event.
+[   2.8 min] guard The Lost Colony of Roanoke True Fits lost civilization/mystery theme.
+[   2.8 min] guard The Voynich Manuscript True Fits historical mystery/legend.
+[   2.8 min] guard The Siege of the Baghdad House of Wisdom True Fits historical moment/lost knowledge.
+[   2.8 min] guard The Antikythera Mechanism True Fits ancient invention/mystery.
+[   2.8 min] guard The Ghost Ship Mary Celeste True Fits historic legend/mystery.
+[   2.8 min] guard The Library of Ashurbanipal True Fits lost history/ancient civilization.
+[   2.9 min] research The Dancing Plague of 1518 -> ['Dancing plague of 1518', 'Dancing mania']
+[   5.7 min] writer 172s (read 2628 new words at 43/s, wrote 864 at 8/s)
+[   6.5 min] writer 43s (read 1773 new words at 44/s, wrote 22 at 8/s)
+[   6.5 min] factcheck True []
+[   6.5 min] plan The Unstoppable Dance of 1518 ['speech', 'action', 'speech', 'quiet', 'speech']
