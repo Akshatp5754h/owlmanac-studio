@@ -1,79 +1,73 @@
-bench run 8
+bench run 9
 4
                total        used        free      shared  buff/cache   available
 Mem:              15           1          12           0           2          14
 Swap:              2           0           2
 [   0.0 min] === Owlmanac: video 1
-[   0.0 min] unusual articles: 323 in the list, 323 not told yet
+[   0.0 min] unusual articles: 323 in the list, 322 not told yet
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-[   1.2 min] writer ready: Qwen3.6-35B-A3B-UD-Q2_K_XL.gguf (69s)
-[   2.2 min] writer 61s (read 1210 new words at 74/s, wrote 585 at 13/s)
-[   2.7 min] writer 29s (read 414 new words at 67/s, wrote 299 at 13/s)
-[   2.7 min] guard The Bat Bomb True Fits niche: real historical event (WWII Bat Bomb), no gore, no modern politics.
-[   2.7 min] guard Eclipse of Thales True Fits niche: real historical legend/event (Eclipse of Thales), no gore, no modern politics.
-[   2.7 min] guard Glass Delusion True Fits niche: real historical phenomenon (Glass Delusion), no gore, no modern politics.
-[   2.7 min] guard Operation Mincuneat True Fits niche: real historical event (Operation Mincemeat), no gore, no modern politics.
-[   2.7 min] guard Onfim's Tablet True Fits niche: real historical artifact/event (Onfim's Tablet), no gore, no modern politics.
-[   2.7 min] guard Battle of the Herrings True Fits niche: real historical event (Battle of the Herrings), no gore, no modern politics.
-[   2.8 min] research The Bat Bomb -> ['Bat bomb', 'Animal-borne bomb attacks']
-[   3.3 min] writer 29s (read 2005 new words at 72/s, wrote 20 at 12/s)
-[   3.3 min] article True WWII bat bomb project
-[   4.8 min] writer 91s (read 1670 new words at 68/s, wrote 761 at 11/s)
-[   5.5 min] writer 40s (read 869 new words at 70/s, wrote 331 at 12/s)
-[   5.5 min] factcheck {'s1': '"Bats carrying bombs burned Tokyo." is invented; the sources say: The incendiaries... would then ignite and start fires... intended target... Japanese cities', 's2': '"Picture: Extreme close-up of a scientist\'s hand gripping the small body of a hibernating Mexican free-tailed bat wrapped in clay. Camera pulls back and rises sm" is invented; the sources say: nothing', 's4': '"Picture: Medium shot of the scientist standing in a dim laboratory, holding the bat close to his chest, surrounded by metal trays and equipment. Static shot, sc" is invented; the sources say: nothing'}
-[   5.9 min] writer 26s (read 506 new words at 69/s, wrote 216 at 12/s)
-[   5.9 min] repaired {'s1': 'Project X-Ray aimed to burn Japanese cities with bats.', 's2': 'picture', 's4': 'picture'}
-[   6.2 min] writer 19s (read 480 new words at 67/s, wrote 133 at 11/s)
-[   6.2 min] factcheck passed
-[   6.8 min] writer 38s (read 512 new words at 67/s, wrote 320 at 11/s)
-[   7.3 min] writer 26s (read 338 new words at 56/s, wrote 223 at 11/s)
-[   7.4 min] writer 9s (read 325 new words at 57/s, wrote 43 at 12/s)
-[   7.4 min] lines One thousand bats carried tiny fire containers aloft. / The Navy tested this wild plan. / Inaccessible attics held the flames. | editor: Version 2 uses active voice and concrete imagery ('One thousand bats', 'tiny fire containers') that creates a vivid mental picture instantly. It avoids the jarg
-[   7.7 min] writer 19s (read 364 new words at 64/s, wrote 166 at 12/s)
-[   7.7 min] factcheck passed
-[   8.0 min] writer 16s (read 635 new words at 67/s, wrote 86 at 13/s)
-[   8.0 min] review 6.0 ok {'retell': 'A narrator explains that the US Navy tested a plan involving bats carrying fire containers to burn Japanese cities, illustrated by images of the container and a military uniform.', 'clash': 'none', 'clash_in': 'none', 'broken_line': 'none', 'hook': 6, 'clear': 7, 'ending': 5}
-[   8.0 min] story 6.0 WWII's Bizarre Bat Bomb Secret
-[   8.1 min] research Eclipse of Thales -> ['Eclipse of Thales', "Patricia O'Grady"]
-[   8.6 min] writer 29s (read 2093 new words at 76/s, wrote 20 at 11/s)
-[   8.6 min] article True Eclipse of Thales
-[  10.6 min] writer 125s (read 1670 new words at 68/s, wrote 1024 at 10/s)
-[  11.4 min] writer 43s (read 944 new words at 69/s, wrote 341 at 12/s)
-[  11.4 min] factcheck {'s2': '"Picture: Extreme close-up of two spears crossing in mid-air, bronze tips glinting, hands gripping wooden shafts tightly with tension. Camera slowly pulls back a" is invented; the sources say: nothing', 's4': '"Picture: Wide shot of the battlefield at twilight, the Lydian and Mede soldiers stand apart, lowering their weapons in silence, Thales stands calmly between the" is invented; the sources say: nothing'}
-[  11.8 min] writer 25s (read 859 new words at 67/s, wrote 142 at 12/s)
-[  11.8 min] repaired {'s2': 'picture', 's4': 'picture'}
-[  12.1 min] writer 16s (read 461 new words at 68/s, wrote 109 at 12/s)
-[  12.1 min] factcheck passed
-[  12.6 min] writer 33s (read 503 new words at 70/s, wrote 291 at 11/s)
-[  12.9 min] writer 16s (read 289 new words at 56/s, wrote 138 at 13/s)
-[  13.1 min] writer 16s (read 612 new words at 66/s, wrote 79 at 12/s)
-[  13.1 min] review 8.0 ok {'retell': 'Thales predicted an eclipse that stopped a battle between Medes and Lydians.', 'clash': 'none', 'clash_in': 'none', 'broken_line': 'none', 'hook': 8, 'clear': 9, 'ending': 7}
-[  13.1 min] story 8.0 Thales: The Day He Stopped a War
-[  13.2 min] research Glass Delusion -> ['Glass delusion', 'Disability in the Middle Ages']
-[  13.6 min] writer 28s (read 1928 new words at 73/s, wrote 20 at 12/s)
-[  13.6 min] article False Glass delusion historical cases
-[  13.7 min] research Operation Mincuneat -> ['Operation Mincemeat', 'Felix Hagan']
-[  14.2 min] writer 27s (read 1940 new words at 75/s, wrote 20 at 12/s)
-[  14.2 min] article True Operation Mincemeat
-[  16.0 min] writer 109s (read 1670 new words at 69/s, wrote 962 at 11/s)
-[  16.8 min] writer 50s (read 958 new words at 72/s, wrote 431 at 12/s)
-[  16.8 min] factcheck {'s1': '"A dead man saved thousands of lives." is invented; the sources say: Sicily was liberated more quickly than anticipated and losses were lower than predicted.', 's3': '"The ruse deceived Hitler completely." is contradicted; the sources say: The full effect of Operation Mincemeat is not known... Ultra decrypts of German messages showed that the Germans fell for the ruse.'}
-[  17.2 min] writer 21s (read 681 new words at 67/s, wrote 136 at 12/s)
-[  17.2 min] repaired {'s1': "Sicily's liberation was faster than planned.", 's3': 'The Germans fell for the ruse.'}
-[  17.5 min] writer 15s (read 547 new words at 67/s, wrote 89 at 12/s)
-[  17.5 min] factcheck passed
-[  18.0 min] writer 34s (read 721 new words at 65/s, wrote 271 at 12/s)
-[  18.5 min] writer 29s (read 285 new words at 55/s, wrote 301 at 13/s)
-[  18.7 min] writer 11s (read 441 new words at 65/s, wrote 53 at 13/s)
-[  18.7 min] lines A dummy fooled Germany. / Troops moved south. / The trap snapped shut. | editor: Version 2 uses active verbs and clear imagery ('dummy', 'fooled', 'snapped shut') that hook instantly, sounds natural when spoken, tells a complete cause-and-e-
-[  19.1 min] writer 23s (read 517 new words at 71/s, wrote 189 at 12/s)
-[  19.1 min] factcheck {'s3': '"Troops moved south." is contradicted; the sources say: German reinforcements were shifted to Greece and Sardinia before and during the invasion of Sicily; Sicily received none.'}
-[  19.2 min] writer 10s (read 402 new words at 64/s, wrote 48 at 13/s)
-[  19.2 min] lines A corpse landed on Spain. / The enemy believed it. / History held its breath. | editor: Version 3 uses visceral imagery ('corpse', 'landed') and a powerful, cinematic closing ('History held its breath') that creates intrigue without the confusing '
-[  19.6 min] writer 21s (read 517 new words at 70/s, wrote 162 at 12/s)
-[  19.6 min] factcheck passed
-[  19.9 min] writer 16s (read 680 new words at 66/s, wrote 74 at 13/s)
-[  19.9 min] review 8.0 ok {'retell': 'A British intelligence agent disguises a corpse as an officer on a beach to deceive the Nazis.', 'clash': 'none', 'clash_in': 'none', 'broken_line': 'none', 'hook': 8, 'clear': 9, 'ending': 7}
-[  19.9 min] story 8.0 The Corpse That Fooled Hitler: Operation Mincemeat
-[  19.9 min] best of 3 stories: 8.0 Thales: The Day He Stopped a War
-[  19.9 min] plan Thales: The Day He Stopped a War ['speech', 'action', 'speech', 'quiet', 'speech']
+[   1.3 min] writer ready: Qwen3.6-35B-A3B-UD-Q2_K_XL.gguf (76s)
+[   2.7 min] writer 81s (read 1329 new words at 48/s, wrote 526 at 10/s)
+[   3.2 min] writer 30s (read 430 new words at 43/s, wrote 205 at 10/s)
+[   3.2 min] guard The Eclipse Truce True Fits niche of little-known historical moments and cinematic storytelling.
+[   3.2 min] guard The Wild Beast Doodle False Focuses on a trivial anecdote rather than significant history, civilization, or legend; lacks gravit
+[   3.2 min] guard The Dancing Plague True Fits niche of historic legends and mysterious events with cinematic potential.
+[   3.2 min] guard The Pig Bristle Mission True Fits niche of little-known historical moments and inventions/voyages during wartime.
+[   3.2 min] guard The Flagstaff Betrayal True Fits niche of real historical moments involving voyages and cultural clashes.
+[   3.2 min] guard The Dazzle Illusion True Fits niche of inventions and historical tactics with visual cinematic appeal.
+[   3.2 min] research The Eclipse Truce -> ['Eclipse of Thales', 'Assyrian eclipse']
+[   4.0 min] writer 46s (read 2129 new words at 48/s, wrote 20 at 9/s)
+[   4.0 min] article True Eclipse of Thales
+[   6.3 min] writer 138s (read 1685 new words at 45/s, wrote 898 at 9/s)
+[   7.3 min] writer 58s (read 948 new words at 46/s, wrote 342 at 9/s)
+[   7.3 min] factcheck passed
+[   8.1 min] writer 52s (read 938 new words at 45/s, wrote 294 at 9/s)
+[   8.6 min] writer 30s (read 308 new words at 39/s, wrote 223 at 10/s)
+[   8.8 min] writer 11s (read 404 new words at 42/s, wrote 19 at 10/s)
+[   8.8 min] lines The sun vanished in the middle of a fight. / Thales called it by name. / Men dropped their spears. | editor: strongest hook and clear cause-effect
+[   9.4 min] writer 36s (read 723 new words at 43/s, wrote 177 at 9/s)
+[   9.4 min] factcheck passed
+[  10.1 min] writer 43s (read 562 new words at 46/s, wrote 308 at 10/s)
+[  10.3 min] writer 12s (read 170 new words at 31/s, wrote 64 at 10/s)
+[  10.5 min] writer 8s (read 215 new words at 33/s, wrote 19 at 10/s)
+[  10.5 min] review 7.2 ok {'hook': 8, 'clear': 6, 'ending': 7}
+[  10.5 min] story 7.2 The Eclipse That Stopped a War
+[  10.5 min] research The Dancing Plague -> ['Dancing plague of 1518', 'Dancing mania']
+[  11.3 min] writer 43s (read 1950 new words at 48/s, wrote 26 at 9/s)
+[  11.3 min] article True Dancing plague of 1518 in Strasbourg
+[  13.1 min] writer 112s (read 1685 new words at 45/s, wrote 675 at 9/s)
+[  14.1 min] writer 60s (read 860 new words at 45/s, wrote 385 at 9/s)
+[  14.1 min] factcheck passed
+[  14.9 min] writer 44s (read 469 new words at 44/s, wrote 318 at 9/s)
+[  15.3 min] writer 27s (read 286 new words at 37/s, wrote 193 at 10/s)
+[  15.5 min] writer 11s (read 352 new words at 40/s, wrote 27 at 10/s)
+[  15.5 min] lines One woman started dancing for days. / Hundreds joined in a frenzy. / Stress made them dance. | editor: Version 3 is concise, clear, and ends with a strong punchline.
+[  16.2 min] writer 41s (read 437 new words at 44/s, wrote 318 at 10/s)
+[  16.4 min] writer 11s (read 165 new words at 31/s, wrote 60 at 10/s)
+[  16.5 min] writer 9s (read 215 new words at 32/s, wrote 19 at 10/s)
+[  16.5 min] review 7.0 ok {'hook': 7, 'clear': 8, 'ending': 6}
+[  16.5 min] story 7.0 The Dancing Plague of 1518
+[  16.6 min] research The Pig Bristle Mission -> ['Operation Pig Bristle']
+[  17.1 min] writer 31s (read 1363 new words at 47/s, wrote 25 at 10/s)
+[  17.1 min] article False RAAF transport of pig bristles by Dakota aircraft
+[  17.2 min] research The Flagstaff Betrayal -> ['Flagstaff War', 'Russell, New Zealand']
+[  18.0 min] writer 46s (read 2106 new words at 49/s, wrote 26 at 10/s)
+[  18.0 min] article True Flagstaff War and Hōne Heke's rebellion
+[  20.4 min] writer 145s (read 1685 new words at 45/s, wrote 959 at 9/s)
+[  20.7 min] writer 19s (read 619 new words at 42/s, wrote 37 at 10/s)
+[  20.7 min] repaired {'s5': 'War began.'}
+[  21.8 min] writer 65s (read 827 new words at 44/s, wrote 429 at 9/s)
+[  21.8 min] factcheck passed
+[  22.7 min] writer 51s (read 770 new words at 44/s, wrote 309 at 9/s)
+[  23.2 min] writer 30s (read 322 new words at 39/s, wrote 223 at 10/s)
+[  23.4 min] writer 15s (read 435 new words at 44/s, wrote 50 at 10/s)
+[  23.4 min] lines He cut the pole to break their rule. / War began with this single strike. / War began. | editor: Version 5 is the only one that clearly conveys the cause-and-effect of the event without ambiguity or factual confusion. It uses strong, active verbs ('cut', 'b
+[  24.2 min] writer 48s (read 497 new words at 45/s, wrote 377 at 10/s)
+[  24.4 min] writer 11s (read 166 new words at 30/s, wrote 60 at 10/s)
+[  24.5 min] writer 9s (read 221 new words at 33/s, wrote 19 at 10/s)
+[  24.5 min] review 7.2 ok {'hook': 8, 'clear': 6, 'ending': 7}
+[  24.5 min] story 7.2 Heke Cuts the Flagstaff: The War That Started It All
+[  24.7 min] writer 12s (read 370 new words at 41/s, wrote 27 at 10/s)
+[  24.7 min] favourite The Eclipse That Stopped a War | Visually stunning, universally understandable concept, high surprise factor
+[  24.7 min] best of 3 stories: 7.2 The Eclipse That Stopped a War
+[  24.7 min] plan The Eclipse That Stopped a War ['speech', 'action', 'speech', 'quiet', 'speech']

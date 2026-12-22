@@ -1,12 +1,13 @@
 {
  "plan": {
-  "title": "Thales: The Day He Stopped a War",
-  "look": "Cinematic 9:16 vertical portrait, photorealistic historical drama, warm golden hour lighting transitioning to deep twilight, 85mm lens bokeh, rich earth tones and bronze.",
+  "title": "The Eclipse That Stopped a War",
+  "look": "Cinematic photorealism, 6th century BC Anatolia, harsh mid-day sun turning to twilight, 85mm lens, high contrast, earthy tones of stone and wool.",
   "characters": {
    "owl": "a real great horned owl with tall feathered ear tufts, large orange-amber eyes, a grey hooked beak, mottled brown, cream and black feathers, photographed like a wildlife film, no clothes, no spectacles",
-   "soldier_lydian": "Middle-aged man, tan skin, short dark hair, wearing a bronze helmet and linen cuirass, holding a spear with a bronze tip.",
-   "soldier_mede": "Middle-aged man, darker tan skin, short beard, wearing a scale armor tunic and holding a tall ash spear.",
-   "thales": "Elderly Greek philosopher, bald head, grey beard, wearing a simple white chiton and himation, calm expression."
+   "medes_warrior": "Median soldier, early 30s, bronze skin, short dark hair, wearing a simple linen tunic and bronze breastplate, holding a spear with both hands.",
+   "lydian_warrior": "Lydian soldier, late 20s, olive skin, curly brown hair, wearing a scale armor cuirass over a white chiton, gripping a sword hilt.",
+   "cyaxares": "King Cyaxares of Media, 50s, stern face, beard trimmed short, wearing a royal robe and diadem, standing rigid.",
+   "alyattes": "King Alyattes of Lydia, 60s, weathered face, grey beard, wearing a heavy wool cloak and gold jewelry, looking confused."
   },
   "shots": [
    {
@@ -16,21 +17,21 @@
      "owl"
     ],
     "seconds": 3.2,
-    "still": "Close-up of the owl perched on a weathered stone ledge at dusk, sharp focus on its orange-amber eyes, shallow depth of field blurring a distant battle camp.",
-    "move": "Static camera, subtle wind rustles the owl's feathers, head tilts slightly forward engaging the viewer.",
-    "line": "He predicted the sky would turn to night.",
+    "still": "Close-up of the owl perched on a rough stone ledge, orange-amber eyes staring directly into the lens, shallow depth of field blurring the background.",
+    "move": "Static shot, subtle breathing movement in feathers.",
+    "line": "The sun vanished in the middle of a fight.",
     "show": 2.0
    },
    {
     "name": "s2",
     "kind": "action",
     "characters": [
-     "soldier_lydian",
-     "soldier_mede"
+     "medes_warrior",
+     "lydian_warrior"
     ],
     "seconds": 4.05,
-    "still": "Close-up of soldiers from opposing armies frozen in combat stances, eyes wide with shock, bronze armor catching the fading light.",
-    "move": "Slow push-in on a Mede soldier's face as the ambient daylight rapidly dims to twilight, highlighting his stunned expression.",
+    "still": "Close detail of a Median soldier's hand tightening around a spear shaft, knuckles white, dust motes dancing in the air.",
+    "move": "Camera pulls back rapidly, rising upward as the sky darkens from bright blue to deep indigo, revealing the soldiers freezing in place.",
     "line": "",
     "show": 4.05,
     "ends_on": "s4"
@@ -42,22 +43,22 @@
      "owl"
     ],
     "seconds": 2.6,
-    "still": "Close-up of the owl on the stone ledge, same lighting as s1 but slightly darker, eyes wide and intense.",
-    "move": "Static camera, owl blinks slowly, voiceover continues over the visual transition.",
-    "line": "The battle stopped instantly.",
+    "still": "Close-up of the owl on the same stone ledge, head tilted slightly, eyes wide and alert.",
+    "move": "Static shot, owl blinks slowly.",
+    "line": "Thales called it by name.",
     "show": 0
    },
    {
     "name": "s4",
     "kind": "quiet",
     "characters": [
-     "soldier_lydian",
-     "soldier_mede",
-     "thales"
+     "medes_warrior",
+     "lydian_warrior",
+     "cyaxares"
     ],
     "seconds": 2.55,
-    "still": "Mede and Lydian soldiers standing apart in silence, weapons lowered, looking toward each other with uncertainty.",
-    "move": "Static shot of the halted battle lines, subtle camera drift emphasizing the stillness and the sudden peace between the former enemies.",
+    "still": "Wide shot of the battlefield at twilight, King Cyaxares and King Alyattes standing opposite each other in shock, soldiers lowering weapons. In the middle of the picture, seen full length: Median soldier, early 30s, bronze skin, short dark hair, wearing a simple linen tunic and bronze breastplate, holding a spear with both hands. In the middle of the picture, seen full length: Lydian soldier, late 20s, olive skin, curly brown hair, wearing a scale armor cuirass over a white chiton, gripping a sword hilt.",
+    "move": "Slow pan right from the frozen Median soldier to the two kings staring at the darkened sky, hands trembling slightly.",
     "line": "",
     "show": 1.75
    },
@@ -68,24 +69,25 @@
      "owl"
     ],
     "seconds": 2.3,
-    "still": "Close-up of the owl on the stone ledge, same lighting as s3, looking directly into the camera.",
-    "move": "Static camera, owl remains still, final delivery of the line.",
-    "line": "Science began with one prediction.",
+    "still": "Close-up of the owl on the stone ledge, looking directly at the camera with intense focus.",
+    "move": "Static shot.",
+    "line": "Men dropped their spears.",
     "show": 2.2
    }
   ],
-  "description": "In 585 BC, Thales of Miletus predicted a solar eclipse that halted a battle between Medes and Lydians. This short film explores the historical moment where astronomical knowledge changed the course of war.",
+  "description": "According to Herodotus, Thales predicted a solar eclipse that interrupted a battle between Medes and Lydians in 585 BC, forcing an immediate peace treaty.",
   "used_sources": [
    "S1"
   ],
   "tags": [
-   "Thales of Miletus",
-   "Eclipse of Thales",
+   "Thales",
+   "Eclipse",
    "Ancient History",
-   "Solar Eclipse 585 BC",
-   "Medes vs Lydians",
-   "Ancient Science",
-   "Herodotus"
+   "Medes",
+   "Lydians",
+   "Herodotus",
+   "585 BC",
+   "Owlmanac"
   ],
   "connected": true,
   "aspect": "9:16",
@@ -97,15 +99,15 @@
    "voice": "a warm, deep, unhurried British male narrator's voice"
   },
   "idea": {
-   "title": "Eclipse of Thales",
-   "logline": "Two ancient soldiers stand in tense silence during battle when the sky suddenly goes black, their spears lowering in awe.",
-   "why_viral": "Dramatic lighting shift from golden hour to total eclipse provides immediate visual spectacle and mystery.",
+   "title": "The Eclipse Truce",
+   "logline": "Two ancient kings stare in terror as the sun vanishes mid-battle, forcing an immediate, awkward peace.",
+   "why_viral": "Visually stunning solar eclipse effect; absurdly human reaction to cosmic power.",
    "search_terms": [
     "Eclipse of Thales"
    ],
    "event": "Eclipse of Thales"
   },
-  "score": 8.0
+  "score": 7.2
  },
  "sources": [
   {
@@ -113,8 +115,8 @@
    "url": "https://en.wikipedia.org/wiki/Eclipse_of_Thales"
   },
   {
-   "title": "Patricia O'Grady",
-   "url": "https://en.wikipedia.org/wiki/Patricia_O%27Grady"
+   "title": "Assyrian eclipse",
+   "url": "https://en.wikipedia.org/wiki/Assyrian_eclipse"
   }
  ]
 }
