@@ -83,14 +83,18 @@ def plan_video(ch, history):
             plan = script(ch, idea, sources)
             ok, why = factcheck(ch, plan, sources)
             if ok and _valid(plan): plan["idea"] = idea; return plan, sources
-            log("script rejected", why)
+            log("script rejected", why if not ok else "shot rules broken (line too long, wrong kind, or total length)")
     return None, "no idea passed the niche guard, research and fact check"
 
 def _valid(p):
     sh = p.get("shots") or []
     if not (2 <= len(sh) <= 5): return False
     chars = p.get("characters") or {}
-    return all(s.get("kind") in ("speech", "action", "quiet") and all(c in chars for c in s.get("characters", [])) for s in sh)
+    ok = all(s.get("kind") in ("speech", "action", "quiet") and all(c in chars for c in s.get("characters", [])) for s in sh)
+    ok = ok and all(len((s.get("line") or "").split()) <= 10 for s in sh)                       # a line must fit one short close-up
+    ok = ok and all(not s.get("line") or s["kind"] == "speech" for s in sh)
+    total = sum(float(s.get("seconds", 0)) for s in sh)
+    return ok and 7.5 <= total <= 12.5
 
 def description(ch, plan, sources):
     used = {u.strip("[]") for u in plan.get("used_sources", [])}

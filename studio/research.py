@@ -6,7 +6,16 @@ from . import log
 UA = {"User-Agent": "OwlmanacStudio/1.0 (automatic research for short films)"}
 
 def _get(url, timeout=40):
-    return json.loads(urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=timeout).read())
+    """Polite: one request per second, backs off on 429 (Wikimedia rate limit)."""
+    import time
+    for i in range(5):
+        time.sleep(1.0)
+        try: return json.loads(urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=timeout).read())
+        except urllib.error.HTTPError as e:
+            if e.code != 429 or i == 4: raise
+            time.sleep(10 * (i + 1))
+
+BAD_TITLE = re.compile(r"\((\d{4} )?(film|TV series|television series|video game|novel|album|song|web series)\)|^List of|disambiguation", re.I)
 
 def wiki_search(query, site="en.wikipedia.org", n=4):
     q = urllib.parse.urlencode({"action": "query", "list": "search", "srsearch": query, "srlimit": n, "format": "json"})
@@ -27,7 +36,7 @@ def gather(topic, queries, max_sources=6):
     for q in [topic] + list(queries):
         for site in ("en.wikipedia.org", "en.wikisource.org"):
             for t in wiki_search(q, site, n=2):
-                if (site, t) in seen or len(out) >= max_sources: continue
+                if (site, t) in seen or len(out) >= max_sources or BAD_TITLE.search(t): continue   # no films/series/lists as sources
                 seen.add((site, t)); text = wiki_text(t, site)
                 if len(text) > 400:
                     out.append({"title": t, "url": f"https://{site}/wiki/" + urllib.parse.quote(t.replace(" ", "_")), "text": text, "site": site})
