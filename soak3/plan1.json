@@ -1,12 +1,14 @@
 {
  "plan": {
-  "title": "The Hmong Madman's War: 1918 Revolt",
-  "look": "Cinematic photorealism, 1920s colonial Vietnam, high contrast natural lighting, 50mm lens, earthy color palette with muted greens and browns.",
+  "title": "The Beer Flood: When Porter Swallowed London",
+  "look": "Cinematic photoreal, 9:16 vertical portrait, naturalistic period lighting, desaturated earthy tones of 1814 London, shallow depth of field on faces.",
   "characters": {
    "owl": "a real great horned owl with tall feathered ear tufts, large orange-amber eyes, a grey hooked beak, mottled brown, cream and black feathers, photographed like a wildlife film, no clothes, no spectacles",
-   "vue_pa_chay": "Hmong man, 40s, weathered face, intense gaze, traditional indigo Hmong tunics with intricate embroidery, bare feet.",
-   "french_soldier": "French colonial officer, 30s, clean shaven, khaki uniform, pith helmet, determined expression.",
-   "hmong_follower": "Hmong villager, 20s, simple cotton clothes, holding a white cloth amulet, reverent look."
+   "george_crick": "George Crick, male, 30s, pale complexion, short dark hair, wearing a simple white linen shirt and dark wool waistcoat, looking concerned.",
+   "anne_saville": "Anne Saville, female, 20s-30s, Irish features, wearing a dark shawl over a simple dress, holding a child.",
+   "mary_mulvey": "Mary Mulvey, female, 20s, wearing a dark shawl, holding her three-year-old son.",
+   "elizabeth_smith": "Elizabeth Smith, female, adult, plain clothing.",
+   "catherine_butler": "Catherine Butler, female, adult, plain clothing."
   },
   "shots": [
    {
@@ -16,20 +18,20 @@
      "owl"
     ],
     "seconds": 3.2,
-    "still": "Close-up of the owl sitting on a stone ledge in a dense forest, looking straight into the camera.",
-    "move": "Static shot, slight head tilt as the owl speaks. Audio: Deep, resonant narration from the owl.",
-    "line": "The insane man who commanded the sky.",
+    "still": "Close-up of the owl perched on a rough stone ledge, backlit by dim grey daylight, looking straight into the lens with intense orange eyes.",
+    "move": "Static shot, slight focus pull to the owl's eyes. Camera holds still.",
+    "line": "A wall of porter burst, swallowing London whole.",
     "show": 2.0
    },
    {
     "name": "s2",
     "kind": "action",
     "characters": [
-     "vue_pa_chay"
+     "george_crick"
     ],
     "seconds": 4.05,
-    "still": "Close detail of hands gripping rough tree bark, dirt under nails, leaves falling around.",
-    "move": "Camera pulls back and rises rapidly, following the gaze upward as Vue Pa Chay climbs higher into a dense jungle tree, his body twisting with effort. The camera movement ends framing him mid-climb in the wider shot.",
+    "still": "Close-up of George Crick standing on a platform thirty feet from the massive wooden vat, holding a note to Mr Young. He looks down at the vessel with unconcern.",
+    "move": "The camera remains static as Crick waits. Suddenly, the iron hoop slips off the vat. The shot holds steady as Crick turns his head sharply in shock, stepping back slightly.",
     "line": "",
     "show": 4.05,
     "ends_on": "s4"
@@ -41,21 +43,22 @@
      "owl"
     ],
     "seconds": 2.6,
-    "still": "Close-up of the owl on the same stone ledge, ears perked, eyes wide.",
-    "move": "Static shot. Audio: Continuation of narration.",
-    "line": "He promised freedom from tax collectors.",
+    "still": "Close-up of the owl perched on the same stone ledge, head tilted slightly, feathers ruffled by a subtle breeze.",
+    "move": "Static shot, camera holds still.",
+    "line": "The wave hit the slums that afternoon.",
     "show": 0
    },
    {
     "name": "s4",
     "kind": "quiet",
     "characters": [
-     "vue_pa_chay",
-     "hmong_follower"
+     "george_crick",
+     "anne_saville",
+     "mary_mulvey"
     ],
     "seconds": 2.55,
-    "still": "Wide shot of the jungle clearing, Vue Pa Chay perched high in a tree, hunched and intense, looking up at the canopy. A Hmong follower stands below holding a white cloth amulet.",
-    "move": "Static wide shot, slight camera sway to mimic wind. The scene is tense and silent, highlighting the isolation of the leader and the devotion of the follower. No audio.",
+    "still": "Medium shot of a cellar in the St Giles rookery. A four-year-old girl, Hannah Bamfield, sits at a table having tea with her mother and another child. They look up in horror as murky beer rises. In the middle of the picture, seen full length: George Crick, male, 30s, pale complexion, short dark hair, wearing a simple white linen shirt and dark wool waistcoat, looking concerned.",
+    "move": "Static shot. The camera holds steady as the level of dark porter slowly rises around their feet, silhouetting them against the dim light from above. No camera movement, only the rising liquid.",
     "line": "",
     "show": 1.75
    },
@@ -66,24 +69,23 @@
      "owl"
     ],
     "seconds": 2.3,
-    "still": "Close-up of the owl on the stone ledge, head tilted down slightly, somber expression.",
-    "move": "Static shot. Audio: Final narration line.",
-    "line": "The kingdom that never was.",
+    "still": "Close-up of the owl on the stone ledge, looking solemn, eyes blinking slowly.",
+    "move": "Static shot, camera holds still.",
+    "line": "Porter flooded the rookery.",
     "show": 2.2
    }
   ],
-  "description": "A photoreal recreation of Vue Pa Chay's 1918-1921 revolt against French colonial taxation in Indochina, where a Hmong sorcerer led a guerrilla uprising promising divine protection.",
+  "description": "In 1814, a massive wooden vat at Meux's Brewery burst, releasing 128,000 gallons of porter into the St Giles rookery. This photoreal short reconstructs the terrifying moment the wave destroyed homes and claimed eight lives.",
   "used_sources": [
-   "S1",
-   "S2"
+   "S1"
   ],
   "tags": [
-   "Vue Pa Chay",
-   "Hmong Revolt",
-   "French Indochina",
-   "History",
-   "1918",
-   "War of the Insane"
+   "London Beer Flood",
+   "1814",
+   "Historical Disaster",
+   "St Giles Rookery",
+   "Meux Brewery",
+   "Victorian London"
   ],
   "connected": true,
   "aspect": "9:16",
@@ -95,24 +97,20 @@
    "voice": "a warm, deep, unhurried British male narrator's voice"
   },
   "idea": {
-   "title": "The Boy's Rebellion",
-   "logline": "A lone figure climbs high into a tree in colonial Vietnam, looking up at the sky with intense reverence as leaves rain down around him during a tax protest.",
-   "why_viral": "Visually striking silhouette against nature, hinting at the 'Madman's War' leader who claimed divine orders from trees.",
+   "title": "The Beer Tsunami",
+   "logline": "A Victorian pub worker opens a rogue cask, only to watch as a wall of dark stout violently bursts through the walls, swallowing the street.",
+   "why_viral": "Visually absurd and colorful; the contrast between a mundane job and a catastrophic flood of liquid creates instant awe.",
    "search_terms": [
-    "Vue Pa Chay's revolt"
+    "London Beer Flood"
    ],
-   "event": "Vue Pa Chay's revolt"
+   "event": "London Beer Flood"
   },
-  "score": 8.0
+  "score": 5.8
  },
  "sources": [
   {
-   "title": "Vue Pa Chay's revolt",
-   "url": "https://en.wikipedia.org/wiki/Vue_Pa_Chay%27s_revolt"
-  },
-  {
-   "title": "Vue Pa Chay",
-   "url": "https://en.wikipedia.org/wiki/Vue_Pa_Chay"
+   "title": "London Beer Flood",
+   "url": "https://en.wikipedia.org/wiki/London_Beer_Flood"
   }
  ]
 }

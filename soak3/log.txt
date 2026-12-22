@@ -1,82 +1,108 @@
-bench run 8
+bench run 9
 4
                total        used        free      shared  buff/cache   available
 Mem:              15           1          12           0           2          14
 Swap:              2           0           2
 [   0.0 min] === Owlmanac: video 1
-[   0.0 min] unusual articles: 323 in the list, 323 not told yet
-[   0.7 min] writer ready: Qwen3.6-35B-A3B-UD-Q2_K_XL.gguf (38s)
-[   2.8 min] writer 128s (read 1226 new words at 27/s, wrote 655 at 8/s)
-[   3.6 min] writer 49s (read 459 new words at 26/s, wrote 253 at 8/s)
-[   3.6 min] guard The Moon's Secret False Moon landing hoax conspiracy theory, not real history
-[   3.6 min] guard The Invincible Navy True Fits niche: real historical event (Danube ship parade)
-[   3.6 min] guard The Golden Door False Violates 'Real living people' rule (Gorbachev)
-[   3.6 min] guard The Boy's Rebellion True Fits niche: real historical event (Tran Hung Dao)
-[   3.6 min] guard The Dead Walk False Violates 'Gore, blood or graphic violence' rule
-[   3.6 min] guard The Last Homework True Fits niche: real historical artifact (Birch bark letter)
-[   3.7 min] research The Invincible Navy -> ['Navies of landlocked countries']
-[   4.6 min] writer 54s (read 1408 new words at 27/s, wrote 21 at 7/s)
-[   4.6 min] article False Navies of landlocked countries
-[   4.7 min] research The Boy's Rebellion -> ["Vue Pa Chay's revolt", 'Vue Pa Chay']
-[   5.9 min] writer 70s (read 1884 new words at 28/s, wrote 21 at 8/s)
-[   5.9 min] article True Vue Pa Chay's revolt
-[   9.3 min] writer 207s (read 1670 new words at 26/s, wrote 1001 at 7/s)
-[  10.8 min] writer 90s (read 941 new words at 27/s, wrote 398 at 7/s)
-[  10.8 min] factcheck passed
-[  12.1 min] writer 79s (read 888 new words at 26/s, wrote 341 at 8/s)
-[  12.3 min] writer 12s (read 163 new words at 17/s, wrote 24 at 9/s)
-[  12.9 min] writer 36s (read 662 new words at 26/s, wrote 89 at 8/s)
-[  12.9 min] review 8.0 ok {'retell': 'A Hmong sorcerer leads a guerrilla uprising against French colonial rule by climbing a tree to promise divine protection and freedom from taxes.', 'clash': 'none', 'clash_in': 'none', 'broken_line': 'none', 'hook': 8, 'clear': 9, 'ending': 7}
-[  12.9 min] story 8.0 The Hmong Madman's War: 1918 Revolt
-[  13.0 min] research The Last Homework -> ['Onfim', 'Doodle']
-[  14.4 min] writer 83s (read 2182 new words at 27/s, wrote 22 at 8/s)
-[  14.4 min] article True Onfim's birch bark writings
-[  17.2 min] writer 167s (read 1670 new words at 26/s, wrote 715 at 7/s)
-[  17.7 min] writer 30s (read 600 new words at 25/s, wrote 47 at 8/s)
-[  17.7 min] repaired {'s5': 'Imagination never changes.'}
-[  19.1 min] writer 83s (read 797 new words at 25/s, wrote 383 at 7/s)
-[  19.1 min] factcheck {'s1': '"He was six years old, and loved war." is contradicted; the sources say: most likely six or seven at the time ... drew \'battle scenes\''}
-[  19.4 min] writer 20s (read 244 new words at 21/s, wrote 68 at 8/s)
-[  19.4 min] repaired {'s1': 'Six-year-old Onfim scratched battle scenes.'}
-[  19.8 min] writer 22s (read 334 new words at 24/s, wrote 60 at 8/s)
-[  19.8 min] factcheck passed
-[  20.7 min] writer 57s (read 464 new words at 26/s, wrote 281 at 7/s)
-[  21.3 min] writer 33s (read 220 new words at 24/s, wrote 193 at 8/s)
-[  21.6 min] writer 19s (read 290 new words at 23/s, wrote 51 at 8/s)
-[  21.6 min] lines Six-year-old Onfim scratched battle scenes. / His homework was a battle scene. / Imagination never changes. | editor: Version 3 is specific, clear, and ends with a strong universal truth. Version 1's 'He never grew up' is factually wrong and confusing. Version 2's 'Time stopped
-[  22.1 min] writer 33s (read 609 new words at 27/s, wrote 85 at 8/s)
-[  22.1 min] review 7.0 ok {'retell': 'A six-year-old boy named Onfim draws battle scenes on birch bark, showing that childhood imagination is timeless.', 'clash': 'none', 'clash_in': 'none', 'broken_line': 'none', 'hook': 7, 'clear': 8, 'ending': 6}
-[  22.1 min] story 7.0 The Boy Who Drew Knights: 800-Year-Old Doodles
-[  22.1 min] unusual articles: 323 in the list, 320 not told yet
-[  24.1 min] writer 115s (read 1195 new words at 27/s, wrote 548 at 8/s)
-[  24.7 min] writer 38s (read 416 new words at 25/s, wrote 173 at 8/s)
-[  24.7 min] guard The Fart That Built a Nation True Fits niche of little-known historical legends and inventions
-[  24.7 min] guard The Pig War Standoff True Fits niche of real historical moments and conflicts
-[  24.7 min] guard The Bat Bomb Dusk True Fits niche of historical inventions and military history
-[  24.7 min] guard The Dreadnought Illusion True Fits niche of little-known historical anecdotes and naval history
-[  24.7 min] guard The Mango God False Religious ritual lacks specific historical event or legend context
-[  24.7 min] guard The Tractor Tank True Fits niche of historical inventions and military history
-[  24.8 min] research The Fart That Built a Nation -> ['Roland the Farter', 'Flatulist']
-[  25.7 min] writer 56s (read 1424 new words at 27/s, wrote 27 at 8/s)
-[  25.7 min] article False Roland the Farter's court service for King Henry II
-[  25.8 min] research The Pig War Standoff -> ['Pig War (1859)']
-[  26.7 min] writer 58s (read 1564 new words at 28/s, wrote 26 at 8/s)
-[  26.7 min] article True Pig War (1859) border dispute
-[  29.7 min] writer 176s (read 1670 new words at 26/s, wrote 803 at 7/s)
-[  30.9 min] writer 75s (read 882 new words at 26/s, wrote 320 at 8/s)
-[  30.9 min] factcheck {'s2': '"Picture: Extreme close-up of a dead black pig lying in the mud near a wooden fence post. Camera pulls back and rises steadily from the pig, traveling up and awa" is invented; the sources say: nothing', 's4': '"Picture: The dead pig remains visible at the bottom of the frame. Caleb (American farmer) stands left, rifle lowered but ready. John (British soldier) stands ri" is invented; the sources say: nothing'}
-[  31.5 min] writer 32s (read 445 new words at 25/s, wrote 109 at 8/s)
-[  31.5 min] repaired {'s2': 'picture', 's4': 'picture'}
-[  32.0 min] writer 31s (read 390 new words at 25/s, wrote 117 at 8/s)
-[  32.0 min] factcheck passed
-[  32.9 min] writer 54s (read 432 new words at 25/s, wrote 286 at 8/s)
-[  33.6 min] writer 41s (read 300 new words at 24/s, wrote 223 at 8/s)
-[  33.9 min] writer 19s (read 336 new words at 24/s, wrote 43 at 8/s)
-[  33.9 min] lines Soldiers eyed each other across the mud. / Not a single shot was fired. / Only one pig died. | editor: Version 4 uses concrete imagery ('mud', 'shot') and clear contrast, making it the most engaging and natural for a 10-second hook.
-[  34.4 min] writer 30s (read 348 new words at 25/s, wrote 118 at 7/s)
-[  34.4 min] factcheck passed
-[  34.9 min] writer 32s (read 571 new words at 27/s, wrote 87 at 8/s)
-[  34.9 min] review 8.0 ok {'retell': 'A boundary dispute between US and British troops escalated into a tense standoff triggered by a dead pig, resulting in no human casualties.', 'clash': 'none', 'clash_in': 'none', 'broken_line': 'none', 'hook': 8, 'clear': 9, 'ending': 7}
-[  34.9 min] story 8.0 The Pig War Standoff: History's Wildest Conflict
-[  34.9 min] best of 3 stories: 8.0 The Hmong Madman's War: 1918 Revolt
-[  34.9 min] plan The Hmong Madman's War: 1918 Revolt ['speech', 'action', 'speech', 'quiet', 'speech']
+[   0.0 min] unusual articles: 323 in the list, 322 not told yet
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[   0.7 min] writer ready: Qwen3.6-35B-A3B-UD-Q2_K_XL.gguf (37s)
+[   2.5 min] writer 110s (read 1198 new words at 27/s, wrote 510 at 8/s)
+[   3.3 min] writer 48s (read 386 new words at 24/s, wrote 263 at 8/s)
+[   3.3 min] guard The Bear Soldier False Bear soldiers are not a real historical event.
+[   3.3 min] guard The Longbow Last Shot False Longbows were not used in WWII; this is anachronistic fiction.
+[   3.3 min] guard The Pope Resigns False No Pope has ever resigned in such a dramatic, terrified manner; lacks historical basis.
+[   3.3 min] guard Snowmen Protest False Snowmen protests are not a documented historical event.
+[   3.3 min] guard The Maze King False No specific 'Maze King' or legendary Duke fitting this exact cinematic description exists in history
+[   3.3 min] guard Scottish Ruin False Generic storm scene lacks a specific, little-known historical event or legend to anchor it.
+[   3.3 min] unusual articles: 323 in the list, 322 not told yet
+[   5.4 min] writer 125s (read 1318 new words at 27/s, wrote 588 at 8/s)
+[   6.3 min] writer 53s (read 406 new words at 28/s, wrote 300 at 8/s)
+[   6.3 min] guard The Beer Tsunami True Fits niche: Victorian history event (London beer flood), photoreal cinematic style allowed.
+[   6.3 min] guard The Dancing Plague True Fits niche: Historical event (Strasbourg dancing plague), photoreal cinematic style allowed.
+[   6.3 min] guard The Emperor's Masquerade False Violates rule: Mocking a people or religion; depicts absurdity rather than a serious historical stor
+[   6.3 min] guard The Nazi Simulation False Violates rule: Modern politics/current events context implied by 'Canadian family' and 'Nazi' juxtap
+[   6.3 min] guard The Rabbit President False Violates rule: Not a human historical event; depicts an animal in a non-historical context.
+[   6.3 min] guard The Flying Tank False Violates rule: Science/medical claims about today or fantasy; flying tanks are not real historical i
+[   6.4 min] research The Beer Tsunami -> ['London Beer Flood']
+[   7.5 min] writer 67s (read 1769 new words at 28/s, wrote 24 at 8/s)
+[   7.5 min] article True London Beer Flood of 1814
+[  10.6 min] writer 189s (read 1685 new words at 26/s, wrote 880 at 7/s)
+[  12.2 min] writer 92s (read 926 new words at 26/s, wrote 421 at 7/s)
+[  12.2 min] factcheck {'s2': '"Picture: Extreme close-up of a young man\'s hand gripping a cold, wet iron band around a massive wooden vat. The camera pulls back rapidly and rises, revealing t" is invented; the sources say: George Crick... saw that one of the 700-pound (320 kg) iron bands around a vat had slipped... when the vessel... burst', 's4': '"Picture: Wide shot of the brewery rear wall collapsing; George Crick stands in the doorway, soaked and shocked, watching the dark wave destroy the slum dwelling" is contradicted; the sources say: George Crick... told his supervisor about the problem... An hour after the hoop fell off, Crick was standing on a platform thirty feet (9.1 m) from the vat... when the vessel... burst'}
+[  13.1 min] writer 54s (read 912 new words at 27/s, wrote 148 at 8/s)
+[  13.1 min] repaired {'s2': 'picture', 's4': 'picture'}
+[  14.0 min] writer 56s (read 853 new words at 27/s, wrote 168 at 7/s)
+[  14.0 min] factcheck {'s4': '"Picture: Wide shot of the brewery rear wall collapsing into the St Giles rookery. In the middle of the picture, seen full length: George Crick, 30s, male, pale " is contradicted; the sources say: The force of the liquid destroyed the rear wall of the brewery... A wave of porter some 15 feet (4.6 m) high swept into New Street... All those in the brewery survived, although three workmen had tobe'}
+[  14.5 min] writer 33s (read 453 new words at 26/s, wrote 118 at 8/s)
+[  14.5 min] repaired {'s4': 'picture'}
+[  15.0 min] writer 28s (read 460 new words at 25/s, wrote 76 at 8/s)
+[  15.0 min] factcheck {'s4': '"Picture: Wide shot of the brewery rear wall collapsing into the St Giles rookery. In the middle of the picture, seen full length: George Crick, 30s, male, pale " is contradicted; the sources say: All those in the brewery survived, although three workmen had to be rescued from the rubble; the superintendent and one of the workers were taken to Middlesex Hospital'}
+[  15.5 min] writer 32s (read 437 new words at 26/s, wrote 118 at 8/s)
+[  15.5 min] repaired {'s4': 'picture'}
+[  16.0 min] writer 28s (read 460 new words at 25/s, wrote 76 at 8/s)
+[  16.0 min] factcheck {'s4': '"Picture: Wide shot of the brewery rear wall collapsing into the St Giles rookery. In the middle of the picture, seen full length: George Crick, 30s, male, pale " is contradicted; the sources say: All those in the brewery survived, although three workmen had to be rescued from the rubble; the superintendent and one of the workers were taken to Middlesex Hospital'}
+[  16.6 min] writer 33s (read 437 new words at 26/s, wrote 125 at 8/s)
+[  16.6 min] repaired {'s4': 'picture'}
+[  17.1 min] writer 31s (read 467 new words at 25/s, wrote 90 at 7/s)
+[  17.1 min] factcheck {'s4': '"Picture: Wide shot of the brewery rear wall collapsing into the St Giles rookery. In the middle of the picture, seen full length: George Crick, 30s, male, pale " is contradicted; the sources say: The force of the liquid destroyed the rear wall of the brewery... A wave of porter some 15 feet (4.6 m) high swept into New Street, where it destroyed two houses and badly damaged two others... All那些在'}
+[  17.1 min] script rejected s4: "Picture: Wide shot of the brewery rear wall collapsing into the St Giles rookery. In the middle of the picture, seen full length: George Crick, 30s, male, pale " is contradicted; the sources say: The force of the liquid destroyed the rear wall of the brewery... A wave of porter some 15 feet (4.6 m) high swept into New Street, where it destroyed two houses and badly damaged two others... All那些在
+[  20.5 min] writer 206s (read 1460 new words at 26/s, wrote 1054 at 7/s)
+[  20.8 min] writer 19s (read 285 new words at 22/s, wrote 50 at 8/s)
+[  20.8 min] repaired {'s5': 'One vat burst.'}
+[  22.3 min] writer 90s (read 664 new words at 25/s, wrote 462 at 7/s)
+[  22.3 min] factcheck {'s2': '"Picture: Extreme close-up of George Crick\'s hand gripping a cold iron band on a massive wooden vat, knuckles white with tension. Camera pulls back rapidly and r" is invented; the sources say: George Crick... saw that one of the 700-pound (320 kg) iron bands around a vat had slipped... vessel... burst', 's3': '"The wave hit the slums before dawn." is contradicted; the sources say: At around 4:30 in the afternoon of 17 October 1814', 's4': '"Picture: Wide shot of the interior of a dark cellar in the St Giles rookery. Anne Saville stands near a table, Mary Mulvey holding her son, Elizabeth Smith near" is contradicted; the sources say: George Crick... storehouse clerk... told his supervisor... An hour after the hoop fell off... vessel... burst. All those in the brewery survived', 's5': '"One vat burst." is contradicted; the sources say: one of the 22-foot-tall (6.7 m) wooden vats... burst... dislodged the valve of another vessel... several hogsheads of porter were destroyed'}
+[  23.6 min] writer 76s (read 797 new words at 25/s, wrote 332 at 7/s)
+[  23.6 min] repaired {'s2': 'picture', 's3': 'The wave hit the slums that afternoon.', 's4': 'picture', 's5': 'Two vats burst.'}
+[  24.6 min] writer 59s (read 580 new words at 25/s, wrote 260 at 7/s)
+[  24.6 min] factcheck {'s2': '"Picture: Close-up of George Crick standing on a platform thirty feet from the massive wooden vat, holding a note to Mr Young. He looks down at the vessel with u" is contradicted; the sources say: Crick was unconcerned. He told his supervisor about the problem... An hour after the hoop fell off, Crick was standing on a platform thirty feet (9.1 m) from the vat, holding the note to Mr Young, one', 's4': '"Picture: Wide shot of a cellar in the St Giles rookery. Anne Saville stands near a table with mourners, including Mary Mulvey holding her son and Elizabeth Smit" is contradicted; the sources say: George Crick, Meux\'s storehouse clerk... All those in the brewery survived', 's5': '"Two vats burst." is contradicted; the sources say: one of the 22-foot-tall (6.7 m) wooden vats... burst. The escaping liquid dislodged the valve of another vessel'}
+[  25.7 min] writer 63s (read 739 new words at 25/s, wrote 253 at 7/s)
+[  25.7 min] repaired {'s2': 'picture', 's4': 'picture', 's5': 'One vat burst.'}
+[  26.5 min] writer 50s (read 567 new words at 24/s, wrote 205 at 8/s)
+[  26.5 min] factcheck {'s4': '"Picture: Wide shot of a cellar in the St Giles rookery. Anne Saville stands near a table with mourners, including Mary Mulvey holding her son and Elizabeth Smit" is invented; the sources say: nothing', 's5': '"One vat burst." is contradicted; the sources say: one of the 22-foot-tall (6.7 m) wooden vats... burst... The force of the liquid\'s release knocked the stopcock from a neighbouring vat, which also began discharging its contents'}
+[  27.3 min] writer 46s (read 477 new words at 25/s, wrote 207 at 8/s)
+[  27.3 min] repaired {'s4': 'picture', 's5': 'Two vats released beer.'}
+[  27.8 min] writer 32s (read 444 new words at 26/s, wrote 104 at 7/s)
+[  27.8 min] factcheck passed
+[  28.8 min] writer 63s (read 575 new words at 25/s, wrote 293 at 7/s)
+[  29.5 min] writer 40s (read 312 new words at 24/s, wrote 223 at 8/s)
+[  29.9 min] writer 23s (read 393 new words at 24/s, wrote 50 at 8/s)
+[  29.9 min] lines Three hundred tons of beer flooded out. / A mother clutched her child. / The river was beer. | editor: Version 5 uses visceral imagery ('river was beer') and emotional stakes ('mother clutched her child') that hook instantly in 10 seconds, sounding natural and ev
+[  30.6 min] writer 41s (read 347 new words at 25/s, wrote 208 at 8/s)
+[  30.6 min] factcheck {'s1': '"Three hundred tons of beer flooded out." is contradicted; the sources say: Between 128,000 and 323,000 imperial gallons (580,000–1,470,000 L; 154,000–388,000 US gal) of beer were released in total.', 's5': '"The river was beer." is contradicted; the sources say: The resulting wave of porter destroyed the back wall of the brewery and swept into an area of slum dwellings known as the St Giles rookery.'}
+[  30.9 min] writer 19s (read 312 new words at 25/s, wrote 49 at 8/s)
+[  30.9 min] lines A twenty-foot vessel burst open. / Porter filled the cellar. / The slum drowned. | editor: Version 2 uses active verbs and concrete imagery ('burst', 'filled', 'drowned') that creates immediate visual stakes in 3 seconds. It avoids the passive vaguen3
+[  31.5 min] writer 34s (read 343 new words at 25/s, wrote 159 at 8/s)
+[  31.5 min] factcheck {'s1': '"A twenty-foot vessel burst open." is contradicted; the sources say: 22-foot-tall (6.7 m) wooden vats', 's5': '"The slum drowned." is contradicted; the sources say: destroyed the back wall... swept into an area of slum dwellings... destroyed two houses and badly damaged two others'}
+[  32.5 min] writer 60s (read 591 new words at 26/s, wrote 300 at 8/s)
+[  32.8 min] writer 22s (read 172 new words at 20/s, wrote 101 at 7/s)
+[  33.0 min] writer 13s (read 236 new words at 22/s, wrote 19 at 8/s)
+[  33.0 min] review 6.0 {'s5': 'it shows: the owl says: Two vats released beer.; but the story is: nothing'} {'hook': 6, 'clear': 8, 'ending': 4}
+[  34.3 min] writer 74s (read 1869 new words at 28/s, wrote 54 at 8/s)
+[  34.3 min] repaired {'s5': 'Porter flooded the rookery.'}
+[  34.9 min] writer 34s (read 615 new words at 25/s, wrote 72 at 8/s)
+[  34.9 min] factcheck passed
+[  35.8 min] writer 55s (read 518 new words at 29/s, wrote 292 at 8/s)
+[  36.0 min] writer 17s (read 173 new words at 20/s, wrote 68 at 8/s)
+[  36.3 min] writer 13s (read 237 new words at 21/s, wrote 19 at 8/s)
+[  36.3 min] review 5.8 ok {'hook': 6, 'clear': 7, 'ending': 4}
+[  36.3 min] story 5.8 The Beer Flood: When Porter Swallowed London
+[  36.3 min] research The Dancing Plague -> ['Dancing plague of 1518', 'Dancing mania']
+[  37.5 min] writer 73s (read 1960 new words at 28/s, wrote 22 at 8/s)
+[  37.5 min] article True Dancing plague of 1518 in Strasbourg
+[  40.5 min] writer 175s (read 1685 new words at 26/s, wrote 763 at 7/s)
+[  42.0 min] writer 91s (read 884 new words at 26/s, wrote 417 at 7/s)
+[  42.0 min] factcheck passed
+[  43.0 min] writer 59s (read 460 new words at 26/s, wrote 299 at 7/s)
+[  43.6 min] writer 40s (read 305 new words at 24/s, wrote 223 at 8/s)
+[  44.0 min] writer 22s (read 359 new words at 23/s, wrote 47 at 8/s)
+[  44.0 min] lines Frau Troffea started the frenzy. / Guild halls hosted the crowd. / Sweat drenched their bodies. | editor: Version 4 uses strong active verbs and concrete imagery ('started the frenzy', 'hosted the crowd', 'sweat drenched') that creates a clear, visceral narrative of
+[  44.5 min] writer 32s (read 355 new words at 25/s, wrote 137 at 8/s)
+[  44.5 min] factcheck passed
+[  45.6 min] writer 64s (read 467 new words at 25/s, wrote 362 at 8/s)
+[  45.9 min] writer 17s (read 167 new words at 18/s, wrote 64 at 8/s)
+[  46.1 min] writer 13s (read 219 new words at 21/s, wrote 19 at 8/s)
+[  46.1 min] review 4.2 ok {'hook': 3, 'clear': 7, 'ending': 4}
+[  46.1 min] second choice 4.2 The Dancing Plague of 1518: A Mania Unchecked
+[  46.1 min] best of 1 stories: 5.8 The Beer Flood: When Porter Swallowed London
+[  46.1 min] plan The Beer Flood: When Porter Swallowed London ['speech', 'action', 'speech', 'quiet', 'speech']
