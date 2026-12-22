@@ -1,0 +1,112 @@
+{
+ "plan": {
+  "title": "Snow in July: The Year Without a Summer",
+  "look": "Photorealistic 9:16 vertical portrait, early 19th century natural lighting, high contrast, muted earth tones and cold whites, sharp focus on subjects.",
+  "characters": {
+   "owl": "a real great horned owl with tall feathered ear tufts, large orange-amber eyes, a grey hooked beak, mottled brown, cream and black feathers, photographed like a wildlife film, no clothes, no spectacles",
+   "farmer": "Male, 30s, weathered face, linen shirt stained with ash and mud, woolen vest, suspenders."
+  },
+  "shots": [
+   {
+    "name": "s1",
+    "kind": "speech",
+    "characters": [
+     "owl"
+    ],
+    "seconds": 3.2,
+    "still": "Close-up of the Owl perched on a stone ledge, large orange-amber eyes staring directly into the camera, soft ambient light highlighting feathers, background blurred.",
+    "move": "Static shot, slight head tilt forward as if leaning in to deliver the hook.",
+    "line": "Snow falls in July, freezing the world.",
+    "show": 2.0
+   },
+   {
+    "name": "s2",
+    "kind": "action",
+    "characters": [
+     "farmer"
+    ],
+    "seconds": 4.05,
+    "still": "Close detail of a farmer's gloved hand crumbling a frozen, frost-covered clod of dry wheat stalks.",
+    "move": "Camera pulls back smoothly from the hand to reveal the farmer standing in a grey, ash-lit field, looking down at his ruined crops.",
+    "line": "",
+    "show": 4.05,
+    "ends_on": "s4"
+   },
+   {
+    "name": "s3",
+    "kind": "speech",
+    "characters": [
+     "owl"
+    ],
+    "seconds": 2.6,
+    "still": "Close-up of the Owl on the same stone ledge, intense gaze, natural diffused light.",
+    "move": "Static shot, eyes blink slowly.",
+    "line": "Tambora's ash turned day into night.",
+    "show": 0
+   },
+   {
+    "name": "s4",
+    "kind": "quiet",
+    "characters": [
+     "farmer"
+    ],
+    "seconds": 2.55,
+    "still": "Wide shot of the farmer standing in a barren field under a dim, grey sky, small figure against vast landscape, pale sunlight filtered through ash.",
+    "move": "Camera holds steady, farmer slowly raises his head to look at the falling snowflakes drifting down onto his shoulders, expression of despair.",
+    "line": "",
+    "show": 1.75
+   },
+   {
+    "name": "s5",
+    "kind": "speech",
+    "characters": [
+     "owl"
+    ],
+    "seconds": 2.3,
+    "still": "Close-up of the Owl on the stone ledge, dimming light, eyes reflecting the cold.",
+    "move": "Static shot, Owl blinks once before cut.",
+    "line": "Crops failed. Famine followed.",
+    "show": 2.2
+   }
+  ],
+  "description": "In 1816, Mount Tambora's eruption caused global cooling, resulting in snow and frost during summer months in the Northern Hemisphere. This film depicts the agricultural disaster and food shortages that defined the Year Without a Summer.",
+  "used_sources": [
+   "S1"
+  ],
+  "tags": [
+   "Year Without a Summer",
+   "Mount Tambora",
+   "1816 Volcanic Winter",
+   "Historical Climate",
+   "Photoreal History"
+  ],
+  "connected": true,
+  "aspect": "9:16",
+  "host": {
+   "id": "owl",
+   "look": "a real great horned owl with tall feathered ear tufts, large orange-amber eyes, a grey hooked beak, mottled brown, cream and black feathers, photographed like a wildlife film, no clothes, no spectacles",
+   "role": "it sits on an old book, a ship's rail or a stone ledge at the scene of the story and looks straight into the camera",
+   "image": "https://raw.githubusercontent.com/Akshatp5754h/owlmanac-studio/main/brand/owl-host-clean.png",
+   "voice": "a warm, deep, unhurried British male narrator's voice"
+  },
+  "idea": {
+   "title": "The Year Without a Summer",
+   "logline": "Snow falls in July as a global ash cloud from Mount Tambora turns day into night and freezes crops.",
+   "why_viral": "Extreme weather contrast (snow in summer) creates a striking visual that feels apocalyptic yet historically true.",
+   "search_terms": [
+    "Year Without a Summer"
+   ],
+   "event": "Year Without a Summer"
+  }
+ },
+ "sources": [
+  {
+   "title": "Year Without a Summer",
+   "url": "https://en.wikipedia.org/wiki/Year_Without_a_Summer"
+  },
+  {
+   "title": "A Year Without Rain",
+   "url": "https://en.wikipedia.org/wiki/A_Year_Without_Rain"
+  }
+ ]
+}

@@ -1,0 +1,87 @@
+4
+               total        used        free      shared  buff/cache   available
+Mem:              15           1          12           0           2          14
+Swap:              2           0           2
+[   0.0 min] === Owlmanac: video 1
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[   1.2 min] writer ready: Qwen3.6-35B-A3B-UD-Q2_K_XL.gguf (72s)
+[   2.7 min] writer 87s (read 345 new words at 41/s, wrote 795 at 10/s)
+[   3.4 min] writer 45s (read 442 new words at 44/s, wrote 358 at 10/s)
+[   3.4 min] guard The Dancing Plague of 1518 True Fits niche: historical event, cinematic potential, no modern politics or gore.
+[   3.4 min] guard The Emu War True Fits niche: obscure historical anecdote, humorous legend, no gore.
+[   3.4 min] guard The Great Stink True Fits niche: historical event, atmospheric setting, no modern science claims.
+[   3.4 min] guard Tarrare False Violates policy: contains gore or graphic violence (eating a live cat).
+[   3.4 min] guard The Year Without a Summer True Fits niche: historical event, cinematic despair, no modern science claims.
+[   3.4 min] guard Jackalope False Violates policy: Jackalope is a fictional creature/myth, not a real historical moment or lost civili
+[   3.4 min] guard The Bronze Horseman True Fits niche: historical legend/event, cinematic visual, no gore.
+[   3.4 min] guard The Dancing Plague of 1518 (Variant: The Victim) True Fits niche: historical event variant, cinematic potential, no gore.
+[   3.5 min] research The Dancing Plague of 1518 -> ['Dancing plague of 1518', 'Dancing mania']
+[   6.3 min] writer 169s (read 2701 new words at 47/s, wrote 1009 at 9/s)
+[   6.3 min] script rejected the line of s5 has 7 words, it needs 2 to 5
+[   8.4 min] writer 128s (read 543 new words at 42/s, wrote 1048 at 9/s)
+[   8.4 min] script rejected the line of s5 has 6 words, it needs 2 to 5
+[  10.0 min] writer 92s (read 516 new words at 45/s, wrote 738 at 9/s)
+[  10.0 min] script rejected s4 must show the same people as s2, because the camera travels from s2 to s4 without a cut
+[  10.1 min] research The Emu War -> ['Emu War', 'Emu']
+[  12.7 min] writer 156s (read 2624 new words at 48/s, wrote 919 at 9/s)
+[  12.7 min] script rejected s4 must show the same people as s2, because the camera travels from s2 to s4 without a cut
+[  14.7 min] writer 119s (read 550 new words at 42/s, wrote 965 at 9/s)
+[  15.5 min] writer 48s (read 1896 new words at 49/s, wrote 83 at 9/s)
+[  15.5 min] factcheck False ["The description states the birds' speed and agility made them 'impossible targets', but Source [S1] says individual emus were 'surprisingly hard to kill' and compared to 'tanks', not impossible. The narration claims 'They became too fast to hit', but Source [S"]
+[  15.5 min] script rejected ["The description states the birds' speed and agility made them 'impossible targets', but Source [S1] says individual emus were 'surprisingly hard to kill' and compared to 'tanks', not impossible. The narration claims 'They became too fast to hit', but Source [S"]
+[  17.6 min] writer 129s (read 1315 new words at 45/s, wrote 907 at 9/s)
+[  17.6 min] script rejected the line of s1 has 10 words, it needs 4 to 9
+[  17.7 min] research The Great Stink -> ['Great Stink', 'Gilmore Girls season 7']
+[  20.3 min] writer 152s (read 2662 new words at 47/s, wrote 859 at 9/s)
+[  21.1 min] writer 53s (read 1831 new words at 49/s, wrote 139 at 9/s)
+[  21.1 min] factcheck False ["The narration states 'London's river became a real sewer.' The source text attributes this specific quote to scientist Michael Faraday in July 1855, not as a general narration of the Great Stink event in 1858. While the description of the river as a sewer is a", "The title and description imply the Great Stink was caused by 'deadly miasma'. The sources state that the miasma theory was the prevailing belief at the time, but the actual cause was untreated human waste and industrial effluent. The narration presents the m"]
+[  21.1 min] script rejected ["The narration states 'London's river became a real sewer.' The source text attributes this specific quote to scientist Michael Faraday in July 1855, not as a general narration of the Great Stink event in 1858. While the description of the river as a sewer is a", "The title and description imply the Great Stink was caused by 'deadly miasma'. The sources state that the miasma theory was the prevailing belief at the time, but the actual cause was untreated human waste and industrial effluent. The narration presents the m"]
+[  23.1 min] writer 117s (read 1476 new words at 46/s, wrote 765 at 9/s)
+[  23.1 min] script rejected the line of s1 has 10 words, it needs 4 to 9
+[  24.9 min] writer 110s (read 415 new words at 42/s, wrote 895 at 9/s)
+[  24.9 min] script rejected the line of s5 has 6 words, it needs 2 to 5
+[  25.0 min] research The Year Without a Summer -> ['Year Without a Summer', 'A Year Without Rain']
+[  27.5 min] writer 149s (read 2673 new words at 48/s, wrote 831 at 9/s)
+[  28.3 min] writer 49s (read 1851 new words at 47/s, wrote 81 at 9/s)
+[  28.3 min] factcheck False ["The description states 'volcanic ash from Mount Tambora turned July into a frozen wasteland', implying the eruption occurred in 1816. The narration says 'Tambora erupted the year before' (1815), which is correct, but the description's phrasing attributes the '"]
+[  28.3 min] script rejected ["The description states 'volcanic ash from Mount Tambora turned July into a frozen wasteland', implying the eruption occurred in 1816. The narration says 'Tambora erupted the year before' (1815), which is correct, but the description's phrasing attributes the '"]
+[  30.5 min] writer 131s (read 1412 new words at 44/s, wrote 862 at 9/s)
+[  30.5 min] script rejected the line of s5 has 8 words, it needs 2 to 5
+[  32.3 min] writer 111s (read 469 new words at 42/s, wrote 885 at 9/s)
+[  32.8 min] writer 30s (read 552 new words at 38/s, wrote 139 at 9/s)
+[  32.8 min] factcheck False ["The narration states 'Snow fell in July'. The sources state that summer snowfall was reported in various locations in Jiangxi (China) and Fort Shuangcheng (Canada), but for New England, the sources describe a persistent 'dry fog' causing unusual cold and frost", 'The description claims the eruption brought famine. The sources specify that food riots and famine became common in the United Kingdom of Great Britain and Ireland and Bourbon Restoration France', 'The narration implies snow fell across Europe. The sources state summer temperatures in Europe were the coldest on record resulting in crop failures, but do not mention snow falling across Europe']
+[  32.8 min] script rejected ["The narration states 'Snow fell in July'. The sources state that summer snowfall was reported in various locations in Jiangxi (China) and Fort Shuangcheng (Canada), but for New England, the sources describe a persistent 'dry fog' causing unusual cold and frost", 'The description claims the eruption brought famine. The sources specify that food riots and famine became common in the United Kingdom of Great Britain and Ireland and Bourbon Restoration France', 'The narration implies snow fell across Europe. The sources state summer temperatures in Europe were the coldest on record resulting in c
+[  32.9 min] research The Bronze Horseman -> ['Bronze Horseman', 'The Bronze Horseman (poem)', 'The Iliad (Murray)/Book IV']
+[   0.0 min] === Owlmanac: video 1
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[   0.1 min] writer failed: RuntimeError("the text AI did not start: 0.00.003.450 I srv  llama_server: initializing ...\n0.00.036.890 I cmn  common_param: common_params_print_info: verbosity = 3 (adjust with the `-lv N` CLI arg)\n0.00.040.681 W srv  server_setup: security: no API key is set and CORS allows all origins (see https://github.com/ggml-org/llama.cpp/pull/25655)\n0.00.043.315 E srv         start: couldn't bind HTTP server socket, hostname: 127.0.0.1, port: 8089\n0.00.043.341 I srv    operator(): operator(): cleaning up before exit...\n0.00.047.409 E srv  server_run_i: exiting due to HTTP server e
+[   0.2 min] writer failed: RuntimeError("the text AI did not start: 0.00.004.947 I srv  llama_server: initializing ...\n0.00.021.610 I cmn  common_param: common_params_print_info: verbosity = 3 (adjust with the `-lv N` CLI arg)\n0.00.026.535 W srv  server_setup: security: no API key is set and CORS allows all origins (see https://github.com/ggml-org/llama.cpp/pull/25655)\n0.00.026.638 E srv         start: couldn't bind HTTP server socket, hostname: 127.0.0.1, port: 8089\n0.00.026.641 I srv    operator(): operator(): cleaning up before exit...\n0.00.029.018 E srv  server_run_i: exiting due to HTTP server e
+[   0.3 min] writer failed: RuntimeError("the text AI did not start: 0.00.002.618 I srv  llama_server: initializing ...\n0.00.019.743 I cmn  common_param: common_params_print_info: verbosity = 3 (adjust with the `-lv N` CLI arg)\n0.00.024.833 W srv  server_setup: security: no API key is set and CORS allows all origins (see https://github.com/ggml-org/llama.cpp/pull/25655)\n0.00.024.939 E srv         start: couldn't bind HTTP server socket, hostname: 127.0.0.1, port: 8089\n0.00.024.942 I srv    operator(): operator(): cleaning up before exit...\n0.00.027.675 E srv  server_run_i: exiting due to HTTP server e
+[   0.4 min] no usable ideas: RuntimeError('no text AI available')
+[   0.5 min] writer ready: Qwen3.6-35B-A3B-UD-Q2_K_XL.gguf (4s)
+[   1.9 min] writer 85s (read 345 new words at 41/s, wrote 761 at 10/s)
+[   2.6 min] writer 42s (read 420 new words at 42/s, wrote 325 at 10/s)
+[   2.6 min] guard The Dancing Plague of 1518 True Fits niche: historical mystery with cinematic potential.
+[   2.6 min] guard The Year Without a Summer True Fits niche: dramatic historical event with visual storytelling.
+[   2.6 min] guard The Great Emu War False Too comedic/meme-focused; lacks serious historical gravity.
+[   2.6 min] guard The Bronze Age Collapse True Fits niche: mysterious collapse of civilizations.
+[   2.6 min] guard The Voynich Manuscript True Fits niche: enduring historical mystery and lost knowledge.
+[   2.6 min] guard The Teenage Astronaut False Violates rule: features a real living person (Anatoly Beresovskiy).
+[   2.6 min] guard The Ghost Fleet of the Mary Celeste True Fits niche: classic historical mystery with cinematic atmosphere.
+[   2.6 min] guard The Emu War False Duplicate of idea 3; too comedic/meme-focused.
+[   2.7 min] research The Dancing Plague of 1518 -> ['Dancing plague of 1518', 'Dancing mania']
+[   5.1 min] writer 146s (read 2694 new words at 47/s, wrote 811 at 9/s)
+[   5.1 min] script rejected the line of s5 has 8 words, it needs 2 to 5
+[   6.8 min] writer 103s (read 543 new words at 42/s, wrote 830 at 9/s)
+[   7.6 min] writer 45s (read 1900 new words at 49/s, wrote 62 at 9/s)
+[   7.6 min] factcheck False ["The description states the epidemic left hundreds 'dead', but the sources state the total number of deaths is unknown and historians disagree on whether and how many deaths occurred, with no consensus confirming hundreds died."]
+[   7.6 min] script rejected ["The description states the epidemic left hundreds 'dead', but the sources state the total number of deaths is unknown and historians disagree on whether and how many deaths occurred, with no consensus confirming hundreds died."]
+[   9.5 min] writer 118s (read 1315 new words at 45/s, wrote 803 at 9/s)
+[   9.8 min] writer 17s (read 449 new words at 45/s, wrote 69 at 9/s)
+[   9.8 min] factcheck False ["The narration states 'Death was the only cure.' The sources indicate that physicians prescribed dancing to 'dance themselves free of it' and that participants were led to a shrine of Saint Vitus for absolution, suggesting these were attempted remedies. While a"]
+[   9.8 min] script rejected ["The narration states 'Death was the only cure.' The sources indicate that physicians prescribed dancing to 'dance themselves free of it' and that participants were led to a shrine of Saint Vitus for absolution, suggesting these were attempted remedies. While a"]
+[   9.9 min] research The Year Without a Summer -> ['Year Without a Summer', 'A Year Without Rain']
+[  12.3 min] writer 140s (read 2670 new words at 48/s, wrote 764 at 9/s)
+[  12.9 min] writer 41s (read 1864 new words at 48/s, wrote 17 at 9/s)
+[  12.9 min] factcheck True []
+[  13.0 min] plan Snow in July: The Year Without a Summer ['speech', 'action', 'speech', 'quiet', 'speech']
