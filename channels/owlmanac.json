@@ -20,5 +20,6 @@
  "prefix": "owlmanac",
  "videos_per_run": 1,
  "enabled": true,
+ "upload": false,
  "category": "1"
 }

@@ -36,7 +36,9 @@ def one_video(slug, ch, state, dry):
     raw = finish.edit(cfg, chosen, work, ch.get("length_s", 10))
     final = finish.captions(raw, cfg, work / "final.mp4"); thumb = finish.thumbnail(final, plan["title"], work / "thumb.jpg")
     desc = write.description(ch, plan, sources)
-    vid = youtube.upload(ch, final, plan["title"], desc, plan.get("tags", []), thumb)
+    if ch.get("upload", False):                              # off until the owner approves this channel's format
+        vid = youtube.upload(ch, final, plan["title"], desc, plan.get("tags", []), thumb)
+    else: log("upload is off for", ch["name"], "- film kept as a run artifact"); vid = None
     history.append({"title": plan["title"], "status": "uploaded" if vid else "made", "id": vid, "key": key,
                     "date": datetime.date.today().isoformat(), "kinds": [s["kind"] for s in plan["shots"]]})
     return True
