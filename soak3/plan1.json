@@ -1,10 +1,10 @@
 {
  "plan": {
-  "title": "The Last Stand: Thermopylae",
-  "look": "Cinematic photorealism, 9:16 vertical, natural daylight, ancient Greek landscape, muted earth tones, shallow depth of field.",
+  "title": "The Man Who Survived Two Atomic Bombs",
+  "look": "Photorealistic 9:16 vertical portrait, 1945 Hiroshima and Nagasaki, grainy film stock aesthetic, natural daylight, high contrast.",
   "characters": {
    "owl": "a real great horned owl with tall feathered ear tufts, large orange-amber eyes, a grey hooked beak, mottled brown, cream and black feathers, photographed like a wildlife film, no clothes, no spectacles",
-   "leonidas": "Male Spartan king, 40s, Greek ethnicity, short dark hair, muscular build, bronze cuirass and red cloak, bronze helmet with plume."
+   "yamaguchi": "Tsutomu Yamaguchi, Japanese male, 29 years old, clean-shaven, short dark hair, wearing a beige 1940s military-style uniform shirt with rolled sleeves, no visible injuries or markings."
   },
   "shots": [
    {
@@ -14,20 +14,20 @@
      "owl"
     ],
     "seconds": 3.2,
-    "still": "Extreme close-up portrait of the owl sitting on a weathered stone ledge at Thermopylae, wind ruffling feathers, bright natural light, 9:16 framing.",
-    "move": "Static camera, slight wind movement.",
-    "line": "One man against an endless tide.",
+    "still": "Close-up of the owl sitting on a stone ledge in Nagasaki, looking straight into the camera, soft morning light.",
+    "move": "Static close-up, slight head tilt.",
+    "line": "He survived two atomic bombs.",
     "show": 2.0
    },
    {
     "name": "s2",
     "kind": "action",
     "characters": [
-     "leonidas"
+     "yamaguchi"
     ],
     "seconds": 4.05,
-    "still": "Close-up of a Spartan hand gripping the rim of a bronze shield tightly, knuckles white, morning light.",
-    "move": "Camera pulls back and rises rapidly from the shield to reveal Leonidas standing firm in a phalanx line, facing forward, wind blowing cloak; background shows blurred masses.",
+    "still": "Close detail of Tsutomu Yamaguchi's face in Hiroshima, eyes wide with shock, sweat on forehead.",
+    "move": "Camera pulls back rapidly as Yamaguchi stands, disoriented by the blast, and begins to crawl toward a shelter.",
     "line": "",
     "show": 4.05,
     "ends_on": "s4"
@@ -39,20 +39,20 @@
      "owl"
     ],
     "seconds": 2.6,
-    "still": "Close-up portrait of the owl on the same stone ledge, looking directly into camera, soft focus background.",
-    "move": "Static camera, owl blinks slowly.",
-    "line": "They held the narrow pass.",
+    "still": "Close-up of the owl sitting on a ship's rail in Nagasaki, looking straight into the camera.",
+    "move": "Static close-up.",
+    "line": "Back at work by September ninth.",
     "show": 0
    },
    {
     "name": "s4",
     "kind": "quiet",
     "characters": [
-     "leonidas"
+     "yamaguchi"
     ],
     "seconds": 2.55,
-    "still": "Medium shot of Leonidas and his Spartans standing shoulder-to-shoulder in the narrow pass, shields locked tight, facing away from camera towards the unseen enemy.",
-    "move": "Slow push-in on the locked shields as the sun is obscured by distant arrows, creating a dramatic silhouette effect; stillness and tension.",
+    "still": "Wide shot of Tsutomu Yamaguchi in his Nagasaki office, standing and talking to his supervisor.",
+    "move": "Static wide shot as the flash of the second bomb illuminates the room, Yamaguchi looks up in shock.",
     "line": "",
     "show": 1.75
    },
@@ -63,24 +63,25 @@
      "owl"
     ],
     "seconds": 2.3,
-    "still": "Close-up portrait of the owl on the stone ledge, sunset lighting, warm glow.",
-    "move": "Static camera.",
-    "line": "Defiance outlasts numbers.",
+    "still": "Close-up of the owl sitting on a stone ledge in Nagasaki, looking straight into the camera.",
+    "move": "Static close-up.",
+    "line": "One man, two worlds.",
     "show": 2.2
    }
   ],
-  "description": "Witness the legendary stand of King Leonidas and his 300 Spartans at Thermopylae in 480 BC. See how terrain and discipline defied a massive Persian invasion in this historical recreation.",
+  "description": "Tsutomu Yamaguchi is the only person officially recognized by Japan as surviving both Hiroshima and Nagasaki. He returned to work just days after the first blast when the second fell.",
   "used_sources": [
-   "S1",
-   "S2"
+   "S1"
   ],
   "tags": [
-   "Thermopylae",
-   "Leonidas",
-   "Sparta",
-   "Ancient Greece",
-   "Persian Wars",
-   "History"
+   "Tsutomu Yamaguchi",
+   "Hiroshima",
+   "Nagasaki",
+   "Double Survivor",
+   "History",
+   "WWII",
+   "Atomic Bomb",
+   "Owlmanac"
   ],
   "connected": true,
   "aspect": "9:16",
@@ -92,23 +93,23 @@
    "voice": "a warm, deep, unhurried British male narrator's voice"
   },
   "idea": {
-   "title": "The Last Stand of the 300",
-   "logline": "Spartan shields locked tight, facing a blurred sea of arrows that darken the sun.",
-   "why_viral": "Ultimate display of bravery and stoicism; visually dense with arrows.",
+   "title": "The Man Who Survived Two Atomic Bombs",
+   "logline": "Tsutomu Yamaguchi’s surreal journey from surviving the Hiroshima blast to boarding a train into Nagasaki just as the second bomb explodes.",
+   "why_viral": "Extreme coincidence and historical gravity; intense visual spectacle of dual explosions without gore.",
    "search_terms": [
-    "Battle_of_Thermopylae"
+    "Tsutomu Yamaguchi"
    ],
-   "event": "Battle_of_Thermopylae"
+   "event": "Tsutomu Yamaguchi"
   }
  },
  "sources": [
   {
-   "title": "Battle of Thermopylae",
-   "url": "https://en.wikipedia.org/wiki/Battle_of_Thermopylae"
+   "title": "Tsutomu Yamaguchi",
+   "url": "https://en.wikipedia.org/wiki/Tsutomu_Yamaguchi"
   },
   {
-   "title": "Thermopylae",
-   "url": "https://en.wikipedia.org/wiki/Thermopylae"
+   "title": "Tsutomu",
+   "url": "https://en.wikipedia.org/wiki/Tsutomu"
   }
  ]
 }

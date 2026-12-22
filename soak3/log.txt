@@ -4,80 +4,74 @@ Mem:              15           1          12           0           2          14
 Swap:              2           0           2
 [   0.0 min] === Owlmanac: video 1
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-[   0.7 min] writer ready: Qwen3.6-35B-A3B-UD-Q2_K_XL.gguf (39s)
-[   2.5 min] writer 112s (read 345 new words at 24/s, wrote 754 at 8/s)
-[   3.5 min] writer 61s (read 446 new words at 26/s, wrote 349 at 8/s)
-[   3.5 min] guard The Year Without a Summer True Fits niche: historical event, little-known moment, no modern politics or gore.
-[   3.5 min] guard The Dancing Plague of 1518 True Fits niche: historical legend/event, tragic but not graphic violence, no living people.
-[   3.5 min] guard The Great Stink True Fits niche: historical event, sensory detail suitable for cinematic film, no modern science claims.
-[   3.5 min] guard The Cadaver Synod True Fits niche: obscure historical event, dramatic but not gore, fits lost history theme.
-[   3.5 min] guard The Emu War True Fits niche: historical anecdote/legend, no gore or modern politics.
-[   3.5 min] guard The Dancing Plague of 1518 True Duplicate of idea 2; fits niche criteria.
-[   3.5 min] guard The Year Without a Summer True Duplicate of idea 1; fits niche criteria.
-[   3.5 min] guard The Great Stink True Duplicate of idea 3; fits niche criteria.
-[   3.6 min] research The Year Without a Summer -> ['Year Without a Summer', 'A Year Without Rain']
-[   7.3 min] writer 223s (read 2721 new words at 27/s, wrote 881 at 7/s)
-[   7.3 min] script rejected the line of s5 has 8 words, it needs 2 to 5
-[   9.7 min] writer 143s (read 543 new words at 25/s, wrote 840 at 7/s)
-[  11.2 min] writer 86s (read 1865 new words at 28/s, wrote 132 at 7/s)
-[  11.2 min] factcheck False ["The narration states 'Volcanoes blocked the sun', implying multiple volcanoes were the primary cause. The sources state the anomaly was 'predominantly a volcanic winter event caused by the massive eruption of Mount Tambora' and that other eruptions 'had built'", "The description mentions 'Snow in July 1816'. The sources describe persistent frost and cold throughout the summer months in New England but do not explicitly confirm snowfall occurred specifically in July; they mention 'Summer snowfall' was reported in Jiangi"]
-[  11.2 min] script rejected ["The narration states 'Volcanoes blocked the sun', implying multiple volcanoes were the primary cause. The sources state the anomaly was 'predominantly a volcanic winter event caused by the massive eruption of Mount Tambora' and that other eruptions 'had built'", "The description mentions 'Snow in July 1816'. The sources describe persistent frost and cold throughout the summer months in New England but do not explicitly confirm snowfall occurred specifically in July; they mention 'Summer snowfall' was reported in Jiangi"]
-[  14.0 min] writer 172s (read 1444 new words at 27/s, wrote 848 at 7/s)
-[  14.0 min] script rejected s4 must show the same people as s2, because the camera travels from s2 to s4 without a cut
-[  14.1 min] research The Dancing Plague of 1518 -> ['Dancing plague of 1518', 'Dancing mania']
-[  18.0 min] writer 233s (read 2654 new words at 28/s, wrote 956 at 7/s)
-[  18.0 min] script rejected the line of s5 has 7 words, it needs 2 to 5
-[  21.0 min] writer 178s (read 543 new words at 24/s, wrote 1088 at 7/s)
-[  21.0 min] script rejected the line of s5 has 6 words, it needs 2 to 5
-[  23.3 min] writer 140s (read 516 new words at 26/s, wrote 859 at 7/s)
-[  24.7 min] writer 82s (read 1875 new words at 28/s, wrote 110 at 8/s)
-[  24.7 min] factcheck False ["The narration states 'They danced until death claimed them.' The sources state that historians disagree over whether and how many deaths occurred and that the total is unknown, making this definitive claim unsupported.", "The description claims the plague was 'driven by mass hysteria and despair.' While mass hysteria is a theory, the sources explicitly state there is no consensus among modern-day scholars as to the cause, listing other theories like ergot poisoning. Presenting "]
-[  24.7 min] script rejected ["The narration states 'They danced until death claimed them.' The sources state that historians disagree over whether and how many deaths occurred and that the total is unknown, making this definitive claim unsupported.", "The description claims the plague was 'driven by mass hysteria and despair.' While mass hysteria is a theory, the sources explicitly state there is no consensus among modern-day scholars as to the cause, listing other theories like ergot poisoning. Presenting "]
-[  24.8 min] research The Great Stink -> ['Great Stink', 'Gilmore Girls season 7']
-[  28.6 min] writer 226s (read 2661 new words at 27/s, wrote 870 at 7/s)
-[  28.6 min] script rejected the line of s5 has 6 words, it needs 2 to 5
-[  30.9 min] writer 143s (read 543 new words at 25/s, wrote 849 at 7/s)
-[  32.3 min] writer 79s (read 1891 new words at 28/s, wrote 75 at 6/s)
-[  32.3 min] factcheck False ['The description states that Parliamentarians tried to mask the smell with lime-soaked curtains. The sources state that in 1857 the government poured chalk lime, chloride of lime and carbolic acid into the river to ease the stench, but do not mention using lime']
-[  32.3 min] script rejected ['The description states that Parliamentarians tried to mask the smell with lime-soaked curtains. The sources state that in 1857 the government poured chalk lime, chloride of lime and carbolic acid into the river to ease the stench, but do not mention using lime']
+[   1.4 min] writer ready: Qwen3.6-35B-A3B-UD-Q2_K_XL.gguf (81s)
+[   3.1 min] writer 103s (read 423 new words at 36/s, wrote 639 at 7/s)
+[   3.7 min] writer 38s (read 415 new words at 35/s, wrote 188 at 7/s)
+[   3.7 min] guard The Ghost Ship of the Andes True Fits niche of little-known historical moments and aviation history
+[   3.7 min] guard The Man Who Survived Two Atomic Bombs True Fits niche of historic legends and real historical events
+[   3.7 min] guard The Island of the Dolls False Involves a real living person (Julian Santana Barrera) and modern folklore rather than ancient histo
+[   3.7 min] guard The Unexploded Bomb on the White House Lawn True Fits niche of little-known WWII moments and historical anomalies
+[   3.7 min] guard The Great Emu War True Fits niche of historic legends and unusual historical events
+[   3.7 min] guard The Dancing Plague of 1518 True Fits niche of historic legends and mysterious past events
+[   3.8 min] research The Ghost Ship of the Andes -> []
+[   3.8 min] no article of its own, next idea
+[   3.8 min] research The Man Who Survived Two Atomic Bombs -> ['Tsutomu Yamaguchi', 'Tsutomu']
+[   7.6 min] writer 225s (read 3440 new words at 38/s, wrote 813 at 6/s)
+[   8.7 min] writer 69s (read 2389 new words at 39/s, wrote 56 at 6/s)
+[   8.7 min] repaired {'s3': 'Back at work within a single day'}
+[  10.0 min] writer 80s (read 807 new words at 36/s, wrote 364 at 6/s)
+[  10.0 min] factcheck {'s2': '"Picture: Close detail of Yamaguchi\'s hand gripping a train ticket tightly, knuckles white. Camera pulls back and rises steadily, revealing his face as he looks " is invented; the sources say: nothing', 's3': '"Back at work within a single day" is contradicted; the sources say: he reported for work on 9 August', 's4': '"Picture: Medium-wide shot of Yamaguchi standing in his Nagasaki office at Mitsubishi Heavy Industries, wearing bandages around his head and arm, talking to a su" is invented; the sources say: nothing'}
+[  10.9 min] writer 49s (read 517 new words at 36/s, wrote 223 at 6/s)
+[  10.9 min] repaired {'s2': 'picture', 's3': 'He returned to work on September ninth.', 's4': 'picture'}
+[  11.4 min] writer 30s (read 401 new words at 34/s, wrote 119 at 6/s)
+[  11.4 min] factcheck {'s3': '"He returned to work on September ninth." is contradicted; the sources say: returned to work on 9 August'}
+[  11.7 min] writer 17s (read 224 new words at 29/s, wrote 61 at 7/s)
+[  11.7 min] repaired {'s3': 'He worked again on September ninth.'}
+[  11.9 min] writer 17s (read 281 new words at 31/s, wrote 53 at 7/s)
+[  11.9 min] factcheck {'s3': '"He worked again on September ninth." is contradicted; the sources say: returned to work on 9 August'}
+[  12.2 min] writer 17s (read 222 new words at 29/s, wrote 60 at 7/s)
+[  12.2 min] repaired {'s3': 'Back at work by September ninth.'}
+[  12.5 min] writer 17s (read 281 new words at 31/s, wrote 51 at 6/s)
+[  12.5 min] factcheck {'s3': '"Back at work by September ninth." is contradicted; the sources say: returned to work on 9 August'}
+[  12.5 min] script rejected s3: "Back at work by September ninth." is contradicted; the sources say: returned to work on 9 August
+[  15.3 min] writer 171s (read 1266 new words at 36/s, wrote 816 at 6/s)
+[  16.4 min] writer 64s (read 444 new words at 35/s, wrote 326 at 6/s)
+[  16.4 min] factcheck {'s2': '"Picture: Close detail of Tsutomu Yamaguchi\'s face in Hiroshima, eyes wide, sweat on forehead. Camera pulls back rapidly as Yamaguchi stands and runs toward the " is invented; the sources say: nothing', 's4': '"Picture: Wide shot of Tsutomu Yamaguchi in his Nagasaki office, standing and talking to a supervisor. Static wide shot as the flash of the second bomb illuminat" is invented; the sources say: nothing'}
+[  17.0 min] writer 34s (read 410 new words at 35/s, wrote 141 at 6/s)
+[  17.0 min] repaired {'s2': 'picture', 's4': 'picture'}
+[  17.6 min] writer 37s (read 363 new words at 33/s, wrote 172 at 6/s)
+[  17.6 min] factcheck passed
+[  17.6 min] plan The Man Who Survived Two Atomic Bombs ['speech', 'action', 'speech', 'quiet', 'speech']
 [   0.0 min] === Owlmanac: video 1
-[   0.1 min] writer ready: Qwen3.6-35B-A3B-UD-Q2_K_XL.gguf (4s)
-[   1.6 min] writer 89s (read 345 new words at 25/s, wrote 608 at 8/s)
-[   2.6 min] writer 61s (read 400 new words at 24/s, wrote 361 at 8/s)
-[   2.6 min] guard The Boy Who Became Emperor True Fits niche of little-known historical moments and fits cinematic style.
-[   2.6 min] guard The Star-Spangled Banner That Survived True Historical event (War of 1812) fits niche; no modern politics or gore.
-[   2.6 min] guard The Last Stand of the 300 True Historical legend/event fits niche; cinematic description avoids graphic violence.
-[   2.6 min] guard The Man Who Saved Christmas True Real historical story (1949) fits niche; no living people involved now.
-[   2.6 min] guard The Silent Army True Fits niche of lost civilizations and inventions (Terracotta Army).
-[   2.6 min] guard The Day the Sky Turned Red True Historical event (1883) fits niche; no modern science claims.
-[   2.6 min] guard The Man Who Jumped Out the Window True Historical anecdote (1940s) fits niche; no gore or graphic violence.
-[   2.6 min] guard The General Who Surrendered True Historical event (Civil War) fits niche; no modern politics.
-[   2.7 min] research The Boy Who Became Emperor -> ['Tokugawa Ieyasu', 'Tokugawa Hidetada']
-[   6.6 min] writer 231s (read 3041 new words at 28/s, wrote 840 at 7/s)
-[   6.6 min] script rejected the line of s1 has 10 words, it needs 4 to 9
-[   9.1 min] writer 151s (read 544 new words at 24/s, wrote 904 at 7/s)
-[   9.1 min] script rejected the line of s5 has 7 words, it needs 2 to 5
-[  11.2 min] writer 127s (read 515 new words at 26/s, wrote 775 at 7/s)
-[  12.9 min] writer 100s (read 2198 new words at 28/s, wrote 157 at 7/s)
-[  12.9 min] factcheck False ["The description states Matsudaira Takechiyo was held hostage by Toyotomi Hideyoshi. Source S1 states he was held hostage by Oda Nobuhide (for three years) and later by Imagawa Yoshimoto. Source S2 states Toyotomi Hideyoshi took Tokugawa Hidetada (Ieyasu's son)", "The narration says 'Hostage for twenty years.' Source S1 states he was held hostage for three years by Oda Nobuhide, and the duration of his time as a hostage under Imagawa Yoshimoto is not specified as twenty years, nor does it total twenty years in the text."]
-[  12.9 min] script rejected ["The description states Matsudaira Takechiyo was held hostage by Toyotomi Hideyoshi. Source S1 states he was held hostage by Oda Nobuhide (for three years) and later by Imagawa Yoshimoto. Source S2 states Toyotomi Hideyoshi took Tokugawa Hidetada (Ieyasu's son)", "The narration says 'Hostage for twenty years.' Source S1 states he was held hostage for three years by Oda Nobuhide, and the duration of his time as a hostage under Imagawa Yoshimoto is not specified as twenty years, nor does it total twenty years in the text."]
-[  13.0 min] research The Star-Spangled Banner That Survived -> ['The Star-Spangled Banner', 'Star-Spangled Banner (flag)', 'The Star-Spangled Banner']
-[  17.1 min] writer 249s (read 3029 new words at 28/s, wrote 938 at 7/s)
-[  18.9 min] writer 105s (read 2249 new words at 28/s, wrote 171 at 7/s)
-[  18.9 min] factcheck False ['The film depicts Francis Key holding the flag aloft on the ramparts of Fort McHenry. According to Source [S1], Key was aboard the HMS Surprise (a British ship) and was prevented from going ashore until after the battle ended. He witnessed the flag flying over,', "The film description states 'Francis Key witnessed the bombardment of Fort McHenry'. While he did witness it, the film's visual narrative implies he was physically present on the fort's ramparts holding the flag, which contradicts Source [S1] stating he was on", "The narration says 'One banner, one nation.' This is a poetic statement and not a factual claim requiring verification against the sources for historical accuracy of events."]
-[  18.9 min] script rejected ['The film depicts Francis Key holding the flag aloft on the ramparts of Fort McHenry. According to Source [S1], Key was aboard the HMS Surprise (a British ship) and was prevented from going ashore until after the battle ended. He witnessed the flag flying over,', "The film description states 'Francis Key witnessed the bombardment of Fort McHenry'. While he did witness it, the film's visual narrative implies he was physically present on the fort's ramparts holding the flag, which contradicts Source [S1] stating he was on", "The narration says 'One banner, one nation.' This is a poetic statemen
-[  22.0 min] writer 185s (read 1438 new words at 26/s, wrote 914 at 7/s)
-[  22.5 min] writer 31s (read 526 new words at 26/s, wrote 77 at 7/s)
-[  22.5 min] factcheck False ["The film depicts Francis Scott Key standing on the deck of HMS Surprise. Source [S1] states that Key was transferred from HMS Tonnant to the frigate HMS Surprise on the morning of September 8, and that the fleet moved up the Chesapeake toward Baltimore. The 'G"]
-[  22.5 min] script rejected ["The film depicts Francis Scott Key standing on the deck of HMS Surprise. Source [S1] states that Key was transferred from HMS Tonnant to the frigate HMS Surprise on the morning of September 8, and that the fleet moved up the Chesapeake toward Baltimore. The 'G"]
-[  25.4 min] writer 177s (read 1355 new words at 25/s, wrote 826 at 7/s)
-[  25.9 min] writer 31s (read 501 new words at 26/s, wrote 74 at 6/s)
-[  25.9 min] factcheck False ['The film description states Francis Scott Key witnessed the bombardment from HMS Surprise. Source S1 states that Key was transferred to the frigate HMS Surprise on September 8, but the bombardment occurred later (September 13-14). During the bombardment, Key, ']
-[  25.9 min] script rejected ['The film description states Francis Scott Key witnessed the bombardment from HMS Surprise. Source S1 states that Key was transferred to the frigate HMS Surprise on September 8, but the bombardment occurred later (September 13-14). During the bombardment, Key, ']
-[  26.0 min] research The Last Stand of the 300 -> ['Battle of Thermopylae', 'Thermopylae']
-[  29.7 min] writer 217s (read 2757 new words at 27/s, wrote 823 at 7/s)
-[  29.7 min] script rejected the line of s5 has 6 words, it needs 2 to 5
-[  32.0 min] writer 138s (read 543 new words at 24/s, wrote 781 at 7/s)
-[  33.2 min] writer 73s (read 1957 new words at 28/s, wrote 17 at 7/s)
-[  33.2 min] factcheck True []
-[  33.2 min] plan The Last Stand: Thermopylae ['speech', 'action', 'speech', 'quiet', 'speech']
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[   0.0 min] writer ready: Qwen3.6-35B-A3B-UD-Q2_K_XL.gguf (2s)
+[   2.0 min] writer 117s (read 420 new words at 36/s, wrote 746 at 7/s)
+[   2.6 min] writer 35s (read 403 new words at 35/s, wrote 169 at 7/s)
+[   2.6 min] guard The Inca Iron Lung False Historical inaccuracy regarding Inca rubber usage
+[   2.6 min] guard The False Prophet's Last Stand True Fits niche of lost civilizations and historical legends
+[   2.6 min] guard The Lake of Fire False Violates no-history rule by implying modern scientific discovery
+[   2.6 min] guard The Tsunami That Saved Japan True Fits niche of historic legends and real moments
+[   2.6 min] guard The Persian Night Flight True Fits niche of historical voyages and legends
+[   2.6 min] guard The Last Man of the Rouran True Fits niche of lost civilizations and historic artifacts
+[   2.7 min] research The False Prophet's Last Stand -> []
+[   2.7 min] no article of its own, next idea
+[   3.3 min] research The Tsunami That Saved Japan -> []
+[   3.3 min] no article of its own, next idea
+[   3.5 min] wiki search failed en.wikipedia.org KeyError('query')
+[   3.5 min] research The Persian Night Flight -> []
+[   3.5 min] no article of its own, next idea
+[   4.7 min] research The Last Man of the Rouran -> []
+[   4.7 min] no article of its own, next idea
+[   6.3 min] writer 100s (read 382 new words at 40/s, wrote 639 at 7/s)
+[   7.1 min] writer 44s (read 396 new words at 35/s, wrote 233 at 7/s)
+[   7.1 min] guard The Lion Hunt of King Merykare True Fits niche of little-known historical moments and photoreal cinematic potential
+[   7.1 min] guard The Iron Woman of Kyoto False Contains gore (molten iron poured into armor) which violates strict safety guidelines
+[   7.1 min] guard The Dog That Saved the Titanic False Titanic is a well-known event, not 'little-known', and the story is likely apocryphal/fabricated
+[   7.1 min] guard The Lost Colony's Corn False Roanoke is a famous mystery, not little-known, and the corn preservation detail lacks historical bas
+[   7.1 min] guard The Volcano That Ate a City False Antigua's destruction by earthquake (not volcano) is well-documented; factual error regarding cause 
+[   7.1 min] guard The Ghost Ship of Antarctica True Fits niche of historic legends and voyages, though the specific 'Captain Shaw' story may be legendar
+[   7.1 min] research The Lion Hunt of King Merykare -> []
+[   7.1 min] no article of its own, next idea
+[   7.1 min] research The Ghost Ship of Antarctica -> []
+[   7.1 min] no article of its own, next idea
+[   7.1 min] no video: no idea passed the niche guard, research and fact check
