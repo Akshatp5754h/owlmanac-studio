@@ -1,134 +1,82 @@
+bench run 8
 4
                total        used        free      shared  buff/cache   available
 Mem:              15           1          12           0           2          14
 Swap:              2           0           2
 [   0.0 min] === Owlmanac: video 1
 [   0.0 min] unusual articles: 323 in the list, 323 not told yet
-Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-[   0.7 min] writer ready: Qwen3.6-35B-A3B-UD-Q2_K_XL.gguf (39s)
-[   2.9 min] writer 130s (read 1267 new words at 27/s, wrote 642 at 8/s)
-[   3.6 min] writer 42s (read 451 new words at 27/s, wrote 214 at 8/s)
-[   3.6 min] guard The Boy Who Drew War True Fits niche of little-known historical moments and cinematic style
-[   3.6 min] guard The Watermelon Betrayal False Violates no allowed rule but lacks historical depth or significance; feels like generic drama
-[   3.6 min] guard The Only Conclave False Contains graphic violence (cracking ribs) which violates the 'Gore, blood or graphic violence' restr
-[   3.6 min] guard The Invisible Emperor True Fits niche of historic legends and lost figures with cinematic potential
-[   3.6 min] guard The Sausage Schism True Fits niche of little-known historical anecdotes and inventions/cultural moments
-[   3.6 min] guard The Toilet Defeat False Violates no allowed rule but is historically inaccurate/fabricated; the 'Toilet Defeat' is not a rea
-[   3.7 min] research The Boy Who Drew War -> ['Onfim', 'Doodle']
-[   5.1 min] writer 86s (read 2184 new words at 27/s, wrote 40 at 8/s)
-[   5.1 min] article True Onfim, a 7-year-old Novgorod boy who wrote on birch bark in the 13th century
-[   8.4 min] writer 196s (read 1670 new words at 26/s, wrote 929 at 7/s)
-[   9.8 min] writer 83s (read 950 new words at 26/s, wrote 351 at 7/s)
-[   9.8 min] factcheck passed
-[  11.0 min] writer 75s (read 890 new words at 26/s, wrote 292 at 7/s)
-[  11.3 min] writer 17s (read 317 new words at 23/s, wrote 28 at 8/s)
-[  11.3 min] lines A child scratched war into bark. / He drew knights and slain foes. / History remembers his drawings. | editor: Version 5 is instantly clear, active, and ends with a strong thematic hook.
-[  11.8 min] writer 33s (read 561 new words at 28/s, wrote 91 at 7/s)
-[  11.8 min] review 4.2 REJECTED {'fault': "The visual narrative fails to establish the subject's identity or age within the first two seconds; the 'small hand' and 'Onfim's face' are ambiguous without immediate context, causing a disconnect with the title's specific claim of a '7-YE", 'one_story': True, 'good_english': True, 'hook': 4, 'clear': 3, 'ending': 6}
-[  11.8 min] script rejected The visual narrative fails to establish the subject's identity or age within the first two seconds; the 'small hand' and 'Onfim's face' are ambiguous without immediate context, causing a disconnect with the title's specific claim of a '7-YE
-[  14.0 min] writer 132s (read 577 new words at 24/s, wrote 748 at 7/s)
-[  15.5 min] writer 88s (read 851 new words at 26/s, wrote 394 at 7/s)
-[  15.5 min] factcheck passed
-[  16.5 min] writer 59s (read 428 new words at 24/s, wrote 303 at 7/s)
-[  16.8 min] writer 19s (read 310 new words at 23/s, wrote 37 at 6/s)
-[  16.8 min] lines A seven year old boy drew war on bark / He hid his battle in plain sight / History was written in bark | editor: Version 2 is instantly clear, uses strong active verbs, avoids awkward phrasing, and ends with a powerful thematic punchline.
-[  17.3 min] writer 29s (read 473 new words at 26/s, wrote 85 at 8/s)
-[  17.3 min] review 5.2 REJECTED {'fault': 'The script claims Onfim is a 7-year-old boy, but historical evidence identifies him as an adult monk or scribe; this factual error undermines the entire narrative premise.', 'one_story': True, 'good_english': True, 'hook': 6, 'clear': 4, 'ending': 5}
-[  17.3 min] script rejected The script claims Onfim is a 7-year-old boy, but historical evidence identifies him as an adult monk or scribe; this factual error undermines the entire narrative premise.
-[  17.4 min] research The Invisible Emperor -> ['Kinjirō Ashiwara', 'Chūnibyō']
-[  18.6 min] writer 76s (read 1988 new words at 27/s, wrote 29 at 8/s)
-[  18.6 min] article True Kinjirō Ashiwara, self-proclaimed emperor of Japan
-[  21.9 min] writer 194s (read 1670 new words at 26/s, wrote 890 at 7/s)
-[  23.1 min] writer 76s (read 845 new words at 25/s, wrote 300 at 7/s)
-[  23.1 min] factcheck {'s1': '"He was called emperor of nothing." is invented; the sources say: nothing'}
-[  23.5 min] writer 20s (read 252 new words at 23/s, wrote 71 at 8/s)
-[  23.5 min] repaired {'s1': 'Self-proclaimed Emperor Ashiwara captured national attention.'}
-[  23.9 min] writer 24s (read 328 new words at 24/s, wrote 65 at 6/s)
-[  23.9 min] factcheck passed
-[  24.9 min] writer 62s (read 484 new words at 26/s, wrote 308 at 7/s)
-[  25.3 min] writer 21s (read 330 new words at 22/s, wrote 44 at 8/s)
-[  25.3 min] lines He disrupted Emperor Meiji's grand procession. / Madness turned him into a star. / Only madness remained alive. | editor: Version 2 offers the clearest historical anchor (Emperor Meiji) while maintaining a compelling narrative arc from disruption to stardom to tragic isolation, all
-[  26.0 min] writer 47s (read 673 new words at 25/s, wrote 136 at 7/s)
-[  26.0 min] factcheck {'s5': '"Only madness remained alive." is invented; the sources say: nothing'}
-[  26.4 min] writer 19s (read 304 new words at 23/s, wrote 41 at 8/s)
-[  26.4 min] lines Self-proclaimed Emperor Ashiwara captured national attention. / His madness became a national spectacle. / History remembered the delusion. | editor: Version 3 provides immediate context ('Self-proclaimed Emperor Ashiwara') ensuring clarity for a zero-knowledge viewer, maintains a cohesive narrative arc from 
-[  26.9 min] writer 31s (read 481 new words at 25/s, wrote 84 at 7/s)
-[  26.9 min] review 5.8 REJECTED {'fault': "The visual of a paper crown slipping contradicts the 'decades' and 'psychiatric hospital' context, implying a fragile prop rather than the sustained grandiose delusion described; additionally, the owl's direct address is redundant given the", 'one_story': True, 'good_english': True, 'hook': 6, 'clear': 7, 'ending': 4}
-[  26.9 min] script rejected The visual of a paper crown slipping contradicts the 'decades' and 'psychiatric hospital' context, implying a fragile prop rather than the sustained grandiose delusion described; additionally, the owl's direct address is redundant given the
-[  30.0 min] writer 190s (read 1398 new words at 25/s, wrote 918 at 7/s)
-[  30.6 min] writer 31s (read 323 new words at 23/s, wrote 125 at 7/s)
-[  30.6 min] repaired {'s3': 'He sold edicts for decades.', 's5': 'A king in a cell.'}
-[  31.8 min] writer 74s (read 577 new words at 23/s, wrote 346 at 7/s)
-[  31.8 min] factcheck passed
-[  32.9 min] writer 66s (read 535 new words at 25/s, wrote 315 at 7/s)
-[  33.2 min] writer 18s (read 307 new words at 22/s, wrote 35 at 8/s)
-[  33.2 min] lines The self-proclaimed emperor who ruled from a madhouse. / He sold edicts for decades. / A king in a cell. | editor: Version 4 is instantly clear, concise, and ends with a strong, evocative image.
-[  33.7 min] writer 33s (read 532 new words at 25/s, wrote 88 at 8/s)
-[  33.7 min] review 4.2 REJECTED {'fault': "The script lacks a concrete historical anchor or specific detail beyond the generic 'madhouse' premise, relying on vague grandiosity rather than the unique, verifiable facts of Ashiwara's decades-long self-styled reign, resulting in a story", 'one_story': True, 'good_english': True, 'hook': 4, 'clear': 6, 'ending': 3}
-[  33.7 min] script rejected The script lacks a concrete historical anchor or specific detail beyond the generic 'madhouse' premise, relying on vague grandiosity rather than the unique, verifiable facts of Ashiwara's decades-long self-styled reign, resulting in a story
-[  33.8 min] research The Sausage Schism -> ['Affair of the Sausages', 'Zollikon']
-[  34.8 min] writer 60s (read 1525 new words at 27/s, wrote 18 at 7/s)
-[  34.8 min] article True Affair of the Sausages
-[  37.9 min] writer 185s (read 1670 new words at 26/s, wrote 816 at 7/s)
-[  39.5 min] writer 93s (read 853 new words at 26/s, wrote 422 at 7/s)
-[  39.5 min] factcheck passed
-[  40.5 min] writer 61s (read 473 new words at 24/s, wrote 301 at 7/s)
-[  40.8 min] writer 16s (read 279 new words at 21/s, wrote 27 at 8/s)
-[  40.8 min] lines One sausage changed history forever. / He defied the Church's fast. / Faith became a personal choice. | editor: Version 6 is concise, clear, and ends with a strong thematic statement.
-[  41.3 min] writer 31s (read 479 new words at 24/s, wrote 84 at 8/s)
-[  41.3 min] review 3.0 REJECTED {'fault': 'The visual narrative is entirely static and fails to dramatize the historical event described in the title and voiceover, relying on generic stock footage of a sausage and actors rather than depicting the actual 1522 Zürich incident or Zing', 'one_story': False, 'good_english': True, 'hook': 3, 'clear': 4, 'ending': 2}
-[  41.3 min] script rejected The visual narrative is entirely static and fails to dramatize the historical event described in the title and voiceover, relying on generic stock footage of a sausage and actors rather than depicting the actual 1522 Zürich incident or Zing
-[  44.0 min] writer 166s (read 573 new words at 24/s, wrote 950 at 7/s)
-[  45.5 min] writer 87s (read 881 new words at 26/s, wrote 368 at 7/s)
-[  45.5 min] factcheck passed
-[  46.6 min] writer 67s (read 496 new words at 25/s, wrote 337 at 7/s)
-[  47.1 min] writer 31s (read 502 new words at 24/s, wrote 82 at 8/s)
-[  47.1 min] review 4.8 REJECTED {'fault': 'The visual of Zwingli holding a raw sausage slice in a kitchen contradicts the historical context of him preaching publicly; the narrative is fragmented and lacks a clear beginning, middle, and end for a 10-second format.', 'one_story': False, 'good_english': True, 'hook': 6, 'clear': 4, 'ending': 3}
-[  47.1 min] script rejected The visual of Zwingli holding a raw sausage slice in a kitchen contradicts the historical context of him preaching publicly; the narrative is fragmented and lacks a clear beginning, middle, and end for a 10-second format.
-[  47.1 min] unusual articles: 323 in the list, 320 not told yet
-[  49.4 min] writer 137s (read 1236 new words at 26/s, wrote 613 at 7/s)
-[  50.1 min] writer 43s (read 412 new words at 24/s, wrote 170 at 7/s)
-[  50.1 min] guard The Last Shot True Fits niche of little-known historical moments
-[  50.1 min] guard The Copper Review True Fits niche of lost civilisations and history
-[  50.1 min] guard The Bat Bomb True Fits niche of historic inventions and lesser-known events
-[  50.1 min] guard The Dancing Plague True Fits niche of historic legends and strange moments
-[  50.1 min] guard The Buddhist General True Fits niche of real historical figures and little-known stories
-[  50.1 min] guard The Single Switch True Fits niche of historic moments and inventions
-[  50.2 min] research The Last Shot -> ['Henry Gunther']
-[  51.2 min] writer 61s (read 1453 new words at 25/s, wrote 22 at 6/s)
-[  51.2 min] article True Henry Gunther's death at the end of WWI
-[  55.1 min] writer 229s (read 1670 new words at 25/s, wrote 975 at 6/s)
-[  56.6 min] writer 95s (read 946 new words at 24/s, wrote 331 at 6/s)
-[  56.6 min] factcheck passed
-[  58.1 min] writer 88s (read 903 new words at 23/s, wrote 296 at 6/s)
-[  58.5 min] writer 23s (read 310 new words at 19/s, wrote 44 at 6/s)
-[  58.5 min] lines One minute before peace arrived. / He charged alone into silence. / War ended. He did not. | editor: Version 5 creates immediate dramatic irony and emotional impact by contrasting the end of the war with the soldier's death in a single, punchy sentence. It is j
-[  59.2 min] writer 41s (read 571 new words at 22/s, wrote 88 at 6/s)
-[  59.2 min] review 6.8 REJECTED {'fault': 'The visual description contradicts historical fact by placing Sergeant Powell in the foreground with Gunther; Powell was not present at the specific location where Gunther was killed and did not witness the charge.', 'one_story': False, 'good_english': True, 'hook': 8, 'clear': 4, 'ending': 7}
-[  59.2 min] script rejected The visual description contradicts historical fact by placing Sergeant Powell in the foreground with Gunther; Powell was not present at the specific location where Gunther was killed and did not witness the charge.
-[  62.1 min] writer 174s (read 564 new words at 21/s, wrote 830 at 6/s)
-[  63.8 min] writer 104s (read 849 new words at 22/s, wrote 365 at 6/s)
-[  63.8 min] factcheck {'description': '"Henry Gunther became the last American killed in WWI, firing at German machine gunners just minutes before the Armistice." is contradicted; the sources say: last American killed in the war', 's3': '"The war ended seconds later." is contradicted; the sources say: killed at 10:59 a.m., about one minute before the Armistice was to take effect at 11:00 a.m.'}
-[  64.4 min] writer 38s (read 343 new words at 21/s, wrote 121 at 6/s)
-[  64.4 min] repaired {'description': 'Henry Gunther fired at German machine gunners just before the Armistice took effect on November 11, 1918. This film depicts his final charge through the fog of Lorraine.', 's3': 'The Armistice took effect one minute later.'}
-[  65.3 min] writer 50s (read 377 new words at 21/s, wrote 171 at 5/s)
-[  65.3 min] factcheck {'description': '"This film depicts his final charge through the fog of Lorraine." is invented; the sources say: nothing'}
-[  65.7 min] writer 24s (read 255 new words at 19/s, wrote 58 at 5/s)
-[  65.7 min] repaired {'description': 'Henry Gunther fired at German machine gunners just before the Armistice took effect on November 11, 1918. He was killed at 10:59 a.m., about one minute before the ceasefire began.'}
-[  66.4 min] writer 44s (read 380 new words at 21/s, wrote 144 at 6/s)
-[  66.4 min] factcheck passed
-[  67.6 min] writer 75s (read 489 new words at 23/s, wrote 312 at 6/s)
-[  68.1 min] writer 25s (read 309 new words at 18/s, wrote 47 at 6/s)
-[  68.1 min] lines A sergeant charged machine guns alone in the fog. / The ceasefire started one minute later. / He died before the silence. | editor: Version 5 is the most cinematic and instantly understandable. It establishes the protagonist (sergeant), the action (charged machine guns alone in fog), and the
-[  68.9 min] writer 47s (read 302 new words at 20/s, wrote 172 at 5/s)
-[  68.9 min] factcheck {'s1': '"A sergeant charged machine guns alone in the fog." is contradicted; the sources say: Gunther got up, against the orders of his close friend and sergeant Ernest Powell, and charged the position with a Browning automatic rifle.'}
-[  69.2 min] writer 19s (read 281 new words at 18/s, wrote 19 at 5/s)
-[  69.2 min] lines He advanced toward German machine gun positions alone. / The war ended one minute later. / A single life was lost. | editor: strongest narrative arc and emotional punch
-[  70.0 min] writer 49s (read 301 new words at 21/s, wrote 193 at 6/s)
-[  70.0 min] factcheck {'s5': '"A single life was lost." is contradicted; the sources say: The failure to declare a truce... caused about 11,000 additional men to be wounded or killed'}
-[  70.6 min] writer 37s (read 490 new words at 21/s, wrote 79 at 6/s)
-[  70.6 min] review 5.2 REJECTED {'fault': 'The visual depiction of Henry Gunther charging alone through thick fog towards machine gun positions is historically inaccurate and misleading; he was not alone but part of a larger assault that had already been halted by the ceasefire, and', 'one_story': False, 'good_english': True, 'hook': 6, 'clear': 4, 'ending': 5}
-[  70.6 min] script rejected The visual depiction of Henry Gunther charging alone through thick fog towards machine gun positions is historically inaccurate and misleading; he was not alone but part of a larger assault that had already been halted by the ceasefire, and
-[  70.7 min] research The Copper Review -> ['Complaint tablet to Ea-nāṣir']
-[  71.7 min] writer 62s (read 1278 new words at 22/s, wrote 26 at 5/s)
-[  71.7 min] article True Complaint tablet to Ea-nāṣir
+[   0.7 min] writer ready: Qwen3.6-35B-A3B-UD-Q2_K_XL.gguf (38s)
+[   2.8 min] writer 128s (read 1226 new words at 27/s, wrote 655 at 8/s)
+[   3.6 min] writer 49s (read 459 new words at 26/s, wrote 253 at 8/s)
+[   3.6 min] guard The Moon's Secret False Moon landing hoax conspiracy theory, not real history
+[   3.6 min] guard The Invincible Navy True Fits niche: real historical event (Danube ship parade)
+[   3.6 min] guard The Golden Door False Violates 'Real living people' rule (Gorbachev)
+[   3.6 min] guard The Boy's Rebellion True Fits niche: real historical event (Tran Hung Dao)
+[   3.6 min] guard The Dead Walk False Violates 'Gore, blood or graphic violence' rule
+[   3.6 min] guard The Last Homework True Fits niche: real historical artifact (Birch bark letter)
+[   3.7 min] research The Invincible Navy -> ['Navies of landlocked countries']
+[   4.6 min] writer 54s (read 1408 new words at 27/s, wrote 21 at 7/s)
+[   4.6 min] article False Navies of landlocked countries
+[   4.7 min] research The Boy's Rebellion -> ["Vue Pa Chay's revolt", 'Vue Pa Chay']
+[   5.9 min] writer 70s (read 1884 new words at 28/s, wrote 21 at 8/s)
+[   5.9 min] article True Vue Pa Chay's revolt
+[   9.3 min] writer 207s (read 1670 new words at 26/s, wrote 1001 at 7/s)
+[  10.8 min] writer 90s (read 941 new words at 27/s, wrote 398 at 7/s)
+[  10.8 min] factcheck passed
+[  12.1 min] writer 79s (read 888 new words at 26/s, wrote 341 at 8/s)
+[  12.3 min] writer 12s (read 163 new words at 17/s, wrote 24 at 9/s)
+[  12.9 min] writer 36s (read 662 new words at 26/s, wrote 89 at 8/s)
+[  12.9 min] review 8.0 ok {'retell': 'A Hmong sorcerer leads a guerrilla uprising against French colonial rule by climbing a tree to promise divine protection and freedom from taxes.', 'clash': 'none', 'clash_in': 'none', 'broken_line': 'none', 'hook': 8, 'clear': 9, 'ending': 7}
+[  12.9 min] story 8.0 The Hmong Madman's War: 1918 Revolt
+[  13.0 min] research The Last Homework -> ['Onfim', 'Doodle']
+[  14.4 min] writer 83s (read 2182 new words at 27/s, wrote 22 at 8/s)
+[  14.4 min] article True Onfim's birch bark writings
+[  17.2 min] writer 167s (read 1670 new words at 26/s, wrote 715 at 7/s)
+[  17.7 min] writer 30s (read 600 new words at 25/s, wrote 47 at 8/s)
+[  17.7 min] repaired {'s5': 'Imagination never changes.'}
+[  19.1 min] writer 83s (read 797 new words at 25/s, wrote 383 at 7/s)
+[  19.1 min] factcheck {'s1': '"He was six years old, and loved war." is contradicted; the sources say: most likely six or seven at the time ... drew \'battle scenes\''}
+[  19.4 min] writer 20s (read 244 new words at 21/s, wrote 68 at 8/s)
+[  19.4 min] repaired {'s1': 'Six-year-old Onfim scratched battle scenes.'}
+[  19.8 min] writer 22s (read 334 new words at 24/s, wrote 60 at 8/s)
+[  19.8 min] factcheck passed
+[  20.7 min] writer 57s (read 464 new words at 26/s, wrote 281 at 7/s)
+[  21.3 min] writer 33s (read 220 new words at 24/s, wrote 193 at 8/s)
+[  21.6 min] writer 19s (read 290 new words at 23/s, wrote 51 at 8/s)
+[  21.6 min] lines Six-year-old Onfim scratched battle scenes. / His homework was a battle scene. / Imagination never changes. | editor: Version 3 is specific, clear, and ends with a strong universal truth. Version 1's 'He never grew up' is factually wrong and confusing. Version 2's 'Time stopped
+[  22.1 min] writer 33s (read 609 new words at 27/s, wrote 85 at 8/s)
+[  22.1 min] review 7.0 ok {'retell': 'A six-year-old boy named Onfim draws battle scenes on birch bark, showing that childhood imagination is timeless.', 'clash': 'none', 'clash_in': 'none', 'broken_line': 'none', 'hook': 7, 'clear': 8, 'ending': 6}
+[  22.1 min] story 7.0 The Boy Who Drew Knights: 800-Year-Old Doodles
+[  22.1 min] unusual articles: 323 in the list, 320 not told yet
+[  24.1 min] writer 115s (read 1195 new words at 27/s, wrote 548 at 8/s)
+[  24.7 min] writer 38s (read 416 new words at 25/s, wrote 173 at 8/s)
+[  24.7 min] guard The Fart That Built a Nation True Fits niche of little-known historical legends and inventions
+[  24.7 min] guard The Pig War Standoff True Fits niche of real historical moments and conflicts
+[  24.7 min] guard The Bat Bomb Dusk True Fits niche of historical inventions and military history
+[  24.7 min] guard The Dreadnought Illusion True Fits niche of little-known historical anecdotes and naval history
+[  24.7 min] guard The Mango God False Religious ritual lacks specific historical event or legend context
+[  24.7 min] guard The Tractor Tank True Fits niche of historical inventions and military history
+[  24.8 min] research The Fart That Built a Nation -> ['Roland the Farter', 'Flatulist']
+[  25.7 min] writer 56s (read 1424 new words at 27/s, wrote 27 at 8/s)
+[  25.7 min] article False Roland the Farter's court service for King Henry II
+[  25.8 min] research The Pig War Standoff -> ['Pig War (1859)']
+[  26.7 min] writer 58s (read 1564 new words at 28/s, wrote 26 at 8/s)
+[  26.7 min] article True Pig War (1859) border dispute
+[  29.7 min] writer 176s (read 1670 new words at 26/s, wrote 803 at 7/s)
+[  30.9 min] writer 75s (read 882 new words at 26/s, wrote 320 at 8/s)
+[  30.9 min] factcheck {'s2': '"Picture: Extreme close-up of a dead black pig lying in the mud near a wooden fence post. Camera pulls back and rises steadily from the pig, traveling up and awa" is invented; the sources say: nothing', 's4': '"Picture: The dead pig remains visible at the bottom of the frame. Caleb (American farmer) stands left, rifle lowered but ready. John (British soldier) stands ri" is invented; the sources say: nothing'}
+[  31.5 min] writer 32s (read 445 new words at 25/s, wrote 109 at 8/s)
+[  31.5 min] repaired {'s2': 'picture', 's4': 'picture'}
+[  32.0 min] writer 31s (read 390 new words at 25/s, wrote 117 at 8/s)
+[  32.0 min] factcheck passed
+[  32.9 min] writer 54s (read 432 new words at 25/s, wrote 286 at 8/s)
+[  33.6 min] writer 41s (read 300 new words at 24/s, wrote 223 at 8/s)
+[  33.9 min] writer 19s (read 336 new words at 24/s, wrote 43 at 8/s)
+[  33.9 min] lines Soldiers eyed each other across the mud. / Not a single shot was fired. / Only one pig died. | editor: Version 4 uses concrete imagery ('mud', 'shot') and clear contrast, making it the most engaging and natural for a 10-second hook.
+[  34.4 min] writer 30s (read 348 new words at 25/s, wrote 118 at 7/s)
+[  34.4 min] factcheck passed
+[  34.9 min] writer 32s (read 571 new words at 27/s, wrote 87 at 8/s)
+[  34.9 min] review 8.0 ok {'retell': 'A boundary dispute between US and British troops escalated into a tense standoff triggered by a dead pig, resulting in no human casualties.', 'clash': 'none', 'clash_in': 'none', 'broken_line': 'none', 'hook': 8, 'clear': 9, 'ending': 7}
+[  34.9 min] story 8.0 The Pig War Standoff: History's Wildest Conflict
+[  34.9 min] best of 3 stories: 8.0 The Hmong Madman's War: 1918 Revolt
+[  34.9 min] plan The Hmong Madman's War: 1918 Revolt ['speech', 'action', 'speech', 'quiet', 'speech']

@@ -1,0 +1,118 @@
+{
+ "plan": {
+  "title": "The Hmong Madman's War: 1918 Revolt",
+  "look": "Cinematic photorealism, 1920s colonial Vietnam, high contrast natural lighting, 50mm lens, earthy color palette with muted greens and browns.",
+  "characters": {
+   "owl": "a real great horned owl with tall feathered ear tufts, large orange-amber eyes, a grey hooked beak, mottled brown, cream and black feathers, photographed like a wildlife film, no clothes, no spectacles",
+   "vue_pa_chay": "Hmong man, 40s, weathered face, intense gaze, traditional indigo Hmong tunics with intricate embroidery, bare feet.",
+   "french_soldier": "French colonial officer, 30s, clean shaven, khaki uniform, pith helmet, determined expression.",
+   "hmong_follower": "Hmong villager, 20s, simple cotton clothes, holding a white cloth amulet, reverent look."
+  },
+  "shots": [
+   {
+    "name": "s1",
+    "kind": "speech",
+    "characters": [
+     "owl"
+    ],
+    "seconds": 3.2,
+    "still": "Close-up of the owl sitting on a stone ledge in a dense forest, looking straight into the camera.",
+    "move": "Static shot, slight head tilt as the owl speaks. Audio: Deep, resonant narration from the owl.",
+    "line": "The insane man who commanded the sky.",
+    "show": 2.0
+   },
+   {
+    "name": "s2",
+    "kind": "action",
+    "characters": [
+     "vue_pa_chay"
+    ],
+    "seconds": 4.05,
+    "still": "Close detail of hands gripping rough tree bark, dirt under nails, leaves falling around.",
+    "move": "Camera pulls back and rises rapidly, following the gaze upward as Vue Pa Chay climbs higher into a dense jungle tree, his body twisting with effort. The camera movement ends framing him mid-climb in the wider shot.",
+    "line": "",
+    "show": 4.05,
+    "ends_on": "s4"
+   },
+   {
+    "name": "s3",
+    "kind": "speech",
+    "characters": [
+     "owl"
+    ],
+    "seconds": 2.6,
+    "still": "Close-up of the owl on the same stone ledge, ears perked, eyes wide.",
+    "move": "Static shot. Audio: Continuation of narration.",
+    "line": "He promised freedom from tax collectors.",
+    "show": 0
+   },
+   {
+    "name": "s4",
+    "kind": "quiet",
+    "characters": [
+     "vue_pa_chay",
+     "hmong_follower"
+    ],
+    "seconds": 2.55,
+    "still": "Wide shot of the jungle clearing, Vue Pa Chay perched high in a tree, hunched and intense, looking up at the canopy. A Hmong follower stands below holding a white cloth amulet.",
+    "move": "Static wide shot, slight camera sway to mimic wind. The scene is tense and silent, highlighting the isolation of the leader and the devotion of the follower. No audio.",
+    "line": "",
+    "show": 1.75
+   },
+   {
+    "name": "s5",
+    "kind": "speech",
+    "characters": [
+     "owl"
+    ],
+    "seconds": 2.3,
+    "still": "Close-up of the owl on the stone ledge, head tilted down slightly, somber expression.",
+    "move": "Static shot. Audio: Final narration line.",
+    "line": "The kingdom that never was.",
+    "show": 2.2
+   }
+  ],
+  "description": "A photoreal recreation of Vue Pa Chay's 1918-1921 revolt against French colonial taxation in Indochina, where a Hmong sorcerer led a guerrilla uprising promising divine protection.",
+  "used_sources": [
+   "S1",
+   "S2"
+  ],
+  "tags": [
+   "Vue Pa Chay",
+   "Hmong Revolt",
+   "French Indochina",
+   "History",
+   "1918",
+   "War of the Insane"
+  ],
+  "connected": true,
+  "aspect": "9:16",
+  "host": {
+   "id": "owl",
+   "look": "a real great horned owl with tall feathered ear tufts, large orange-amber eyes, a grey hooked beak, mottled brown, cream and black feathers, photographed like a wildlife film, no clothes, no spectacles",
+   "role": "it sits on an old book, a ship's rail or a stone ledge at the scene of the story and looks straight into the camera",
+   "image": "https://raw.githubusercontent.com/Akshatp5754h/owlmanac-studio/main/brand/owl-host-clean.png",
+   "voice": "a warm, deep, unhurried British male narrator's voice"
+  },
+  "idea": {
+   "title": "The Boy's Rebellion",
+   "logline": "A lone figure climbs high into a tree in colonial Vietnam, looking up at the sky with intense reverence as leaves rain down around him during a tax protest.",
+   "why_viral": "Visually striking silhouette against nature, hinting at the 'Madman's War' leader who claimed divine orders from trees.",
+   "search_terms": [
+    "Vue Pa Chay's revolt"
+   ],
+   "event": "Vue Pa Chay's revolt"
+  },
+  "score": 8.0
+ },
+ "sources": [
+  {
+   "title": "Vue Pa Chay's revolt",
+   "url": "https://en.wikipedia.org/wiki/Vue_Pa_Chay%27s_revolt"
+  },
+  {
+   "title": "Vue Pa Chay",
+   "url": "https://en.wikipedia.org/wiki/Vue_Pa_Chay"
+  }
+ ]
+}
