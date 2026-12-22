@@ -1,11 +1,10 @@
 {
  "plan": {
-  "title": "Takeda Katsuyori's Final Fire",
-  "look": "Vertical 9:16 photoreal cinematic, 16th century Japanese Sengoku period, dramatic chiarosc lighting, warm orange fire glow against cool night shadows, shallow depth of field, film grain texture.",
+  "title": "The War We Lost to Birds",
+  "look": "1930s Western Australia, 9:16 vertical portrait, Kodak film stock, harsh midday sun, high contrast earth tones, handheld documentary realism.",
   "characters": {
    "owl": "a real great horned owl with tall feathered ear tufts, large orange-amber eyes, a grey hooked beak, mottled brown, cream and black feathers, photographed like a wildlife film, no clothes, no spectacles",
-   "katsuyori": "Takeda Katsuyori, 35 years old, Japanese male, sharp features, black hair tied in topknot, wearing dark lacquered samurai armor with red cords, determined expression.",
-   "keirin": "Keirin'in, 19 years old, Japanese female, pale complexion, long black hair flowing down back, wearing cream and purple silk kimono with wide sleeves, sorrowful but resolute."
+   "soldier": "Royal Australian Artillery soldier, caucasian, 30s, clean-shaven, wearing khaki uniform, slouch hat, holding a Lewis gun."
   },
   "shots": [
    {
@@ -15,20 +14,20 @@
      "owl"
     ],
     "seconds": 3.2,
-    "still": "Extreme close-up portrait of the owl perched on a rough stone ledge, night background blurred, large orange-amber eyes staring intensely into camera lens, soft ambient firelight reflecting in eyes.",
-    "move": "Static shot, slight wind ruffling ear tufts feathers, owl blinks slowly looking directly at viewer.",
-    "line": "One man's last stand burns tonight.",
+    "still": "Close-up portrait of the owl perched on a rough stone ledge, sharp focus on orange-amber eyes, soft bokeh of dusty outback background.",
+    "move": "Static shot, slight wind ruffling ear tufts. Audio: Soft hoot, then deep male voiceover. Line: \"We fought twenty thousand emus. We lost.",
+    "line": "Twenty thousand emus invaded our farms.",
     "show": 2.0
    },
    {
     "name": "s2",
     "kind": "action",
     "characters": [
-     "katsuyori"
+     "soldier"
     ],
     "seconds": 4.05,
-    "still": "Close detail of Takeda Katsuyori's right hand gripping the hilt of a katana sword tightly, knuckles white with tension, dark lacquered armor sleeve visible, background blurred orange fire sparks.",
-    "move": "Camera pulls back smoothly and rises from the hand up to reveal Katsuyori standing alone in the center frame, surrounded by flames consuming wooden structures of Shinpu Castle, wind blowing his hair and armor cords violently, no speech.",
+    "still": "Extreme close-up of a muddy boot stepping into dry cracked earth near a rusted truck wheel.",
+    "move": "Camera tilts up and pulls back rapidly to reveal the soldier running across the dry paddock, Lewis gun slung over shoulder, chasing erratic emus in the distance. The camera shakes with his run. No audio line.",
     "line": "",
     "show": 4.05,
     "ends_on": "s4"
@@ -40,21 +39,20 @@
      "owl"
     ],
     "seconds": 2.6,
-    "still": "Extreme close-up portrait of the owl perched on the same stone ledge, night background blurred, large orange-amber eyes staring intensely into camera lens, soft ambient firelight reflecting in eyes.",
-    "move": "Static shot, slight wind ruffling ear tufts feathers, owl blinks slowly looking directly at viewer.",
-    "line": "She chose death over survival.",
+    "still": "Close-up portrait of the owl on the same stone ledge, head tilted slightly, intense gaze.",
+    "move": "Static shot. Audio: Voiceover continues. Line: \"The birds became tanks.",
+    "line": "The birds became tanks.",
     "show": 0
    },
    {
     "name": "s4",
     "kind": "quiet",
     "characters": [
-     "katsuyori",
-     "keirin"
+     "soldier"
     ],
     "seconds": 2.55,
-    "still": "Medium wide portrait framing of Takeda Katsuyori and Keirin'in standing together in the courtyard of Shinpu Castle, night time, orange firelight illuminating their faces, wooden structures burning in background, calm resigned expressions.",
-    "move": "Camera remains static, slight zoom out as both characters stand still holding hands, firelight flickers across their faces reflecting deep sorrow and acceptance, no speech.",
+    "still": "Wide vertical shot of the dusty Campion paddock, same dry cracked earth and rusted truck visible in lower frame, emus scattered in small agile groups.",
+    "move": "Static wide shot observing the scene. The soldier stands idle, gun jammed, watching the emus split into small alert groups that scatter away from him. He lowers his weapon in defeat. No audio line.",
     "line": "",
     "show": 1.75
    },
@@ -65,23 +63,23 @@
      "owl"
     ],
     "seconds": 2.3,
-    "still": "Extreme close-up portrait of the owl perched on the same stone ledge, night background blurred, large orange-amber eyes staring intensely into camera lens, soft ambient firelight reflecting in eyes.",
-    "move": "Static shot, slight wind ruffling ear tufts feathers, owl blinks slowly looking directly at viewer.",
-    "line": "The Takeda line ends here.",
+    "still": "Close-up portrait of the owl on the stone ledge, eyes blinking slowly.",
+    "move": "Static shot. Audio: Voiceover ends. Line: \"Nature won.",
+    "line": "Nature won.",
     "show": 2.2
    }
   ],
-  "description": "Trapped by Oda-Tokugawa forces, Katsuyori burns Shinpu Castle and flees to Tenmoku Mountain. There, he and Keirin'in end their lives as the Takeda clan falls.",
+  "description": "In 1932, the Australian military deployed machine guns against a plague of emus in Western Australia. The operation was declared a failure as the birds outmaneuvered the soldiers. A lost chapter of history where nature defeated the army.",
   "used_sources": [
    "S1"
   ],
   "tags": [
-   "Takeda Katsuyori",
-   "Samurai History",
-   "Sengoku Period",
-   "Japanese History",
-   "Seppuku",
-   "Warrior Culture"
+   "Emu War",
+   "Australian History",
+   "Great Emu War",
+   "1930s Australia",
+   "Military Failure",
+   "Owlmanac"
   ],
   "connected": true,
   "aspect": "9:16",
@@ -93,23 +91,20 @@
    "voice": "a warm, deep, unhurried British male narrator's voice"
   },
   "idea": {
-   "title": "The Samurai's Last Stand",
-   "logline": "In 1582, after betrayal by his ally, Uesugi Kenshin's rival Takeda Katsuyori faces a final, quiet moment of resignation in burning Tottenshujo Castle.",
-   "why_viral": "Cinematic, moody visuals of fire and shadow; explores loyalty and honor in lesser-known Sengoku battle.",
+   "title": "The Great Emu War",
+   "logline": "Soldiers with rifles chase emus across the Australian outback, losing the battle to the birds.",
+   "why_viral": "Absurd historical conflict where humans are defeated by animals, providing dark humor and shock value.",
    "search_terms": [
-    "Takeda Katsuyori"
+    "Great Emu War"
    ],
-   "event": "Takeda Katsuyori"
-  }
+   "event": "Emu War"
+  },
+  "score": 8.0
  },
  "sources": [
   {
-   "title": "Takeda Katsuyori",
-   "url": "https://en.wikipedia.org/wiki/Takeda_Katsuyori"
-  },
-  {
-   "title": "Takeda clan",
-   "url": "https://en.wikipedia.org/wiki/Takeda_clan"
+   "title": "Emu War",
+   "url": "https://en.wikipedia.org/wiki/Emu_War"
   }
  ]
 }

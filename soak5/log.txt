@@ -4,71 +4,113 @@ Mem:              15           1          12           0           2          14
 Swap:              2           0           2
 [   0.0 min] === Owlmanac: video 1
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-[   1.2 min] writer ready: Qwen3.6-35B-A3B-UD-Q2_K_XL.gguf (72s)
-[   5.1 min] writer 236s (read 426 new words at 45/s, wrote 2200 at 10/s)
-[   5.1 min] writer gave broken JSON Expecting ',' delimiter: line 26 column 6 (char 1320)
-[   6.0 min] writer 54s (read 4 new words at 12/s, wrote 540 at 10/s)
-[   6.5 min] writer 26s (read 376 new words at 42/s, wrote 168 at 10/s)
-[   6.5 min] guard The Iron Snake of Khorat True Fits niche of lost civilizations and historical discovery
-[   6.5 min] guard The Eagle That Averted War False Contains supernatural elements not grounded in real history
-[   6.5 min] guard The Clockwork Monk of Mainz True Fits niche of historic inventions and legends
-[   6.5 min] guard The Ghost Fleet of Heligoland False Focuses on ghost story rather than historical fact or event
-[   6.5 min] guard The Tiger's Tribute True Fits niche of historic legends and real moments
-[   6.5 min] guard The First Wings of London True Fits niche of historic voyages and inventions
-[   6.5 min] research The Iron Snake of Khorat -> []
-[   6.5 min] no article of its own, next idea
-[   6.5 min] research The Clockwork Monk of Mainz -> []
-[   6.5 min] no article of its own, next idea
-[   6.6 min] research The Tiger's Tribute -> []
-[   6.6 min] no article of its own, next idea
-[   6.6 min] research The First Wings of London -> []
-[   6.6 min] no article of its own, next idea
-[   7.9 min] writer 75s (read 384 new words at 47/s, wrote 661 at 10/s)
-[   8.5 min] writer 35s (read 451 new words at 43/s, wrote 245 at 10/s)
-[   8.5 min] guard The Bronze Head That Screamed True Fits niche of lost civilizations and ancient mysteries
-[   8.5 min] guard The Island That Vanished True Historical event involving a vanished island fits niche
-[   8.5 min] guard The Silent Signal of the North False WWII resistance is too well-known and borders on modern history/politics
-[   8.5 min] guard The Samurai's Last Stand True Historical legend and lesser-known moment fits niche
-[   8.5 min] guard The Ship That Walked False SS Arctic disaster is a well-documented major historical event
-[   8.5 min] guard The Balloon Over Moscow True Fits niche of inventions and lesser-known historical figures
-[   8.5 min] research The Bronze Head That Screamed -> []
-[   8.5 min] no article of its own, next idea
-[   8.5 min] research The Island That Vanished -> []
-[   8.5 min] no article of its own, next idea
-[   8.6 min] research The Samurai's Last Stand -> ['Takeda Katsuyori', 'Takeda clan']
-[  11.7 min] writer 184s (read 3233 new words at 47/s, wrote 1017 at 9/s)
-[  13.3 min] writer 99s (read 2498 new words at 49/s, wrote 442 at 9/s)
-[  13.3 min] factcheck {'description': '"In March 1582, Takeda Katsuyori and his wife Keirin\'in face their final moments at Shinpu Castle as Oda forces close in." is contradicted; the sources say: Katsuyori set fire to Shinpu Castle and fled into Tenmoku mountain. Keirin\'in killed herself along with Katsuyori in the Battle of Tenmokuzan. "After betrayal and defeat, they choose honorable death together rather than flight." is contradicted; the sources say: Katsuyori set fire to Shinpu Castle and fled into Tenmoku mountain. Later, his forces were destroyed... after which Katsuyori, his wife, and his son committed seppuku.'}
-[  14.2 min] writer 53s (read 2282 new words at 49/s, wrote 56 at 9/s)
-[  14.2 min] repaired {'description': "Trapped by Oda-Tokugawa forces, Katsuyori burns Shinpu Castle and flees to Tenmoku Mountain. There, he and Keirin'in end their lives as the Takeda clan falls."}
-[  14.6 min] writer 25s (read 502 new words at 44/s, wrote 130 at 9/s)
-[  14.6 min] factcheck passed
-[  14.6 min] plan Takeda Katsuyori's Final Fire ['speech', 'action', 'speech', 'quiet', 'speech']
-[   0.0 min] === Owlmanac: video 1
-Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-[   0.0 min] writer ready: Qwen3.6-35B-A3B-UD-Q2_K_XL.gguf (2s)
-[   1.2 min] writer 69s (read 423 new words at 44/s, wrote 609 at 10/s)
-[   1.7 min] writer 28s (read 433 new words at 43/s, wrote 182 at 10/s)
-[   1.7 min] guard The Silent Courier of Vietnam True Fits niche of little-known historical moments and voyages
-[   1.7 min] guard The Lost City of the Monoliths False East Timor stone heads are not a recognized lost civilization or major historical mystery compared t
-[   1.7 min] guard The Great Blizzard of 1888 True Fits niche of real, little-known moments from world history
-[   1.7 min] guard The First Hot Air Balloon Flight True Fits niche of historic inventions and voyages
-[   1.7 min] guard The Invention of the Vending Machine True Fits niche of historic inventions
-[   1.7 min] guard The Cave of Chachapoyas True Fits niche of lost civilisations and hidden historical sites
-[   1.7 min] research The Silent Courier of Vietnam -> []
-[   1.7 min] no article of its own, next idea
-[   1.8 min] research The Great Blizzard of 1888 -> ['Great Blizzard of 1888', 'Schoolhouse Blizzard']
-[   4.6 min] writer 168s (read 3312 new words at 46/s, wrote 861 at 9/s)
-[   5.4 min] writer 52s (read 2246 new words at 48/s, wrote 47 at 9/s)
-[   5.4 min] repaired {'s5': 'Snow held them captive.'}
-[   6.4 min] writer 60s (read 786 new words at 43/s, wrote 386 at 9/s)
-[   6.4 min] factcheck {'description': '"In March 1888, New York City was buried under 50-foot snowdrifts." is contradicted; the sources say: snowdrifts in excess of 50 feet (15 m)... The highest drift was recorded in Gravesend, Brooklyn at 52 feet or 16 meters... 22 inches (0.56 m) in New York City', 's1': '"New York was buried alive by white snow." is invented; the sources say: nothing'}
-[   6.8 min] writer 20s (read 343 new words at 40/s, wrote 111 at 9/s)
-[   6.8 min] repaired {'description': 'Sustained winds produced snowdrifts exceeding 50 feet across the region. People were confined to their homes for days as transport ground to a halt.', 's1': 'Hurricane winds buried the city in snow.'}
-[   7.2 min] writer 26s (read 341 new words at 40/s, wrote 159 at 9/s)
-[   7.2 min] factcheck {'s1': '"Hurricane winds buried the city in snow." is invented; the sources say: nothing'}
-[   7.4 min] writer 14s (read 234 new words at 36/s, wrote 68 at 9/s)
-[   7.4 min] repaired {'s1': 'Snow buried the city under massive drifts.'}
-[   7.7 min] writer 14s (read 304 new words at 39/s, wrote 59 at 9/s)
-[   7.7 min] factcheck passed
-[   7.7 min] plan The Blizzard That Buried NYC: 50ft Drifts ['speech', 'action', 'speech', 'quiet', 'speech']
+[   1.2 min] writer ready: Qwen3.6-35B-A3B-UD-Q2_K_XL.gguf (71s)
+[   2.2 min] writer 62s (read 433 new words at 70/s, wrote 718 at 13/s)
+[   2.7 min] writer 29s (read 463 new words at 67/s, wrote 286 at 13/s)
+[   2.7 min] guard The Lighthouse that Stopped the War False Admiral Shovel is a well-known historical figure, violating the 'little-known' constraint.
+[   2.7 min] guard The Woman Who Stopped an Execution True Fits niche of little-known legends and cinematic storytelling.
+[   2.7 min] guard The Island that Disappeared False 1965 is too recent and lacks the 'lost civilisation' or ancient mystery vibe; also potentially borde
+[   2.7 min] guard The Man Who Sold the Eiffel Tower True Fits niche of historic legends and clever deceptions from the past.
+[   2.7 min] guard The Dog Who Saved a City False Animal-centric stories often deviate from the human history/civilisation focus implied by the niche 
+[   2.7 min] guard The Silent Revolution False February Revolution is a major, well-known historical event, not 'little-known'.
+[   2.8 min] research The Woman Who Stopped an Execution -> []
+[   2.8 min] no article of its own, next idea
+[   2.9 min] research The Man Who Sold the Eiffel Tower -> ['Victor Lustig', 'Roman Polanski filmography']
+[   3.4 min] writer 28s (read 2022 new words at 76/s, wrote 18 at 13/s)
+[   3.4 min] article True Victor Lustig con artist biography
+[   5.0 min] writer 100s (read 1627 new words at 69/s, wrote 872 at 11/s)
+[   5.7 min] writer 41s (read 830 new words at 68/s, wrote 357 at 12/s)
+[   5.7 min] factcheck passed
+[   6.3 min] writer 31s (read 435 new words at 67/s, wrote 298 at 12/s)
+[   6.4 min] writer 7s (read 283 new words at 55/s, wrote 26 at 13/s)
+[   6.4 min] lines He sold the tower twice. / The government was fake. / A legend born from paper. | editor: Version 5 is concise, clear, and ends with a strong hook.
+[   6.6 min] writer 12s (read 406 new words at 63/s, wrote 67 at 13/s)
+[   6.6 min] review 6.0 ok {'fault': 'The visual description of the owl storyteller is completely absent from the provided script and imagery, creating a disconnect between the intended narrative device and the actual content.', 'one_story': True, 'good_english': True, 'hook': 6, 'clear': 7, 'ending': 5}
+[   6.6 min] story 1 6.0 The Man Who Sold the Eiffel Tower
+[   7.4 min] writer 52s (read 389 new words at 74/s, wrote 598 at 13/s)
+[   7.8 min] writer 22s (read 415 new words at 65/s, wrote 203 at 13/s)
+[   7.8 min] guard The Dog That Saved The Titanic False Historical inaccuracy; the dog did not save anyone from the sinking ship
+[   7.8 min] guard The Astronaut Who Died In A Bathtub False Fabricated story; no astronaut died in a bathtub on a space mission
+[   7.8 min] guard The Man Who Survived Two Nukes True Based on real historical events involving Harold Langley and other survivors of nuclear tests
+[   7.8 min] guard The Boy Who Led The Navy False Likely refers to Horatio Nelson as a child, which is historically inaccurate regarding naval command
+[   7.8 min] guard The Girl Who Saved The Village From Wolves False Falls under folklore or legend rather than documented historical fact
+[   7.8 min] guard The Ship That Sailed Around The World In 1740s True Refers to Juan Sebastián Elcano's circumnavigation, a documented historical voyage
+[   7.8 min] research The Man Who Survived Two Nukes -> []
+[   7.8 min] no article of its own, next idea
+[   7.9 min] research The Ship That Sailed Around The World In 1740s -> ['Abel Tasman', 'Abel Tasman National Park']
+[   8.5 min] writer 34s (read 2216 new words at 72/s, wrote 31 at 12/s)
+[   8.5 min] article False Abel Tasman's 1642-1644 voyages
+[   9.5 min] writer 60s (read 393 new words at 70/s, wrote 691 at 13/s)
+[   9.9 min] writer 28s (read 476 new words at 68/s, wrote 261 at 13/s)
+[   9.9 min] guard The Last Stand of the Chitral Scouts True Fits niche: historical military event with cinematic potential.
+[   9.9 min] guard The Boy Who Saved Singapore True Fits niche: lesser-known WWII anecdote involving a young scout.
+[   9.9 min] guard The Pacific Islander Who Rowed 3,000 Miles True Fits niche: obscure historical voyage and legend.
+[   9.9 min] guard Cleopatra's Arrival in Tarsus True Fits niche: famous but visually rich historical moment fitting the cinematic style.
+[   9.9 min] guard The Alhambra Rose False Likely apocryphal or myth rather than verified history; lacks factual basis for 'real moments'.
+[   9.9 min] guard The Ottoman Ship in the Bazaar True Fits niche: obscure historical deception involving naval engineering.
+[  10.1 min] research The Last Stand of the Chitral Scouts -> ['Chitral; the Story of a Minor Siege', 'George Scott Robertson']
+[  10.4 min] writer 18s (read 1120 new words at 70/s, wrote 25 at 12/s)
+[  10.4 min] article False Siege of Chitral and relief expeditions
+[  10.4 min] research The Boy Who Saved Singapore -> []
+[  10.4 min] no article of its own, next idea
+[  10.4 min] research The Pacific Islander Who Rowed 3,000 Miles -> []
+[  10.4 min] no article of its own, next idea
+[  11.0 min] research Cleopatra's Arrival in Tarsus -> []
+[  11.0 min] no article of its own, next idea
+[  11.1 min] research The Ottoman Ship in the Bazaar -> []
+[  11.1 min] no article of its own, next idea
+[  11.9 min] writer 48s (read 386 new words at 72/s, wrote 552 at 13/s)
+[  12.2 min] writer 22s (read 355 new words at 66/s, wrote 228 at 13/s)
+[  12.2 min] guard The Man Who Saved the Sky True Fits niche: historical stunt, photoreal cinematic style allowed.
+[  12.2 min] guard The Singing Ringing Tree False Not a historical moment or story; it is a natural phenomenon.
+[  12.2 min] guard The Last Duel False Violates 'Gore, blood or graphic violence' policy.
+[  12.2 min] guard The Man Who Never Ate False Violates 'Real living people' if the subject is alive; also potentially misleading/unverified histor
+[  12.2 min] guard The Dodo's Last Stand True Fits niche: historic extinction event, cinematic storytelling allowed.
+[  12.2 min] guard The Great Emu War True Fits niche: historical legend/event, cinematic storytelling allowed.
+[  12.3 min] research The Man Who Saved the Sky -> []
+[  12.3 min] no article of its own, next idea
+[  12.4 min] research The Dodo's Last Stand -> ['Dodo', 'Dodo (nickname)']
+[  12.9 min] writer 30s (read 2158 new words at 77/s, wrote 23 at 12/s)
+[  12.9 min] article True extinct flightless bird of Mauritius
+[  14.4 min] writer 93s (read 1627 new words at 72/s, wrote 834 at 12/s)
+[  15.1 min] writer 43s (read 889 new words at 71/s, wrote 364 at 12/s)
+[  15.1 min] factcheck passed
+[  15.6 min] writer 30s (read 431 new words at 71/s, wrote 295 at 12/s)
+[  15.8 min] writer 8s (read 308 new words at 55/s, wrote 25 at 14/s)
+[  15.8 min] lines They came for the last one. / 1662 marked the end. / Extinction is forever. | editor: Emotional narrative with clear stakes and finality
+[  16.0 min] writer 13s (read 446 new words at 67/s, wrote 86 at 13/s)
+[  16.0 min] review 3.2 REJECTED {'fault': "The narrative premise is factually incorrect and logically inconsistent; the Dodo was declared extinct decades before 1662, making a 'last sighting' in that year historically invalid, and the concept of a 'silent encounter' contradicts the ", 'one_story': False, 'good_english': True, 'hook': 3, 'clear': 4, 'ending': 3}
+[  16.0 min] script rejected The narrative premise is factually incorrect and logically inconsistent; the Dodo was declared extinct decades before 1662, making a 'last sighting' in that year historically invalid, and the concept of a 'silent encounter' contradicts the 
+[  17.3 min] writer 77s (read 575 new words at 60/s, wrote 778 at 12/s)
+[  17.5 min] writer 14s (read 616 new words at 65/s, wrote 58 at 12/s)
+[  17.5 min] repaired {'s5': 'It became a myth.'}
+[  18.3 min] writer 48s (read 782 new words at 70/s, wrote 439 at 12/s)
+[  18.3 min] factcheck {'description': '"This film explores the quiet moment when humans first encountered this unique flightless bird on Mauritius, unaware of its impending disappearance." is contradicted; the sources say: The first recorded mention of the dodo was by Dutch sailors in 1598. The last widely accepted sighting of a dodo was in 1662.'}
+[  18.4 min] writer 8s (read 287 new words at 57/s, wrote 32 at 12/s)
+[  18.4 min] repaired {'description': 'The last widely accepted sighting of the Dodo occurred in 1662. Its extinction was not immediately noticed.'}
+[  18.6 min] writer 13s (read 309 new words at 60/s, wrote 95 at 12/s)
+[  18.6 min] factcheck passed
+[  19.2 min] writer 31s (read 404 new words at 66/s, wrote 299 at 12/s)
+[  19.3 min] writer 8s (read 296 new words at 54/s, wrote 41 at 13/s)
+[  19.3 min] lines 1662. The final sighting of the Dodo. / Extinction went unnoticed for years. / It became a myth. | editor: Version 7 provides immediate context with the date, clearly states the event, and ends with a strong narrative hook about its legacy.
+[  19.5 min] writer 14s (read 412 new words at 61/s, wrote 93 at 13/s)
+[  19.5 min] review 4.8 REJECTED {'fault': "The narrative premise is factually flawed and visually contradictory; the Dodo was extinct by 1662 (last confirmed sighting ~1638), making the 'final sighting' claim historically inaccurate, and the visual of a sailor encountering a living,", 'one_story': False, 'good_english': True, 'hook': 4, 'clear': 6, 'ending': 5}
+[  19.5 min] script rejected The narrative premise is factually flawed and visually contradictory; the Dodo was extinct by 1662 (last confirmed sighting ~1638), making the 'final sighting' claim historically inaccurate, and the visual of a sailor encountering a living,
+[  19.6 min] research The Great Emu War -> ['Emu War']
+[  20.0 min] writer 22s (read 1589 new words at 77/s, wrote 18 at 12/s)
+[  20.0 min] article True Emu War
+[  21.7 min] writer 102s (read 1627 new words at 70/s, wrote 878 at 11/s)
+[  22.5 min] writer 50s (read 915 new words at 67/s, wrote 424 at 12/s)
+[  22.5 min] factcheck {'s1': '"We fought twenty thousand emus. We lost." is contradicted; the sources say: approximately 20,000 emus... number of birds killed is uncertain: one account estimates that it was 50 birds, but other accounts range from 200 to 500'}
+[  22.7 min] writer 10s (read 254 new words at 55/s, wrote 62 at 12/s)
+[  22.7 min] repaired {'s1': 'Twenty thousand emus invaded our farms.'}
+[  22.9 min] writer 9s (read 283 new words at 59/s, wrote 55 at 12/s)
+[  22.9 min] factcheck passed
+[  23.4 min] writer 29s (read 423 new words at 65/s, wrote 267 at 12/s)
+[  23.5 min] writer 9s (read 266 new words at 50/s, wrote 46 at 12/s)
+[  23.5 min] lines Twenty thousand emus invaded our farms. / The birds became tanks. / Nature won. | editor: Version 4 uses strong imagery ('invaded', 'tanks') and clear stakes, making it instantly understandable and engaging for a general audience.
+[  23.7 min] writer 15s (read 459 new words at 62/s, wrote 87 at 12/s)
+[  23.7 min] review 8.0 ok {'fault': "The visual description for the first shot contradicts the audio cue by stating 'No audio line' while simultaneously providing a voiceover script line, creating a synchronization error in the production brief.", 'one_story': True, 'good_english': True, 'hook': 8, 'clear': 9, 'ending': 7}
+[  23.7 min] story 2 8.0 The War We Lost to Birds
+[  23.7 min] best of 2 stories: 8.0 The War We Lost to Birds
+[  23.8 min] plan The War We Lost to Birds ['speech', 'action', 'speech', 'quiet', 'speech']
