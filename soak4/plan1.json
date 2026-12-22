@@ -1,11 +1,12 @@
 {
  "plan": {
-  "title": "The Emu War: Australia's Humiliating Defeat",
-  "look": "1932 Western Australia, dusty sepia tones, high contrast natural sunlight, 50mm lens, photorealistic archival style, vertical 9:16 framing.",
+  "title": "Boston's Sticky Disaster: The Molasses Flood of 1919",
+  "look": "1919 Boston North End, vertical portrait, 50mm lens, natural overcast daylight, muted brown and grey tones, photorealistic historical recreation",
   "characters": {
    "owl": "a real great horned owl with tall feathered ear tufts, large orange-amber eyes, a grey hooked beak, mottled brown, cream and black feathers, photographed like a wildlife film, no clothes, no spectacles",
-   "soldier_1": "Royal Australian Artillery soldier, male, 30s, clean shaven, wearing standard khaki WWI-era uniform and Brodie helmet, holding a Lewis gun.",
-   "soldier_2": "Royal Australian Artillery soldier, male, 20s, clean shaven, wearing standard khaki uniform, assisting with the weapon."
+   "worker_man": "Boston factory worker, early 20s, light skin, short dark hair, wearing a faded beige cotton work shirt and dark trousers",
+   "pedestrian_woman": "Street pedestrian, 30s, medium skin, dark hair in bun, wearing a long dark wool coat and hat",
+   "rescuer_cadet": "Nautical cadet, 20s, light skin, short brown hair, wearing a navy blue uniform with white collar"
   },
   "shots": [
    {
@@ -15,20 +16,20 @@
      "owl"
     ],
     "seconds": 3.2,
-    "still": "Close-up of the owl perched on a stone ledge, looking directly into the camera, harsh midday sunlight casting sharp shadows on its feathers.",
-    "move": "Static shot, slight focus pull from beak to eyes. Audio: \"The army lost a war against birds.\" line: \"The army lost a war against birds.",
-    "line": "Lewis guns fought two-legged tanks.",
+    "still": "Close-up of the owl perched on a rough stone ledge near Boston Harbor, wind ruffling its feathers, looking directly into the camera with intense orange eyes.",
+    "move": "The owl blinks slowly, head turning slightly toward the lens as it speaks.",
+    "line": "A wave of syrup crushed this city.",
     "show": 2.0
    },
    {
     "name": "s2",
     "kind": "action",
     "characters": [
-     "soldier_1"
+     "worker_man"
     ],
     "seconds": 4.05,
-    "still": "Close-up of soldier_1's eye and the barrel of the Lewis gun, dusty and tense.",
-    "move": "Camera pulls back rapidly from the gun barrel to reveal soldier_1 standing aimlessly in a wide, dusty plain as small, scattered groups of emus run quickly out of range, demonstrating their guerrilla tactics. Audio: \"Heavy machine-gun fire echoes across the wheatbelt.\" line:",
+    "still": "Close-up on the riveted steel side of the massive tank, rivets bursting outward.",
+    "move": "The camera shakes violently as the tank collapses, capturing a long rumble and a thunderclap-like bang.",
     "line": "",
     "show": 4.05,
     "ends_on": "s4"
@@ -40,21 +41,22 @@
      "owl"
     ],
     "seconds": 2.6,
-    "still": "Close-up of the owl on the stone ledge, head tilted slightly, amber eyes intense.",
-    "move": "Static shot. Audio: \"They split into small groups.\" line: \"They split into small groups.",
-    "line": "Birds split and vanished.",
+    "still": "Close-up of the owl on the same stone ledge, head tilted slightly, eyes wide.",
+    "move": "The owl looks straight ahead, calm amidst the chaos.",
+    "line": "It moved faster than a train.",
     "show": 0
    },
    {
     "name": "s4",
     "kind": "quiet",
     "characters": [
-     "soldier_1",
-     "soldier_2"
+     "worker_man",
+     "pedestrian_woman",
+     "rescuer_cadet"
     ],
     "seconds": 2.55,
-    "still": "Wide shot of the dusty Campion district, same location as s2.",
-    "move": "Camera pans slowly across the scene showing soldier_1 and soldier_2 standing defeated with their Lewis guns, looking on helplessly as thousands of emus graze calmly nearby, ignoring the futile military presence. Audio: \"Silence falls as ammunition runs out.\" line:",
+    "still": "Wide shot of the street in Boston's North End, waist-deep molasses swirling and bubbling around wreckage.",
+    "move": "The camera remains steady as figures struggle to move through the thick syrup.",
     "line": "",
     "show": 1.75
    },
@@ -65,22 +67,22 @@
      "owl"
     ],
     "seconds": 2.3,
-    "still": "Close-up of the owl on the stone ledge, same lighting as s1.",
-    "move": "Static shot. Audio: \"Birds won. History forgot.\" line: \"Birds won. History forgot.",
-    "line": "War ended in dust.",
+    "still": "Close-up of the owl on the stone ledge, looking solemn.",
+    "move": "The owl closes its eyes briefly, then opens them to the camera.",
+    "line": "Sweet poison lingered for decades.",
     "show": 2.2
    }
   ],
-  "description": "In 1932, the Australian Army deployed Lewis guns to cull 20,000 emus destroying crops in Western Australia. The birds' guerrilla tactics rendered the military ineffective, leading to a humiliating withdrawal.",
+  "description": "On January 15, 1919, a massive tank burst in Boston's North End, unleashing a wave of molasses at 35 mph. This film recreates the devastating flood that killed 21 people and changed local history forever.",
   "used_sources": [
    "S1"
   ],
   "tags": [
-   "Emu War",
-   "Australian History",
-   "Funny Historical Events",
-   "Western Australia",
-   "Military Defeat"
+   "Great Molasses Flood",
+   "Boston History",
+   "1919 Disaster",
+   "Historical Events",
+   "Photoreal Film"
   ],
   "connected": true,
   "aspect": "9:16",
@@ -92,20 +94,20 @@
    "voice": "a warm, deep, unhurried British male narrator's voice"
   },
   "idea": {
-   "title": "The Great Emu War Defeat",
-   "logline": "A soldier in Western Australia stands defeated among thousands of emus, holding a broken rifle as the birds calmly walk away, ignoring the military's futile machine-gun fire.",
-   "why_viral": "Absurdist historical fact; unexpected animal victory over human military force.",
+   "title": "The Great Molasses Flood",
+   "logline": "In 1919 Boston, a massive steel tank bursts, releasing a wave of thick brown molasses that engulbs the street.",
+   "why_viral": "Unique and visually striking disaster scene that is bizarre enough to be shareable but grounded in real history.",
    "search_terms": [
-    "Great Emu War"
+    "Great Molasses Flood"
    ],
-   "event": "Emu War"
+   "event": "Great Molasses Flood"
   },
   "score": 7.0
  },
  "sources": [
   {
-   "title": "Emu War",
-   "url": "https://en.wikipedia.org/wiki/Emu_War"
+   "title": "Great Molasses Flood",
+   "url": "https://en.wikipedia.org/wiki/Great_Molasses_Flood"
   }
  ]
 }
