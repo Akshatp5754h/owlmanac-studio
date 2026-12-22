@@ -4,85 +4,146 @@ Mem:              15           1          12           0           2          14
 Swap:              2           0           2
 [   0.0 min] === Owlmanac: video 1
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-[   1.0 min] writer ready: Qwen3.6-35B-A3B-UD-Q2_K_XL.gguf (62s)
-[   2.7 min] writer 100s (read 413 new words at 43/s, wrote 642 at 7/s)
-[   3.5 min] writer 46s (read 395 new words at 37/s, wrote 252 at 7/s)
-[   3.5 min] guard The Lost Legion of China True Fits niche of little-known historical moments and lost civilizations
-[   3.5 min] guard The Silent Star of the Somme True Historical legend from WWI, no modern politics or gore
-[   3.5 min] guard The Girl Who Saved Paris False Factual error: Jeanne Hachette defended Rouen, not Paris
-[   3.5 min] guard The Ice Pilots of the Arctic True Fits niche of historic voyages and human stories in history
-[   3.5 min] guard The Man Who Stole a City True Fits niche of historic legends and lesser-known military moments
-[   3.5 min] guard The Boy King's Final Stand True Fits niche of lost civilizations and historic legends
-[   3.5 min] research The Lost Legion of China -> []
-[   3.5 min] no article of its own, next idea
-[   3.6 min] research The Silent Star of the Somme -> []
-[   3.6 min] no article of its own, next idea
-[   3.6 min] research The Ice Pilots of the Arctic -> []
-[   3.6 min] no article of its own, next idea
-[   3.6 min] research The Man Who Stole a City -> []
-[   3.6 min] no article of its own, next idea
-[   3.7 min] research The Boy King's Final Stand -> []
-[   3.7 min] no article of its own, next idea
-[   5.1 min] writer 86s (read 380 new words at 49/s, wrote 561 at 7/s)
-[   5.9 min] writer 49s (read 372 new words at 43/s, wrote 284 at 7/s)
-[   5.9 min] guard The Dancing Plague of 1518 True Fits niche: historical event, cinematic potential, no modern politics or gore.
-[   5.9 min] guard The Cadaver Synod True Fits niche: obscure historical moment, cinematic, no graphic violence depicted.
-[   5.9 min] guard The Great Emu War False Violates niche: often treated as modern meme/humor rather than serious hidden history; lacks 'lost c
-[   5.9 min] guard The Phantom Time Hypothesis True Fits niche: historical legend/theory, cinematic potential, fits 'historic legends' category.
-[   5.9 min] guard The Year Without a Summer True Fits niche: historical event, cinematic, no modern science claims.
-[   5.9 min] guard The Voynich Manuscript True Fits niche: mysterious artifact, cinematic potential, fits 'lost civilisations' theme.
-[   6.0 min] research The Dancing Plague of 1518 -> ['Dancing plague of 1518', 'Dancing mania']
-[   9.4 min] writer 207s (read 3057 new words at 51/s, wrote 931 at 6/s)
-[  10.3 min] writer 55s (read 2064 new words at 53/s, wrote 110 at 7/s)
-[  10.3 min] repaired {'s3': 'Physicians ordered them dance.', 's5': 'They danced to death.'}
-[  11.6 min] writer 77s (read 744 new words at 47/s, wrote 408 at 7/s)
-[  11.6 min] factcheck {'s2': '"Picture: Extreme close-up of Frau Troffea\'s bare feet on narrow cobblestones, toes curling rhythmically. Camera pulls back and rises slowly from her feet to her" is invented; the sources say: nothing', 's5': '"They danced to death." is contradicted; the sources say: Disagreement exists over whether people ultimately danced to death... There do not appear to be any sources related to the events that make note of any fatalities.'}
-[  12.0 min] writer 26s (read 392 new words at 45/s, wrote 118 at 7/s)
-[  12.0 min] repaired {'s2': 'picture', 's5': 'Deaths remain unknown.'}
-[  12.5 min] writer 25s (read 343 new words at 45/s, wrote 119 at 7/s)
-[  12.5 min] factcheck passed
-[  12.5 min] plan The Plague That Made Them Dance: 1518 ['speech', 'action', 'speech', 'quiet', 'speech']
-[   0.0 min] === Owlmanac: video 1
-Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-[   0.0 min] writer ready: Qwen3.6-35B-A3B-UD-Q2_K_XL.gguf (2s)
-[   1.3 min] writer 77s (read 423 new words at 48/s, wrote 512 at 8/s)
-[   2.0 min] writer 40s (read 354 new words at 45/s, wrote 240 at 8/s)
-[   2.0 min] guard The Ghost Ship of the Andes True Fits niche of lost history and mysterious voyages
-[   2.0 min] guard The Siege of Tlaxcala True Covers little-known historical military moments
-[   2.0 min] guard The Great Flood of the Amazon False Likely fabricated or mythological rather than documented history
-[   2.0 min] guard The Bear Diplomat True Fits niche of historic legends and unusual events
-[   2.0 min] guard The Midnight Mail Run True Fits niche of dramatic historical voyages and legends
-[   2.0 min] guard The First Canadian Ascent False Too generic and lacks the 'hidden' or 'little-known' aspect required
-[   2.0 min] research The Ghost Ship of the Andes -> []
-[   2.0 min] no article of its own, next idea
-[   2.1 min] research The Siege of Tlaxcala -> []
-[   2.1 min] no article of its own, next idea
-[   2.1 min] research The Bear Diplomat -> []
-[   2.1 min] no article of its own, next idea
-[   2.1 min] research The Midnight Mail Run -> []
-[   2.1 min] no article of its own, next idea
-[   3.7 min] writer 92s (read 379 new words at 52/s, wrote 625 at 7/s)
-[   4.2 min] writer 30s (read 402 new words at 46/s, wrote 159 at 7/s)
-[   4.2 min] guard The Tsar's Frozen Gamble True Fits niche of hidden history and legends
-[   4.2 min] guard The Elephant That Saved Singapore True Historical legend fits niche well
-[   4.2 min] guard The Lost Expedition of Franklin True Classic historical mystery fits niche
-[   4.2 min] guard The Mystery of the Voynich True Historical mystery fits niche
-[   4.2 min] guard The Accidental Discovery of Penicillin False Contains modern medical claims and factual error (Scotland not Ethiopia)
-[   4.2 min] guard The Race Across the Alps True Fits niche of historic voyages and legends
-[   4.3 min] research The Tsar's Frozen Gamble -> ['Ekaterina', 'Katya Jones']
-[   7.7 min] writer 204s (read 3040 new words at 53/s, wrote 956 at 7/s)
-[   9.1 min] writer 85s (read 2245 new words at 53/s, wrote 296 at 7/s)
-[   9.1 min] factcheck {'description': '"In the dead of winter, a spy infiltrated the Russian court to save the Romanov dynasty." is invented; the sources say: nothing "Discover how Ekaterina Sedia\'s historical inspiration deceived the Tsar\'s guard and changed history." is contradicted; the sources say: Ekaterina Sedia (born 1970), Russian fantasy author', 's1': '""She fooled the Tsar\'s entire court."" is invented; the sources say: nothing'}
-[   9.4 min] writer 21s (read 327 new words at 44/s, wrote 96 at 7/s)
-[   9.4 min] repaired {'description': 'Ekaterina Sedia is a Russian fantasy author born in 1970. Her work explores imaginative worlds beyond historical fact.', 's1': 'She danced through shadows unseen.'}
-[   9.9 min] writer 25s (read 322 new words at 44/s, wrote 124 at 7/s)
-[   9.9 min] factcheck {'description': '"Her work explores imaginative worlds beyond historical fact." is invented; the sources say: nothing', 's1': '"She danced through shadows unseen." is invented; the sources say: nothing'}
-[  10.2 min] writer 22s (read 251 new words at 41/s, wrote 110 at 7/s)
-[  10.2 min] repaired {'description': 'Ekaterina Sedia is a Russian fantasy author born in 1970. She is known for her work in the fantasy genre.', 's1': 'She moved with silent grace through the shadows.'}
-[  10.6 min] writer 26s (read 329 new words at 44/s, wrote 127 at 7/s)
-[  10.6 min] factcheck {'s1': '"She moved with silent grace through the shadows." is invented; the sources say: nothing'}
-[  10.9 min] writer 15s (read 224 new words at 39/s, wrote 68 at 7/s)
-[  10.9 min] repaired {'s1': 'Ekaterina Sedia writes fantasy novels.'}
-[  11.1 min] writer 15s (read 294 new words at 42/s, wrote 58 at 7/s)
-[  11.1 min] factcheck passed
-[  11.2 min] plan The Spy Who Saved Russia: Catherine's Secret ['speech', 'action', 'speech', 'quiet', 'speech']
+[   0.6 min] writer ready: Qwen3.6-35B-A3B-UD-Q2_K_XL.gguf (38s)
+[   2.5 min] writer 111s (read 429 new words at 25/s, wrote 756 at 8/s)
+[   3.4 min] writer 55s (read 496 new words at 26/s, wrote 290 at 8/s)
+[   3.4 min] guard The Siege of Galata (1422) True Fits niche: historical siege, cinematic potential, no modern politics or gore.
+[   3.4 min] guard The Messenger from Brazil (1695) True Fits niche: lesser-known colonial history, dramatic moment, no prohibited content.
+[   3.4 min] guard The Race Against Time (1392) True Fits niche: significant historical event (Nanboku-chō), cinematic setting, no prohibited content.
+[   3.4 min] guard The Spanish Invention (1504) True Fits niche: historical invention, cinematic workshop scene, no modern science claims.
+[   3.4 min] guard The Animal Rescue (1796) False Historical inaccuracy: Siege of Savannah (1779) was not near the Mississippi delta and did not invol
+[   3.4 min] guard The Caribbean Rescue (1782) True Fits niche: lesser-known battle detail, dramatic rescue, no prohibited content.
+[   3.4 min] research The Siege of Galata (1422) -> ['Siege of Constantinople (1422)', 'Siege of Thessalonica (1422–1430)']
+[   4.3 min] writer 51s (read 1321 new words at 27/s, wrote 21 at 8/s)
+[   4.3 min] article False Siege of Constantinople (1422)
+[   4.4 min] research The Messenger from Brazil (1695) -> []
+[   4.4 min] no article of its own, next idea
+[   4.4 min] research The Race Against Time (1392) -> ['Nanboku-chō period', 'Suwa Yorishige (Nanboku-chō period)']
+[   5.8 min] writer 81s (read 2141 new words at 28/s, wrote 24 at 5/s)
+[   5.8 min] article False Nanboku-chō period historical overview
+[   5.9 min] research The Spanish Invention (1504) -> ['Francisco Coloma y Maceda']
+[   6.9 min] writer 57s (read 1525 new words at 28/s, wrote 29 at 8/s)
+[   6.9 min] article False Francisco Coloma y Maceda, Spanish governor-general of the Philippines
+[   7.0 min] research The Caribbean Rescue (1782) -> ['Battle of Saint Kitts', 'Saint Kitts']
+[   7.9 min] writer 57s (read 1519 new words at 28/s, wrote 22 at 8/s)
+[   7.9 min] article False Battle of Saint Kitts naval engagement
+[  12.2 min] writer 254s (read 387 new words at 28/s, wrote 1833 at 8/s)
+[  13.8 min] writer 101s (read 1606 new words at 27/s, wrote 312 at 7/s)
+[  13.8 min] guard The Day the Caribbean Sky Caught Fire True Fits niche: historical event, photoreal cinematic potential, no modern politics or gore.
+[  13.8 min] guard The Giant Who Never Lived False Confusing and inaccurate description; relies on real people (Barnum, Yañez) and lacks clear historic
+[  13.8 min] guard The Frenchman Who Survived 30 Days Alone False Vague and potentially involves modern politics or real living people if not carefully selected; lack
+[  13.8 min] guard The Coincidence That Stopped a War True Fits niche: historical moment (Civil War), little-known perspective, cinematic potential, no modern 
+[  13.8 min] guard The Accidental Discovery in Tibet False Dunhuang is China, not Tibet/Himalayas; vague and potentially inaccurate geography for the niche.
+[  13.8 min] guard The Lost Expedition of Suleiman the Magnificent True Fits niche: historic legend/mystery, lost civilization context (Ottoman), cinematic potential, no go
+[  13.9 min] research The Day the Caribbean Sky Caught Fire -> []
+[  13.9 min] no article of its own, next idea
+[  14.0 min] research The Coincidence That Stopped a War -> ['Special Order 191', 'Southern Victory']
+[  15.4 min] writer 87s (read 2272 new words at 27/s, wrote 24 at 7/s)
+[  15.4 min] article True Special Order 191 and the Battle of Antietam
+[  18.8 min] writer 202s (read 1627 new words at 26/s, wrote 961 at 7/s)
+[  19.3 min] writer 26s (read 475 new words at 26/s, wrote 58 at 7/s)
+[  19.3 min] repaired {'s5': 'One discovery ended the war.'}
+[  20.7 min] writer 86s (read 757 new words at 24/s, wrote 408 at 7/s)
+[  20.7 min] factcheck {'description': '"This single document revealed the Confederate army\'s divided plans, allowing General McClellan to prepare for battle at Antietam and potentially save Washington" is contradicted; the sources say: Lee divided his army... McClellan... defeated Lee at the Battle of Antietam... historians differ on how much the discovery contributed... concerned about a possible trap (Lee might draw McClellan and', 's1': '"A discarded cigar wrapper changed history forever." is invented; the sources say: nothing', 's5': '"One discovery ended the war." is contradicted; the sources say: McClellan stopped Lee\'s invasion at the subsequent Battle of Antietam... failed to fully exploit the strategic advantage... many military historians believe he failed'}
+[  21.4 min] writer 40s (read 397 new words at 23/s, wrote 172 at 8/s)
+[  21.4 min] repaired {'description': "Union troops found Lee's Special Order 191, enabling McClellan to defeat Lee at Antietam. Historians debate if this discovery determined the battle's outcome.", 's1': "Lee's secret order was lost.", 's5': 'The invasion stopped, war continued.'}
+[  22.1 min] writer 47s (read 324 new words at 24/s, wrote 238 at 7/s)
+[  22.1 min] factcheck passed
+[  23.2 min] writer 65s (read 400 new words at 25/s, wrote 344 at 7/s)
+[  23.5 min] writer 15s (read 217 new words at 20/s, wrote 37 at 8/s)
+[  23.5 min] lines Lee's secret order was lost. / Lee's entire army plan was now exposed. / The invasion stopped, war continued. | editor: Version 3 is concise, uses active voice, avoids ambiguity, and delivers a clear cause-and-effect narrative within the time limit.
+[  24.0 min] writer 28s (read 433 new words at 24/s, wrote 79 at 8/s)
+[  24.0 min] review 3.0 REJECTED {'fault': "The narrative arc is fundamentally flawed for a 10-second format; the voiceover claims the order 'saved Washington' and 'stopped the invasion,' but the visual and textual evidence points to Antietam, which was a tactical draw that prevented", 'one_story': False, 'good_english': True, 'hook': 3, 'clear': 4, 'ending': 2}
+[  24.0 min] script rejected The narrative arc is fundamentally flawed for a 10-second format; the voiceover claims the order 'saved Washington' and 'stopped the invasion,' but the visual and textual evidence points to Antietam, which was a tactical draw that prevented
+[  26.5 min] writer 152s (read 575 new words at 23/s, wrote 871 at 7/s)
+[  27.9 min] writer 87s (read 771 new words at 24/s, wrote 386 at 7/s)
+[  27.9 min] factcheck passed
+[  29.0 min] writer 63s (read 427 new words at 25/s, wrote 324 at 7/s)
+[  29.3 min] writer 18s (read 299 new words at 23/s, wrote 41 at 8/s)
+[  29.3 min] lines This single paper changed the war. / Discarded, then decisive. / Antietam's tide shifted. | editor: Version 2 is concise, dramatic, and instantly understandable without prior knowledge. It uses strong verbs and avoids specific names that confuse new viewers. '
+[  29.8 min] writer 29s (read 460 new words at 25/s, wrote 68 at 7/s)
+[  29.8 min] review 5.8 REJECTED {'fault': 'The owl storyteller is mentioned in the prompt but completely absent from the script and visual directions, creating a disconnect between the intended narrative device and the actual content.', 'one_story': True, 'good_english': True, 'hook': 6, 'clear': 7, 'ending': 4}
+[  29.8 min] script rejected The owl storyteller is mentioned in the prompt but completely absent from the script and visual directions, creating a disconnect between the intended narrative device and the actual content.
+[  29.8 min] research The Lost Expedition of Suleiman the Magnificent -> []
+[  29.8 min] no article of its own, next idea
+[  31.5 min] writer 105s (read 438 new words at 25/s, wrote 662 at 8/s)
+[  32.4 min] writer 52s (read 464 new words at 24/s, wrote 255 at 8/s)
+[  32.4 min] guard The Elephant That Broke The Siege True Fits niche of historical events and engineering failures.
+[  32.4 min] guard The Tiger Who Learned To Swim False Focuses on animal behavior rather than human history or civilizations.
+[  32.4 min] guard The King Who Ruled From A Pillow True Fits niche of historic legends and political consequences.
+[  32.4 min] guard The Siege That Lasted 10 Years False Historically inaccurate; the siege of Rome did not last 10 years in 535 AD.
+[  32.4 min] guard The Egyptian Mystery Of The Lost City True Fits niche of lost civilizations and archaeological discoveries.
+[  32.4 min] guard The Caribbean Invention That Changed The World False Attributing invention to a specific slave without historical record is likely fabricated.
+[  32.4 min] research The Elephant That Broke The Siege -> []
+[  32.4 min] no article of its own, next idea
+[  32.5 min] research The King Who Ruled From A Pillow -> ['John II of Portugal', 'John IV of Portugal']
+[  33.9 min] writer 82s (read 2115 new words at 27/s, wrote 19 at 7/s)
+[  33.9 min] article False John II of Portugal
+[  33.9 min] research The Egyptian Mystery Of The Lost City -> ['Heracleion', 'Canopus, Egypt']
+[  35.3 min] writer 81s (read 2096 new words at 27/s, wrote 29 at 7/s)
+[  35.3 min] article False Ancient Egyptian port city of Heracleion and its submersion
+[  36.9 min] writer 100s (read 385 new words at 27/s, wrote 636 at 7/s)
+[  37.8 min] writer 49s (read 417 new words at 25/s, wrote 238 at 7/s)
+[  37.8 min] guard The Great Emu War True Fits niche of little-known historical moments
+[  37.8 min] guard The Siege of Osaka's Ghosts True Fits niche of historic legends and lost civilisations
+[  37.8 min] guard The Ghost Ship of Spitsbergen True Fits niche of real historical voyages and mysteries
+[  37.8 min] guard The Dog Who Saved France True Fits niche of real historical moments from world history
+[  37.8 min] guard The Mystery of the Mary Celeste True Fits niche of historic legends and mysteries
+[  37.8 min] guard The Tsunami of 1970 Okushima False Violates rule against science or medical claims about today
+[  37.8 min] research The Great Emu War -> ['Emu War']
+[  38.9 min] writer 63s (read 1601 new words at 27/s, wrote 19 at 7/s)
+[  38.9 min] article True Great Emu War
+[  41.9 min] writer 180s (read 1627 new words at 26/s, wrote 785 at 7/s)
+[  43.3 min] writer 86s (read 894 new words at 26/s, wrote 368 at 7/s)
+[  43.3 min] factcheck passed
+[  44.3 min] writer 60s (read 428 new words at 25/s, wrote 297 at 7/s)
+[  44.6 min] writer 19s (read 309 new words at 22/s, wrote 37 at 8/s)
+[  44.6 min] lines The army fought birds, and lost badly. / They moved like tanks across the plains. / Nature won the emu war. | editor: Version 2 offers the highest stakes, clearest narrative arc, and strongest punchline in 7 seconds.
+[  45.1 min] writer 28s (read 455 new words at 24/s, wrote 65 at 7/s)
+[  45.1 min] review 5.8 REJECTED {'fault': 'The visual description of the owl storyteller is completely absent from the shot list, creating a disconnect between the intended narrative device and the actual footage.', 'one_story': True, 'good_english': True, 'hook': 6, 'clear': 7, 'ending': 4}
+[  45.1 min] script rejected The visual description of the owl storyteller is completely absent from the shot list, creating a disconnect between the intended narrative device and the actual footage.
+[  48.2 min] writer 185s (read 555 new words at 24/s, wrote 1067 at 7/s)
+[  49.7 min] writer 89s (read 934 new words at 25/s, wrote 353 at 7/s)
+[  49.7 min] factcheck {'s1': '"They said we could kill them all." is invented; the sources say: nothing'}
+[  50.3 min] writer 35s (read 601 new words at 23/s, wrote 58 at 6/s)
+[  50.3 min] repaired {'s1': 'Soldiers marched to cull the birds.'}
+[  50.8 min] writer 34s (read 588 new words at 23/s, wrote 48 at 5/s)
+[  50.8 min] factcheck passed
+[  52.1 min] writer 74s (read 687 new words at 24/s, wrote 300 at 7/s)
+[  52.3 min] writer 17s (read 287 new words at 20/s, wrote 19 at 7/s)
+[  52.3 min] lines Soldiers marched to cull the birds. / But emus were too fast. / We lost to birds. | editor: clear narrative arc with punchy irony
+[  53.0 min] writer 37s (read 493 new words at 24/s, wrote 90 at 6/s)
+[  53.0 min] review 3.0 REJECTED {'fault': "The narrative structure is fundamentally broken for a 10-second format; the voiceover claims 'We lost to birds' as the final line, but the visual sequence ends with an emu ignoring the threat, failing to visually depict the actual defeat or", 'one_story': False, 'good_english': True, 'hook': 3, 'clear': 4, 'ending': 2}
+[  53.0 min] script rejected The narrative structure is fundamentally broken for a 10-second format; the voiceover claims 'We lost to birds' as the final line, but the visual sequence ends with an emu ignoring the threat, failing to visually depict the actual defeat or
+[  53.0 min] research The Siege of Osaka's Ghosts -> ['Siege of Osaka', 'Toyotomi Hideyori']
+[  54.7 min] writer 98s (read 2291 new words at 24/s, wrote 19 at 5/s)
+[  54.7 min] article True Siege of Osaka
+[  58.0 min] writer 198s (read 1627 new words at 22/s, wrote 708 at 6/s)
+[  58.6 min] writer 37s (read 612 new words at 22/s, wrote 55 at 6/s)
+[  58.6 min] repaired {'s5': 'Ieyasu saw treason in bells.'}
+[  60.5 min] writer 117s (read 760 new words at 22/s, wrote 462 at 6/s)
+[  60.5 min] factcheck {'description': '"The Siege of Osaka began not with a sword, but with a bell." is contradicted; the sources say: This last incident led to the beginning of the siege of Osaka.', 's1': '"A bell cursed the Shogun with peace." is contradicted; the sources say: inscriptions that read \'May the nation be at peace\' (国家安康, kokka ankō)'}
+[  61.2 min] writer 39s (read 343 new words at 20/s, wrote 126 at 6/s)
+[  61.2 min] repaired {'description': 'Tensions escalated after Yodo-dono banished Katagiri Katsumoto and refused to send hostages to Edo. This final diplomatic breakdown triggered the siege of Osaka.', 's1': 'Inscriptions wishing for peace became a deadly curse.'}
+[  62.1 min] writer 57s (read 363 new words at 21/s, wrote 214 at 5/s)
+[  62.1 min] factcheck passed
+[  63.4 min] writer 73s (read 414 new words at 22/s, wrote 309 at 6/s)
+[  63.7 min] writer 23s (read 309 new words at 19/s, wrote 27 at 4/s)
+[  63.7 min] lines Inscriptions wishing peace meant treason / Ieyasu saw a deadly curse / Nobody was ever found | editor: Clear cause-and-effect, high stakes, strong mystery ending
+[  64.7 min] writer 55s (read 335 new words at 20/s, wrote 205 at 5/s)
+[  64.7 min] factcheck {'s5': '"Nobody was ever found" is invented; the sources say: nothing'}
+[  65.1 min] writer 26s (read 287 new words at 17/s, wrote 48 at 5/s)
+[  65.1 min] lines Inscriptions wishing for peace became a deadly curse. / But the words were a dangerous curse. / Ieyasu saw treason in bells. | editor: Version 3 uniquely identifies the specific artifact (the bell) and its ironic function (peace vs curse) in the first line, creating immediate intrigue. It is id
+[  65.8 min] writer 40s (read 403 new words at 19/s, wrote 87 at 5/s)
+[  65.8 min] review 5.2 REJECTED {'fault': "The narrative claims the bell's inscriptions were a 'deadly curse' that Ieyasu interpreted as treason, but historically the 'bell incident' involved casting bells to make cannons; the video shows a monk striking a bell for peace, creating a", 'one_story': False, 'good_english': True, 'hook': 6, 'clear': 4, 'ending': 5}
+[  65.8 min] script rejected The narrative claims the bell's inscriptions were a 'deadly curse' that Ieyasu interpreted as treason, but historically the 'bell incident' involved casting bells to make cannons; the video shows a monk striking a bell for peace, creating a
+[  69.8 min] writer 246s (read 1347 new words at 21/s, wrote 931 at 5/s)
+[  71.7 min] writer 109s (read 558 new words at 19/s, wrote 397 at 5/s)
+[  71.7 min] factcheck {'description': '"In 1614, Toyotomi Hideyori\'s clan cast a great bronze bell with inscriptions that Tokugawa Ieyasu interpreted as a curse against him." is contradicted; the sources say: the head of the clan sponsored the rebuilding of Hōkō-ji... These temple renovations included the casting of a great bronze bell, with inscriptions that read \'May the nation be at peace\'... The shogun'}
+[  72.1 min] writer 28s (read 287 new words at 17/s, wrote 51 at 5/s)
+[  72.1 min] repaired {'description': "The Tokugawa shogunate interpreted inscriptions on Hōkō-ji Temple's bronze bell as a curse against Ieyasu. This tension sparked the Siege of Osaka, ending Toyotomi opposition."}
+[  72.9 min] writer 48s (read 320 new words at 19/s, wrote 142 at 5/s)
+[  72.9 min] factcheck passed
+[  74.2 min] writer 77s (read 412 new words at 21/s, wrote 300 at 5/s)
+[  74.5 min] writer 19s (read 181 new words at 13/s, wrote 30 at 6/s)
+[  74.5 min] lines A bell cast peace, but hid treason. / Ieyasu saw his name shattered. / The last war ended. | editor: Version 2 connects cause and effect clearly with strong imagery while remaining concise and grammatically sound.
