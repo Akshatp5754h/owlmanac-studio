@@ -24,6 +24,13 @@ def one_video(slug, ch, state, dry):
     cfg, takes = film.make(plan, key, ch.get("prefix", "owlmanac"), work)
     chosen = pick.best_takes(cfg, takes)
     missing = [s["name"] for s in cfg["shots"] if s["name"] not in chosen]
+    if missing:                                              # one retake round for failed shots only, before giving up
+        log("retake", missing)
+        try:
+            more = film.retake(cfg, missing, key, ch.get("prefix", "owlmanac"), work)
+            got = pick.best_takes(dict(cfg, shots=[s for s in cfg["shots"] if s["name"] in missing]), more)
+            chosen.update(got); missing = [m for m in missing if m not in got]
+        except Exception as e: log("retake failed", e)
     if missing:                                              # quality gate: never publish a broken shot
         log("QUALITY GATE: no good take for", missing, "- video dropped"); history.append({"title": plan["title"], "status": "dropped", "key": key}); return False
     raw = finish.edit(cfg, chosen, work, ch.get("length_s", 10))

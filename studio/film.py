@@ -1,6 +1,6 @@
 """GPU part: stills (FLUX.2 klein) -> automatic still choice (CPU) -> filming in parallel:
 speech/quiet shots with LTX-2.5 (picture + sound), action shots with Wan 2.2 (picture only)."""
-import random, pathlib
+import random, pathlib, re
 from . import ROOT, log, save_json
 from . import kaggle
 from .pick import best_still
@@ -11,13 +11,30 @@ TAKES = 3
 def _frames_ltx(sec): return max(25, min(97, round(sec * 24 / 8) * 8 + 1))      # 8k+1 at 24 fps
 def _frames_wan(sec): return max(33, min(81, round(sec * 16 / 4) * 4 + 1))      # 4k+1 at 16 fps
 
+def ltx_move(s):
+    """LTX prompt in the order that worked by hand: picture (with the spoken words and lip movement), SAME, then Audio last.
+    The Audio part must end the prompt: LTX speaks text that follows the line (run #4 said 'Every face stays exactly the same person')."""
+    mv = s["move"]; i = mv.find("Audio:")
+    pic, audio = (mv[:i], mv[i + 6:]) if i >= 0 else (mv, "")
+    pic, audio = pic.strip(), audio.strip(" .")
+    line = (s.get("line") or "").strip().strip('"')
+    if s["kind"] == "speech" and line:
+        if f'"{line}"'.lower() not in pic.lower():
+            pic += f' Right at the start the speaker says aloud: "{line}"'
+        pic += " Clear natural lip movement for each word, then the mouth closes."
+        audio = re.sub(r'"[^"]*"', "", audio).strip(" .,;:")      # the words live in the picture part only
+        audio = f"{audio + '. ' if audio else ''}The clear spoken voice, nothing else spoken. No music."
+    else:
+        audio = f"{audio + '. ' if audio else ''}No speech, no music."
+    return f"{pic} {SAME} Audio: {audio}"
+
 def scene(plan, key, prefix):
     look = plan["look"] + ", photorealistic live-action film still, natural skin texture, subtle film grain, realistic, not an illustration, not CGI"
     refs = {c: f"Neutral character portrait, head and shoulders, facing camera, plain dark backdrop, soft key light. {d}. Photorealistic, natural skin texture, 85mm lens."
             for c, d in plan["characters"].items()}
     shots = []
     for s in plan["shots"]:
-        mv = s["move"] if s["kind"] == "action" else f"{s['move']} {SAME}"
+        mv = s["move"] if s["kind"] == "action" else ltx_move(s)
         shots.append({"name": s["name"], "kind": s["kind"], "refs": s.get("characters", []), "seed": random.randint(1, 10**6),
                       "frames": _frames_ltx(s["seconds"]), "wan_frames": _frames_wan(s["seconds"]), "steps": 4,
                       "still": f"{s['still']} {look}", "move": mv, "line": s.get("line", ""), "seconds": s["seconds"]})
@@ -32,21 +49,30 @@ def make(plan, key, prefix, work):
     if not any("still_" in f.name for f in files): raise RuntimeError(f"no stills ({st})")
     for s in cfg["shots"]:
         cfg["pick"][s["name"]] = best_still(work / "stills", s["name"], s["refs"])
-    talk = [s for s in cfg["shots"] if s["kind"] != "action"]; act = [s for s in cfg["shots"] if s["kind"] == "action"]
+    save_json(work / "scene.json", cfg)
+    return cfg, shoot(cfg, cfg["shots"], key, prefix, work)
+
+def shoot(cfg, shots, key, prefix, work, tag=""):
+    """Films the given shots (LTX for speech/quiet, Wan for action) in parallel; tag makes a separate retake run."""
+    work = pathlib.Path(work); runkey = key + tag; src = [f"{kaggle.USER}/{prefix}-stills-{key}"]
+    talk = [s for s in shots if s["kind"] != "action"]; act = [s for s in shots if s["kind"] == "action"]
     jobs = []
-    if talk:
-        c = dict(cfg, shots=talk, pick={s["name"]: cfg["pick"][s["name"]] for s in talk}); save_json(work / "ltx.json", c)
-        if kaggle.push("perform.py", work / "ltx.json"): jobs.append(f"{prefix}-perform-{key}")
-    if act:
-        c = dict(cfg, shots=act, pick={s["name"]: cfg["pick"][s["name"]] for s in act}); save_json(work / "wan.json", c)
-        if kaggle.push("perform_wan.py", work / "wan.json"): jobs.append(f"{prefix}-wan-{key}")
+    for group, script, name, slug in ((talk, "perform.py", "ltx", "perform"), (act, "perform_wan.py", "wan", "wan")):
+        if not group: continue
+        c = dict(cfg, key=runkey, stills_from=src, shots=group, pick={s["name"]: cfg["pick"][s["name"]] for s in group})
+        save_json(work / f"{name}{tag}.json", c)
+        if kaggle.push(script, work / f"{name}{tag}.json"): jobs.append(f"{prefix}-{slug}-{runkey}")
     if len(jobs) < (bool(talk) + bool(act)): raise RuntimeError("filming push failed (GPU quota?)")
     kaggle.wait(jobs, limit_min=240)
     takes = {}
     for j in jobs:
-        files, text = kaggle.fetch(j, work / "takes")
+        files, text = kaggle.fetch(j, work / f"takes{tag}")
         for f in files:
             if f.suffix == ".mp4" and "_t" in f.stem:
                 takes.setdefault(f.stem.split("_t")[0], []).append(f)
-    save_json(work / "scene.json", cfg)
-    log("takes", {k: len(v) for k, v in takes.items()}); return cfg, takes
+    log("takes", {k: len(v) for k, v in takes.items()}); return takes
+
+def retake(cfg, names, key, prefix, work):
+    """One more round for shots that failed the gate: new seeds, same stills."""
+    shots = [dict(s, seed=random.randint(1, 10**6)) for s in cfg["shots"] if s["name"] in names]
+    return shoot(cfg, shots, key, prefix, work, tag="r")
