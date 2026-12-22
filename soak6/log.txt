@@ -1,0 +1,87 @@
+4
+               total        used        free      shared  buff/cache   available
+Mem:              15           1          12           0           2          14
+Swap:              2           0           2
+[   0.0 min] === Owlmanac: video 1
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[   0.6 min] writer ready: Qwen3.6-35B-A3B-UD-Q2_K_XL.gguf (37s)
+[   2.5 min] writer 110s (read 345 new words at 24/s, wrote 774 at 8/s)
+[   3.2 min] writer 46s (read 433 new words at 26/s, wrote 245 at 8/s)
+[   3.2 min] guard The Singing Ringing Tree True Fits niche of little-known historical moments and legends
+[   3.2 min] guard The Dancing Plague of 1518 True Fits niche of historic mysteries and strange events
+[   3.2 min] guard The Cadaver Synod True Fits niche of bizarre historical events and political intrigue
+[   3.2 min] guard The Great Emu War False Too comedic/meme-focused, lacks serious cinematic tone for hidden history
+[   3.2 min] guard The Phantom Time Hypothesis False Conspiracy theory rather than established historical fact or legend
+[   3.2 min] guard The Year Without a Summer True Fits niche of historic natural disasters and their societal impact
+[   3.2 min] guard The Voynich Manuscript True Fits niche of lost knowledge and mysterious artifacts
+[   3.2 min] guard The Teenage Robot Found in a Cave False Violates 'Real living people' constraint if interpreted as modern discovery involving current indivi
+[   3.3 min] research The Singing Ringing Tree -> ['The Singing Ringing Tree', 'Singing Ringing Tree (sculpture)']
+[   6.9 min] writer 215s (read 2747 new words at 28/s, wrote 857 at 7/s)
+[   6.9 min] script rejected the line of s5 has 7 words, it needs 2 to 5
+[   9.6 min] writer 164s (read 543 new words at 25/s, wrote 1056 at 7/s)
+[  11.1 min] writer 85s (read 2031 new words at 29/s, wrote 110 at 8/s)
+[  11.1 min] factcheck False ["The film title 'The Punished Princess: A German Fairy Tale' contradicts the source which states the film is titled 'The Singing Ringing Tree'.", "The narration statement 'She rejected pearls for a singing tree' contradicts the source which states she spurned the pearls and demanded the singing, ringing tree (implying she did not accept it initially but rather made a demand that led to a bargain, and the"]
+[  11.1 min] script rejected ["The film title 'The Punished Princess: A German Fairy Tale' contradicts the source which states the film is titled 'The Singing Ringing Tree'.", "The narration statement 'She rejected pearls for a singing tree' contradicts the source which states she spurned the pearls and demanded the singing, ringing tree (implying she did not accept it initially but rather made a demand that led to a bargain, and the"]
+[  14.9 min] writer 232s (read 2802 new words at 28/s, wrote 966 at 7/s)
+[  16.5 min] writer 92s (read 1993 new words at 29/s, wrote 160 at 7/s)
+[  16.5 min] factcheck False ["The film title 'The Princess Who Demanded a Singing Tree' is not supported by the source, which identifies the film as 'The Singing Ringing Tree'.", "The description states it is a '1957 DEFA fairy tale', but the source specifies it is an East German film from studio DEFA, directed by Francesco Stefani, and while dated 1957, the source does not refer to it as a 'fairy tale' in the title or primary genre tag", "The narration 'Beauty fades, but kindness remains' is a thematic interpretation not explicitly stated in the source text, which describes the transformation of her appearance due to ugliness and subsequent restoration through helping animals."]
+[  16.5 min] script rejected ["The film title 'The Princess Who Demanded a Singing Tree' is not supported by the source, which identifies the film as 'The Singing Ringing Tree'.", "The description states it is a '1957 DEFA fairy tale', but the source specifies it is an East German film from studio DEFA, directed by Francesco Stefani, and while dated 1957, the source does not refer to it as a 'fairy tale' in the title or primary genre tag", "The narration 'Beauty fades, but kindness remains' is a thematic interpretation not explicitly stated in the source text, which describes the transformation of her appearance due to ug
+[  16.6 min] research The Dancing Plague of 1518 -> ['Dancing plague of 1518', 'Dancing mania']
+[  20.2 min] writer 219s (read 2652 new words at 28/s, wrote 888 at 7/s)
+[  20.2 min] script rejected the line of s3 has 9 words, it needs 3 to 7
+[  22.4 min] writer 133s (read 543 new words at 24/s, wrote 799 at 7/s)
+[  22.4 min] script rejected the line of s5 has 6 words, it needs 2 to 5
+[  24.7 min] writer 135s (read 516 new words at 26/s, wrote 836 at 7/s)
+[  26.0 min] writer 77s (read 1843 new words at 28/s, wrote 81 at 8/s)
+[  26.0 min] factcheck False ["The narration states 'She danced until death claimed her soul', implying Frau Troffea died. The sources state she danced for a week, stopped to sleep, and then continued; there is no record of her death, only that the total number of deaths in the plague is 'h"]
+[  26.0 min] script rejected ["The narration states 'She danced until death claimed her soul', implying Frau Troffea died. The sources state she danced for a week, stopped to sleep, and then continued; there is no record of her death, only that the total number of deaths in the plague is 'h"]
+[  26.0 min] wiki search failed en.wikipedia.org KeyError('query')
+[  26.0 min] research The Cadaver Synod -> []
+[  26.0 min] no source, next idea
+[  26.1 min] research The Year Without a Summer -> ['Year Without a Summer', 'American Murder Song']
+[  29.9 min] writer 225s (read 2679 new words at 27/s, wrote 908 at 7/s)
+[  31.3 min] writer 84s (read 1931 new words at 28/s, wrote 94 at 7/s)
+[  31.3 min] factcheck False ["The description states 'In 1816, the eruption of Mount Tambora created a volcanic winter'. The sources clarify that the eruption occurred in April 1815, not 1816. The year 1816 is known as the 'Year Without a Summer' because it was the period when the climatic"]
+[  31.3 min] script rejected ["The description states 'In 1816, the eruption of Mount Tambora created a volcanic winter'. The sources clarify that the eruption occurred in April 1815, not 1816. The year 1816 is known as the 'Year Without a Summer' because it was the period when the climatic"]
+[   0.0 min] === Owlmanac: video 1
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[   0.1 min] writer ready: Qwen3.6-35B-A3B-UD-Q2_K_XL.gguf (4s)
+[   1.7 min] writer 100s (read 345 new words at 25/s, wrote 710 at 8/s)
+[   2.5 min] writer 45s (read 443 new words at 25/s, wrote 233 at 8/s)
+[   2.5 min] guard The Dancing Plague of 1518 True Fits niche of little-known historical events
+[   2.5 min] guard The Year Without a Summer True Fits niche of historic weather anomalies
+[   2.5 min] guard The Emu War False Violates rule against copying existing films or characters (Emu War is a meme/copied concept)
+[   2.5 min] guard The Great Stink True Fits niche of historic urban events
+[   2.5 min] guard Tarrare True Fits niche of strange historical figures
+[   2.5 min] guard The Boston Molasses Flood True Fits niche of unique historical accidents
+[   2.5 min] guard The Tangshan Earthquake False Violates rule against news/current events or modern politics (1976 is too recent and sensitive)
+[   2.5 min] guard The Bronze Age Collapse True Fits niche of lost civilisations
+[   2.6 min] research The Dancing Plague of 1518 -> ['Dancing plague of 1518', 'Dancing mania']
+[   6.3 min] writer 220s (read 2700 new words at 27/s, wrote 889 at 7/s)
+[   6.3 min] script rejected s4 must show the same people as s2, because the camera travels from s2 to s4 without a cut
+[   9.0 min] writer 163s (read 550 new words at 25/s, wrote 1030 at 7/s)
+[  10.3 min] writer 77s (read 1945 new words at 29/s, wrote 67 at 8/s)
+[  10.3 min] factcheck False ["The film description states the epidemic ended due to exhaustion ('exploring the mystery... and the exhaustion that ended it'). The sources state the outbreak subsided in September and ceased when dancers were led to a mountaintop chapel for prayer/absolution,"]
+[  10.3 min] script rejected ["The film description states the epidemic ended due to exhaustion ('exploring the mystery... and the exhaustion that ended it'). The sources state the outbreak subsided in September and ceased when dancers were led to a mountaintop chapel for prayer/absolution,"]
+[  12.7 min] writer 147s (read 1288 new words at 26/s, wrote 727 at 7/s)
+[  12.7 min] script rejected the line of s5 has 6 words, it needs 2 to 5
+[  12.8 min] research The Year Without a Summer -> ['Year Without a Summer', 'American Murder Song']
+[  16.4 min] writer 214s (read 2681 new words at 28/s, wrote 853 at 7/s)
+[  16.4 min] script rejected s4 must show the same people as s2, because the camera travels from s2 to s4 without a cut
+[  18.5 min] writer 128s (read 550 new words at 25/s, wrote 771 at 7/s)
+[  19.8 min] writer 76s (read 1856 new words at 28/s, wrote 75 at 8/s)
+[  19.8 min] factcheck False ["The description mentions 'The Owlmanac reveals this lost chapter of the Year Without a Summer.' The sources do not mention an 'Owlmanac' or any such entity; this appears to be an invented fact or reference not supported by the provided text."]
+[  19.8 min] script rejected ["The description mentions 'The Owlmanac reveals this lost chapter of the Year Without a Summer.' The sources do not mention an 'Owlmanac' or any such entity; this appears to be an invented fact or reference not supported by the provided text."]
+[  22.6 min] writer 173s (read 1404 new words at 27/s, wrote 864 at 7/s)
+[  22.6 min] script rejected the line of s5 has 6 words, it needs 2 to 5
+[  22.7 min] wiki search failed en.wikisource.org KeyError('query')
+[  22.7 min] research The Great Stink -> ['Great Stink', 'Gilmore Girls season 7']
+[  26.1 min] writer 205s (read 2663 new words at 27/s, wrote 766 at 7/s)
+[  26.1 min] script rejected the line of s5 has 6 words, it needs 2 to 5
+[  28.3 min] writer 127s (read 543 new words at 25/s, wrote 748 at 7/s)
+[  29.6 min] writer 77s (read 1846 new words at 28/s, wrote 73 at 7/s)
+[  29.6 min] factcheck False ["The description states the Great Stink 'forced the creation of Joseph Bazalgette's sewer system'. The sources state that authorities had been considering possible solutions for several years and accepted Bazalgette's proposal, meaning the system was not solely"]
+[  29.6 min] script rejected ["The description states the Great Stink 'forced the creation of Joseph Bazalgette's sewer system'. The sources state that authorities had been considering possible solutions for several years and accepted Bazalgette's proposal, meaning the system was not solely"]
+[  32.3 min] writer 165s (read 1394 new words at 26/s, wrote 777 at 7/s)
+[  32.3 min] script rejected the line of s5 has 6 words, it needs 2 to 5
+[  32.4 min] research Tarrare -> ['Tarrare']
