@@ -74,7 +74,7 @@ class G(dict):
             if isinstance(kind, list) or kind in ('INT', 'FLOAT', 'STRING', 'BOOLEAN', 'COMBO', 'COMFY_DYNAMICCOMBO_V3'): ins[n] = w.pop(0)
         i = str(len(self) + 1); self[i] = {'class_type': cls, 'inputs': ins}; return i
 def shot_graph(s, img, seed, tag, width=1280, height=704):
-    g = G(); L = lambda i, k=0: [i, k]
+    g = G(); L = lambda i, k=0: [i, k]; width, height = s.get('ltx_size', (width, height))
     te = g.add('CLIPLoader', 'te.safetensors', 'ltxv'); vv = g.add('VAELoader', 'vvae.safetensors'); av = g.add('VAELoader', 'avae.safetensors'); unet = g.add('UnetLoaderGGUF', 'ltx.gguf')
     pos = g.add('CLIPTextEncode', clip=L(te), text=s['move']); neg = g.add('CLIPTextEncode', clip=L(te), text='video game, cartoon, illustration, plastic skin, distorted hands, morphing face, subtitles, text, watermark')
     con = g.add('LTXVConditioning', positive=L(pos), negative=L(neg), frame_rate=24.0)

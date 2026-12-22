@@ -20,7 +20,9 @@ def to24(src, dst):
     """Wan makes 16 fps: motion-compensated interpolation to 24 fps (ffmpeg, CPU)."""
     run(["-i", str(src), "-vf", "minterpolate=fps=24:mi_mode=mci:mc_mode=aobmc:vsbmc=1", "-c:v", "libx264", "-crf", "14", "-pix_fmt", "yuv420p", str(dst)])
 
-def upscale(src, dst, out_h=1080):
+def out_size(cfg): return (1080, 1920) if cfg.get("aspect") == "9:16" else (1920, 1080)
+
+def upscale(src, dst, ow=1920, out_h=1080):
     """Real-ESRGAN realesr-general-x4v3 (BSD-3) on CPU, frame by frame, streamed through ffmpeg. No sound in the output."""
     global _model
     import torch, urllib.request
@@ -31,8 +33,8 @@ def upscale(src, dst, out_h=1080):
         _model = ModelLoader().load_from_file(str(p)).model.eval(); torch.set_num_threads(max(1, __import__("os").cpu_count()))
     info = subprocess.run([FF, "-i", str(src)], capture_output=True, text=True).stderr
     import re; W0, H0 = map(int, re.search(r", (\d{3,4})x(\d{3,4})", info).groups())
-    ow = round(out_h * 16 / 9 / 2) * 2                       # every clip exactly 16:9 so LTX and Wan shots join
-    sw = max(ow, round(W0 * out_h / H0)); x0 = (sw - ow) // 2  # scale to cover, then centre-crop
+    k = max(ow / W0, out_h / H0); sw, sh = max(ow, round(W0 * k)), max(out_h, round(H0 * k))   # scale to cover without stretching,
+    x0, y0 = (sw - ow) // 2, (sh - out_h) // 2               # then centre-crop, so LTX and Wan shots join
     rd = subprocess.Popen([FF, "-v", "error", "-i", str(src), "-f", "rawvideo", "-pix_fmt", "rgb24", "-"], stdout=subprocess.PIPE)
     wr = subprocess.Popen([FF, "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{ow}x{out_h}", "-r", "24", "-i", "-",
                            "-c:v", "libx264", "-preset", "medium", "-crf", "15", "-pix_fmt", "yuv420p", str(dst)], stdin=subprocess.PIPE)
@@ -42,7 +44,7 @@ def upscale(src, dst, out_h=1080):
             b = rd.stdout.read(W0 * H0 * 3)
             if len(b) < W0 * H0 * 3: break
             x = torch.frombuffer(bytearray(b), dtype=torch.uint8).view(H0, W0, 3).permute(2, 0, 1)[None].float() / 255
-            y = torch.nn.functional.interpolate(_model(x), size=(out_h, sw), mode="area").clamp(0, 1)[..., x0:x0 + ow]
+            y = torch.nn.functional.interpolate(_model(x), size=(sh, sw), mode="area").clamp(0, 1)[..., y0:y0 + out_h, x0:x0 + ow]
             wr.stdin.write((y[0].permute(1, 2, 0) * 255).round().byte().numpy().tobytes()); n += 1
     wr.stdin.close(); wr.wait(); return n
 
@@ -57,7 +59,7 @@ def edit(cfg, chosen, work, length):
         if s["kind"] == "action": base = work / f"{s['name']}_24.mp4"; to24(f, base)
         up = work / f"{s['name']}_up.mp4"
         if not (up.exists() and up.stat().st_size > 10000 and not os.environ.get("REUPSCALE")):
-            log("upscale", s["name"], upscale(base, up), "frames")
+            log("upscale", s["name"], upscale(base, up, *out_size(cfg)), "frames")
         aud = f if probe(f) else None
         if aud is None: aud = work / f"{s['name']}_sil.wav"; silence(aud, s["seconds"])
         elif bed is None: bed = len(clips)
@@ -79,15 +81,14 @@ def captions(film, cfg, dst):
         import shutil; shutil.copy(film, dst); return dst
     from .pick import whisper, audio16k
     segs, _ = whisper().transcribe(audio16k(film), word_timestamps=True, vad_filter=True)
-    ev = []
-    for sg in segs:
-        if sg.no_speech_prob > 0.6: continue
-        for w in sg.words or []:
-            ev.append(f"Dialogue: 0,{_ts(w.start)},{_ts(w.end + 0.15)},W,,0,0,0,,{w.word.strip().upper()}")
+    ws = [w for sg in segs if sg.no_speech_prob <= 0.6 for w in sg.words or []]
+    ends = [min(w.end + 0.15, n.start) for w, n in zip(ws, ws[1:])] + [w.end + 0.15 for w in ws[-1:]]   # one word on screen at a time
+    ev = [f"Dialogue: 0,{_ts(w.start)},{_ts(e)},W,,0,0,0,,{w.word.strip().upper()}" for w, e in zip(ws, ends)]
+    W, H = out_size(cfg); size, low = (112, 560) if H > W else (86, 120)      # Shorts: stay above the title and buttons YouTube draws over the video
     ass = pathlib.Path(dst).with_suffix(".ass")
-    ass.write_text("[Script Info]\nScriptType: v4.00+\nPlayResX: 1920\nPlayResY: 1080\n\n[V4+ Styles]\n"
+    ass.write_text("[Script Info]\nScriptType: v4.00+\nPlayResX: " f"{W}\nPlayResY: {H}\n\n[V4+ Styles]\n"
                    "Format: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginV\n"
-                   "Style: W,DejaVu Sans,86,&H00FFFFFF,&H00000000,&H64000000,1,1,5,2,2,120\n\n[Events]\n"
+                   f"Style: W,DejaVu Sans,{size},&H00FFFFFF,&H00000000,&H64000000,1,1,5,2,2,{low}\n\n[Events]\n"
                    "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text\n" + "\n".join(ev), encoding="utf-8")
     sub = str(ass).replace("\\", "/").replace(":", "\\:")
     run(["-i", str(film), "-vf", f"ass='{sub}'", "-c:v", "libx264", "-crf", "16", "-preset", "slow", "-c:a", "copy", "-movflags", "+faststart", str(dst)])
@@ -96,7 +97,7 @@ def captions(film, cfg, dst):
 def _ts(t): return f"{int(t // 3600)}:{int(t % 3600 // 60):02d}:{t % 60:05.2f}"
 
 def thumbnail(film, title, dst):
-    """Sharpest frame with a face, title in big letters, 1280x720 JPEG."""
+    """Sharpest frame with a face, title in big letters; 1280x720, or 1080x1920 for a vertical film."""
     import cv2
     from PIL import Image, ImageDraw, ImageFont
     cap = cv2.VideoCapture(str(film)); best, bs = None, -1; i = 0
@@ -105,17 +106,17 @@ def thumbnail(film, title, dst):
         ok, fr = cap.read()
         if not ok: break
         if i % 6 == 0:
-            sm = cv2.resize(fr, (960, 540)); fc.DET.setInputSize((960, 540)); _, F = fc.DET.detect(sm)
+            k = 960 / max(fr.shape[:2]); sm = cv2.resize(fr, None, fx=k, fy=k); fc.DET.setInputSize((sm.shape[1], sm.shape[0])); _, F = fc.DET.detect(sm)
             sc = cv2.Laplacian(cv2.cvtColor(sm, cv2.COLOR_BGR2GRAY), cv2.CV_64F).var() + (5000 * max(f[2] for f in F) / 960 if F is not None and len(F) else 0)
             if sc > bs: best, bs = fr, sc
         i += 1
-    im = Image.fromarray(cv2.cvtColor(best, cv2.COLOR_BGR2RGB)).resize((1280, 720))
+    im = Image.fromarray(cv2.cvtColor(best, cv2.COLOR_BGR2RGB)); TW, TH = (1080, 1920) if im.height > im.width else (1280, 720); im = im.resize((TW, TH))
     d = ImageDraw.Draw(im); words = title.upper()
     try: font = ImageFont.truetype("DejaVuSans-Bold.ttf", 92)
     except OSError:
         try: font = ImageFont.truetype("arialbd.ttf", 92)
         except OSError: font = ImageFont.load_default()
-    lines = textwrap.wrap(words, 16)[:2]; y = 720 - 60 - 105 * len(lines)
+    lines = textwrap.wrap(words, 16)[:3]; y = TH - (560 if TH > TW else 60) - 105 * len(lines)
     for ln in lines:
-        w = d.textlength(ln, font=font); d.text(((1280 - w) / 2, y), ln, font=font, fill="white", stroke_width=7, stroke_fill="black"); y += 105
+        w = d.textlength(ln, font=font); d.text(((TW - w) / 2, y), ln, font=font, fill="white", stroke_width=7, stroke_fill="black"); y += 105
     im.save(dst, quality=92); return dst

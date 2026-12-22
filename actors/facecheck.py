@@ -10,7 +10,7 @@ DET = cv2.FaceDetectorYN.create(os.path.join(HERE, "models", "yunet.onnx"), "", 
 REC = cv2.FaceRecognizerSF.create(os.path.join(HERE, "models", "sface.onnx"), "")
 
 def frames(path, fps):
-    w, h = 960, 540
+    w = h = 960                                    # square canvas: wide and vertical films keep the same face size
     p = subprocess.run([FF, "-v", "error", "-i", path, "-vf", f"fps={fps},scale={w}:{h}:force_original_aspect_ratio=decrease,pad={w}:{h}", "-f", "rawvideo", "-pix_fmt", "bgr24", "-"], capture_output=True)
     a = np.frombuffer(p.stdout, np.uint8); return a.reshape(-1, h, w, 3)
 

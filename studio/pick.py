@@ -47,8 +47,20 @@ def heard(video):
 
 def _words(t): return re.sub(r"[^a-z' ]", " ", t.lower()).split()
 
+def look_steady(video):
+    """For the owl: the human face check cannot judge it (it rejected a clean head turn). Compares each frame's colours with the
+    first frame: a broken take that changes subject or scene drops. It does NOT prove the bird is identical."""
+    H = []
+    for im in fc.frames(str(video), 4):
+        h = cv2.calcHist([cv2.cvtColor(im, cv2.COLOR_BGR2HSV)], [0, 1], (im.max(axis=2) > 0).astype(np.uint8), [24, 16], [0, 180, 0, 256]); H.append(cv2.normalize(h, h).flatten())
+    return float(min(cv2.compareHist(H[0], h, cv2.HISTCMP_CORREL) for h in H[1:])) if len(H) > 1 else 0.0
+
 def score_take(video, shot):
-    r = fc.check(str(video), fps=6); v = r["verdict"]
+    if shot.get("host"):
+        c = look_steady(video); r = {"p10": round(c, 2), "verdict": "HOST OK" if c >= 0.5 else "HOST SCENE CHANGES"}
+        if c < 0.5: return -1, r, ""
+    else: r = fc.check(str(video), fps=6)
+    v = r["verdict"]
     face = r.get("p10", 0.5 if v.startswith("NO CLEAR") else 0)
     if v == "FACE CHANGES": return -1, r, ""
     s = face; said = ""

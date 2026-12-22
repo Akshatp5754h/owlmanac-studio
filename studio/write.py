@@ -42,15 +42,18 @@ def guard(ch, idea):
 JSON: {{"fits": true or false, "reason": "..."}}""", temp=0.0)
     log("guard", idea["title"], r.get("fits"), r.get("reason", "")[:120]); return bool(r.get("fits"))
 
-def script(ch, idea, sources):
+def script(ch, idea, sources, problem=None):
     src = "\n\n".join(f"[S{i + 1}] {s['title']} ({s['url']})\n{s['text'][:3500]}" for i, s in enumerate(sources)) or "none"
     facts = ch.get("research") == "facts"
     rule = ("Only show events, names and details that the SOURCES support. Where sources disagree, follow the oldest primary text. "
             "Cite the source ids you used." if facts else "This is an original story: no real people, no factual claims.")
     h = ch.get("host")
-    if h:   # the channel's mascot: the same brand owl in every film, silent (beak lip sync is not proven yet)
-        rule += (f"\nThe channel host is character \"{h['id']}\": {h['look']}. Put it in exactly one shot, the first or the last, "
-                 f"as a quiet shot ({h.get('role', 'it watches, turns its head, blinks')}). It never speaks. Use the id \"{h['id']}\" in that shot's characters.")
+    if h:   # the channel's mascot: the same brand owl opens every film and speaks the hook
+        rule += (f"\nThe channel host is character \"{h['id']}\": {h['look']}. It is in shot s1 and in no other shot, alone (characters: [\"{h['id']}\"]), "
+                 f"kind \"speech\", 3 seconds, a close-up ({h.get('role', 'it looks into the camera')}). Its line is the hook of the whole film: 5 to 9 plain words that make "
+                 f"people need to see what happens next, true according to the sources, never a greeting. The other shots show the event itself.")
+    if ch.get("aspect") == "9:16": rule += "\nThe film is VERTICAL (9:16, for phones): every still is a tall portrait framing with the subject large and centred."
+    if problem: rule += f"\nYour last version was rejected, fix this: {problem}"
     return ask_json("You are a film director writing a shot list for a photoreal AI short film. " + FILM_RULES.format(length=ch.get("length_s", 10)),
         f"""Channel niche: {ch['niche']}
 Must: {ch.get('must')}\nNever: {ch.get('never')}
@@ -84,14 +87,26 @@ def plan_video(ch, history):
         if not guard(ch, idea): continue
         sources = research.gather(idea["title"], idea.get("search_terms", [])) if ch.get("research") == "facts" else []
         if ch.get("research") == "facts" and len(sources) < 2: log("too few sources, next idea"); continue
-        for attempt in range(2):
-            plan = script(ch, idea, sources)
+        why = None
+        for attempt in range(3):
+            plan = script(ch, idea, sources, why)
+            plan["aspect"] = ch.get("aspect", "16:9")
             if ch.get("host"):                                   # fixed brand look and picture, never the LLM's
                 plan.setdefault("characters", {})[ch["host"]["id"]] = ch["host"]["look"]; plan["host"] = ch["host"]
             ok, why = factcheck(ch, plan, sources)
-            if ok and _valid(plan): plan["idea"] = idea; return plan, sources
-            log("script rejected", why if not ok else "shot rules broken (line too long, wrong kind, or total length)")
+            bad = _problem(plan)
+            if ok and not bad: plan["idea"] = idea; return plan, sources
+            why = bad if ok else f"{why}"[:600]; log("script rejected", why)
     return None, "no idea passed the niche guard, research and fact check"
+
+def _problem(p):
+    """None if the shot list follows the rules, else what is wrong (sent back to the writer)."""
+    sh = p.get("shots") or []; h = (p.get("host") or {}).get("id")
+    if h:
+        own = [i for i, s in enumerate(sh) if h in s.get("characters", [])]
+        if own != [0] or sh[0].get("characters") != [h] or sh[0].get("kind") != "speech" or not sh[0].get("line"):
+            return f'shot s1 must be a "speech" shot with only "{h}" in it and a spoken line, and "{h}" must not be in any other shot'
+    return None if _valid(p) else "use 3-4 shots of 2.0-3.5 s, 7.5-12.5 s in total; lines of at most 10 words, only in speech shots; every character id defined"
 
 def _valid(p):
     sh = p.get("shots") or []

@@ -70,7 +70,7 @@ class G(dict):
         i = str(len(self) + 1); self[i] = {'class_type': cls, 'inputs': ins}; return i
 NEG = 'cartoon, illustration, CGI, plastic skin, morphing face, changing face, distorted hands, extra limbs, deformed body, blurry, subtitles, text, watermark, static, frozen'
 def shot_graph(s, img, seed, tag, w=832, h=464):
-    g = G(); L = lambda i, k=0: [i, k]; S = s.get('steps', 4); w, h = s.get('size', (w, h))
+    g = G(); L = lambda i, k=0: [i, k]; S = s.get('steps', 4); w, h = s.get('wan_size') or s.get('size', (w, h))
     te = g.add('CLIPLoader', clip_name='umt5.safetensors', type='wan'); vae = g.add('VAELoader', vae_name='wanvae.safetensors')
     def expert(f, lora):
         u = g.add('UnetLoaderGGUF', unet_name=f); u = g.add('LoraLoaderModelOnly', model=L(u), lora_name=lora, strength_model=1.0)

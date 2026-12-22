@@ -5,7 +5,7 @@
   "A real historical moment that the sources support",
   "One clear emotion per film",
   "Hook in the first second",
-  "The Owlmanac owl appears in the first or last shot"
+  "The Owlmanac owl opens the film and speaks the hook"
  ],
  "never": [
   "News, current events or modern politics",
@@ -17,8 +17,9 @@
  "host": {
   "id": "owl",
   "look": "a real great horned owl with tall feathered ear tufts, large orange-amber eyes, a grey hooked beak, mottled brown, cream and black feathers, photographed like a wildlife film, no clothes, no spectacles",
-  "role": "it sits on an old book, a ship's rail or a stone ledge near the scene, watches, slowly turns its head to the camera and blinks",
-  "image": "https://raw.githubusercontent.com/Akshatp5754h/owlmanac-studio/main/brand/owl-host.png"
+  "role": "it sits on an old book, a ship's rail or a stone ledge at the scene of the story and looks straight into the camera",
+  "image": "https://raw.githubusercontent.com/Akshatp5754h/owlmanac-studio/main/brand/owl-host-clean.png",
+  "voice": "a warm, deep, unhurried British male narrator's voice"
  },
  "research": "facts",
  "sources": [],
@@ -31,5 +32,6 @@
  "enabled": true,
  "upload": false,
  "category": "27",
- "footer": "Owlmanac: the hidden stories of history."
+ "footer": "Owlmanac: the hidden stories of history.",
+ "aspect": "9:16"
 }

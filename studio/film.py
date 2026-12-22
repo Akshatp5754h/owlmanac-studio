@@ -6,18 +6,25 @@ from . import kaggle
 from .pick import best_still
 
 SAME = "Every face stays exactly the same person throughout, realistic skin, anatomically correct hands."
+SAME_HOST = "It stays exactly the same bird throughout, natural feathers, realistic bird anatomy."
+# (stills, LTX, Wan) sizes per film shape; 9:16 is a YouTube Short
+SIZES = {"16:9": ((1280, 704), (1280, 704), (832, 464)), "9:16": ((704, 1280), (704, 1280), (464, 832))}
 TAKES = 3
 
 def _frames_ltx(sec): return max(25, min(97, round(sec * 24 / 8) * 8 + 1))      # 8k+1 at 24 fps
 def _frames_wan(sec): return max(33, min(81, round(sec * 16 / 4) * 4 + 1))      # 4k+1 at 16 fps
 
-def ltx_move(s):
+def ltx_move(s, host=None):
     """LTX prompt in the order that worked by hand: picture (with the spoken words and lip movement), SAME, then Audio last.
     The Audio part must end the prompt: LTX speaks text that follows the line (run #4 said 'Every face stays exactly the same person')."""
     mv = s["move"]; i = mv.find("Audio:")
     pic, audio = (mv[:i], mv[i + 6:]) if i >= 0 else (mv, "")
     pic, audio = pic.strip(), audio.strip(" .")
     line = (s.get("line") or "").strip().strip('"')
+    if host and s["kind"] == "speech" and line:              # the owl: wording proven in the owl test (4 of 4 takes said the full line)
+        return (f"Live-action close-up of a real great horned owl. The owl looks into the camera and speaks in {host['voice']}: \"{line}\" "
+                f"Its beak opens and closes in time with each word, its throat feathers move, then it blinks slowly. The camera is almost still. "
+                f"{SAME_HOST} Audio: its clear voice, quiet natural sound of the place. No music.")
     if s["kind"] == "speech" and line:
         if f'"{line}"'.lower() not in pic.lower():
             parts = re.split(r"[,.;:]", re.sub(r'"[^"]*"', "", audio))
@@ -29,20 +36,22 @@ def ltx_move(s):
         audio = "Only that one spoken line, quiet natural room sound. No music."
     else:
         audio = f"{audio + '. ' if audio else ''}No speech, no music."
-    return f"{pic} {SAME} Audio: {audio}"
+    return f"{pic} {SAME_HOST if host else SAME} Audio: {audio}"
 
 def scene(plan, key, prefix):
     look = plan["look"] + ", photorealistic live-action film still, natural skin texture, subtle film grain, realistic, not an illustration, not CGI"
     refs = {c: f"Neutral character portrait, head and shoulders, facing camera, plain dark backdrop, soft key light. {d}. Photorealistic, natural skin texture, 85mm lens."
             for c, d in plan["characters"].items()}
-    shots = []
+    shots = []; host = plan.get("host"); st, lx, wn = SIZES[plan.get("aspect", "16:9")]
     for s in plan["shots"]:
-        mv = s["move"] if s["kind"] == "action" else ltx_move(s)
+        hs = host if host and s.get("characters") == [host["id"]] else None
+        mv = s["move"] if s["kind"] == "action" else ltx_move(s, hs)
         shots.append({"name": s["name"], "kind": s["kind"], "refs": s.get("characters", []), "seed": random.randint(1, 10**6),
                       "frames": _frames_ltx(s["seconds"]), "wan_frames": _frames_wan(s["seconds"]), "steps": 4,
+                      "size": st, "ltx_size": lx, "wan_size": wn, "host": bool(hs),
                       "still": f"{s['still']} {look}", "move": mv, "line": s.get("line", ""), "seconds": s["seconds"]})
     imgs = {h["id"]: h["image"] for h in [plan.get("host")] if h and h.get("image")}   # brand owl picture, not a drawn one
-    return {"key": key, "prefix": prefix, "takes": TAKES, "refs": refs, "ref_images": imgs, "shots": shots, "pick": {}}
+    return {"key": key, "prefix": prefix, "takes": TAKES, "aspect": plan.get("aspect", "16:9"), "refs": refs, "ref_images": imgs, "shots": shots, "pick": {}}
 
 def make(plan, key, prefix, work):
     """Returns {shot_name: [take files]} and the stills folder, or raises."""
@@ -52,7 +61,7 @@ def make(plan, key, prefix, work):
     files, _ = kaggle.fetch(f"{prefix}-stills-{key}", work / "stills", (".png",))
     if not any("still_" in f.name for f in files): raise RuntimeError(f"no stills ({st})")
     for s in cfg["shots"]:
-        cfg["pick"][s["name"]] = best_still(work / "stills", s["name"], s["refs"])
+        cfg["pick"][s["name"]] = best_still(work / "stills", s["name"], [] if s["host"] else s["refs"])
     save_json(work / "scene.json", cfg)
     return cfg, shoot(cfg, cfg["shots"], key, prefix, work)
 
