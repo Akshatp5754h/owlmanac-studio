@@ -3,138 +3,243 @@
 Mem:              15           1          12           0           2          14
 Swap:              2           0           2
 [   0.0 min] === Owlmanac: video 1
-[   1.2 min] writer ready: Qwen3.6-35B-A3B-UD-Q2_K_XL.gguf (74s)
-[   2.4 min] writer 69s (read 432 new words at 43/s, wrote 589 at 10/s)
-[   2.6 min] writer 11s (read 213 new words at 34/s, wrote 53 at 10/s)
-[   2.6 min] guard The Dog That Saved The Spanish Armada True Fits niche of little-known historical moments and legends
-[   2.6 min] research The Dog That Saved The Spanish Armada -> []
-[   2.6 min] no article of its own, next idea
-[   3.6 min] writer 59s (read 389 new words at 48/s, wrote 519 at 10/s)
-[   4.0 min] writer 22s (read 328 new words at 44/s, wrote 156 at 10/s)
-[   4.0 min] guard The Antikythera Mechanism True Fits niche of lost inventions and history
-[   4.0 min] guard The Voynich Manuscript True Fits niche of historical mysteries
-[   4.0 min] guard The Dancing Plague of 1518 True Fits niche of historic legends and events
-[   4.0 min] guard The Year Without a Summer True Fits niche of historical moments
-[   4.0 min] guard The Bronze Age Collapse True Fits niche of lost civilisations
-[   4.0 min] guard The Roanoke Colony True Fits niche of historic legends
-[   4.0 min] research The Antikythera Mechanism -> ['Antikythera mechanism', 'Antikythera']
-[   4.8 min] writer 48s (read 2138 new words at 47/s, wrote 23 at 10/s)
-[   4.8 min] article True Antikythera mechanism discovery and analysis
-[   7.2 min] writer 138s (read 1670 new words at 44/s, wrote 897 at 9/s)
-[   7.5 min] writer 19s (read 602 new words at 41/s, wrote 44 at 9/s)
-[   7.5 min] repaired {'s5': 'Time waited below.'}
-[   8.4 min] writer 57s (read 790 new words at 43/s, wrote 355 at 9/s)
-[   8.4 min] factcheck {'description': '"Discover how this mechanical marvel predicted eclipses and planetary movements." is contradicted; the sources say: It could be used to predict astronomical positions and eclipses... There is speculation that a portion of the mechanism is missing and it calculated the positions of the five classical planets.', 's1': '"A gear hidden in bronze for two thousand years." is invented; the sources say: nothing'}
-[   8.8 min] writer 20s (read 310 new words at 39/s, wrote 113 at 9/s)
-[   8.8 min] repaired {'description': 'Sponge divers recovered a corroded bronze lump from an ancient shipwreck. X-ray scans revealed gears capable of predicting eclipses and tracking celestial cycles.', 's1': 'A bronze gear hidden for centuries in seaweed.'}
-[   9.2 min] writer 25s (read 337 new words at 39/s, wrote 157 at 9/s)
-[   9.2 min] factcheck {'s1': '"A bronze gear hidden for centuries in seaweed." is invented; the sources say: nothing'}
-[   9.4 min] writer 14s (read 231 new words at 35/s, wrote 72 at 9/s)
-[   9.4 min] repaired {'s1': 'A corroded bronze lump lay beneath the sea.'}
-[   9.6 min] writer 14s (read 301 new words at 38/s, wrote 55 at 9/s)
-[   9.6 min] factcheck passed
-[  10.4 min] writer 43s (read 469 new words at 44/s, wrote 302 at 9/s)
-[  10.6 min] writer 11s (read 318 new words at 38/s, wrote 28 at 10/s)
-[  10.6 min] lines Bronze gears predicted eclipses decades early. / It calculated the moon's irregular path. / Silence remained. | editor: Version 6 is instantly clear, accurate, and ends with a strong atmospheric hook.
-[  11.1 min] writer 32s (read 676 new words at 42/s, wrote 154 at 9/s)
-[  11.1 min] factcheck passed
-[  11.4 min] writer 19s (read 485 new words at 45/s, wrote 86 at 10/s)
-[  11.4 min] review 4.8 REJECTED {'fault': "The visual narrative contradicts the historical reality of the Antikythera mechanism's discovery; the footage depicts a dramatic, modern-day salvage operation with a diver hauling a large lump, whereas the artifact was actually found in a s", 'one_story': False, 'good_english': True, 'hook': 6, 'clear': 4, 'ending': 3}
-[  11.4 min] script rejected The visual narrative contradicts the historical reality of the Antikythera mechanism's discovery; the footage depicts a dramatic, modern-day salvage operation with a diver hauling a large lump, whereas the artifact was actually found in a s
-[  13.6 min] writer 133s (read 1365 new words at 43/s, wrote 882 at 9/s)
-[  14.1 min] writer 28s (read 354 new words at 39/s, wrote 172 at 9/s)
-[  14.1 min] repaired {'s1': 'Sponge divers found a gear-covered bronze lump in 1901.', 's3': 'It predicted eclipses decades in advance.'}
-[  15.1 min] writer 61s (read 745 new words at 41/s, wrote 385 at 9/s)
-[  15.1 min] factcheck {'s1': '"Sponge divers found a gear-covered bronze lump in 1901." is contradicted; the sources say: The mechanism appeared to be a lump of corroded bronze and wood... On 17 May 1902... found one of the pieces of rock had a gear wheel embedded in it.'}
-[  15.4 min] writer 18s (read 303 new words at 38/s, wrote 91 at 9/s)
-[  15.4 min] repaired {'s1': 'Divers discovered a corroded bronze lump in 1901.'}
-[  15.7 min] writer 16s (read 320 new words at 39/s, wrote 69 at 9/s)
-[  15.7 min] factcheck passed
-[  16.4 min] writer 43s (read 497 new words at 44/s, wrote 284 at 9/s)
-[  16.6 min] writer 10s (read 295 new words at 36/s, wrote 18 at 10/s)
-[  16.6 min] lines Divers discovered a corroded bronze lump in 1901. / It predicted eclipses decades in advance. / A masterwork of Hellenistic engineering. | editor: Narrative clarity and specific intrigue
-[  16.9 min] writer 21s (read 514 new words at 44/s, wrote 88 at 10/s)
-[  16.9 min] review 4.8 REJECTED {'fault': "The visual sequence is chronologically incoherent; it shows the underwater recovery first, then jumps to the deck for the voiceover about prediction, but the 'masterwork' line appears before any restoration or scientific analysis is shown,割", 'one_story': False, 'good_english': True, 'hook': 6, 'clear': 4, 'ending': 3}
-[  16.9 min] script rejected The visual sequence is chronologically incoherent; it shows the underwater recovery first, then jumps to the deck for the voiceover about prediction, but the 'masterwork' line appears before any restoration or scientific analysis is shown,割
-[  17.0 min] research The Voynich Manuscript -> ['Voynich manuscript', 'Wilfrid Voynich']
-[  17.8 min] writer 47s (read 2109 new words at 47/s, wrote 19 at 9/s)
-[  17.8 min] article True Voynich manuscript
-[  19.8 min] writer 120s (read 1670 new words at 44/s, wrote 709 at 9/s)
-[  20.1 min] writer 21s (read 616 new words at 41/s, wrote 58 at 9/s)
-[  20.1 min] repaired {'s3': 'Hidden script defies translation.'}
-[  21.2 min] writer 63s (read 772 new words at 43/s, wrote 405 at 9/s)
-[  21.2 min] factcheck {'s1': '"A scribe hides an extinct language forever." is invented; the sources say: Hypotheses range from a script for a natural language or constructed language... or perhaps a hoax'}
-[  21.4 min] writer 14s (read 271 new words at 37/s, wrote 59 at 9/s)
-[  21.4 min] repaired {'s1': "The manuscript's true origin remains unknown."}
-[  21.6 min] writer 15s (read 323 new words at 40/s, wrote 64 at 9/s)
-[  21.6 min] factcheck passed
-[  22.4 min] writer 43s (read 463 new words at 43/s, wrote 291 at 9/s)
-[  22.6 min] writer 12s (read 292 new words at 36/s, wrote 34 at 10/s)
-[  22.6 min] lines Vellum sheets bear strange astrological marks / Code breaks no key / Darkness holds it | editor: Strongest imagery and rhythm; 'Darkness holds it' is a powerful, concise closer.
-[  22.9 min] writer 22s (read 337 new words at 39/s, wrote 118 at 9/s)
-[  22.9 min] factcheck passed
-[  23.3 min] writer 21s (read 475 new words at 41/s, wrote 87 at 10/s)
-[  23.3 min] review 3.2 REJECTED {'fault': "The visual description of a 'scribe writing' directly contradicts the core premise that the script is undeciphered and mysterious; showing the mechanical act of creation demystifies the subject rather than enhancing the intrigue, and the 'f", 'one_story': False, 'good_english': True, 'hook': 4, 'clear': 3, 'ending': 2}
-[  23.3 min] script rejected The visual description of a 'scribe writing' directly contradicts the core premise that the script is undeciphered and mysterious; showing the mechanical act of creation demystifies the subject rather than enhancing the intrigue, and the 'f
-[  25.5 min] writer 134s (read 1371 new words at 43/s, wrote 854 at 8/s)
-[  26.4 min] writer 55s (read 557 new words at 40/s, wrote 365 at 9/s)
-[  26.4 min] factcheck {'s1': '"A book no one can read holds the key." is invented; the sources say: never been demonstrably deciphered', 's3': '"Voynichese hides an ancient truth." is invented; the sources say: lack the translation and context required to either properly entertain or eliminate any of the possibilities regarding its origin, authorship and purpose'}
-[  26.8 min] writer 23s (read 296 new words at 37/s, wrote 139 at 9/s)
-[  26.8 min] repaired {'s1': 'A book defies all decipherment attempts.', 's3': 'Origin and purpose remain a mystery.'}
-[  27.2 min] writer 20s (read 298 new words at 37/s, wrote 111 at 9/s)
-[  27.2 min] factcheck passed
-[  27.9 min] writer 45s (read 456 new words at 42/s, wrote 300 at 9/s)
-[  28.1 min] writer 13s (read 322 new words at 36/s, wrote 40 at 10/s)
-[  28.1 min] lines A book defies all decipherment attempts. / Origin and purpose remain a mystery. / Some secrets remain forever lost. | editor: Version 6 is instantly clear, grammatically perfect, tells a complete micro-story, and ends with the strongest thematic hook.
-[  28.5 min] writer 22s (read 509 new words at 41/s, wrote 86 at 9/s)
-[  28.5 min] review 3.8 REJECTED {'fault': 'The visual narrative contradicts the audio script by depicting a scribe actively writing and creating the text, while the voiceover claims the origin and purpose are a mystery and the book defies decipherment; this implies authorship and a ', 'one_story': False, 'good_english': True, 'hook': 4, 'clear': 3, 'ending': 4}
-[  28.5 min] script rejected The visual narrative contradicts the audio script by depicting a scribe actively writing and creating the text, while the voiceover claims the origin and purpose are a mystery and the book defies decipherment; this implies authorship and a 
-[  28.5 min] research The Dancing Plague of 1518 -> ['Dancing plague of 1518', 'Dancing mania']
-[  29.3 min] writer 45s (read 1953 new words at 46/s, wrote 22 at 8/s)
-[  29.3 min] article True Dancing plague of 1518 in Strasbourg
-[  31.8 min] writer 148s (read 1670 new words at 43/s, wrote 910 at 8/s)
-[  32.9 min] writer 66s (read 870 new words at 42/s, wrote 394 at 9/s)
-[  32.9 min] factcheck {'description': '"This film explores the mysterious mass hysteria where exhaustion, not music, became the only relief." is contradicted; the sources say: physicians, who prescribed the afflicted to \'dance themselves free of it\'', 's1': '"She began to dance, and never stopped." is contradicted; the sources say: Troffea kept up the constant dancing for a week only stopping to sleep after which she continued', 's2': '"Picture: Extreme close-up of Anna\'s feet in leather shoes hitting the cobblestones, sweat glistening on skin. Camera pulls back rapidly and rises, revealing Fra" is invented; the sources say: nothing', 's4': '"Picture: Wide shot of the narrow cobbled street in Strasbourg, Franz, Anna, and another man standing amidst a sparse crowd, bodies limp and drenched in sweat. S" is invented; the sources say: nothing', 's5': '"Death was their only cure." is contradicted; the sources say: physicians, who prescribed the afflicted to \'dance themselves free of it\''}
-[  33.8 min] writer 56s (read 650 new words at 39/s, wrote 334 at 9/s)
-[  33.8 min] repaired {'description': 'In July 1518, a woman in Strasbourg began dancing uncontrollably, leading to an epidemic that afflicted hundreds. This film explores the mysterious mass hysteria where physicians prescribed dancing itself as the remedy.', 's1': 'She danced on July 14th without music.', 's2': 'picture', 's4': 'picture', 's5': 'Physicians ordered them to dance.'}
-[  34.5 min] writer 45s (read 481 new words at 43/s, wrote 294 at 9/s)
-[  34.5 min] factcheck passed
-[  35.4 min] writer 49s (read 458 new words at 42/s, wrote 330 at 9/s)
-[  35.5 min] writer 11s (read 258 new words at 33/s, wrote 29 at 10/s)
-[  35.5 min] lines Blood pooled into swollen feet from constant motion. / Musicians were hired to fuel the frenzy. / That backfired completely. | editor: Version 4 offers visceral imagery, clear cause-and-effect, and a punchy ending.
-[  36.1 min] writer 32s (read 691 new words at 41/s, wrote 135 at 9/s)
-[  36.1 min] factcheck passed
-[  36.4 min] writer 21s (read 472 new words at 41/s, wrote 92 at 9/s)
-[  36.4 min] review 4.8 REJECTED {'fault': "The narrative arc is broken and logically incoherent; the owl claims musicians 'fueling the frenzy' backfired, but historically and narratively, hiring musicians was an attempt to cure the dancing, not fuel it, and the visual of dancers sw着", 'one_story': False, 'good_english': True, 'hook': 6, 'clear': 3, 'ending': 4}
-[  36.4 min] script rejected The narrative arc is broken and logically incoherent; the owl claims musicians 'fueling the frenzy' backfired, but historically and narratively, hiring musicians was an attempt to cure the dancing, not fuel it, and the visual of dancers sw着
-[  38.8 min] writer 144s (read 1378 new words at 43/s, wrote 941 at 8/s)
-[  39.1 min] writer 14s (read 264 new words at 33/s, wrote 58 at 9/s)
-[  39.1 min] repaired {'s5': 'Ritual absolved sin'}
-[  40.1 min] writer 62s (read 580 new words at 40/s, wrote 410 at 9/s)
-[  40.1 min] factcheck passed
-[  40.9 min] writer 45s (read 519 new words at 43/s, wrote 288 at 9/s)
-[  41.1 min] writer 15s (read 311 new words at 34/s, wrote 49 at 9/s)
-[  41.1 min] lines Rye bread may have triggered the frenzy. / Music only worsened the chaos. / She danced until death. | editor: Version 6 offers the clearest cause-and-effect hook (bread -> chaos) and ends with the most visceral, definitive image ('danced until death'), ensuring high ret
-[  41.7 min] writer 33s (read 530 new words at 42/s, wrote 184 at 9/s)
-[  41.7 min] factcheck {'s5': '"She danced until death." is contradicted; the sources say: Disagreement exists over whether people ultimately danced to death... There do not appear to be any sources related to the events that make note of any fatalities'}
-[  41.9 min] writer 12s (read 285 new words at 34/s, wrote 39 at 10/s)
-[  41.9 min] lines Ergot fungus poisoned their minds. / Rituals failed to save them. / Shadows swallowed the street. | editor: Version 5 offers the clearest scientific hook (ergot fungus) while maintaining narrative tension and a strong visual ending.
-[  42.4 min] writer 33s (read 514 new words at 40/s, wrote 177 at 9/s)
-[  42.4 min] factcheck {'s3': '"Rituals failed to save them." is contradicted; the sources say: This backfired, and the council was forced to ban public dancing... The Dancing Plague ultimately ceased in September, when the remaining dancers were led to a mountaintop chapel to pray for absension'}
-[  42.8 min] writer 26s (read 533 new words at 38/s, wrote 87 at 7/s)
-[  42.8 min] review 4.8 REJECTED {'fault': "The opening hook 'She danced until her blood boiled' is a cliché metaphor that lacks historical specificity and fails to grab attention within the critical first second; additionally, the transition from the specific individual (Frau Troffe", 'one_story': True, 'good_english': True, 'hook': 4, 'clear': 6, 'ending': 5}
-[  42.8 min] script rejected The opening hook 'She danced until her blood boiled' is a cliché metaphor that lacks historical specificity and fails to grab attention within the critical first second; additionally, the transition from the specific individual (Frau Troffe
-[  43.0 min] research The Year Without a Summer -> ['Year Without a Summer', '1815 eruption of Mount Tambora']
-[  44.0 min] writer 63s (read 2035 new words at 35/s, wrote 24 at 4/s)
-[  44.0 min] article True Year Without a Summer 1816
-[  47.6 min] writer 216s (read 1670 new words at 33/s, wrote 977 at 6/s)
-[  49.9 min] writer 139s (read 940 new words at 23/s, wrote 375 at 4/s)
-[  49.9 min] factcheck passed
-[  51.5 min] writer 96s (read 882 new words at 25/s, wrote 295 at 5/s)
-[  51.9 min] writer 21s (read 295 new words at 17/s, wrote 18 at 6/s)
-[  51.9 min] lines July brought snow, not sun. / Mount Tambora changed everything. / The world held its breath. | editor: strongest imagery and narrative arc
-[  52.8 min] writer 56s (read 536 new words at 19/s, wrote 103 at 4/s)
-[  52.8 min] review 7.0 ok {'fault': "The visual of 'frozen, blackened wheat stalks' is botanically and historically inaccurate for the Year Without a Summer; crops failed due to frost killing them while still green or unripe, not by being blackened and frozen like charred stub", 'one_story': True, 'good_english': True, 'hook': 7, 'clear': 8, 'ending': 6}
-[  52.8 min] story 1 7.0 The Summer That Never Came: 1816
-[  52.8 min] best of 1 stories: 7.0 The Summer That Never Came: 1816
-[  52.9 min] plan The Summer That Never Came: 1816 ['speech', 'action', 'speech', 'quiet', 'speech']
+[   0.0 min] unusual articles: 323 in the list, 323 not told yet
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[   1.2 min] writer ready: Qwen3.6-35B-A3B-UD-Q2_K_XL.gguf (73s)
+[   2.3 min] writer 63s (read 1321 new words at 73/s, wrote 560 at 12/s)
+[   2.8 min] writer 28s (read 392 new words at 62/s, wrote 277 at 13/s)
+[   2.8 min] guard The 20-Minute King True Fits niche of little-known historical moments and fits all constraints.
+[   2.8 min] guard The Smell That Moved a Capital True Historical event (Great Stink) fits niche; no modern science claims or gore.
+[   2.8 min] guard The Perfect Idiot True Fits niche of historic legends and little-known moments; no real living people.
+[   2.8 min] guard The One-Star Review True Fits niche of lost civilizations and inventions; purely historical context.
+[   2.8 min] guard The Unmasked Ideal False Violates constraint: Nazi imagery and propaganda often imply graphic violence or hate speech, and We
+[   2.8 min] guard The Puddle's Revenge True Fits niche of historic legends and little-known moments; no gore or modern politics.
+[   2.8 min] research The 20-Minute King -> ['Louis Antoine, Duke of Angoulême', 'Marie Thérèse of France']
+[   3.4 min] writer 32s (read 2195 new words at 73/s, wrote 23 at 12/s)
+[   3.4 min] article False Louis Antoine Duke of Angoulême biography
+[   3.4 min] research The Smell That Moved a Capital -> ['Great Stink', 'Joseph Bazalgette']
+[   3.9 min] writer 30s (read 1993 new words at 74/s, wrote 32 at 12/s)
+[   3.9 min] article True Great Stink of 1858 and Bazalgette's sewer system
+[   5.6 min] writer 98s (read 1670 new words at 67/s, wrote 779 at 11/s)
+[   6.3 min] writer 47s (read 910 new words at 69/s, wrote 394 at 12/s)
+[   6.3 min] factcheck {'s1': '"This smell nearly killed London in 1858." is invented; the sources say: nothing', 's5': '"Bazalgette saved millions from cholera." is invented; the sources say: servicing a city that has grown to a population of over nine million. The historian Peter Ackroyd argues that Bazalgette should be considered a hero of London.'}
+[   6.7 min] writer 22s (read 689 new words at 66/s, wrote 139 at 12/s)
+[   6.7 min] repaired {'s1': 'The Thames became a noxious sewer.', 's5': 'His sewer system operates today.'}
+[   7.0 min] writer 15s (read 502 new words at 70/s, wrote 96 at 12/s)
+[   7.0 min] factcheck passed
+[   7.6 min] writer 36s (read 677 new words at 65/s, wrote 299 at 12/s)
+[   7.7 min] writer 8s (read 320 new words at 54/s, wrote 23 at 12/s)
+[   7.7 min] lines The Thames became a noxious sewer. / One engineer built a solution underground. / His sewer system operates today. | editor: Strongest narrative arc with clear cause-effect and lasting impact
+[   8.0 min] writer 16s (read 519 new words at 66/s, wrote 105 at 13/s)
+[   8.0 min] review 3.0 REJECTED {'fault': "The visual narrative contradicts the historical timeline and facts; the 'cold air' steam implies winter, yet the Great Stink occurred in extreme summer heat (July-August), and the man clutching a handkerchief is not Joseph Bazalgette but a ", 'one_story': False, 'good_english': True, 'hook': 3, 'clear': 2, 'ending': 4}
+[   8.0 min] script rejected The visual narrative contradicts the historical timeline and facts; the 'cold air' steam implies winter, yet the Great Stink occurred in extreme summer heat (July-August), and the man clutching a handkerchief is not Joseph Bazalgette but a 
+[   9.3 min] writer 81s (read 579 new words at 60/s, wrote 808 at 11/s)
+[   9.6 min] writer 15s (read 597 new words at 63/s, wrote 68 at 12/s)
+[   9.6 min] repaired {'s5': "Bazalgette's sewers saved lives."}
+[  10.3 min] writer 46s (read 836 new words at 66/s, wrote 388 at 12/s)
+[  10.3 min] factcheck passed
+[  10.9 min] writer 34s (read 536 new words at 65/s, wrote 299 at 12/s)
+[  11.0 min] writer 7s (read 299 new words at 55/s, wrote 19 at 13/s)
+[  11.0 min] lines London was drowning in its own filth. / One engineer dared to change it all. / Bazalgette's sewers saved lives. | editor: strongest hook and clear narrative arc
+[  11.3 min] writer 16s (read 539 new words at 64/s, wrote 99 at 13/s)
+[  11.3 min] review 6.0 REJECTED {'fault': 'The visual of Bazalgette holding a handkerchief to his nose contradicts the narrative of him solving the problem; he is portrayed as suffering from the stink he is meant to have eliminated, undermining his role as the heroic engineer.', 'one_story': False, 'good_english': True, 'hook': 7, 'clear': 4, 'ending': 6}
+[  11.3 min] script rejected The visual of Bazalgette holding a handkerchief to his nose contradicts the narrative of him solving the problem; he is portrayed as suffering from the stink he is meant to have eliminated, undermining his role as the heroic engineer.
+[  11.4 min] research The Perfect Idiot -> ['Wise Men of Gotham', 'Gotham, Nottinghamshire']
+[  11.9 min] writer 30s (read 2031 new words at 73/s, wrote 21 at 12/s)
+[  11.9 min] article False Wise Men of Gotham legend
+[  12.0 min] research The One-Star Review -> ['Complaint tablet to Ea-nāṣir']
+[  12.3 min] writer 20s (read 1231 new words at 71/s, wrote 26 at 12/s)
+[  12.3 min] article True Complaint tablet to Ea-nāṣir
+[  14.0 min] writer 105s (read 1670 new words at 70/s, wrote 915 at 11/s)
+[  14.7 min] writer 42s (read 865 new words at 66/s, wrote 338 at 12/s)
+[  14.7 min] factcheck {'s3': '"He demanded his copper back." is contradicted; the sources say: demanded the return of his money'}
+[  14.9 min] writer 9s (read 250 new words at 53/s, wrote 50 at 12/s)
+[  14.9 min] repaired {'s3': 'Give back my deposit.'}
+[  15.0 min] writer 9s (read 314 new words at 58/s, wrote 44 at 12/s)
+[  15.0 min] factcheck passed
+[  15.6 min] writer 34s (read 475 new words at 67/s, wrote 311 at 12/s)
+[  15.8 min] writer 10s (read 328 new words at 51/s, wrote 49 at 12/s)
+[  15.8 min] lines This angry tablet is five thousand years old. / Give back my deposit. / The oldest customer complaint ever. | editor: Version 4 is instantly clear, concise, and ends with a strong, recognizable hook ('oldest customer complaint ever') that validates the story's significance in 7
+[  16.0 min] writer 15s (read 481 new words at 62/s, wrote 83 at 12/s)
+[  16.0 min] review 4.8 REJECTED {'fault': 'The visual of Nanni slamming the tablet contradicts the historical reality that the complaint was inscribed on a tablet and sent via courier; the film implies an immediate physical confrontation which is anachronistic and misleading for a 5', 'one_story': False, 'good_english': True, 'hook': 6, 'clear': 4, 'ending': 3}
+[  16.0 min] script rejected The visual of Nanni slamming the tablet contradicts the historical reality that the complaint was inscribed on a tablet and sent via courier; the film implies an immediate physical confrontation which is anachronistic and misleading for a 5
+[  17.3 min] writer 79s (read 572 new words at 61/s, wrote 759 at 11/s)
+[  17.5 min] writer 14s (read 607 new words at 61/s, wrote 43 at 12/s)
+[  17.5 min] repaired {'s5': "History's first complaint."}
+[  18.2 min] writer 40s (read 751 new words at 65/s, wrote 329 at 11/s)
+[  18.2 min] factcheck {'title': '"The Oldest Angry Text: 3750 BC" is contradicted; the sources say: written c. 1750 BC'}
+[  18.3 min] writer 7s (read 281 new words at 56/s, wrote 21 at 12/s)
+[  18.3 min] repaired {'title': 'The Oldest Angry Text: 1750 BC'}
+[  18.5 min] writer 10s (read 352 new words at 62/s, wrote 46 at 11/s)
+[  18.5 min] factcheck passed
+[  19.0 min] writer 33s (read 468 new words at 69/s, wrote 304 at 12/s)
+[  19.2 min] writer 9s (read 301 new words at 50/s, wrote 38 at 12/s)
+[  19.2 min] lines He complained about bad copper ingots. / The customer demanded his money back. / History's first complaint. | editor: Version 5 is instantly clear, uses active voice, avoids jargon, and ends with a strong historical hook.
+[  19.4 min] writer 14s (read 451 new words at 65/s, wrote 84 at 13/s)
+[  19.4 min] review 3.2 REJECTED {'fault': "The visual narrative contradicts the historical record and the script's premise by depicting Nanni as the merchant writing the complaint rather than the customer receiving it; additionally, the claim of 'history's first complaint' is factly", 'one_story': False, 'good_english': True, 'hook': 4, 'clear': 3, 'ending': 2}
+[  19.4 min] script rejected The visual narrative contradicts the historical record and the script's premise by depicting Nanni as the merchant writing the complaint rather than the customer receiving it; additionally, the claim of 'history's first complaint' is factly
+[  19.5 min] research The Puddle's Revenge -> ['Timothy Dexter', 'A Pickle for the Knowing Ones']
+[  20.0 min] writer 29s (read 2022 new words at 75/s, wrote 23 at 11/s)
+[  20.0 min] article False Timothy Dexter's life and eccentric investments
+[  20.0 min] unusual articles: 323 in the list, 318 not told yet
+[  21.1 min] writer 69s (read 1182 new words at 68/s, wrote 620 at 12/s)
+[  21.5 min] writer 22s (read 415 new words at 62/s, wrote 182 at 12/s)
+[  21.5 min] guard The Pope Who Quit True Fits niche of historical legends and lost moments
+[  21.5 min] guard The Ice Aircraft Carrier True Plausible historical concept (Project Iceworm) fits niche
+[  21.5 min] guard The Lobster War False Absurd humor not serious history; violates 'real moments' constraint
+[  21.5 min] guard The Rice Chest False Depicts gore/suffocation; violates 'No Gore' rule
+[  21.5 min] guard The Window Throw False Anachronistic briefcase; historically inaccurate
+[  21.5 min] guard The Pickle King False Historically nonsensical; violates 'real moments' constraint
+[  21.5 min] research The Pope Who Quit -> ['Pope Celestine V', 'Pope Celestine III']
+[  22.1 min] writer 34s (read 2180 new words at 69/s, wrote 23 at 10/s)
+[  22.1 min] article False Pope Celestine V abdication
+[  22.2 min] research The Ice Aircraft Carrier -> ['Project Habakkuk', 'Pykrete']
+[  22.7 min] writer 31s (read 1967 new words at 69/s, wrote 19 at 9/s)
+[  22.7 min] article True Project Habakkuk
+[  24.6 min] writer 114s (read 1670 new words at 62/s, wrote 880 at 10/s)
+[  25.6 min] writer 62s (read 943 new words at 61/s, wrote 448 at 10/s)
+[  25.6 min] factcheck {'s1': '"Britain built a ship out of ice and sawdust." is contradicted; the sources say: a small prototype was constructed at Patricia Lake... weighing 1,000 tons... The project was shelved'}
+[  25.9 min] writer 19s (read 637 new words at 52/s, wrote 68 at 9/s)
+[  25.9 min] repaired {'s1': 'Ideas for an ice aircraft carrier were conceived.'}
+[  26.2 min] writer 18s (read 556 new words at 55/s, wrote 71 at 9/s)
+[  26.2 min] factcheck passed
+[  27.0 min] writer 46s (read 726 new words at 53/s, wrote 317 at 10/s)
+[  27.2 min] writer 10s (read 317 new words at 41/s, wrote 19 at 8/s)
+[  27.2 min] lines A ship larger than Ford stretched six hundred metres / Refrigeration kept the hull solid / War ended the impossible dream | editor: strongest hook and clear narrative arc
+[  27.8 min] writer 37s (read 694 new words at 48/s, wrote 190 at 8/s)
+[  27.8 min] factcheck {'s5': '"War ended the impossible dream" is contradicted; the sources say: the project was shelved due to rising costs, added requirements, and the availability of longer-range aircraft and escort carriers which closed the Mid-Atlantic gap'}
+[  28.0 min] writer 12s (read 292 new words at 35/s, wrote 37 at 9/s)
+[  28.0 min] lines Wood pulp mixed with ice created steel / Planes launched from a floating mountain / New planes made it obsolete | editor: Strongest hook with 'Wood pulp mixed with ice created steel', clear imagery, natural flow, complete narrative arc, powerful ending
+[  28.5 min] writer 29s (read 515 new words at 54/s, wrote 159 at 8/s)
+[  28.5 min] factcheck {'s1': '"Wood pulp mixed with ice created steel" is contradicted; the sources say: ice, which could be manufactured for just 1% of the energy needed to make an equivalent mass of steel'}
+[  28.9 min] writer 23s (read 549 new words at 45/s, wrote 84 at 7/s)
+[  28.9 min] review 3.2 REJECTED {'fault': 'The visual of Winston Churchill standing on the deck of the prototype alongside Geoffrey Pyke is a complete historical fabrication; Churchill never visited Patricia Lake or the project site, and the scale depicted contradicts the actual 1:6', 'one_story': False, 'good_english': True, 'hook': 4, 'clear': 3, 'ending': 2}
+[  28.9 min] script rejected The visual of Winston Churchill standing on the deck of the prototype alongside Geoffrey Pyke is a complete historical fabrication; Churchill never visited Patricia Lake or the project site, and the scale depicted contradicts the actual 1:6
+[  30.8 min] writer 116s (read 1353 new words at 48/s, wrote 756 at 9/s)
+[  31.1 min] writer 15s (read 252 new words at 34/s, wrote 65 at 8/s)
+[  31.1 min] repaired {'s1': 'Britain planned a secret ice aircraft carrier.'}
+[  32.2 min] writer 66s (read 510 new words at 48/s, wrote 431 at 8/s)
+[  32.2 min] factcheck {'s1': '"Britain planned a secret ice aircraft carrier." is invented; the sources say: nothing'}
+[  32.5 min] writer 17s (read 241 new words at 32/s, wrote 67 at 7/s)
+[  32.5 min] repaired {'s1': 'Geoffrey Pyke proposed an ice aircraft carrier.'}
+[  32.7 min] writer 18s (read 309 new words at 39/s, wrote 71 at 7/s)
+[  32.7 min] factcheck passed
+[  33.5 min] writer 48s (read 455 new words at 44/s, wrote 320 at 9/s)
+[  33.8 min] writer 13s (read 317 new words at 30/s, wrote 18 at 7/s)
+[  33.8 min] lines Geoffrey Pyke proposed an ice aircraft carrier. / Pykrete: wood pulp mixed with frozen ice. / The largest ship never built. | editor: strongest hook and narrative arc
+[  34.1 min] writer 21s (read 488 new words at 42/s, wrote 82 at 9/s)
+[  34.1 min] review 4.8 REJECTED {'fault': "The visual narrative contradicts the core premise by showing a worker on a flat ice surface looking at 'dark ocean waves', implying an open sea setting rather than the enclosed, sheltered environment of Patricia Lake required for pykrete, m", 'one_story': False, 'good_english': True, 'hook': 6, 'clear': 4, 'ending': 3}
+[  34.1 min] script rejected The visual narrative contradicts the core premise by showing a worker on a flat ice surface looking at 'dark ocean waves', implying an open sea setting rather than the enclosed, sheltered environment of Patricia Lake required for pykrete, m
+[  34.1 min] unusual articles: 323 in the list, 316 not told yet
+[  35.7 min] writer 97s (read 1269 new words at 47/s, wrote 615 at 9/s)
+[  36.5 min] writer 46s (read 423 new words at 39/s, wrote 316 at 9/s)
+[  36.5 min] guard The Emperor's Mask True Fits niche: historical figure Elagabalus, photoreal cinematic style, no modern politics or gore.
+[  36.5 min] guard The Bear's Load True Fits niche: real historical event (WWII bear soldier), cinematic depiction, no living people or gore
+[  36.5 min] guard The Orange Peel True Fits niche: historic legend/voyage (Niagara barrel), photoreal style, no gore or modern claims.
+[  36.5 min] guard The Herring Siege True Fits niche: little-known historical moment (Battle of the Herrings), cinematic scene, no violence sh
+[  36.5 min] guard The Faux Taiwanese True Fits niche: historic legend/fraud (Psalmanazar), photoreal style, no living people or gore.
+[  36.5 min] guard The Eclipse Peace True Fits niche: historic event (Eclipse of 585 BC), cinematic depiction, no gore or modern politics.
+[  36.6 min] research The Emperor's Mask -> ['Elagabalus', 'Elagabalus (deity)']
+[  37.3 min] writer 47s (read 2206 new words at 50/s, wrote 21 at 7/s)
+[  37.3 min] article True Roman Emperor Elagabalus
+[  39.9 min] writer 152s (read 1670 new words at 46/s, wrote 916 at 8/s)
+[  41.1 min] writer 75s (read 903 new words at 46/s, wrote 424 at 8/s)
+[  41.1 min] factcheck {'s5': '"History remembers only his vices." is contradicted; the sources say: Elagabalus developed a posthumous reputation for extreme eccentricity... Despite near-universal condemnation of his reign, some scholars write warmly about his religious innovations'}
+[  41.3 min] writer 14s (read 237 new words at 33/s, wrote 57 at 8/s)
+[  41.3 min] repaired {'s5': 'Scholars debate his legacy.'}
+[  41.6 min] writer 16s (read 272 new words at 38/s, wrote 72 at 8/s)
+[  41.6 min] factcheck passed
+[  42.4 min] writer 45s (read 470 new words at 48/s, wrote 291 at 8/s)
+[  42.6 min] writer 14s (read 306 new words at 34/s, wrote 40 at 9/s)
+[  42.6 min] lines A child ruled Rome with forbidden fire. / He brought a mountain god to Rome. / Scholars debate his legacy. | editor: Strongest hook with 'child ruled Rome' and 'forbidden fire', clear narrative arc, natural phrasing, no repetition, powerful ending.
+[  43.0 min] writer 22s (read 523 new words at 42/s, wrote 87 at 9/s)
+[  43.0 min] review 5.2 REJECTED {'fault': "The visual narrative contradicts the historical subject by depicting Elagabalus wearing a 'golden sun-disc mask' and performing rituals with a 'black conical baetyl stone' in a generic Roman courtyard, whereas historical sources describe a ", 'one_story': False, 'good_english': True, 'hook': 6, 'clear': 4, 'ending': 5}
+[  43.0 min] script rejected The visual narrative contradicts the historical subject by depicting Elagabalus wearing a 'golden sun-disc mask' and performing rituals with a 'black conical baetyl stone' in a generic Roman courtyard, whereas historical sources describe a 
+[  44.7 min] writer 105s (read 572 new words at 44/s, wrote 769 at 8/s)
+[  45.1 min] writer 21s (read 593 new words at 44/s, wrote 66 at 9/s)
+[  45.1 min] repaired {'s1': 'He brought his Syrian sun god to Rome.'}
+[  46.1 min] writer 62s (read 744 new words at 42/s, wrote 356 at 8/s)
+[  46.1 min] factcheck {'s5': '"History remembers only his sins." is contradicted; the sources say: Elagabalus developed a posthumous reputation for extreme eccentricity... Despite near-universal condemnation of his reign, some scholars write warmly about his religious innovations'}
+[  46.3 min] writer 16s (read 306 new words at 36/s, wrote 58 at 8/s)
+[  46.3 min] repaired {'s5': 'Scholars see religious reforms.'}
+[  46.6 min] writer 15s (read 343 new words at 41/s, wrote 50 at 7/s)
+[  46.6 min] factcheck passed
+[  47.3 min] writer 44s (read 482 new words at 48/s, wrote 290 at 8/s)
+[  47.6 min] writer 15s (read 308 new words at 32/s, wrote 49 at 9/s)
+[  47.6 min] lines A Syrian teenager seized the throne. / He dragged a sacred stone home. / Rome stared in shock. | editor: Version 2 offers the clearest narrative arc with strong visual imagery ('seized', 'dragged', 'shock') and avoids ambiguity or passive phrasing found in other选项s
+[  48.0 min] writer 26s (read 281 new words at 38/s, wrote 163 at 9/s)
+[  48.0 min] factcheck {'s5': '"Rome stared in shock." is invented; the sources say: nothing'}
+[  48.2 min] writer 13s (read 284 new words at 37/s, wrote 53 at 9/s)
+[  48.2 min] lines The teenager carried a mountain god. / He forced the Senate to kneel. / The guards struck back. | editor: Version 6 uses strong active verbs ('carried', 'forced', 'struck') and clear imagery ('teenager', 'mountain god', 'Senate', 'guards') that instantly conveys the
+[  48.7 min] writer 26s (read 282 new words at 48/s, wrote 166 at 8/s)
+[  48.7 min] factcheck {'s3': '"He forced the Senate to kneel." is invented; the sources say: He forced leading members of Rome\'s government to participate in religious rites'}
+[  49.0 min] writer 22s (read 453 new words at 41/s, wrote 91 at 9/s)
+[  49.0 min] review 3.2 REJECTED {'fault': "The visual narrative contradicts the historical context and the script's implication of a singular 'teen emperor' action by showing him in Emesa (Syria) rather than Rome, and fails to visually establish the 'bringing' or 'forcing' aspects,愣", 'one_story': False, 'good_english': True, 'hook': 4, 'clear': 3, 'ending': 2}
+[  49.0 min] script rejected The visual narrative contradicts the historical context and the script's implication of a singular 'teen emperor' action by showing him in Emesa (Syria) rather than Rome, and fails to visually establish the 'bringing' or 'forcing' aspects,愣
+[  49.1 min] research The Bear's Load -> ['Wojtek', 'Wojtek Wolski']
+[  49.9 min] writer 49s (read 2138 new words at 48/s, wrote 23 at 5/s)
+[  49.9 min] article True Wojtek the Syrian brown bear soldier
+[  52.1 min] writer 133s (read 1670 new words at 47/s, wrote 774 at 8/s)
+[  53.5 min] writer 80s (read 861 new words at 41/s, wrote 432 at 7/s)
+[  53.5 min] factcheck {'s1': '"He carried shells heavier than his own body." is contradicted; the sources say: by the time of the Battle of Monte Cassino, he weighed 90 kg (14 st; 200 lb)... carrying 100-pound (45 kg) crates'}
+[  53.8 min] writer 19s (read 296 new words at 33/s, wrote 73 at 7/s)
+[  53.8 min] repaired {'s1': 'He carried heavy ammunition crates with ease.'}
+[  54.1 min] writer 20s (read 324 new words at 38/s, wrote 78 at 6/s)
+[  54.1 min] factcheck passed
+[  54.9 min] writer 48s (read 464 new words at 46/s, wrote 300 at 8/s)
+[  55.1 min] writer 12s (read 295 new words at 31/s, wrote 18 at 7/s)
+[  55.1 min] lines He carried heavy ammunition crates with ease. / They were no longer just mascots. / A private became a corporal. | editor: clear narrative arc with specific details
+[  55.5 min] writer 22s (read 474 new words at 42/s, wrote 89 at 8/s)
+[  55.5 min] review 3.0 REJECTED {'fault': "The narrative arc is disjointed and lacks a clear beginning or context; starting with 'He carried heavy ammunition crates' assumes prior knowledge, and the transition from 'mascots' to 'corporal' is abrupt without establishing the bear's en", 'one_story': False, 'good_english': True, 'hook': 3, 'clear': 4, 'ending': 2}
+[  55.5 min] script rejected The narrative arc is disjointed and lacks a clear beginning or context; starting with 'He carried heavy ammunition crates' assumes prior knowledge, and the transition from 'mascots' to 'corporal' is abrupt without establishing the bear's en
+[  57.3 min] writer 110s (read 575 new words at 44/s, wrote 783 at 8/s)
+[  57.7 min] writer 20s (read 604 new words at 43/s, wrote 42 at 7/s)
+[  57.7 min] repaired {'s5': 'He was a bear corporal'}
+[  58.8 min] writer 70s (read 780 new words at 41/s, wrote 373 at 7/s)
+[  58.8 min] factcheck passed
+[  59.7 min] writer 52s (read 474 new words at 44/s, wrote 320 at 8/s)
+[  59.9 min] writer 13s (read 219 new words at 27/s, wrote 40 at 8/s)
+[  59.9 min] lines He was officially a soldier with his own paybook / drafted to haul ammunition crates uphill / A bear wearing boots | editor: Version 1 has the strongest hook with 'officially a soldier' and 'bear wearing boots', clearly establishing the absurd premise immediately without repetition or
+[  60.4 min] writer 30s (read 336 new words at 40/s, wrote 151 at 7/s)
+[  60.4 min] factcheck {'s5': '"A bear wearing boots" is invented; the sources say: nothing'}
+[  60.6 min] writer 9s (read 145 new words at 32/s, wrote 41 at 9/s)
+[  60.6 min] lines He carried heavy ammunition crates into battle / But this soldier had no human heart / He was a bear corporal | editor: Version 1 uses a strong hook with 'no human heart' and ends on the surprising reveal of being a bear, creating immediate intrigue and clarity.
+[  61.0 min] writer 24s (read 484 new words at 42/s, wrote 97 at 8/s)
+[  61.0 min] review 4.8 REJECTED {'fault': "The visual sequence is logically incoherent and contradicts the narrative intent: the first shot depicts a human soldier lifting a crate, but the voiceover immediately claims 'this soldier had no human heart' while showing a static soldier,", 'one_story': False, 'good_english': True, 'hook': 6, 'clear': 4, 'ending': 3}
+[  61.0 min] script rejected The visual sequence is logically incoherent and contradicts the narrative intent: the first shot depicts a human soldier lifting a crate, but the voiceover immediately claims 'this soldier had no human heart' while showing a static soldier,
+[  61.1 min] research The Orange Peel -> ['Bobby Leach', 'Charles Stephens (daredevil)']
+[  61.5 min] writer 28s (read 1085 new words at 45/s, wrote 23 at 6/s)
+[  61.5 min] article True Bobby Leach's life and death
+[  63.8 min] writer 136s (read 1670 new words at 47/s, wrote 802 at 8/s)
+[  64.1 min] writer 20s (read 588 new words at 43/s, wrote 53 at 8/s)
+[  64.1 min] repaired {'s5': 'Slipped on a fruit peel.'}
+[  65.1 min] writer 57s (read 759 new words at 44/s, wrote 312 at 8/s)
+[  65.1 min] factcheck passed
+[  65.9 min] writer 48s (read 482 new words at 47/s, wrote 308 at 8/s)
+[  66.1 min] writer 13s (read 310 new words at 30/s, wrote 24 at 8/s)
+[  66.1 min] lines He survived Niagara Falls in a steel barrel / Only to slip on an orange peel / Gangrene claimed his leg | editor: strongest narrative arc with clear cause-and-effect and dramatic irony
+[  66.6 min] writer 31s (read 671 new words at 47/s, wrote 143 at 8/s)
+[  66.6 min] factcheck passed
+[  67.0 min] writer 22s (read 463 new words at 41/s, wrote 84 at 8/s)
+[  67.0 min] review 4.8 REJECTED {'fault': "The narrative structure is disjointed and fails to establish the subject's identity before the climax; starting with 'He survived' without naming Bobby Leach or showing his face immediately creates confusion rather than intrigue, and the 'G", 'one_story': True, 'good_english': True, 'hook': 4, 'clear': 6, 'ending': 5}
+[  67.0 min] script rejected The narrative structure is disjointed and fails to establish the subject's identity before the climax; starting with 'He survived' without naming Bobby Leach or showing his face immediately creates confusion rather than intrigue, and the 'G
+[  68.9 min] writer 113s (read 1409 new words at 55/s, wrote 725 at 8/s)
+[  69.9 min] writer 60s (read 667 new words at 48/s, wrote 384 at 8/s)
+[  69.9 min] factcheck {'s1': '"He survived the falls but died on fruit" is contradicted; the sources say: Leach injured his leg when he slipped on an orange peel. The leg became infected, and eventually gangrene necessitated the amputation of the leg. Leach died of complications'}
+[  70.2 min] writer 16s (read 316 new words at 40/s, wrote 70 at 9/s)
+[  70.2 min] repaired {'s1': 'He defied death only to lose his leg'}
+[  70.4 min] writer 16s (read 348 new words at 43/s, wrote 67 at 8/s)
+[  70.4 min] factcheck passed
+[  71.2 min] writer 45s (read 486 new words at 49/s, wrote 311 at 9/s)
+[  71.4 min] writer 12s (read 313 new words at 36/s, wrote 25 at 9/s)
+[  71.4 min] lines Bobby Leach conquered the Niagara rapids / A discarded peel stole his life / Death claimed him quietly | editor: strongest narrative arc with clear cause-and-effect and punchy ending
+[  71.7 min] writer 23s (read 354 new words at 49/s, wrote 136 at 9/s)
+[  71.7 min] factcheck {'s5': '"Death claimed him quietly" is contradicted; the sources say: Leach died of complications two months later'}
+[  72.0 min] writer 13s (read 290 new words at 35/s, wrote 38 at 8/s)
+[  72.0 min] lines He defied death only to lose his leg / A slip caused gangrene and death / Stunts end in unexpected ways | editor: Strongest hook with 'defied death', clear cause-and-effect, natural rhythm, no repetition, powerful ending.
+[  72.4 min] writer 23s (read 456 new words at 44/s, wrote 102 at 8/s)
+[  72.4 min] review 3.2 REJECTED {'fault': "The narrative structure is incoherent and chronologically broken; the opening line 'He defied death only to lose his leg' implies the leg loss happened after the defiance (Niagara), but the subsequent text attributes death to a slip on an橙皮", 'one_story': False, 'good_english': True, 'hook': 4, 'clear': 3, 'ending': 2}
+[  72.4 min] script rejected The narrative structure is incoherent and chronologically broken; the opening line 'He defied death only to lose his leg' implies the leg loss happened after the defiance (Niagara), but the subsequent text attributes death to a slip on an橙皮
+[  72.4 min] research The Herring Siege -> ['Battle of the Herrings', 'Rollmops']
+[  73.2 min] writer 45s (read 2123 new words at 51/s, wrote 20 at 5/s)
+[  73.2 min] article True Battle of the Herrings
