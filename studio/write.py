@@ -79,9 +79,9 @@ def script(ch, idea, sources, problem=None):
         rule += (f"\nThe channel host is character \"{h['id']}\": {h['look']}. It is the storyteller: it opens and closes the film, and its voice tells the story over the pictures. Write exactly 5 shots in this order:\n"
                  f"s1 owl: kind \"speech\", characters [\"{h['id']}\"], close-up ({h.get('role', 'it looks into the camera')}). It sits in the SAME PLACE, light and weather as the story. Line of 5 to 8 words: the hook, people must need to know what happens next. Never a greeting.\n"
                  f"s2 story: starts on a CLOSE DETAIL of the scene (a hand, an object, a face). No line. characters: the people of the story, never \"{h['id']}\". "
-                 f"Its \"still\" is that close detail. Its \"move\" is ONE continuous camera move with no cut that travels from this detail to the picture of s4 (pulls back, rises, or follows the hand or the look) and says what comes into view.\n"
+                 f"Its \"still\" is that close detail. Its \"move\" is ONE continuous camera move with no cut that travels from this detail to the picture of s4 (pulls back, rises, or follows the hand or the look) and says what comes into view. Only the camera travels: the people stay where they are and move a little, because the move must end exactly on the picture of s4.\n"
                  f"s3 owl: kind \"speech\". Line of 4 to 6 words: the turn of the story. Normally only its VOICE is heard here, over s2 and s4.\n"
-                 f"s4 story: what that camera move reveals: the SAME place at the same moment seen wider, with the detail of s2 still visible in it, same people, clothes and light. Then its most striking moment happens. No line.\n"
+                 f"s4 story: what that camera move reveals: the SAME place at the same moment seen wider, with the detail of s2 still visible in it, same people, clothes and light. Its \"still\" names these people again and says where they stand. Then its most striking moment happens. No line.\n"
                  f"s5 owl again, same place as s1, kind \"speech\". Line of 3 or 4 words, never more: the ending that stays with you.\n"
                  f"Set \"connected\": true when s4 continues the scene of s2. Choose an event where it can. Only if s4 absolutely must be another place or time, set \"connected\": false (then the owl is shown in s3 to bridge them).\n"
                  f"s2 is kind \"action\", s4 is kind \"quiet\". The three lines, read one after another, must tell one clear true story.")
@@ -194,7 +194,7 @@ Film: {plan['title']}. {plan.get('description')}
 Pictures: {sh['s2']['still']} {sh['s2']['move']} Then: {sh['s4']['still']} {sh['s4']['move']}
 Lines now: "{old['s1']}" / "{old['s3']}" / "{old['s5']}"
 s1, 5 to 8 words: a concrete, surprising fact that makes people need to know more. s3, 4 to 6 words: the turn, something new. s5, 3 or 4 words: an ending that gives a chill.
-Simple spoken words, correct and complete sentences, one story from s1 to s5, never the same fact or word twice, no dates, no lecture, no "history remembers".
+Say it the way you would tell a friend: simple words, whole sentences with a subject, a verb and "a" or "the" where they belong (never telegram style like "Sewers carried effluent away"), one story from s1 to s5, never the same fact or word twice, no dates, no lecture, no "history remembers".
 The tone (from another story): "This ship sailed on without her crew." / "Only the lifeboat was gone." / "Nobody was ever found."
 JSON: {{"sets": [{{"s1": "...", "s3": "...", "s5": "..."}}]}}""", temp=0.9, max_tokens=900, schema=_obj(sets=_arr(_obj(**{k: {"type": "string", "maxLength": 70} for k in LINES}), 6, 6)))
     sets = [old] + [x for x in ({k: _clean(v) for k, v in s.items()} for s in r["sets"]) if all(LINES[k][0] <= len(x[k].split()) <= LINES[k][1] for k in LINES)]
@@ -203,7 +203,7 @@ JSON: {{"sets": [{{"s1": "...", "s3": "...", "s5": "..."}}]}}""", temp=0.9, max_
         if len(sets) < 2: break
         r = ask_json("You are the editor of a very successful channel of 10 second history films. You judge like a viewer who is about to swipe away.",
             f"Film: {plan['title']}\nThe storyteller's three lines, {len(sets)} versions:\n" + "\n".join(f"{i + 1}. {x['s1']} / {x['s3']} / {x['s5']}" for i, x in enumerate(sets)) +
-            "\nWhich version hooks most, is instantly clear to someone who knows nothing about it, is correct English, tells one story without repeating itself, and ends strongest?\nJSON: {\"why\": \"a few words\", \"best\": 1}",
+            "\nWhich version hooks most, is instantly clear to someone who knows nothing about it, sounds like natural correct English when said aloud (no missing words), tells one story without repeating itself, and ends strongest?\nJSON: {\"why\": \"a few words\", \"best\": 1}",
             temp=0.0, max_tokens=150, schema=_obj(why={"type": "string", "maxLength": 160}, best={"type": "integer", "minimum": 1, "maximum": len(sets)}))
         best = sets[min(max(int(r["best"]), 1), len(sets)) - 1]
         for k in LINES: sh[k]["line"] = best[k]
@@ -214,13 +214,13 @@ JSON: {{"sets": [{{"s1": "...", "s3": "...", "s5": "..."}}]}}""", temp=0.9, max_
 
 def review(plan):
     """The last look at the whole film. Returns (score 0-10, fault or None)."""
-    sh = plan["shots"]; h = (plan.get("host") or {}).get("id"); say = [f'Voice: "{s["line"]}"' if s.get("line") else f"Picture: {s['still']} {s['move']}" for s in sh]; n = {"type": "integer", "minimum": 1, "maximum": 10}
+    sh = plan["shots"]; h = (plan.get("host") or {}).get("id"); say = [(f'The owl looks into the camera and says: "{s["line"]}"' if s.get("show", 1) else f'The owl\'s voice over the pictures: "{s["line"]}"') if s.get("line") else f"Picture: {s['still']} {s['move']}" for s in sh]; n = {"type": "integer", "minimum": 1, "maximum": 10}
     r = ask_json("You are the editor of a very successful channel of 10 second history films. You are honest and hard to please.",
         f"""Title: {plan['title']}
 Description: {plan.get('description')}
-The film, in order (an owl is the storyteller, that is intended):
+The facts were checked by someone else against the sources: do NOT judge history, only the film. The film, in order (the owl is the channel's storyteller, that is intended):
 """ + "\n".join(say) + """
-First name the biggest fault. Then: "one_story": do title, voice and pictures all tell the same story, with nothing that contradicts it (for example a person on a ship that is said to be empty)? "good_english": is every spoken line correct and natural?
+First name the biggest fault. Then: "one_story": do title, voice and pictures all tell the same story, with nothing that contradicts it (for example a person on a ship that is said to be empty)? "good_english": is every spoken line natural, complete and correct when said aloud, with no missing words?
 Then marks from 1 to 10, where 5 is average: "hook" (does the first line stop people from swiping?), "clear" (does a stranger understand the story?), "ending" (does it stay with you?).
 JSON: {"fault": "...", "one_story": true, "good_english": true, "hook": 5, "clear": 5, "ending": 5}""", temp=0.0, max_tokens=250,
         schema=_obj(fault={"type": "string", "maxLength": 240}, one_story=YES, good_english=YES, hook=n, clear=n, ending=n))
@@ -271,7 +271,8 @@ MOVE = 4.05      # seconds of the camera move inside the story: 65 Wan frames (3
 
 def _clean(x):
     """Quote marks around a line and notes to the crew are not part of the film."""
-    x = re.sub(r"\b(No (spoken )?(line|dialogue|speech|voice)|Connected: ?(true|false))\b[.,]?", "", str(x or ""), flags=re.I)
+    x = re.sub(r"\b(line|voice|voiceover|narration)\s*:\s*(\"[^\"]*\"?)?\s*$", "", str(x or ""), flags=re.I)      # old spoken words left in a shot's directions
+    x = re.sub(r"\b(No (spoken |audio )?(line|dialogue|speech|voice)|Connected: ?(true|false))\b[.,]?", "", x, flags=re.I)
     return re.sub(r"\s{2,}", " ", x).strip().strip('"\u201c\u201d').strip()
 
 def _tidy(p):
@@ -298,6 +299,9 @@ def _shape(p, length):
         if i % 2 == 0: s["kind"] = "speech"; s["characters"] = [h]; s["seconds"] = [3.2, 0, 2.6, 0, 2.3][i]
         else: s["line"] = ""; s["characters"] = [c for c in s.get("characters", []) if c != h]; s["seconds"] = round(story + 0.8, 2); s["kind"] = "action" if s.get("kind") == "action" else "quiet"
     if joined: sh[1]["kind"], sh[3]["kind"] = "action", "quiet"; sh[1]["seconds"] = MOVE; sh[1]["ends_on"] = "s4"; sh[3]["characters"] = list(dict.fromkeys(sh[1]["characters"] + sh[3]["characters"]))[:3]     # the camera never leaves them
+    if joined:
+        for c in sh[1]["characters"]:                            # the picture where the camera arrives must really show them
+            if c in p["characters"] and not any(w in sh[3]["still"].lower() for w in re.findall(r"[a-z]{3,}", c.lower())): sh[3]["still"] += f" In the middle of the picture, seen full length: {p['characters'][c]}"
     if sh[1]["kind"] == sh[3]["kind"] == "action": sh[3]["kind"] = "quiet"     # one story shot must bring real sound (Wan films are silent)
 
 def _problem(p):

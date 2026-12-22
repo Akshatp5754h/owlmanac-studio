@@ -15,8 +15,11 @@ def channels(only=None):
 
 def one_video(slug, ch, state, dry):
     history = state.setdefault("videos", [])
-    try: plan, sources = write.plan_video(ch, history)
-    finally: llm.stop()
+    ready = ROOT / "state" / f"next_plan_{slug}.json"              # a story chosen beforehand is filmed first (once)
+    if ready.exists() and not dry: d = load_json(ready); ready.unlink(); plan, sources = d["plan"], d["sources"]; log("using the prepared story")
+    else:
+        try: plan, sources = write.plan_video(ch, history)
+        finally: llm.stop()
     if plan is None: log("no video:", sources); return False
     key = f"{slug[:8]}{datetime.datetime.utcnow():%m%d%H%M}".lower().replace("_", "")
     work = WORK / slug / key; save_json(work / "plan.json", {"plan": plan, "sources": [{k: s[k] for k in ("title", "url")} for s in sources]})
