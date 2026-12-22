@@ -3,121 +3,152 @@
 Mem:              15           1          12           0           2          14
 Swap:              2           0           2
 [   0.0 min] === Owlmanac: video 1
+[   0.0 min] unusual articles: 323 in the list, 323 not told yet
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-[   0.6 min] writer ready: Qwen3.6-35B-A3B-UD-Q2_K_XL.gguf (37s)
-[   2.1 min] writer 92s (read 431 new words at 25/s, wrote 610 at 8/s)
-[   2.9 min] writer 46s (read 372 new words at 25/s, wrote 248 at 8/s)
-[   2.9 min] guard The Man Who Saved Chicago From Fire True Fits niche of historical legend and cinematic storytelling
-[   2.9 min] guard The Dog Who Saved an Army False Unverified anecdote lacks historical basis for factual niche
-[   2.9 min] guard The Man Who Stopped WWI True Represents a known historical legend fitting the theme
-[   2.9 min] guard The Great Emu War Defeat False Violates strictness by presenting debunked myth as fact
-[   2.9 min] guard The Astronaut Who Swallowed His Medal False Physically impossible and lacks historical basis
-[   2.9 min] guard The Woman Who Led the Navy True Fits niche of lost civilizations or historic legends if based on a specific figure like Boudica
-[   2.9 min] research The Man Who Saved Chicago From Fire -> []
-[   2.9 min] no article of its own, next idea
-[   3.1 min] research The Man Who Stopped WWI -> ['Christmas truce', '2023 Russian Christmas truce proposal']
-[   4.3 min] writer 71s (read 1903 new words at 28/s, wrote 20 at 8/s)
-[   4.3 min] article True Christmas truce of 1914
-[   7.5 min] writer 192s (read 1670 new words at 26/s, wrote 939 at 7/s)
-[   8.8 min] writer 81s (read 910 new words at 26/s, wrote 358 at 8/s)
-[   8.8 min] factcheck {'s1': '"Soldiers laid down their guns." is invented; the sources say: unofficial ceasefires... Hostilities continued in some sectors'}
-[   9.1 min] writer 19s (read 217 new words at 20/s, wrote 63 at 8/s)
-[   9.1 min] repaired {'s1': 'Unofficial truces spread along the front.'}
-[   9.5 min] writer 21s (read 283 new words at 24/s, wrote 67 at 8/s)
-[   9.5 min] factcheck passed
-[  10.5 min] writer 59s (read 472 new words at 27/s, wrote 308 at 7/s)
-[  10.7 min] writer 17s (read 310 new words at 23/s, wrote 31 at 8/s)
-[  10.7 min] lines German soldiers placed lit candles on their trenches / British troops answered with their own carols / Silence fell completely | editor: Strongest visual hook with candles, clear narrative arc, natural phrasing, and powerful emotional ending
-[  11.5 min] writer 44s (read 693 new words at 25/s, wrote 131 at 8/s)
-[  11.5 min] factcheck {'s5': '"Silence fell completely" is contradicted; the sources say: Hostilities continued in some sectors'}
-[  11.8 min] writer 18s (read 286 new words at 23/s, wrote 45 at 8/s)
-[  11.8 min] lines German carolers sang Silent Night across the lines / British soldiers joined in harmony / Hate vanished instantly | editor: Version 4 uses specific sensory details (carolers, Silent Night) to instantly hook the viewer, clearly explains the event without prior knowledge, flows with a 
-[  12.4 min] writer 39s (read 515 new words at 26/s, wrote 152 at 8/s)
-[  12.4 min] factcheck {'s1': '"German carolers sang Silent Night across the lines" is invented; the sources say: The Germans placed candles on their trenches and on Christmas trees, then continued the celebration by singing Christmas carols. The British responded by singing carols of their own.'}
-[  13.0 min] writer 32s (read 521 new words at 26/s, wrote 81 at 7/s)
-[  13.0 min] review 4.8 REJECTED {'fault': "The narrative structure is disjointed and lacks a clear chronological or thematic arc; the owl's opening statement about truces spreading is immediately followed by a specific visual of a single encounter without establishing context, and '", 'one_story': True, 'good_english': True, 'hook': 4, 'clear': 6, 'ending': 5}
-[  13.0 min] script rejected The narrative structure is disjointed and lacks a clear chronological or thematic arc; the owl's opening statement about truces spreading is immediately followed by a specific visual of a single encounter without establishing context, and '
-[  15.5 min] writer 152s (read 1327 new words at 26/s, wrote 715 at 7/s)
-[  16.7 min] writer 72s (read 628 new words at 25/s, wrote 352 at 8/s)
-[  16.7 min] factcheck {'s1': '"Men traded cigarettes, not bullets." is invented; the sources say: nothing'}
-[  17.0 min] writer 22s (read 306 new words at 22/s, wrote 62 at 8/s)
-[  17.0 min] repaired {'s1': 'Soldiers crossed trenches to exchange seasonal greetings'}
-[  17.4 min] writer 23s (read 375 new words at 25/s, wrote 63 at 8/s)
-[  17.4 min] factcheck passed
-[  18.4 min] writer 57s (read 482 new words at 27/s, wrote 289 at 7/s)
-[  18.7 min] writer 16s (read 309 new words at 24/s, wrote 26 at 8/s)
-[  18.7 min] lines One hundred thousand men laid down their rifles. / They played football in the mud. / War stopped for an hour. | editor: Specific numbers and action create instant visual clarity and emotional impact without jargon
-[  19.2 min] writer 32s (read 291 new words at 24/s, wrote 140 at 7/s)
-[  19.2 min] factcheck {'s3': '"They played football in the mud." is invented; the sources say: They also played football against each other.', 's5': '"War stopped for an hour." is invented; the sources say: nothing'}
-[  19.5 min] writer 16s (read 282 new words at 22/s, wrote 28 at 8/s)
-[  19.5 min] lines Men crawled into no man's land together. / Strangers became friends. / The truce ended. | editor: Version 3 offers the clearest narrative arc with active verbs and a definitive ending.
-[  20.0 min] writer 30s (read 288 new words at 24/s, wrote 125 at 7/s)
-[  20.0 min] factcheck passed
-[  20.4 min] writer 27s (read 420 new words at 25/s, wrote 81 at 8/s)
-[  20.4 min] review 3.0 REJECTED {'fault': "The visual narrative contradicts the voiceover by showing a single soldier alone in no-man's land while the text claims men crawled together and strangers became friends.", 'one_story': False, 'good_english': True, 'hook': 3, 'clear': 2, 'ending': 4}
-[  20.4 min] script rejected The visual narrative contradicts the voiceover by showing a single soldier alone in no-man's land while the text claims men crawled together and strangers became friends.
-[  20.4 min] research The Woman Who Led the Navy -> []
-[  20.4 min] no article of its own, next idea
-[  22.1 min] writer 98s (read 394 new words at 27/s, wrote 638 at 8/s)
-[  22.9 min] writer 49s (read 456 new words at 26/s, wrote 247 at 8/s)
-[  22.9 min] guard The Battle of the Ships True Fits niche of little-known historical moments and fits all constraints.
-[  22.9 min] guard The Dancing Plague of 1518 True Classic historical mystery fitting the niche and constraints.
-[  22.9 min] guard The Great Emu War True Well-known but obscure historical event fitting the niche and constraints.
-[  22.9 min] guard The Year Without a Summer True Historical event illustrating nature's impact, fits niche and constraints.
-[  22.9 min] guard The Holloway Going-Up False Unexplained disappearance lacks the historical context or resolution typical of the niche.
-[  22.9 min] guard The Tanganyika Laughter Epidemic True Historical mystery fitting the niche and constraints.
-[  22.9 min] research The Battle of the Ships -> []
-[  22.9 min] no article of its own, next idea
-[  23.0 min] research The Dancing Plague of 1518 -> ['Dancing plague of 1518', 'Dancing mania']
-[  24.2 min] writer 76s (read 1961 new words at 27/s, wrote 22 at 7/s)
-[  24.2 min] article True Dancing plague of 1518 in Strasbourg
-[  27.6 min] writer 199s (read 1670 new words at 26/s, wrote 930 at 7/s)
-[  28.1 min] writer 32s (read 615 new words at 24/s, wrote 46 at 7/s)
-[  28.1 min] repaired {'s5': 'Still a mystery.'}
-[  29.6 min] writer 89s (read 793 new words at 26/s, wrote 420 at 7/s)
-[  29.6 min] factcheck {'s1': '"Hundreds danced until they died in 1518 Strasbourg." is contradicted; the sources say: There is controversy concerning the number of deaths, but the total is unknown... There do not appear to be any sources related to the events that make note of any fatalities.'}
-[  30.0 min] writer 24s (read 270 new words at 22/s, wrote 75 at 6/s)
-[  30.0 min] repaired {'s1': 'Hundreds danced uncontrollably for weeks.'}
-[  30.3 min] writer 20s (read 299 new words at 23/s, wrote 54 at 7/s)
-[  30.3 min] factcheck passed
-[  31.3 min] writer 58s (read 452 new words at 26/s, wrote 291 at 7/s)
-[  31.6 min] writer 21s (read 310 new words at 22/s, wrote 48 at 8/s)
-[  31.6 min] lines Hundreds danced uncontrollably for weeks. / Stress caused this collective madness. / Still a mystery. | editor: Version 3 offers the clearest context ('hundreds', 'weeks') and a compelling modern explanation ('stress') while maintaining a strong, intriguing closing ('myst
-[  32.2 min] writer 33s (read 496 new words at 24/s, wrote 98 at 8/s)
-[  32.2 min] review 6.0 ok {'fault': "The owl's opening statement 'Hundreds danced uncontrollably for weeks' is factually inaccurate regarding the duration (the event lasted only about four to seven days) and misrepresents the scale as an immediate static fact rather than a nas", 'one_story': True, 'good_english': True, 'hook': 6, 'clear': 7, 'ending': 5}
-[  32.2 min] story 1 6.0 The Dancing Plague of 1518: Strasbourg
-[  32.3 min] research The Great Emu War -> ['Emu War']
-[  33.3 min] writer 62s (read 1606 new words at 27/s, wrote 15 at 7/s)
-[  33.3 min] article True Great Emu War
-[  36.7 min] writer 203s (read 1670 new words at 26/s, wrote 956 at 7/s)
-[  37.2 min] writer 32s (read 603 new words at 24/s, wrote 52 at 7/s)
-[  37.2 min] repaired {'s5': 'Emus proved too tough.'}
-[  38.6 min] writer 85s (read 818 new words at 25/s, wrote 368 at 7/s)
-[  38.6 min] factcheck passed
-[  39.8 min] writer 70s (read 765 new words at 25/s, wrote 291 at 7/s)
-[  40.1 min] writer 20s (read 311 new words at 20/s, wrote 38 at 8/s)
-[  40.1 min] lines Veterans begged the army for guns. / The birds split and scattered. / The gunners lost their dignity. | editor: Strongest hook with 'begged' and 'guns', clear narrative arc, natural phrasing, ends on punchy emotional note
-[  40.9 min] writer 50s (read 685 new words at 25/s, wrote 154 at 7/s)
-[  40.9 min] factcheck {'s5': '"The gunners lost their dignity." is contradicted; the sources say: Meredith\'s official report noted that his men had suffered no casualties, except for their dignity.'}
-[  41.2 min] writer 18s (read 286 new words at 22/s, wrote 36 at 8/s)
-[  41.2 min] lines Soldiers hunted emus with Lewis guns. / The birds outsmarted them. / The army gave up. | editor: Strongest hook with 'soldiers vs emus', clear narrative arc, natural phrasing, no repetition, powerful ending
-[  41.9 min] writer 37s (read 516 new words at 26/s, wrote 130 at 7/s)
-[  41.9 min] factcheck passed
-[  42.4 min] writer 34s (read 520 new words at 24/s, wrote 98 at 8/s)
-[  42.4 min] review 4.8 REJECTED {'fault': "The visual narrative contradicts the historical premise of a military campaign by depicting a single soldier in mud with binoculars and an emu 'dismissing' him, reducing a complex logistical failure to a cartoonish duel rather than showing ", 'one_story': True, 'good_english': True, 'hook': 6, 'clear': 4, 'ending': 3}
-[  42.4 min] script rejected The visual narrative contradicts the historical premise of a military campaign by depicting a single soldier in mud with binoculars and an emu 'dismissing' him, reducing a complex logistical failure to a cartoonish duel rather than showing 
-[  45.8 min] writer 204s (read 1390 new words at 25/s, wrote 1000 at 7/s)
-[  47.1 min] writer 74s (read 751 new words at 25/s, wrote 301 at 7/s)
-[  47.1 min] factcheck {'s2': '"Picture: Extreme close-up of Sergeant McMurray\'s hand gripping the trigger of a Lewis gun, dusty khaki sleeve visible. Slow pull back and rise from the gun barr" is invented; the sources say: nothing', 's4': '"Picture: Wide vertical shot of Campion district wheatfield, Sergeant McMurray and Gunner O\'Halloran standing apart looking frustrated, emus scattered in small a" is invented; the sources say: nothing'}
-[  47.8 min] writer 44s (read 728 new words at 25/s, wrote 112 at 7/s)
-[  47.8 min] repaired {'s2': 'picture', 's4': 'picture'}
-[  48.3 min] writer 27s (read 336 new words at 23/s, wrote 88 at 7/s)
-[  48.3 min] factcheck passed
-[  49.2 min] writer 59s (read 381 new words at 25/s, wrote 308 at 7/s)
-[  49.5 min] writer 17s (read 328 new words at 22/s, wrote 19 at 8/s)
-[  49.5 min] lines The army lost a war to birds. / Guerrilla tactics defeated the guns. / War concluded with fences. | editor: Strongest hook and clear narrative arc
-[  50.0 min] writer 31s (read 431 new words at 24/s, wrote 87 at 7/s)
-[  50.0 min] review 4.8 REJECTED {'fault': "The visual of emus moving away contradicts the voiceover claiming 'guerrilla tactics defeated the guns', as fleeing is not a tactic that defeats weaponry; furthermore, the claim that the war concluded with fences is historically inaccurate,", 'one_story': False, 'good_english': True, 'hook': 6, 'clear': 4, 'ending': 3}
-[  50.0 min] script rejected The visual of emus moving away contradicts the voiceover claiming 'guerrilla tactics defeated the guns', as fleeing is not a tactic that defeats weaponry; furthermore, the claim that the war concluded with fences is historically inaccurate,
-[  50.0 min] best of 1 stories: 6.0 The Dancing Plague of 1518: Strasbourg
-[  50.1 min] plan The Dancing Plague of 1518: Strasbourg ['speech', 'action', 'speech', 'quiet', 'speech']
+[   1.3 min] writer ready: Qwen3.6-35B-A3B-UD-Q2_K_XL.gguf (73s)
+[   2.2 min] writer 58s (read 1202 new words at 72/s, wrote 528 at 13/s)
+[   2.7 min] writer 27s (read 393 new words at 63/s, wrote 263 at 13/s)
+[   2.7 min] guard The Herring Siege True Fits niche of little-known historical moments and absurd legends.
+[   2.7 min] guard The King's Fire True Describes a specific historical event (Burning of the Masks) fitting the cinematic style.
+[   2.7 min] guard The Donkey War True References the War of the Bucket, a known little-known historical conflict.
+[   2.7 min] guard The Moscow Bear False Implies real living people or modern tourism rather than historical narrative.
+[   2.7 min] guard The Brussels Protest False Depicts a modern event (snow sculpture unveiling) which violates the history constraint.
+[   2.7 min] guard The 335 Year War True Covers the famous little-known historical anomaly of the longest war.
+[   2.8 min] research The Herring Siege -> ['Battle of the Herrings', 'Rollmops']
+[   3.3 min] writer 31s (read 2119 new words at 74/s, wrote 25 at 12/s)
+[   3.3 min] article True Battle of the Herrings (1429)
+[   5.1 min] writer 107s (read 1670 new words at 68/s, wrote 959 at 12/s)
+[   5.3 min] writer 14s (read 610 new words at 68/s, wrote 60 at 13/s)
+[   5.3 min] repaired {'s5': 'Wagons routed the army'}
+[   6.1 min] writer 45s (read 814 new words at 70/s, wrote 405 at 12/s)
+[   6.1 min] factcheck {'description': '"On February 12, 1429, a Scottish charge near Orléans collapsed into chaos as a convoy of herring barrels disrupted the attack." is contradicted; the sources say: The Scots were not well protected by armour, and great damage was visited upon them by the English archers and crossbowmen who were shooting from behind the protection of their wagon fort.', 's1': '"War was lost over barrels of fish." is contradicted; the sources say: While it is generally felt today that the Battle of the Herrings was lost by the French because of the failure to continue the artillery bombardment to its full effect', 's5': '"Wagons routed the army" is contradicted; the sources say: The English... decided to counterattack. They struck the rear and flanks of the disorganized French/Scottish forces and routed them.'}
+[   6.4 min] writer 20s (read 416 new words at 67/s, wrote 171 at 12/s)
+[   6.4 min] repaired {'description': 'French and Scottish forces attempted to intercept an English supply convoy near Orléans. The English archers and crossbowmen decimated the attackers from behind their wagon fort.', 's1': 'Artillery failure doomed the French cause.', 's5': 'English counterattack routed forces.'}
+[   6.8 min] writer 26s (read 320 new words at 62/s, wrote 250 at 12/s)
+[   6.8 min] factcheck passed
+[   7.3 min] writer 29s (read 444 new words at 70/s, wrote 290 at 13/s)
+[   7.4 min] writer 6s (read 312 new words at 62/s, wrote 17 at 13/s)
+[   7.4 min] lines Barrels of herring carried for Lenten days. / Wagon fort held the line. / Fish defeated the army. | editor: strongest hook and ending
+[   7.8 min] writer 23s (read 683 new words at 64/s, wrote 151 at 12/s)
+[   7.8 min] factcheck {'s5': '"Fish defeated the army." is contradicted; the sources say: The battle was decisively won by the English'}
+[   7.9 min] writer 9s (read 284 new words at 57/s, wrote 51 at 13/s)
+[   7.9 min] lines Brine splashed on the plain. / English counterattack struck rear. / Victory tasted of fish. | editor: Version 2 uses visceral imagery ('Brine splashed', 'tasted of fish') that instantly clarifies the unique premise without jargon, creating a cohesive narrative弧.
+[   8.2 min] writer 18s (read 512 new words at 71/s, wrote 127 at 12/s)
+[   8.2 min] factcheck {'s1': '"Brine splashed on the plain." is invented; the sources say: nothing'}
+[   8.5 min] writer 14s (read 498 new words at 68/s, wrote 89 at 13/s)
+[   8.5 min] review 2.8 REJECTED {'fault': "The opening claim 'Artillery failure doomed the French cause' is historically nonsensical for the Battle of the Herrings (1419), as artillery was not a decisive factor in this specific engagement; furthermore, the visual narrative contradts", 'one_story': False, 'good_english': True, 'hook': 2, 'clear': 3, 'ending': 4}
+[   8.5 min] script rejected The opening claim 'Artillery failure doomed the French cause' is historically nonsensical for the Battle of the Herrings (1419), as artillery was not a decisive factor in this specific engagement; furthermore, the visual narrative contradts
+[  10.2 min] writer 104s (read 1337 new words at 69/s, wrote 965 at 11/s)
+[  10.9 min] writer 43s (read 738 new words at 65/s, wrote 373 at 12/s)
+[  10.9 min] factcheck passed
+[  11.4 min] writer 31s (read 457 new words at 68/s, wrote 291 at 12/s)
+[  11.6 min] writer 9s (read 314 new words at 56/s, wrote 47 at 12/s)
+[  11.6 min] lines Lent brought fish to the front. / Wagons turned into fort. / Victory tasted like salt. | editor: Version 2 uses sensory details (fish, salt) and clear cause-and-effect, making the obscure historical event instantly understandable and memorable within 10s.
+[  11.9 min] writer 17s (read 304 new words at 58/s, wrote 138 at 12/s)
+[  11.9 min] factcheck passed
+[  12.1 min] writer 15s (read 507 new words at 66/s, wrote 95 at 12/s)
+[  12.1 min] review 7.0 ok {'fault': "The visual narrative contradicts the historical premise of a 'Battle' by depicting the Scottish forces as merely halted and confused rather than engaged in combat or repelled, failing to show the actual conflict implied by the title and the", 'one_story': True, 'good_english': True, 'hook': 7, 'clear': 6, 'ending': 8}
+[  12.1 min] story 1 7.0 Battle of Herrings: The Wagons of War
+[  12.2 min] research The King's Fire -> ['Bal des Ardents', 'Joan II of Auvergne']
+[  12.7 min] writer 30s (read 2048 new words at 73/s, wrote 21 at 12/s)
+[  12.7 min] article True Bal des Ardents (Ball of the Burning Men)
+[  14.3 min] writer 94s (read 1670 new words at 67/s, wrote 756 at 11/s)
+[  14.5 min] writer 14s (read 611 new words at 63/s, wrote 45 at 12/s)
+[  14.5 min] repaired {'s5': 'Power shifted forever.'}
+[  15.2 min] writer 45s (read 803 new words at 65/s, wrote 377 at 11/s)
+[  15.2 min] factcheck {'s1': '"A dance where fire consumed five men instantly." is contradicted; the sources say: Four of the dancers were killed in a fire', 's5': '"Power shifted forever." is contradicted; the sources say: The circumstances of the fire undermined confidence in the king\'s capacity to rule... forced King Charles VI and his brother the Duke of Orléans... to offer penance'}
+[  15.5 min] writer 15s (read 302 new words at 59/s, wrote 114 at 12/s)
+[  15.5 min] repaired {'s1': 'Fire consumed four men instantly.', 's5': 'Penance was offered.'}
+[  15.7 min] writer 14s (read 292 new words at 60/s, wrote 104 at 12/s)
+[  15.7 min] factcheck passed
+[  16.3 min] writer 33s (read 467 new words at 68/s, wrote 303 at 12/s)
+[  16.4 min] writer 9s (read 305 new words at 45/s, wrote 19 at 12/s)
+[  16.4 min] lines Flammable costumes turned the dance into a trap / A single torch sparked the fire / Four nobles perished | editor: strongest hook and clear narrative arc
+[  16.8 min] writer 24s (read 686 new words at 64/s, wrote 150 at 12/s)
+[  16.8 min] factcheck passed
+[  17.1 min] writer 14s (read 513 new words at 65/s, wrote 85 at 13/s)
+[  17.1 min] review 5.2 REJECTED {'fault': 'The visual narrative contains a critical historical and logical contradiction: the Duke of Orléans is depicted holding the lit torch that sparks the fire while simultaneously wearing the flammable costume. In reality, he was the one who set', 'one_story': False, 'good_english': True, 'hook': 7, 'clear': 4, 'ending': 3}
+[  17.1 min] script rejected The visual narrative contains a critical historical and logical contradiction: the Duke of Orléans is depicted holding the lit torch that sparks the fire while simultaneously wearing the flammable costume. In reality, he was the one who set
+[  19.0 min] writer 117s (read 1343 new words at 68/s, wrote 1065 at 11/s)
+[  19.9 min] writer 51s (read 822 new words at 65/s, wrote 423 at 11/s)
+[  19.9 min] factcheck {'s1': '"Five wild men danced in flames." is contradicted; the sources say: King Charles VI had a dance performance with five members of the French nobility... Four of the dancers were killed'}
+[  20.1 min] writer 13s (read 461 new words at 65/s, wrote 73 at 12/s)
+[  20.1 min] repaired {'s1': 'The king danced wildly with five nobles.'}
+[  20.3 min] writer 12s (read 514 new words at 69/s, wrote 52 at 11/s)
+[  20.3 min] factcheck passed
+[  20.9 min] writer 39s (read 796 new words at 67/s, wrote 298 at 11/s)
+[  21.1 min] writer 10s (read 319 new words at 54/s, wrote 49 at 12/s)
+[  21.1 min] lines The king danced wildly with five nobles. / Sparks ate the hemp. / Four men burned alive. | editor: Version 4 offers the most visceral, specific imagery ('Sparks ate the hemp') and a shocking, concrete outcome ('Four men burned alive') that creates immediate,揪
+[  21.3 min] writer 15s (read 306 new words at 58/s, wrote 111 at 12/s)
+[  21.3 min] factcheck passed
+[  21.6 min] writer 17s (read 627 new words at 63/s, wrote 91 at 13/s)
+[  21.6 min] review 5.2 REJECTED {'fault': "The visual narrative contains a critical historical and logical contradiction: Picture 2 depicts Louis I, Duke of Orléans, holding the lit torch that caused the fire, yet the voiceover claims 'Sparks ate the hemp' implying an accidental ign", 'one_story': False, 'good_english': True, 'hook': 6, 'clear': 4, 'ending': 5}
+[  21.6 min] script rejected The visual narrative contains a critical historical and logical contradiction: Picture 2 depicts Louis I, Duke of Orléans, holding the lit torch that caused the fire, yet the voiceover claims 'Sparks ate the hemp' implying an accidental ign
+[  21.7 min] research The Donkey War -> ['War of the Donkey']
+[  21.9 min] writer 12s (read 631 new words at 62/s, wrote 22 at 13/s)
+[  21.9 min] article True War of the Donkey (1286 conflict)
+[  23.6 min] writer 100s (read 1670 new words at 76/s, wrote 961 at 12/s)
+[  23.8 min] writer 14s (read 628 new words at 66/s, wrote 62 at 13/s)
+[  23.8 min] repaired {'s5': 'Thirty thousand gold for a dead beast.'}
+[  23.9 min] writer 5s (read 4 new words at 17/s, wrote 55 at 12/s)
+[  23.9 min] repaired {'s5': 'Gold spent for dead beast'}
+[  24.6 min] writer 41s (read 871 new words at 75/s, wrote 373 at 13/s)
+[  24.6 min] factcheck {'s1': '"They fought for a kingdom over one donkey." is invented; the sources say: nothing'}
+[  24.8 min] writer 13s (read 512 new words at 69/s, wrote 70 at 13/s)
+[  24.8 min] repaired {'s1': 'Rival nobles clashed over a single donkey.'}
+[  25.0 min] writer 13s (read 579 new words at 71/s, wrote 66 at 12/s)
+[  25.0 min] factcheck passed
+[  25.6 min] writer 35s (read 753 new words at 70/s, wrote 301 at 12/s)
+[  25.8 min] writer 8s (read 329 new words at 56/s, wrote 33 at 13/s)
+[  25.8 min] lines Noble families fought over a beast. / Venice forced peace upon them. / Forty thousand soldi vanished. | editor: Strongest hook with 'cost a fortune', clear narrative arc, natural phrasing, and punchiest ending
+[  26.0 min] writer 16s (read 237 new words at 57/s, wrote 151 at 12/s)
+[  26.0 min] factcheck {'s3': '"Venice forced peace upon them." is contradicted; the sources say: referred to the Venetian bailo at Negroponte. The bailo managed to reconcile', 's5': '"Forty thousand soldi vanished." is contradicted; the sources say: more than 30,000 heavy soldi'}
+[  26.2 min] writer 10s (read 306 new words at 56/s, wrote 57 at 12/s)
+[  26.2 min] lines Rivals besieged a castle for one beast. / Angels arrived to end it. / No live donkey remained. | editor: Version 3 uses active verbs ('besieged', 'arrived') and high stakes ('rivals', 'castle') while the punchline 'No live donkey remained' is grammatically sound, j
+[  26.5 min] writer 16s (read 241 new words at 59/s, wrote 151 at 13/s)
+[  26.5 min] factcheck {'s3': '"Angels arrived to end it." is contradicted; the sources say: an Angevin fleet made port... the Angevins quickly forced the Ghisi to raise the siege'}
+[  26.7 min] writer 15s (read 586 new words at 65/s, wrote 75 at 12/s)
+[  26.7 min] review 4.8 REJECTED {'fault': 'The visual sequence contains a glaring continuity error and historical inaccuracy: the first shot describes William Sanudo facing Ghisi knights with a sword drawn, but the second shot shows the Ghisi knights lowering weapons while Cassandra', 'one_story': False, 'good_english': True, 'hook': 6, 'clear': 4, 'ending': 3}
+[  26.7 min] script rejected The visual sequence contains a glaring continuity error and historical inaccuracy: the first shot describes William Sanudo facing Ghisi knights with a sword drawn, but the second shot shows the Ghisi knights lowering weapons while Cassandra
+[  28.2 min] writer 89s (read 568 new words at 66/s, wrote 925 at 12/s)
+[  28.9 min] writer 42s (read 762 new words at 72/s, wrote 378 at 12/s)
+[  28.9 min] factcheck {'description': '"In 1286, the Ghisi and Sanudo families besieged each other over a stolen donkey." is contradicted; the sources say: the Ghisi invaded Syros and besieged William in his castle', 's1': '"Three thousand fought for one donkey." is invented; the sources say: more than 30,000 heavy soldi had been expended', 's3': '"Peace arrived from the sea." is contradicted; the sources say: the bailo managed to reconcile the two great families of the Archipelago and restore peace'}
+[  29.3 min] writer 22s (read 384 new words at 59/s, wrote 182 at 12/s)
+[  29.3 min] repaired {'description': 'Ghisi forces besieged William Sanudo over a stolen donkey. Angevin fleets intervened to break the siege.', 's1': 'Thirty thousand heavy soldi spent for one beast.', 's3': 'Venetian bailo reconciled the rival families.'}
+[  29.7 min] writer 23s (read 345 new words at 65/s, wrote 201 at 11/s)
+[  29.7 min] factcheck passed
+[  30.2 min] writer 32s (read 452 new words at 73/s, wrote 304 at 12/s)
+[  30.4 min] writer 10s (read 335 new words at 51/s, wrote 39 at 11/s)
+[  30.4 min] lines A stolen donkey sparked a deadly siege. / Angevin forces broke the encirclement. / Peace bought with blood. | editor: Version 2 offers the strongest narrative arc with active verbs and high stakes, clearly explaining the cause, action, and consequence in natural English.
+[  30.7 min] writer 20s (read 322 new words at 61/s, wrote 158 at 11/s)
+[  30.7 min] factcheck passed
+[  31.0 min] writer 17s (read 466 new words at 54/s, wrote 86 at 10/s)
+[  31.0 min] review 5.8 REJECTED {'fault': 'The narrative arc is broken by a contradictory visual sequence; the voiceover claims Angevin forces broke the siege, but the accompanying image depicts Ghisi soldiers surrendering to William Sanudo, implying he won or they surrendered to *h', 'one_story': False, 'good_english': True, 'hook': 8, 'clear': 3, 'ending': 4}
+[  31.0 min] script rejected The narrative arc is broken by a contradictory visual sequence; the voiceover claims Angevin forces broke the siege, but the accompanying image depicts Ghisi soldiers surrendering to William Sanudo, implying he won or they surrendered to *h
+[  31.1 min] research The 335 Year War -> ["Three Hundred and Thirty Five Years' War"]
+[  31.6 min] writer 29s (read 1567 new words at 62/s, wrote 30 at 9/s)
+[  31.6 min] article True Three Hundred and Thirty Five Years' War between Netherlands and Isles of Scilly
+[  33.4 min] writer 111s (read 1670 new words at 60/s, wrote 794 at 9/s)
+[  34.2 min] writer 49s (read 855 new words at 52/s, wrote 296 at 9/s)
+[  34.2 min] factcheck {'s1': '"Three hundred years of war." is contradicted; the sources say: Three Hundred and Thirty Five Years\' War', 's2': '"Picture: Extreme close-up of a wooden ship\'s deck with a single cannonball resting silently on the wet planks. Camera pulls back and rises slowly from the canno" is invented; the sources say: nothing', 's4': '"Picture: Medium wide shot of the sailor on the deck of a Dutch ship in harbor, same clothes and light as s2, the cannonball still visible in foreground. The sai" is invented; the sources say: nothing'}
+[  34.8 min] writer 32s (read 535 new words at 51/s, wrote 192 at 9/s)
+[  34.8 min] repaired {'s1': 'Three hundred thirty-five years of war.', 's2': 'picture', 's4': 'picture'}
+[  35.2 min] writer 26s (read 387 new words at 49/s, wrote 163 at 9/s)
+[  35.2 min] factcheck passed
+[  35.8 min] writer 37s (read 420 new words at 51/s, wrote 275 at 10/s)
+[  36.0 min] writer 11s (read 293 new words at 36/s, wrote 32 at 10/s)
+[  36.0 min] lines Three hundred thirty-five years of war. / Not a single shot was fired. / Peace began by mistake. | editor: Strongest hook with specific number, clear contrast, perfect grammar, concise narrative arc, powerful punchline.
+[  36.4 min] writer 23s (read 441 new words at 43/s, wrote 100 at 8/s)
+[  36.4 min] review 5.8 REJECTED {'fault': "The narrative claims the war lasted 'three hundred thirty-five years' but the historical event (the Anglo-Dutch conflict over Siert) is widely cited as lasting 337 years (1651-1986), making the specific number factually inaccurate for a '10", 'one_story': True, 'good_english': True, 'hook': 6, 'clear': 7, 'ending': 4}
+[  36.4 min] script rejected The narrative claims the war lasted 'three hundred thirty-five years' but the historical event (the Anglo-Dutch conflict over Siert) is widely cited as lasting 337 years (1651-1986), making the specific number factually inaccurate for a '10
+[  38.3 min] writer 116s (read 586 new words at 45/s, wrote 912 at 9/s)
+[  39.3 min] writer 62s (read 920 new words at 48/s, wrote 357 at 8/s)
+[  39.3 min] factcheck passed
+[  40.0 min] writer 42s (read 512 new words at 51/s, wrote 289 at 9/s)
+[  40.3 min] writer 13s (read 279 new words at 35/s, wrote 44 at 9/s)
+[  40.3 min] lines A war lasted 335 years without a single shot. / Peace came only in nineteen eighty six. / The longest bloodless war ever. | editor: Version 4 is instantly clear, grammatically perfect, and ends with the strongest hook by explicitly stating 'longest bloodless war ever'.
+[  40.7 min] writer 26s (read 533 new words at 41/s, wrote 107 at 8/s)
+[  40.7 min] review 4.8 REJECTED {'fault': 'The visual narrative is completely disjointed from the audio script. The voiceover claims peace came in 1986 while showing a 17th-century admiral standing on a cliff with a modern fisherman, creating a jarring anachronism that contradicts a', 'one_story': False, 'good_english': True, 'hook': 6, 'clear': 3, 'ending': 4}
+[  40.7 min] script rejected The visual narrative is completely disjointed from the audio script. The voiceover claims peace came in 1986 while showing a 17th-century admiral standing on a cliff with a modern fisherman, creating a jarring anachronism that contradicts a
+[  40.7 min] best of 1 stories: 7.0 Battle of Herrings: The Wagons of War
+[  40.7 min] plan Battle of Herrings: The Wagons of War ['speech', 'action', 'speech', 'quiet', 'speech']

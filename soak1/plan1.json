@@ -1,11 +1,11 @@
 {
  "plan": {
-  "title": "The Dancing Plague of 1518: Strasbourg",
-  "look": "16th century photorealism, vertical portrait framing (9:16), muted earth tones with dramatic chiaroscuro lighting, shallow depth of field, cinematic grain.",
+  "title": "Battle of Herrings: The Wagons of War",
+  "look": "15th-century photorealism, cinematic lighting, warm fire glow contrasting with cold blue twilight, sharp focus on period details, vertical 9:16 framing.",
   "characters": {
    "owl": "a real great horned owl with tall feathered ear tufts, large orange-amber eyes, a grey hooked beak, mottled brown, cream and black feathers, photographed like a wildlife film, no clothes, no spectacles",
-   "frau_troffea": "Middle-aged woman, pale face, vacant expression, simple beige linen shift dress, bare feet, standing center frame.",
-   "strasbourg_crowd": "Group of 20-50 people in 16th century woolen tunics and leather shoes, spasmatic movements, drenched in sweat, arms thrashing."
+   "scot_warrior": "Scottish infantryman, approx 30 years old, dark skin, short dark hair, wearing lightweight padded gambeson and leather helmet, no plate armour.",
+   "english_commander": "English commander (Sir John Fastolf), 40s, clean-shaven, stern expression, wearing chainmail coif and surcoat with English heraldic colours, standing upright."
   },
   "shots": [
    {
@@ -15,20 +15,20 @@
      "owl"
     ],
     "seconds": 3.2,
-    "still": "Close-up of the owl perched on a rough stone ledge in Strasbourg, moonlight hitting its orange-amber eyes directly into the camera lens.",
-    "move": "Static shot, subtle blink and head tilt, intense eye contact with viewer.",
-    "line": "Hundreds danced uncontrollably for weeks.",
+    "still": "Close-up of the Owlmanac owl perched on a rough stone ledge, background blurred to show faint outline of a wooden wagon wheel and mist, looking directly into camera, orange-amber eyes intense.",
+    "move": "Static shot, slight head tilt as owl speaks, shallow depth of field.",
+    "line": "Lent brought fish to the front.",
     "show": 2.0
    },
    {
     "name": "s2",
     "kind": "action",
     "characters": [
-     "frau_troffea"
+     "scot_warrior"
     ],
     "seconds": 4.05,
-    "still": "Extreme close-up of Frau Troffea's bare feet stomping rhythmically on narrow cobblestones, kicking up dust.",
-    "move": "Slow vertical tilt upwards from the feet to her face, revealing her vacant eyes and thrashing arms as she continues to dance alone.",
+    "still": "Close detail of the Scottish warrior's gauntleted hand gripping a spear shaft tightly, knuckles white, background dark and shadowy.",
+    "move": "Continuous camera pull-back and rise from the hand, revealing the warrior charging forward with intensity, moving through mist toward a line of sharpened wooden stakes in the distance.",
     "line": "",
     "show": 4.05,
     "ends_on": "s4"
@@ -40,21 +40,21 @@
      "owl"
     ],
     "seconds": 2.6,
-    "still": "Close-up of the owl in same position, light slightly darker, mood heavier.",
-    "move": "Static shot, owl looks down then up, voiceover narration plays.",
-    "line": "Stress caused this collective madness.",
+    "still": "Close-up of the Owlmanac owl in same position as s1, stone ledge, mist swirling slightly behind.",
+    "move": "Static shot, eyes blink slowly, calm demeanor.",
+    "line": "Wagons turned into fort.",
     "show": 0
    },
    {
     "name": "s4",
     "kind": "quiet",
     "characters": [
-     "frau_troffea",
-     "strasbourg_crowd"
+     "scot_warrior",
+     "english_commander"
     ],
     "seconds": 2.55,
-    "still": "Wide vertical shot of the cobblestone street filled with dozens of dancers, Frau Troffea visible in center, crowd in chaotic motion.",
-    "move": "Static wide frame, no camera movement, only the subjects move erratically; focus on the sheer volume of people dancing until exhaustion, sweat glistening on faces.",
+    "still": "Wide shot of the English wagon fort at dusk: sharpened stakes surround carts, English commander stands calmly behind wagons, Scottish warrior in foreground stopped and disorganized by stakes.",
+    "move": "Static camera, subtle movement of smoke rising from wagons, English archers remain still behind protection, Scottish forces halted and confused.",
     "line": "",
     "show": 1.75
    },
@@ -65,24 +65,25 @@
      "owl"
     ],
     "seconds": 2.3,
-    "still": "Close-up of the owl, same stone ledge, soft dawn light replacing moonlight.",
-    "move": "Static shot, owl blinks slowly, somber expression.",
-    "line": "Still a mystery.",
+    "still": "Close-up of the Owlmanac owl on stone ledge, direct eye contact, background slightly darker.",
+    "move": "Static shot, slight head nod at end.",
+    "line": "Victory tasted like salt.",
     "show": 2.2
    }
   ],
-  "description": "In July 1518, a woman in Strasbourg began dancing uncontrollably, leading to hundreds joining in for days. This photoreal film depicts the Dancing Plague of 1518, a historical event of mass hysteria where victims danced until collapse.",
+  "description": "The Battle of the Herrings (1429) saw English forces use a wagon fort and sharpened stakes to halt a French-Scottish attack. This short film visualizes the tactical defense that secured a crucial supply convoy during the Siege of Orléans.",
   "used_sources": [
-   "S1",
-   "S2"
+   "S1"
   ],
   "tags": [
-   "Dancing Plague 1518",
-   "Strasbourg History",
-   "Mass Hysteria",
-   "Historical Mystery",
-   "Owlmanac",
-   "Photoreal AI Film"
+   "Battle of the Herrings",
+   "Hundred Years War",
+   "Medieval History",
+   "Joan of Arc",
+   "Sir John Fastolf",
+   "Scottish Infantry",
+   "Wagon Fort",
+   "1429 History"
   ],
   "connected": true,
   "aspect": "9:16",
@@ -94,24 +95,24 @@
    "voice": "a warm, deep, unhurried British male narrator's voice"
   },
   "idea": {
-   "title": "The Dancing Plague of 1518",
-   "logline": "A woman in Strasbourg starts dancing uncontrollably, leading to hundreds joining in for days, collapsing from exhaustion without stopping, a mystery of mass hysteria.",
-   "why_viral": "Creepy and bizarre behavior; visual spectacle of rhythmic movement; unresolved mystery hooks curiosity.",
+   "title": "The Herring Siege",
+   "logline": "A Scottish warrior charges a cart of barrels, only to be stopped by a single barrel rolling away with a splash, revealing the absurdity of war.",
+   "why_viral": "Absurd historical fact with strong visual contrast between chaos and stillness.",
    "search_terms": [
-    "Dancing Plague of 1518"
+    "Battle of the Herrings"
    ],
-   "event": "Dancing plague of 1518"
+   "event": "Battle of the Herrings"
   },
-  "score": 6.0
+  "score": 7.0
  },
  "sources": [
   {
-   "title": "Dancing plague of 1518",
-   "url": "https://en.wikipedia.org/wiki/Dancing_plague_of_1518"
+   "title": "Battle of the Herrings",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_the_Herrings"
   },
   {
-   "title": "Dancing mania",
-   "url": "https://en.wikipedia.org/wiki/Dancing_mania"
+   "title": "Rollmops",
+   "url": "https://en.wikipedia.org/wiki/Rollmops"
   }
  ]
 }
