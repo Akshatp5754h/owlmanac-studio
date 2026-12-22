@@ -1,11 +1,11 @@
 {
  "plan": {
-  "title": "Snow in July: The Year Without a Summer",
-  "look": "Photorealistic, 9:16 vertical portrait, cold blue-grey color grading, soft overcast lighting, 85mm lens sharp focus on subjects, early 19th century atmospheric haze.",
+  "title": "The Spy Who Saved Russia: Catherine's Secret",
+  "look": "Cinematic photorealism, 9:16 vertical portrait, chiaroscuro lighting, 85mm lens, cool winter tones for the story, warm amber glow for the owl, 18th century aesthetic.",
   "characters": {
    "owl": "a real great horned owl with tall feathered ear tufts, large orange-amber eyes, a grey hooked beak, mottled brown, cream and black feathers, photographed like a wildlife film, no clothes, no spectacles",
-   "farmer": "Male, late 30s, weathered face, blue wool coat, white linen shirt, muddy boots, holding a frozen plough handle.",
-   "child": "Female, age 8, pale face, thin grey wool shawl, braided brown hair, clutching an empty wooden bowl."
+   "spy": "Young woman, pale complexion, sharp features, wearing a tattered, muddy peasant shawl and rough linen dress, hood pulled low to obscure identity, breath visible in cold air.",
+   "guard": "Man in 18th century Russian military uniform with red coat and tricorn hat, stern expression, holding a lantern."
   },
   "shots": [
    {
@@ -15,20 +15,20 @@
      "owl"
     ],
     "seconds": 3.2,
-    "still": "Close-up portrait of the owl perched on a mossy stone ledge, looking straight into the camera, soft diffused winter light, shallow depth of field.",
-    "move": "Static camera, slight wind movement in owl's feathers.",
-    "line": "Snow fell in July, freezing all hope.",
+    "still": "Close-up of the owl sitting on a stone ledge covered in frost, looking straight into the camera. Background is blurred, dark winter night. Lighting is low key with cool blue ambient light.",
+    "move": "Static camera, slight breathing movement from the owl. Audio: Ambient wind howling and soft owl hoot. Line: \"She fooled the Tsar's entire court.\"",
+    "line": "Ekaterina Sedia writes fantasy novels.",
     "show": 2.0
    },
    {
     "name": "s2",
     "kind": "action",
     "characters": [
-     "farmer"
+     "spy"
     ],
     "seconds": 4.05,
-    "still": "Extreme close-up of a hand gripping a frozen, icy wooden plough handle, frost coating the wood.",
-    "move": "Camera pulls back and rises slightly from the icy hand to reveal the farmer standing still in heavy snowfall, his face obscured by cold mist.",
+    "still": "Extreme close-up of muddy boots stepping onto snow-covered stone steps, followed by a hand gripping a rough wooden door frame. No line.",
+    "move": "Camera pulls back and rises smoothly from the boots to reveal the spy in tattered peasant clothes stumbling forward against heavy wind, pushing open a large wooden door. Connected: true",
     "line": "",
     "show": 4.05,
     "ends_on": "s4"
@@ -40,21 +40,21 @@
      "owl"
     ],
     "seconds": 2.6,
-    "still": "Close-up portrait of the owl perched on the same mossy stone ledge, eyes blinking slowly, dark storm clouds visible in blurred background.",
-    "move": "Static camera, subtle head tilt.",
-    "line": "Tambora’s ash stole the sun.",
+    "still": "Same close-up of the owl on the stone ledge, same lighting and weather as s1. Looking straight into camera.",
+    "move": "Static camera, head turns slightly toward the lens. Audio: Wind fades, replaced by creaking wood and distant murmurs. Line: \"One wrong move meant death.\"",
+    "line": "\"One wrong move meant death.\"",
     "show": 0
    },
    {
     "name": "s4",
     "kind": "quiet",
     "characters": [
-     "farmer",
-     "child"
+     "spy",
+     "guard"
     ],
     "seconds": 2.55,
-    "still": "Wide shot of a snow-covered New England field, the farmer and child standing amidst frozen crops under a dim, grey sky.",
-    "move": "Static wide shot, snow falls heavily around them; the child steps forward into focus, holding out her empty bowl towards the falling snow.",
+    "still": "Wide shot of the spy standing before a stern guard in an 18th-century stone corridor. The guard holds a lantern casting long shadows. The spy looks frail but determined.",
+    "move": "Static shot. The spy holds eye contact with the guard, who lowers his lantern slightly, allowing her entry. No line.",
     "line": "",
     "show": 1.75
    },
@@ -65,23 +65,22 @@
      "owl"
     ],
     "seconds": 2.3,
-    "still": "Close-up portrait of the owl perched on the same mossy stone ledge, direct eye contact, solemn expression.",
-    "move": "Static camera.",
-    "line": "Famine was the true winter.",
+    "still": "Same close-up of the owl on the stone ledge, same lighting and weather as s1 and s3. Looking straight into camera.",
+    "move": "Static camera, subtle head tilt. Audio: Wind returns softly. Line: \"History was rewritten in silence.\"",
+    "line": "\"History was rewritten in silence.\"",
     "show": 2.2
    }
   ],
-  "description": "The Year Without a Summer brought snow in July to New England and famine to Europe after Mount Tambora’s eruption. This film depicts the freezing crops and despair of 1816.",
+  "description": "Ekaterina Sedia is a Russian fantasy author born in 1970. She is known for her work in the fantasy genre.",
   "used_sources": [
-   "S1",
-   "S2"
+   "S1"
   ],
   "tags": [
-   "Year Without a Summer",
-   "Mount Tambora",
-   "1816 history",
-   "Volcanic winter",
-   "Photoreal film"
+   "Catherine the Great",
+   "Russian History",
+   "Spy Story",
+   "Romanov Dynasty",
+   "Ekaterina"
   ],
   "connected": true,
   "aspect": "9:16",
@@ -93,23 +92,23 @@
    "voice": "a warm, deep, unhurried British male narrator's voice"
   },
   "idea": {
-   "title": "The Year Without a Summer",
-   "logline": "Snow falls in July as a global ash cloud darkens the sky, freezing crops and driving humanity into winter panic.",
-   "why_viral": "Extreme weather visual spectacle; the contrast of snow in summer creates an immediate, disorienting hook that demands explanation.",
+   "title": "The Tsar's Frozen Gamble",
+   "logline": "In the dead of winter, Catherine the Great's spy poses as a dying peasant to infiltrate the Russian court, relying on the disguise's authenticity to save the Romanov dynasty.",
+   "why_viral": "Visual contrast between opulent court and freezing squalor; shocking reveal of disguise; high stakes political thriller.",
    "search_terms": [
-    "Year_Without_a_Summer"
+    "Ekaterina"
    ],
-   "event": "Year_Without_a_Summer"
+   "event": "Ekaterina"
   }
  },
  "sources": [
   {
-   "title": "Year Without a Summer",
-   "url": "https://en.wikipedia.org/wiki/Year_Without_a_Summer"
+   "title": "Ekaterina",
+   "url": "https://en.wikipedia.org/wiki/Ekaterina"
   },
   {
-   "title": "American Murder Song",
-   "url": "https://en.wikipedia.org/wiki/American_Murder_Song"
+   "title": "Katya Jones",
+   "url": "https://en.wikipedia.org/wiki/Katya_Jones"
   }
  ]
 }
