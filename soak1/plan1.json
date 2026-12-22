@@ -1,0 +1,113 @@
+{
+ "plan": {
+  "title": "The White City Hidden in Honduran Jungle",
+  "look": "Photorealistic 9:16 vertical portrait, cinematic lighting, high texture detail on stone and foliage, earthy color palette of moss green and limestone white.",
+  "characters": {
+   "owl": "a real great horned owl with tall feathered ear tufts, large orange-amber eyes, a grey hooked beak, mottled brown, cream and black feathers, photographed like a wildlife film, no clothes, no spectacles",
+   "explorer": "Male, 30s, weathered face, wearing tattered khaki field shirt and faded cargo pants, no visible tattoos or scars."
+  },
+  "shots": [
+   {
+    "name": "s1",
+    "kind": "speech",
+    "characters": [
+     "owl"
+    ],
+    "seconds": 3.2,
+    "still": "Close-up of the owl perched on a mossy stone ledge in dense Honduran jungle, soft dappled light filtering through canopy.",
+    "move": "Static camera, shallow depth of field focusing on owl's amber eyes.",
+    "line": "A city of white stone vanished in the rainforest.",
+    "show": 2.0
+   },
+   {
+    "name": "s2",
+    "kind": "action",
+    "characters": [
+     "explorer"
+    ],
+    "seconds": 4.05,
+    "still": "Extreme close-up of a hand brushing thick green moss off a smooth white stone wall.",
+    "move": "Camera pulls back and rises steadily as the hand sweeps left, revealing more of the moss-covered white stone wall and the explorer's face looking up in shock.",
+    "line": "",
+    "show": 4.05,
+    "ends_on": "s4"
+   },
+   {
+    "name": "s3",
+    "kind": "speech",
+    "characters": [
+     "owl"
+    ],
+    "seconds": 2.6,
+    "still": "Close-up of the owl in same jungle setting, eyes sharp and alert.",
+    "move": "Static camera, focus on owl.",
+    "line": "LiDAR saw what eyes could not.",
+    "show": 0
+   },
+   {
+    "name": "s4",
+    "kind": "quiet",
+    "characters": [
+     "explorer"
+    ],
+    "seconds": 2.55,
+    "still": "Wide vertical frame of the explorer standing amidst massive, moss-covered white stone structures and walls in the jungle clearing.",
+    "move": "Slow push-in on the explorer as he stands still, looking around at the hidden Pre-Columbian city.",
+    "line": "",
+    "show": 1.75
+   },
+   {
+    "name": "s5",
+    "kind": "speech",
+    "characters": [
+     "owl"
+    ],
+    "seconds": 2.3,
+    "still": "Close-up of the owl on the stone ledge, golden hour light hitting its feathers.",
+    "move": "Static camera, slight blink from owl.",
+    "line": "Debate continues.",
+    "show": 2.2
+   }
+  ],
+  "description": "LiDAR mapping uncovered large Pre-Columbian settlements beneath the Honduran rainforest. Archaeological findings have sparked both acclaim and ongoing debate.",
+  "used_sources": [
+   "S1"
+  ],
+  "tags": [
+   "Ciudad Blanca",
+   "Honduras",
+   "LiDAR",
+   "Archaeology",
+   "Lost City",
+   "Pre-Columbian"
+  ],
+  "connected": true,
+  "aspect": "9:16",
+  "host": {
+   "id": "owl",
+   "look": "a real great horned owl with tall feathered ear tufts, large orange-amber eyes, a grey hooked beak, mottled brown, cream and black feathers, photographed like a wildlife film, no clothes, no spectacles",
+   "role": "it sits on an old book, a ship's rail or a stone ledge at the scene of the story and looks straight into the camera",
+   "image": "https://raw.githubusercontent.com/Akshatp5754h/owlmanac-studio/main/brand/owl-host-clean.png",
+   "voice": "a warm, deep, unhurried British male narrator's voice"
+  },
+  "idea": {
+   "title": "The Lost City of the Monkey God",
+   "logline": "A lone explorer in Honduras stumbles upon a massive, moss-covered stone city hidden deep in the jungle, defying all maps.",
+   "why_viral": "Visual spectacle of a lost civilization matches high-interest 'lost city' tropes and mystery.",
+   "search_terms": [
+    "Lost City of the Monkey God"
+   ],
+   "event": "La Ciudad Blanca"
+  }
+ },
+ "sources": [
+  {
+   "title": "La Ciudad Blanca",
+   "url": "https://en.wikipedia.org/wiki/La_Ciudad_Blanca"
+  },
+  {
+   "title": "Eva García Sáenz de Urturi",
+   "url": "https://en.wikipedia.org/wiki/Eva_Garc%C3%ADa_S%C3%A1enz_de_Urturi"
+  }
+ ]
+}

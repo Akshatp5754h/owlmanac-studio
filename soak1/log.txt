@@ -4,82 +4,41 @@ Mem:              15           1          12           0           2          14
 Swap:              2           0           2
 [   0.0 min] === Owlmanac: video 1
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-[   1.0 min] writer ready: Qwen3.6-35B-A3B-UD-Q2_K_XL.gguf (62s)
-[   2.9 min] writer 109s (read 345 new words at 42/s, wrote 747 at 7/s)
-[   3.7 min] writer 54s (read 464 new words at 48/s, wrote 324 at 7/s)
-[   3.7 min] guard The Man Who Saved the World True Fits niche of little-known historical moments and inventions
-[   3.7 min] guard The Boy Who Lived True Fits niche of historic voyages and real historical figures
-[   3.7 min] guard The Last Samurai True Fits niche of historic legends and real historical moments
-[   3.7 min] guard The Christmas Truce True Fits niche of real, little-known moments from world history
-[   3.7 min] guard The Dancing Plague True Fits niche of lost civilisations and historic legends
-[   3.7 min] guard The Emperor's Last Stand True Fits niche of real historical moments and historic legends
-[   3.7 min] guard The Woman Who Stopped a War False Depicts a modern political protest event, violating the no news/politics rule
-[   3.7 min] guard The Man Who Survived the Sky True Fits niche of historic voyages and real historical moments
-[   3.9 min] research The Man Who Saved the World -> ['Stanislav Petrov', '1983 Soviet nuclear false alarm incident', 'Balkans: What You Need To Know About U.S. Sanctions/BalkanList']
-[   7.0 min] writer 188s (read 3252 new words at 51/s, wrote 801 at 6/s)
-[   7.9 min] writer 56s (read 2409 new words at 53/s, wrote 73 at 7/s)
-[   7.9 min] factcheck False ["The film depicts Petrov hovering over a console button and deciding not to report the alarm. The sources state that Petrov's sole duty was to monitor satellite surveillance equipment and report missile attack warnings up the chain of command; he did not have a"]
-[   7.9 min] script rejected ["The film depicts Petrov hovering over a console button and deciding not to report the alarm. The sources state that Petrov's sole duty was to monitor satellite surveillance equipment and report missile attack warnings up the chain of command; he did not have a"]
-[  11.0 min] writer 183s (read 1375 new words at 48/s, wrote 977 at 6/s)
-[  11.0 min] script rejected the line of s3 has 8 words, it needs 3 to 7
-[  13.2 min] writer 132s (read 482 new words at 48/s, wrote 770 at 6/s)
-[  13.5 min] writer 22s (read 513 new words at 48/s, wrote 75 at 7/s)
-[  13.5 min] factcheck False ["The narration states 'Five missiles were fake.' The sources indicate that the system reported one missile followed by four more (totaling five), but this was a false alarm caused by sunlight on clouds, not that the missiles themselves were 'fake' entities. The"]
-[  13.5 min] script rejected ["The narration states 'Five missiles were fake.' The sources indicate that the system reported one missile followed by four more (totaling five), but this was a false alarm caused by sunlight on clouds, not that the missiles themselves were 'fake' entities. The"]
-[  13.6 min] research The Boy Who Lived -> ['Thomas Coram', 'Thomas Coram Foundation for Children']
-[  16.9 min] writer 199s (read 2770 new words at 52/s, wrote 935 at 6/s)
-[  16.9 min] script rejected the line of s5 has 6 words, it needs 2 to 5
-[  19.4 min] writer 148s (read 543 new words at 45/s, wrote 869 at 6/s)
-[  20.5 min] writer 63s (read 1975 new words at 53/s, wrote 176 at 7/s)
-[  20.5 min] factcheck False ["The film title 'Captain Coram's Secret: The Boy Who Lived' implies a specific narrative about a single boy, which is not supported by the sources. The sources describe Coram's work as helping abandoned children generally and establishing an institution for ors", "The narration states 'A boy saved a thousand lives.' The sources state that Thomas Coram was the one who campaigned and labored to establish the Foundling Hospital to care for abandoned children, not that a single boy saved lives.", 'The description claims the film reveals his fight to save abandoned children from the streets of Bloomsbury. While the hospital was located in Bloomsbury, the sources state Coram was shocked by infants exposed in the streets of London generally (while living R']
-[  20.5 min] script rejected ["The film title 'Captain Coram's Secret: The Boy Who Lived' implies a specific narrative about a single boy, which is not supported by the sources. The sources describe Coram's work as helping abandoned children generally and establishing an institution for ors", "The narration states 'A boy saved a thousand lives.' The sources state that Thomas Coram was the one who campaigned and labored to establish the Foundling Hospital to care for abandoned children, not that a single boy saved lives.", 'The description claims the film reveals his fight to save abandoned children from the streets of Blo
-[  23.3 min] writer 172s (read 1440 new words at 50/s, wrote 910 at 6/s)
-[  23.3 min] script rejected the line of s3 has 8 words, it needs 3 to 7
-[  23.4 min] research The Last Samurai -> ['The Last Samurai', 'Last Samurai Standing']
-[  26.6 min] writer 190s (read 2789 new words at 52/s, wrote 856 at 6/s)
-[  27.7 min] writer 66s (read 2043 new words at 51/s, wrote 174 at 7/s)
-[  27.7 min] factcheck False ["The description mentions 'an American friend' facing the army with Katsumoto, but the source states Algren is a former U.S. Army Captain who resigned his post and joined the samurai, not merely an 'American friend'.", 'The narration includes the quote \'"Old ways joined the new."\', which contradicts the source stating the sword inscription proclaims Algren as \'"the warrior in which the old ways have joined the new."\' (the narration omits \'the warrior in which\' and changes the', "The title 'The Last Stand: One Samurai's Final Charge' implies a single samurai, but the description and source indicate Katsumoto and Algren (two figures) are facing the army together."]
-[  27.7 min] script rejected ["The description mentions 'an American friend' facing the army with Katsumoto, but the source states Algren is a former U.S. Army Captain who resigned his post and joined the samurai, not merely an 'American friend'.", 'The narration includes the quote \'"Old ways joined the new."\', which contradicts the source stating the sword inscription proclaims Algren as \'"the warrior in which the old ways have joined the new."\' (the narration omits \'the warrior in which\' and changes the', "The title 'The Last Stand: One Samurai's Final Charge' implies a single samurai, but the description and sour
-[  29.8 min] writer 129s (read 659 new words at 43/s, wrote 721 at 6/s)
-[  30.3 min] writer 26s (read 455 new words at 49/s, wrote 116 at 7/s)
-[  30.3 min] factcheck False ["The film title 'The Last Samurai: Honor in Fire' is not supported by the sources; the source [S1] identifies the film as 'The Last Samurai'.", "The description mentions a 'final charge against modern weaponry' which contradicts the source [S1] stating the final charge was 'suicidal cavalry charge on horseback' and that the samurai were 'mowed down by Gatling guns', implying the charge itself was not '"]
-[  30.3 min] script rejected ["The film title 'The Last Samurai: Honor in Fire' is not supported by the sources; the source [S1] identifies the film as 'The Last Samurai'.", "The description mentions a 'final charge against modern weaponry' which contradicts the source [S1] stating the final charge was 'suicidal cavalry charge on horseback' and that the samurai were 'mowed down by Gatling guns', implying the charge itself was not '"]
+[   0.0 min] writer ready: Qwen3.6-35B-A3B-UD-Q2_K_XL.gguf (2s)
+[   1.6 min] writer 90s (read 421 new words at 26/s, wrote 616 at 8/s)
+[   2.3 min] writer 47s (read 421 new words at 25/s, wrote 253 at 8/s)
+[   2.3 min] guard The 38-Day Siege of the Brazilian Fort True Fits niche of little-known historical moments and fits criteria
+[   2.3 min] guard The Japanese Race Against a Volcano True Historical event from 1888, fits niche and criteria
+[   2.3 min] guard The British Invention That Saved Ships True Historical invention story, fits niche and criteria
+[   2.3 min] guard The Andean Survivor's Last Trek False Involves real living people (survivors of 1971 crash)
+[   2.3 min] guard The First Flight Over the Spanish Pyrenees True Historical aviation milestone, fits niche and criteria
+[   2.3 min] guard The West African Tsunami That Toppled Forts True Historical natural disaster event, fits niche and criteria
+[   2.4 min] research The 38-Day Siege of the Brazilian Fort -> ['Siege of Mozambique (1607)', 'Siege of Syriam (1607)']
+[   5.9 min] writer 206s (read 2518 new words at 28/s, wrote 864 at 7/s)
+[   7.8 min] writer 117s (read 1738 new words at 28/s, wrote 412 at 8/s)
+[   7.8 min] factcheck {'title': '"The 40-Day Siege of Mozambique Fortress" is contradicted; the sources say: The 1607 Siege of Mozambique was an armed encounter... After a six-month campaign, the Dutch withdrew.', 'description': '"In 1607, a tiny Portuguese garrison held off the powerful Dutch East India Company fleet for over a month." is contradicted; the sources say: After a six-month campaign, the Dutch withdrew.', 's1': '"One hundred men held this fortress alone." is contradicted; the sources say: having only 60 soldiers, 60 resident Portuguese militiamen and a number of slave auxiliaries'}
+[   8.3 min] writer 27s (read 378 new words at 26/s, wrote 101 at 8/s)
+[   8.3 min] repaired {'title': 'Siege of Mozambique 1607', 'description': 'Dutch VOC forces besieged the Portuguese fortress for six months. The defenders held out until the Dutch withdrew.', 's1': 'Sixty soldiers defended this fortress.'}
+[   8.9 min] writer 38s (read 310 new words at 25/s, wrote 192 at 7/s)
+[   8.9 min] factcheck passed
+[   8.9 min] plan Siege of Mozambique 1607 ['speech', 'action', 'speech', 'quiet', 'speech']
 [   0.0 min] === Owlmanac: video 1
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-[   0.1 min] writer ready: Qwen3.6-35B-A3B-UD-Q2_K_XL.gguf (4s)
-[   2.0 min] writer 116s (read 345 new words at 41/s, wrote 764 at 7/s)
-[   2.7 min] writer 40s (read 437 new words at 46/s, wrote 215 at 7/s)
-[   2.7 min] guard The Dancing Plague of 1518 True Fits niche of little-known historical moments
-[   2.7 min] guard The Great Emu War True Historical event, no modern politics or gore
-[   2.7 min] guard The Year Without a Summer True Historical phenomenon, fits cinematic style
-[   2.7 min] guard The Voynich Manuscript True Historical mystery, fits niche of lost knowledge
-[   2.7 min] guard The Bronze Age Collapse True Fits niche of historic legends and civilisations
-[   2.7 min] guard The Cadaver Synod False Violates gore or graphic violence policy
-[   2.7 min] guard The Tang dynasty's Moon Myth False Mythological fantasy, not real historical moment
-[   2.7 min] guard The Lost Expedition of Franklin True Fits niche of historic voyages and legends
-[   2.8 min] research The Dancing Plague of 1518 -> ['Dancing plague of 1518', 'Dancing mania']
-[   6.3 min] writer 209s (read 2697 new words at 49/s, wrote 959 at 6/s)
-[   6.3 min] script rejected the line of s5 has 8 words, it needs 2 to 5
-[   9.2 min] writer 173s (read 543 new words at 44/s, wrote 1005 at 6/s)
-[   9.2 min] script rejected the line of s5 has 6 words, it needs 2 to 5
-[  11.6 min] writer 144s (read 516 new words at 49/s, wrote 850 at 6/s)
-[  11.6 min] script rejected the line of s3 has 8 words, it needs 3 to 7
-[  11.7 min] research The Great Emu War -> ['Emu War', 'Emu']
-[  15.1 min] writer 205s (read 2626 new words at 50/s, wrote 956 at 6/s)
-[  16.0 min] writer 56s (read 1939 new words at 52/s, wrote 123 at 7/s)
-[  16.0 min] factcheck False ["The narration states 'War was never fought', but the sources confirm that military involvement occurred with soldiers deploying Lewis guns to cull emus in November 1932, meaning a conflict or operation did take place.", "The description claims the birds were 'surprisingly resilient', but the sources state individual emus were 'surprisingly hard to kill' and compared to 'tanks', not that they were resilient in the sense of surviving attacks easily; however, the primary error is"]
-[  16.0 min] script rejected ["The narration states 'War was never fought', but the sources confirm that military involvement occurred with soldiers deploying Lewis guns to cull emus in November 1932, meaning a conflict or operation did take place.", "The description claims the birds were 'surprisingly resilient', but the sources state individual emus were 'surprisingly hard to kill' and compared to 'tanks', not that they were resilient in the sense of surviving attacks easily; however, the primary error is"]
-[  19.3 min] writer 197s (read 2735 new words at 51/s, wrote 926 at 6/s)
-[  19.3 min] script rejected the line of s5 has 6 words, it needs 2 to 5
-[  21.7 min] writer 146s (read 434 new words at 47/s, wrote 885 at 6/s)
-[  21.7 min] script rejected s4 must show the same people as s2, because the camera travels from s2 to s4 without a cut
-[  21.8 min] research The Year Without a Summer -> ['Year Without a Summer', 'American Murder Song']
-[  25.2 min] writer 201s (read 2678 new words at 53/s, wrote 965 at 6/s)
-[  25.2 min] script rejected s4 must show the same people as s2, because the camera travels from s2 to s4 without a cut
-[  27.6 min] writer 146s (read 550 new words at 44/s, wrote 854 at 6/s)
-[  27.6 min] script rejected the line of s5 has 6 words, it needs 2 to 5
-[  30.0 min] writer 142s (read 509 new words at 49/s, wrote 853 at 6/s)
-[  30.0 min] script rejected s4 must show the same people as s2, because the camera travels from s2 to s4 without a cut
-[  30.1 min] research The Voynich Manuscript -> ['Voynich manuscript', 'Wilfrid Voynich']
-[  33.3 min] writer 194s (read 2799 new words at 52/s, wrote 889 at 6/s)
-[  33.3 min] script rejected s4 must show the same people as s2, because the camera travels from s2 to s4 without a cut
+[   0.0 min] writer ready: Qwen3.6-35B-A3B-UD-Q2_K_XL.gguf (2s)
+[   1.4 min] writer 83s (read 425 new words at 26/s, wrote 543 at 8/s)
+[   2.0 min] writer 36s (read 383 new words at 25/s, wrote 163 at 8/s)
+[   2.0 min] guard The Lost City of the Monkey God True Fits niche of lost civilizations and historical mysteries
+[   2.0 min] guard The Christmas Truce of 1914 True Historical moment fitting the cinematic history theme
+[   2.0 min] guard The Dancing Plague of 1518 True Little-known historical event suitable for storytelling
+[   2.0 min] guard The Year Without a Summer True Historical climate event fits lost moments category
+[   2.0 min] guard The Emu War True Historical legend/event fits the niche criteria
+[   2.0 min] guard The Great Stink True Historical invention moment fits the niche criteria
+[   2.1 min] research The Lost City of the Monkey God -> ['La Ciudad Blanca', 'Eva García Sáenz de Urturi']
+[   5.9 min] writer 227s (read 3168 new words at 27/s, wrote 801 at 7/s)
+[   8.1 min] writer 133s (read 2333 new words at 28/s, wrote 370 at 7/s)
+[   8.1 min] factcheck {'description': '"Discover how LiDAR technology revealed the hidden Pre-Columbian city of Ciudad Blanca in Honduras\' rainforest, challenging long-held archaeological doubts about" is contradicted; the sources say: The lidar mapping revealed not one but two large settlements... expedition archaeologists determined was in fact a Pre-Columbian city. This work has also been met with both acclaim and criticism.', 's5': '"The legend was real." is contradicted; the sources say: most professional archaeologists doubt that it refers to any one actual settlement... references to the legendary White City cannot be proven to refer to any single place.'}
+[   8.5 min] writer 27s (read 398 new words at 25/s, wrote 86 at 8/s)
+[   8.5 min] repaired {'description': 'LiDAR mapping uncovered large Pre-Columbian settlements beneath the Honduran rainforest. Archaeological findings have sparked both acclaim and ongoing debate.', 's5': 'Debate continues.'}
+[   9.1 min] writer 34s (read 372 new words at 24/s, wrote 144 at 8/s)
+[   9.1 min] factcheck passed
+[   9.1 min] plan The White City Hidden in Honduran Jungle ['speech', 'action', 'speech', 'quiet', 'speech']
