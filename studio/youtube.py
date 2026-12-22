@@ -8,9 +8,9 @@ SCOPES = ["https://www.googleapis.com/auth/youtube.upload", "https://www.googlea
           "https://www.googleapis.com/auth/yt-analytics.readonly"]
 
 def _creds(ch):
-    from google.oauth2.credentials import Credentials
     raw = os.environ.get(ch["youtube_secret"])
     if not raw: return None
+    from google.oauth2.credentials import Credentials
     j = json.loads(raw)
     return Credentials(None, refresh_token=j["refresh_token"], client_id=j["client_id"], client_secret=j["client_secret"],
                        token_uri="https://oauth2.googleapis.com/token", scopes=SCOPES)

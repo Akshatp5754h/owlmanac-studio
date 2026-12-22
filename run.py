@@ -50,9 +50,11 @@ def main():
         sp = ROOT / "state" / f"{slug}.json"; state = load_json(sp, {})
         try:
             ids = [v["id"] for v in state.get("videos", []) if v.get("id")]
-            for vid, s in youtube.stats(ch, ids).items():          # feedback loop: views go back into the idea prompt
-                for v in state["videos"]:
-                    if v.get("id") == vid: v.update(s)
+            try:                                                   # feedback loop: views go back into the idea prompt
+                for vid, s in youtube.stats(ch, ids).items():
+                    for v in state["videos"]:
+                        if v.get("id") == vid: v.update(s)
+            except Exception as e: log("statistics skipped:", repr(e)[:200])     # never a reason to stop making films
             for n in range(ch.get("videos_per_run", 1)):
                 log(f"=== {ch['name']}: video {n + 1}")
                 one_video(slug, ch, state, dry)
