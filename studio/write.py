@@ -49,14 +49,14 @@ def script(ch, idea, sources, problem=None):
             "Cite the source ids you used." if facts else "This is an original story: no real people, no factual claims.")
     h = ch.get("host")
     if h:   # the channel's mascot: the same brand owl opens every film and speaks the hook
-        rule += (f"\nThe channel host is character \"{h['id']}\": {h['look']}. It is the storyteller. The film has exactly 5 shots in this order:\n"
-                 f"s1 owl: kind \"speech\", characters [\"{h['id']}\"], close-up ({h.get('role', 'it looks into the camera')}). Line of 6 to 8 words: the hook, people must need to know what happens next. Never a greeting.\n"
-                 f"s2 story: the event itself begins. No line. characters: the people of the story, never \"{h['id']}\".\n"
-                 f"s3 owl again, same place, kind \"speech\". Line of 4 to 6 words: the turn of the story.\n"
-                 f"s4 story: the most striking moment of the event. No line.\n"
-                 f"s5 owl again, same place, kind \"speech\". Line of 3 to 5 words: the ending that stays with you.\n"
-                 f"Exactly one of s2 and s4 is kind \"quiet\", the other is \"action\". The three lines, read one after another, must tell one clear true story: "
-                 f"the owl's voice keeps talking while the story pictures are shown.")
+        rule += (f"\nThe channel host is character \"{h['id']}\": {h['look']}. It is the storyteller: it opens and closes the film, and its voice tells the story over the pictures. Write exactly 5 shots in this order:\n"
+                 f"s1 owl: kind \"speech\", characters [\"{h['id']}\"], close-up ({h.get('role', 'it looks into the camera')}). It sits in the SAME PLACE, light and weather as the story. Line of 6 to 8 words: the hook, people must need to know what happens next. Never a greeting.\n"
+                 f"s2 story: the event begins. No line. characters: the people of the story, never \"{h['id']}\".\n"
+                 f"s3 owl: kind \"speech\". Line of 4 to 6 words: the turn of the story. Normally only its VOICE is heard here, over s2 and s4.\n"
+                 f"s4 story: the same scene moments later, its most striking moment: same place, same people, same clothes, same light as s2, so the picture flows on from s2. No line.\n"
+                 f"s5 owl again, same place as s1, kind \"speech\". Line of 3 to 5 words: the ending that stays with you.\n"
+                 f"Set \"connected\": true when s4 continues the scene of s2. Choose an event where it can. Only if s4 absolutely must be another place or time, set \"connected\": false (then the owl is shown in s3 to bridge them).\n"
+                 f"Exactly one of s2 and s4 is kind \"quiet\", the other is \"action\". The three lines, read one after another, must tell one clear true story.")
     if ch.get("aspect") == "9:16": rule += "\nThe film is VERTICAL (9:16, for phones): every still is a tall portrait framing with the subject large and centred."
     if problem: rule += f"\nYour last version was rejected, fix this: {problem}"
     return ask_json("You are a film director writing a shot list for a photoreal AI short film. " + FILM_RULES.format(shots="Exactly 5 shots, as described below." if h else f"3 or 4 shots, total {ch.get('length_s', 10)} seconds, each shot 2.0-3.5 s."),
@@ -71,6 +71,7 @@ JSON: {{"title": "YouTube title, max 60 characters, curiosity hook, no clickbait
  "characters": {{"id": "full look: age, ethnicity, face, hair, build, exact costume"}},
  "shots": [{{"name": "s1", "kind": "speech|action|quiet", "characters": ["id"], "seconds": 2.5,
    "still": "...", "move": "... Audio: ...", "line": "exact spoken words or empty"}}],
+{' "connected": true,' if h else ""}
  "description": "2-3 sentences for the YouTube description",
  "used_sources": ["S1"], "tags": ["..."]}}""", temp=0.8)
 
@@ -110,11 +111,13 @@ def _shape(p, length):
     show = seconds on screen; seconds = seconds filmed. The owl is filmed longer than it is shown: its voice runs on over the story picture."""
     sh = p.get("shots") or []; h = p["host"]["id"]
     if len(sh) != 5: return
-    story = round((length - 4.9) / 2, 2); show = [1.7, story, 1.3, story, 1.9]
+    joined = p["connected"] = p.get("connected") is not False
+    if joined: story = round((length - 4.2) / 2, 2); show = [2.0, story, 0, story, 2.2]          # owl, story flowing on, owl
+    else: story = round((length - 5.6) / 2, 2); show = [1.9, story, 1.6, story, 2.1]             # owl bridges two separate scenes
     for i, s in enumerate(sh):
         s["name"] = f"s{i + 1}"; s["show"] = show[i]
-        if i % 2 == 0: s["kind"] = "speech"; s["characters"] = [h]; s["seconds"] = [3.2, 0, 2.6, 0, 2.2][i]
-        else: s["line"] = ""; s["characters"] = [c for c in s.get("characters", []) if c != h]; s["seconds"] = round(story + 0.35, 2); s["kind"] = "action" if s.get("kind") == "action" else "quiet"
+        if i % 2 == 0: s["kind"] = "speech"; s["characters"] = [h]; s["seconds"] = [3.2, 0, 2.6, 0, 2.3][i]
+        else: s["line"] = ""; s["characters"] = [c for c in s.get("characters", []) if c != h]; s["seconds"] = round(story + 0.8, 2); s["kind"] = "action" if s.get("kind") == "action" else "quiet"
     if sh[1]["kind"] == sh[3]["kind"] == "action": sh[3]["kind"] = "quiet"     # one story shot must bring real sound (Wan films are silent)
 
 def _problem(p):

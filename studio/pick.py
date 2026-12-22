@@ -11,19 +11,26 @@ def _face_feat(img):
     if F is None or not len(F): return []
     return [fc.REC.feature(fc.REC.alignCrop(img, f)) for f in F if f[2] >= 40]
 
-def best_still(folder, shot, chars):
+def _still_scores(folder, shot, chars):
     folder = pathlib.Path(folder); cands = sorted(folder.glob(f"still_{shot}_*.png"))
     if not cands: raise RuntimeError(f"no stills for {shot}")
-    refs = [f for c in chars for f in _face_feat(cv2.imread(str(folder / f"ref_{c}.png")))[:1]]
-    best, score = cands[0], -9
+    refs = [f for c in chars for f in _face_feat(cv2.imread(str(folder / f"ref_{c}.png")))[:1]]; out = {}
     for p in cands:
-        img = cv2.imread(str(p)); sharp = min(cv2.Laplacian(cv2.cvtColor(img, cv2.COLOR_BGR2GRAY), cv2.CV_64F).var() / 400, 1)
-        faces = _face_feat(img); s = 0.2 * sharp
+        img = cv2.imread(str(p)); s = 0.2 * min(cv2.Laplacian(cv2.cvtColor(img, cv2.COLOR_BGR2GRAY), cv2.CV_64F).var() / 400, 1)
         if refs:
+            faces = _face_feat(img)
             if not faces: s -= 0.5                           # a character shot whose face is missing or tiny
             else: s += np.mean([max(fc.REC.match(r, f, cv2.FaceRecognizerSF_FR_COSINE) for f in faces) for r in refs])
-        if s > score: best, score = p, s
-    log("still", shot, best.name, round(float(score), 2)); return best.name
+        out[p.name] = float(s)
+    return out
+
+def best_still(folder, shot, chars):
+    sc = _still_scores(folder, shot, chars); b = max(sc, key=sc.get); log("still", shot, b, round(sc[b], 2)); return b
+
+def best_pair(folder, a, b, chars_a, chars_b):
+    """Connected scenes: picture k of b was drawn from picture k of a, so they must be chosen together."""
+    A, B = _still_scores(folder, a, chars_a), _still_scores(folder, b, chars_b); k = lambda n: n.rsplit("_", 1)[1]
+    best = max(((x, y) for x in A for y in B if k(x) == k(y)), key=lambda q: A[q[0]] + B[q[1]]); log("stills (connected)", best); return {a: best[0], b: best[1]}
 
 def audio16k(video):
     """Mono 16 kHz float audio via ffmpeg (avoids PyAV version clashes inside faster-whisper)."""

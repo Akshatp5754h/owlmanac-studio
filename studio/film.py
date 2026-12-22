@@ -3,7 +3,7 @@ speech/quiet shots with LTX-2.5 (picture + sound), action shots with Wan 2.2 (pi
 import random, pathlib, re
 from . import ROOT, log, save_json
 from . import kaggle
-from .pick import best_still
+from .pick import best_still, best_pair
 
 SAME = "Every face stays exactly the same person throughout, realistic skin, anatomically correct hands."
 SAME_HOST = "It stays exactly the same bird throughout, natural feathers, realistic bird anatomy."
@@ -54,6 +54,7 @@ def scene(plan, key, prefix):
             shots[-1]["seed"] = owl_seed
             if first: shots[-1]["still"] = ""; shots[-1]["same_as"] = first
             else: first = s["name"]
+    if host and plan.get("connected") and len(shots) == 5: shots[3]["after"] = shots[1]["name"]     # drawn from that picture: same place and light
     imgs = {h["id"]: h["image"] for h in [plan.get("host")] if h and h.get("image")}   # brand owl picture, not a drawn one
     return {"key": key, "prefix": prefix, "takes": TAKES, "aspect": plan.get("aspect", "16:9"), "refs": refs, "ref_images": imgs, "shots": shots, "pick": {}}
 
@@ -64,7 +65,10 @@ def make(plan, key, prefix, work):
     st = kaggle.wait([f"{prefix}-stills-{key}"], limit_min=60)
     files, _ = kaggle.fetch(f"{prefix}-stills-{key}", work / "stills", (".png",))
     if not any("still_" in f.name for f in files): raise RuntimeError(f"no stills ({st})")
+    pair = next(((s["after"], s["name"]) for s in cfg["shots"] if s.get("after")), None)
+    if pair: cfg["pick"].update(best_pair(work / "stills", *pair, *[s["refs"] for n in pair for s in cfg["shots"] if s["name"] == n]))
     for s in cfg["shots"]:
+        if s["name"] in cfg["pick"]: continue
         cfg["pick"][s["name"]] = cfg["pick"][s["same_as"]] if s.get("same_as") else best_still(work / "stills", s["name"], [] if s["host"] else s["refs"])
     save_json(work / "scene.json", cfg)
     return cfg, shoot(cfg, cfg["shots"], key, prefix, work)

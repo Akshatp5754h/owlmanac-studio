@@ -57,9 +57,11 @@ def loudness(f):
 
 def edit(cfg, chosen, work, length):
     """Builds the cut plan from the chosen takes and renders the film (actors/cut.py). Returns the film path."""
-    work = pathlib.Path(work); clips = []; bed = None; t = 0
+    work = pathlib.Path(work); clips = []; bed = None; t = 0; voice = []; told = cfg["shots"][0].get("host")
     for s in cfg["shots"]:
         f, _ = chosen[s["name"]]; base = f
+        if s.get("show") == 0:                                     # the owl is only heard: its line starts just before the next picture
+            voice.append({"file": str(f), "at": round(t + 0.1, 2), "out": s["seconds"], "shot": s["name"]}); continue
         if s["kind"] == "action": base = work / f"{s['name']}_24.mp4"; to24(f, base)
         up = work / f"{s['name']}_up.mp4"
         if not (up.exists() and up.stat().st_size > 10000 and not os.environ.get("REUPSCALE")):
@@ -72,8 +74,9 @@ def edit(cfg, chosen, work, length):
         c = {"file": str(up), "audio": str(aud), "in": 0.0, "out": round(dur, 2), "gain": 0}
         if s.get("host"): c["aout"] = s["seconds"]                 # the owl keeps narrating over the next picture
         elif cfg["shots"][0].get("host"): c["gain"] = round(max(-20, min(22, -32 - loudness(aud))), 1) if probe(f) else 0   # story sound: clearly there, but under the voice (about -18 dB)
-        clips.append(c); t += dur
-    plan = {"clips": clips, "bed": bed, "bed_db": -13 if cfg["shots"][0].get("host") else -14, "bed_even": bool(cfg["shots"][0].get("host")), "xfade": 0.25 if cfg["shots"][0].get("host") else 0, "length": length,
+        if told and clips: c["join"] = "back" if s.get("host") else "into" if clips[-1].get("owl") else "flow"
+        c["owl"] = bool(s.get("host")); c["shot"] = s["name"]; clips.append(c); t += dur
+    plan = {"clips": clips, "bed": bed, "bed_db": -13 if cfg["shots"][0].get("host") else -14, "bed_even": bool(cfg["shots"][0].get("host")), "voice": voice, "xfade": 0.7 if told else 0, "length": length,
             "grade": "eq=contrast=1.04:saturation=1.04,vignette=PI/6,noise=alls=4:allf=t"}
     save_json(work / "cut.json", plan); film = work / "film.mp4"
     r = subprocess.run([sys.executable, str(ROOT / "actors" / "cut.py"), str(work / "cut.json"), str(film)], capture_output=True, text=True)
@@ -89,12 +92,14 @@ def captions(film, cfg, dst):
     from .pick import whisper, audio16k
     # Each talking shot is heard on its own and moved to its place in the film: on the full mix, whisper skipped the owl's last line.
     ws = []; t0 = 0.0
-    for s, c in zip(cfg["shots"], json.load(open(pathlib.Path(dst).parent / "cut.json", encoding="utf-8"))["clips"]):
-        if s.get("line"):
-            a = audio16k(c["audio"])[:int(c.get("aout", c["out"]) * 16000)]
+    cut = json.load(open(pathlib.Path(dst).parent / "cut.json", encoding="utf-8")); lines = {s["name"]: s.get("line") for s in cfg["shots"]}; heard_at = []
+    for c in cut["clips"]: heard_at.append((t0, c["audio"], c.get("aout", c["out"]), c.get("shot"))); t0 += c["out"] - c["in"]
+    heard_at += [(v["at"], v["file"], v["out"], v["shot"]) for v in cut.get("voice", [])]
+    for at, snd, upto, name in sorted(heard_at):
+        if lines.get(name):
+            a = audio16k(snd)[:int(upto * 16000)]
             segs, _ = whisper().transcribe(a, word_timestamps=True, vad_filter=False)
-            ws += [(t0 + w.start, t0 + w.end, w.word.strip().upper()) for sg in segs if sg.no_speech_prob <= 0.6 for w in sg.words or []]
-        t0 += c["out"] - c["in"]
+            ws += [(at + w.start, at + w.end, w.word.strip().upper()) for sg in segs if sg.no_speech_prob <= 0.6 for w in sg.words or []]
     ends = [min(w[1] + 0.15, n[0]) for w, n in zip(ws, ws[1:])] + [w[1] + 0.15 for w in ws[-1:]]   # one word on screen at a time
     ev = [f"Dialogue: 0,{_ts(w[0])},{_ts(e)},W,,0,0,0,,{w[2]}" for w, e in zip(ws, ends)]
     W, H = out_size(cfg); size, low = (112, 560) if H > W else (86, 120)      # Shorts: stay above the title and buttons YouTube draws over the video
