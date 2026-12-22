@@ -1,6 +1,6 @@
 """Free research source: Wikipedia (Wikimedia API, CC BY-SA: cite it), and YouTube search
 (YouTube Data API, free key, optional) to see what is doing well in the niche."""
-import os, json, re, urllib.request, urllib.parse
+import os, json, re, random, urllib.request, urllib.parse
 from . import log
 
 UA = {"User-Agent": "OwlmanacStudio/1.0 (automatic research for short films)"}
@@ -57,6 +57,26 @@ def gather(topic, queries, max_sources=2):
             name, text = wiki_page(t)
             if name and name != out[0]["title"] and (_related(out[0]["title"], name) or out[0]["title"].lower() in text.lower()): add(name, text)
     log("research", topic, "->", [s["title"] for s in out]); return out
+
+_strange = None
+def strange_events(told=(), n=30):
+    """Real, odd and little-known events: a random part of Wikipedia's own list of unusual articles (history and military), {article title: note}.
+    The AI alone proposes the same five famous events every time or invents some."""
+    global _strange
+    if _strange is None:
+        _strange = {}
+        for page in ("History", "Military"):
+            q = urllib.parse.urlencode({"action": "parse", "page": f"Wikipedia:Unusual articles/{page}", "prop": "wikitext", "redirects": 1, "format": "json"})
+            try: text = _get(f"https://en.wikipedia.org/w/api.php?{q}")["parse"]["wikitext"]["*"]
+            except Exception as e: log("list of unusual articles failed", page, repr(e)[:100]); continue
+            text = re.split(r"\n===? ?(21st century|Weapons)", text)[0] if page == "History" else text
+            for row in re.split(r"\n\|-", text):
+                m = re.search(r"'''\[\[([^\]|#]+)(?:\|[^\]]*)?\]\]'''[^\n]*\n\|(.*)", row, flags=re.S)
+                if not m: continue
+                note = re.sub(r"<ref.*?(/>|</ref>)|\{\{[^}]*\}\}|width=\"\d+%\" *\|", "", m[2], flags=re.S); note = re.sub(r"\[\[(?:[^\]|]*\|)?([^\]]*)\]\]", r"\1", note)
+                _strange[m[1].strip()] = " ".join(re.sub(r"'{2,}|\|\}", "", note).split())[:170]
+    left = [x for x in _strange if x.lower() not in told]; log("unusual articles:", len(_strange), "in the list,", len(left), "not told yet")
+    return {x: _strange[x] for x in random.sample(left, min(n, len(left)))}
 
 def youtube_top(query, n=15):
     """What is getting views for this kind of topic right now (titles and view counts). Needs YOUTUBE_API_KEY (free)."""

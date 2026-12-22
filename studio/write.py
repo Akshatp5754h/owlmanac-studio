@@ -34,11 +34,16 @@ PLACES = ["West Africa", "Ethiopia", "Egypt", "the Ottoman Empire", "Persia", "I
 THEMES = ["a shipwreck or lost ship", "an invention that surprised everyone", "a daring escape", "an animal that changed events", "a strange coincidence", "a lone survivor", "a great hoax", "a lost expedition", "a brave messenger",
           "a siege", "a discovery by accident", "a natural disaster", "a queen or king's bold trick", "a rescue against the odds", "an unsolved mystery", "a lost city or treasure", "a race against time", "a first flight, climb or voyage"]
 
-def ideas(ch, history, n=6):
+def ideas(ch, history, n=6, told=()):
     past = "\n".join(f"- {h['title']}{' [' + h['event'] + ']' if h.get('event') else ''} ({h.get('views', '?')} views)" for h in history[-60:]) or "none yet"
     trend = research.youtube_top(ch["niche"][:80])
     trend_txt = "\n".join(f"- {t['title']} ({t['views']} views)" for t in trend[:12]) or "not available"
-    real = ("Every idea must be ONE real, well-documented event or legend that has its own English Wikipedia article. Prefer surprising, little-known ones over famous ones. "
+    pool = research.strange_events(told) if ch.get("research") == "facts" else {}; term = TXT
+    if len(pool) >= 2 * n:
+        real = "Choose ONLY from these real events and stories (Wikipedia articles). The search term is the exact article title. Take the ones that make the strongest single picture and need the least explanation:\n" + "\n".join(f"- {k}: {v}" for k, v in pool.items()) + "\n"
+        term = {"type": "string", "enum": list(pool)}              # it cannot invent an event
+    else:
+        real = ("Every idea must be ONE real, well-documented event or legend that has its own English Wikipedia article. Prefer surprising, little-known ones over famous ones. "
             "The first search term is the exact title of that article. All ideas must be different events.\n"
             "Look in these corners of history first (skip one if you know no real event there): " + "; ".join(f"{t} in {p}" for t, p in zip(random.sample(THEMES, n), random.sample(PLACES, n))) + ".\n" if ch.get("research") == "facts" else "")
     r = ask_json("You are the showrunner of a YouTube channel that makes photoreal AI short films. You pick ideas that can go viral.",
@@ -50,7 +55,7 @@ Our past videos and their views (learn what works, never repeat a story):
 What gets views in this niche on YouTube this month:
 {trend_txt}
 {real}Propose {n} new film ideas of {ch.get('length_s', 10)} seconds each. Each: a gripping single moment, one emotion, visually spectacular, filmable in ONE place with 1-2 characters.
-JSON: {{"ideas": [{{"title": "...", "logline": "...", "why_viral": "...", "search_terms": ["..."]}}]}}""", temp=0.9, schema=_obj(ideas=_arr(_obj(title=TXT, logline=TXT, why_viral={"type": "string", "maxLength": 120}, search_terms=_arr(TXT, 1, 3)), n, n)))
+JSON: {{"ideas": [{{"title": "...", "logline": "...", "why_viral": "...", "search_terms": ["..."]}}]}}""", temp=0.9, schema=_obj(ideas=_arr(_obj(title=TXT, logline=TXT, why_viral={"type": "string", "maxLength": 120}, search_terms=_arr(term, 1, 1 if term is not TXT else 3)), n, n)))
     return r.get("ideas", [])
 
 def guard(ch, idea_list):
@@ -236,7 +241,7 @@ def plan_video(ch, history, rounds=4, want=3, minutes=40):
         if len(good) >= want or late(): break
         try:
             new = []
-            for x in ideas(ch, history):
+            for x in ideas(ch, history, told=told):
                 if x.get("title") and x.get("logline") and not {x["title"].lower(), event(x).lower()} & (told | {event(y).lower() for y in new}): new.append(x)
             todo = guard(ch, new) if new else []
         except Exception as e: log("no usable ideas:", repr(e)[:150]); continue
