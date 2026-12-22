@@ -1,0 +1,119 @@
+{
+ "plan": {
+  "title": "The Army That Fled: The Singing Hussites",
+  "look": "Vertical 9:16 photoreal cinematic, warm natural daylight, high contrast, shallow depth of field, 85mm lens aesthetic, earthy palette of browns, greys, and muted blues.",
+  "characters": {
+   "owl": "a real great horned owl with tall feathered ear tufts, large orange-amber eyes, a grey hooked beak, mottled brown, cream and black feathers, photographed like a wildlife film, no clothes, no spectacles",
+   "hussite_leader": "Prokop the Bald, middle-aged man, weathered face, long greying hair in simple tunic, standing calm and resolute.",
+   "crusader_sergeant": "Imperial soldier, 30s, helmet visor up, sweaty and terrified expression, chainmail hauberk and surcoat, holding a flag.",
+   "papal_legate": "Julian Cesarini, older clergyman, white papal vestments, carrying heavy luggage, panicked look."
+  },
+  "shots": [
+   {
+    "name": "s1",
+    "kind": "speech",
+    "characters": [
+     "owl"
+    ],
+    "seconds": 3.2,
+    "still": "Great horned owl perched on a weathered stone ledge outdoors, sharp focus on orange-amber eyes, background blurred greenery, natural daylight.",
+    "move": "Static close-up, subtle head tilt as it looks into the lens.",
+    "line": "The crusaders fled as Hussites pursued them.",
+    "show": 2.0
+   },
+   {
+    "name": "s2",
+    "kind": "action",
+    "characters": [
+     "hussite_leader"
+    ],
+    "seconds": 4.05,
+    "still": "Extreme close-up of Prokop the Bald's face, eyes closed in concentration, mouth singing, wind blowing hair slightly.",
+    "move": "Slow pull-back and rise camera movement, revealing his upper body as he sings, transitioning towards a wider view of the field.",
+    "line": "",
+    "show": 4.05,
+    "ends_on": "s4"
+   },
+   {
+    "name": "s3",
+    "kind": "speech",
+    "characters": [
+     "owl"
+    ],
+    "seconds": 2.6,
+    "still": "Great horned owl perched on the same weathered stone ledge, eyes wide and alert, natural daylight.",
+    "move": "Static close-up, slight blink.",
+    "line": "Their hymn broke the enemy's will.",
+    "show": 0
+   },
+   {
+    "name": "s4",
+    "kind": "quiet",
+    "characters": [
+     "hussite_leader",
+     "crusader_sergeant",
+     "papal_legate"
+    ],
+    "seconds": 2.55,
+    "still": "Wide vertical shot of the Hussite army standing still in a hilly landscape near Domažlice, Prokop visible in foreground, Imperial crusaders in background turning and fleeing in confusion.",
+    "move": "Static wide shot, capturing the stillness of the Hussites versus the chaotic movement of the fleeing Imperial army in the distance.",
+    "line": "",
+    "show": 1.75
+   },
+   {
+    "name": "s5",
+    "kind": "speech",
+    "characters": [
+     "owl"
+    ],
+    "seconds": 2.3,
+    "still": "Great horned owl perched on the same weathered stone ledge, calm demeanor, sunset lighting casting long shadows.",
+    "move": "Static close-up, steady gaze.",
+    "line": "Fear is louder than steel.",
+    "show": 2.2
+   }
+  ],
+  "description": "Hussite relief forces led by Prokop the Bald caused a crusader army to flee in panic near Domažlice. The pursuing Hussites annihilated the remnants of the imperial troops.",
+  "used_sources": [
+   "S1"
+  ],
+  "tags": [
+   "Hussites",
+   "Battle of Domažlice",
+   "Prokop the Bald",
+   "15th century history",
+   "psychological warfare",
+   "Holy Roman Empire",
+   "Owlmanac"
+  ],
+  "connected": true,
+  "aspect": "9:16",
+  "host": {
+   "id": "owl",
+   "look": "a real great horned owl with tall feathered ear tufts, large orange-amber eyes, a grey hooked beak, mottled brown, cream and black feathers, photographed like a wildlife film, no clothes, no spectacles",
+   "role": "it sits on an old book, a ship's rail or a stone ledge at the scene of the story and looks straight into the camera",
+   "image": "https://raw.githubusercontent.com/Akshatp5754h/owlmanac-studio/main/brand/owl-host-clean.png",
+   "voice": "a warm, deep, unhurried British male narrator's voice"
+  },
+  "idea": {
+   "title": "The Singing Army",
+   "logline": "A massive Hussite army stands still, singing hymns, causing a numerically superior Holy Roman crusader army to rout in confusion.",
+   "why_viral": "Visually bizarre battle tactic that defies conventional military logic, sparking curiosity.",
+   "search_terms": [
+    "Battle of Domažlice"
+   ],
+   "event": "Battle of Domažlice"
+  },
+  "score": 8.0
+ },
+ "sources": [
+  {
+   "title": "Battle of Domažlice",
+   "url": "https://en.wikipedia.org/wiki/Battle_of_Doma%C5%BElice"
+  },
+  {
+   "title": "Domažlice",
+   "url": "https://en.wikipedia.org/wiki/Doma%C5%BElice"
+  }
+ ]
+}
