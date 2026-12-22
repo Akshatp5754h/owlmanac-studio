@@ -1,0 +1,10 @@
+imageio-ffmpeg>=0.5
+numpy
+opencv-python-headless>=4.9
+pillow
+faster-whisper>=1.0
+spandrel>=0.4
+huggingface_hub>=0.30
+google-api-python-client>=2.100
+google-auth>=2.20
+google-auth-oauthlib>=1.2

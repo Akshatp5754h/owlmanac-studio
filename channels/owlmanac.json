@@ -1,0 +1,24 @@
+{
+ "name": "Owlmanac",
+ "niche": "Short photoreal cinematic micro-films: emotional or thrilling human moments (storms at sea, a watchmaker and a child, a courier chase).",
+ "must": [
+  "One clear emotion per film",
+  "Hook in the first second",
+  "Original characters and stories"
+ ],
+ "never": [
+  "News or science claims",
+  "Real living people",
+  "Copying existing films, games or characters"
+ ],
+ "research": "story",
+ "sources": [],
+ "language": "en",
+ "length_s": 10,
+ "youtube_secret": "YT_TOKEN_OWLMANAC",
+ "visibility": "public",
+ "prefix": "owlmanac",
+ "videos_per_run": 1,
+ "enabled": true,
+ "category": "1"
+}

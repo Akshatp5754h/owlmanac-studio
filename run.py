@@ -1,0 +1,55 @@
+"""Owlmanac Studio main loop. Run by GitHub Actions on a schedule (see .github/workflows/studio.yml).
+python run.py [--channel NAME] [--dry]   (--dry: plan and research only, no GPU, no upload)
+Per channel: analytics -> ideas -> niche guard -> research -> script -> fact check -> stills -> filming -> take picking
+-> frame rate, upscale, edit, captions, thumbnail -> quality gate -> upload (public, AI-disclosed) -> state saved in state/."""
+import sys, os, time, json, traceback, datetime, pathlib, random
+for _k, _v in json.loads(os.environ.pop("ALL_SECRETS", "{}") or "{}").items():   # GitHub secrets -> environment
+    os.environ.setdefault(_k, _v)
+from studio import ROOT, WORK, log, save_json, load_json
+from studio import write, film, pick, finish, youtube
+
+def channels(only=None):
+    for p in sorted((ROOT / "channels").glob("*.json")):
+        ch = load_json(p)
+        if ch.get("enabled", True) and (only is None or only.lower() in (p.stem.lower(), ch["name"].lower())): yield p.stem, ch
+
+def one_video(slug, ch, state, dry):
+    history = state.setdefault("videos", [])
+    plan, sources = write.plan_video(ch, history)
+    if plan is None: log("no video:", sources); return False
+    key = f"{slug[:8]}{datetime.datetime.utcnow():%m%d%H%M}".lower().replace("_", "")
+    work = WORK / slug / key; save_json(work / "plan.json", {"plan": plan, "sources": [{k: s[k] for k in ("title", "url")} for s in sources]})
+    log("plan", plan["title"], [s["kind"] for s in plan["shots"]])
+    if dry: return True
+    cfg, takes = film.make(plan, key, ch.get("prefix", "owlmanac"), work)
+    chosen = pick.best_takes(cfg, takes)
+    missing = [s["name"] for s in cfg["shots"] if s["name"] not in chosen]
+    if missing:                                              # quality gate: never publish a broken shot
+        log("QUALITY GATE: no good take for", missing, "- video dropped"); history.append({"title": plan["title"], "status": "dropped", "key": key}); return False
+    raw = finish.edit(cfg, chosen, work, ch.get("length_s", 10))
+    final = finish.captions(raw, cfg, work / "final.mp4"); thumb = finish.thumbnail(final, plan["title"], work / "thumb.jpg")
+    desc = write.description(ch, plan, sources)
+    vid = youtube.upload(ch, final, plan["title"], desc, plan.get("tags", []), thumb)
+    history.append({"title": plan["title"], "status": "uploaded" if vid else "made", "id": vid, "key": key,
+                    "date": datetime.date.today().isoformat(), "kinds": [s["kind"] for s in plan["shots"]]})
+    return True
+
+def main():
+    a = sys.argv[1:]; only = a[a.index("--channel") + 1] if "--channel" in a else None; dry = "--dry" in a
+    for slug, ch in channels(only):
+        sp = ROOT / "state" / f"{slug}.json"; state = load_json(sp, {})
+        try:
+            ids = [v["id"] for v in state.get("videos", []) if v.get("id")]
+            for vid, s in youtube.stats(ch, ids).items():          # feedback loop: views go back into the idea prompt
+                for v in state["videos"]:
+                    if v.get("id") == vid: v.update(s)
+            for n in range(ch.get("videos_per_run", 1)):
+                log(f"=== {ch['name']}: video {n + 1}")
+                one_video(slug, ch, state, dry)
+        except Exception:
+            log("ERROR in channel", slug, traceback.format_exc()[-2000:])
+        finally:
+            save_json(sp, state)
+
+if __name__ == "__main__":
+    main()

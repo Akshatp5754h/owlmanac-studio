@@ -1,0 +1,29 @@
+{
+ "name": "EXAMPLE - Indian mythology (not a real channel yet)",
+ "niche": "Stories from Indian mythology (Mahabharata, Ramayana, Puranas), told faithfully to the source texts, filmed as photoreal cinematic scenes.",
+ "must": [
+  "Every story event traced to a named source text, book and chapter where possible",
+  "Respectful portrayal of deities and traditions",
+  "Note when versions of a story differ between texts or regions"
+ ],
+ "never": [
+  "Modern science or news claims",
+  "Invented events presented as scripture",
+  "Mocking or sexualising deities",
+  "Topics outside Indian mythology"
+ ],
+ "research": "facts",
+ "sources": [
+  "Wikisource and sacred-texts translations of the Mahabharata, Ramayana and Puranas",
+  "Wikipedia articles for names, places and versions",
+  "Academic translations where free online"
+ ],
+ "language": "en",
+ "length_s": 10,
+ "youtube_secret": "YT_TOKEN_MYTHOLOGY",
+ "visibility": "public",
+ "prefix": "myth",
+ "videos_per_run": 1,
+ "enabled": false,
+ "category": "27"
+}

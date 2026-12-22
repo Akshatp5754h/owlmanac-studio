@@ -1,0 +1,71 @@
+"""Automatic choices on CPU: best still per shot (face matches the cast portrait, sharp), best take per shot
+(face stays the same person, spoken line is heard), and the quality gate (no passing take -> no video)."""
+import sys, re, difflib, pathlib, subprocess
+import numpy as np, cv2
+from . import ROOT, log
+sys.path.insert(0, str(ROOT / "actors"))
+import facecheck as fc                                     # YuNet + SFace, Apache 2.0
+
+def _face_feat(img):
+    fc.DET.setInputSize((img.shape[1], img.shape[0])); _, F = fc.DET.detect(img)
+    if F is None or not len(F): return []
+    return [fc.REC.feature(fc.REC.alignCrop(img, f)) for f in F if f[2] >= 40]
+
+def best_still(folder, shot, chars):
+    folder = pathlib.Path(folder); cands = sorted(folder.glob(f"still_{shot}_*.png"))
+    if not cands: raise RuntimeError(f"no stills for {shot}")
+    refs = [f for c in chars for f in _face_feat(cv2.imread(str(folder / f"ref_{c}.png")))[:1]]
+    best, score = cands[0], -9
+    for p in cands:
+        img = cv2.imread(str(p)); sharp = min(cv2.Laplacian(cv2.cvtColor(img, cv2.COLOR_BGR2GRAY), cv2.CV_64F).var() / 400, 1)
+        faces = _face_feat(img); s = 0.2 * sharp
+        if refs:
+            if not faces: s -= 0.5                           # a character shot whose face is missing or tiny
+            else: s += np.mean([max(fc.REC.match(r, f, cv2.FaceRecognizerSF_FR_COSINE) for f in faces) for r in refs])
+        if s > score: best, score = p, s
+    log("still", shot, best.name, round(float(score), 2)); return best.name
+
+def audio16k(video):
+    """Mono 16 kHz float audio via ffmpeg (avoids PyAV version clashes inside faster-whisper)."""
+    import imageio_ffmpeg
+    r = subprocess.run([imageio_ffmpeg.get_ffmpeg_exe(), "-v", "error", "-i", str(video), "-ac", "1", "-ar", "16000", "-f", "s16le", "-"], capture_output=True)
+    return np.frombuffer(r.stdout, np.int16).astype(np.float32) / 32768
+
+def whisper():
+    global _wm
+    if "_wm" not in globals():
+        from faster_whisper import WhisperModel
+        _wm = WhisperModel("base.en", device="cpu", compute_type="int8")
+    return _wm
+
+def heard(video):
+    """Transcribes a take's sound (faster-whisper on CPU)."""
+    a = audio16k(video)
+    if len(a) < 1600: return ""
+    segs, _ = whisper().transcribe(a, vad_filter=False)
+    return " ".join(s.text for s in segs if s.no_speech_prob < 0.6).strip()
+
+def _words(t): return re.sub(r"[^a-z' ]", " ", t.lower()).split()
+
+def score_take(video, shot):
+    r = fc.check(str(video), fps=6); v = r["verdict"]
+    face = r.get("p10", 0.5 if v.startswith("NO CLEAR") else 0)
+    if v == "FACE CHANGES": return -1, r, ""
+    s = face; said = ""
+    if shot.get("line"):
+        said = heard(video)
+        m = difflib.SequenceMatcher(None, _words(shot["line"]), _words(said)).ratio()
+        if m < 0.6: return -1, r, said                       # the line is not clearly spoken
+        s += m
+    return s, r, said
+
+def best_takes(cfg, takes):
+    """Returns {shot: (file, info)}; a shot with no passing take is missing (quality gate)."""
+    out = {}
+    for s in cfg["shots"]:
+        best = None
+        for f in takes.get(s["name"], []):
+            sc, r, said = score_take(f, s); log("take", f.name, round(sc, 2), r.get("verdict"), repr(said)[:60])
+            if sc >= 0 and (best is None or sc > best[0]): best = (sc, f, r)
+        if best: out[s["name"]] = (best[1], best[2])
+    return out

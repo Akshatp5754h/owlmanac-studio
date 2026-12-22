@@ -1,0 +1,101 @@
+"""Topic -> niche guard -> research -> script (shot list) -> fact check -> title/description.
+All steps use the free text AI chain in llm.py. A failed guard or fact check means no video."""
+import random
+from . import log
+from .llm import ask_json
+from . import research
+
+FILM_RULES = """Rules for shots (learned the hard way, follow exactly):
+- 3 or 4 shots, total {length} seconds, each shot 2.0-3.5 s. ONE simple action per shot. No crowded directions.
+- kind "speech": a close-up of ONE speaker who says one short line (max 8 words) that starts immediately. Describe the voice (age, tone).
+  Never put two speakers' lines in one shot. Give each speaker their own close-up.
+- kind "action": a body movement (run, jump, fall, fight, wave hits). Frame so the face is not tiny during big moves; keep it to one movement.
+- kind "quiet": a reaction, a look, hands at work, landscape. Small movement, may have no speech.
+- Two people may share a shot only if neither turns much. No readable signs or text in the frame (they come out as fake letters).
+- Every person is a defined character with a fixed look and costume, re-used in every shot they appear in.
+- Hook in the first second: the first shot must already be intense or intriguing. End on an emotional beat.
+- "still": a photographic description of the first frame (who, where, pose, light, lens). "move": what happens over the shot, camera behaviour, and
+  "Audio: ..." with the sounds and the exact spoken line in double quotes for speech shots.
+"""
+
+def ideas(ch, history, n=8):
+    past = "\n".join(f"- {h['title']} ({h.get('views', '?')} views)" for h in history[-25:]) or "none yet"
+    trend = research.youtube_top(ch["niche"][:80])
+    trend_txt = "\n".join(f"- {t['title']} ({t['views']} views)" for t in trend[:12]) or "not available"
+    r = ask_json("You are the showrunner of a YouTube channel that makes photoreal AI short films. You pick ideas that can go viral.",
+        f"""Channel niche: {ch['niche']}
+Must: {ch.get('must')}
+Never: {ch.get('never')}
+Our past videos and their views (learn what works, never repeat a story):
+{past}
+What gets views in this niche on YouTube this month:
+{trend_txt}
+Propose {n} new film ideas of {ch.get('length_s', 10)} seconds each. Each: a gripping single moment, one emotion, visually spectacular, filmable with 1-2 characters.
+JSON: {{"ideas": [{{"title": "...", "logline": "...", "why_viral": "...", "search_terms": ["..."]}}]}}""", temp=0.9)
+    return r.get("ideas", [])
+
+def guard(ch, idea):
+    """Niche guard: strict yes/no. Off-niche ideas never get made."""
+    r = ask_json("You check that a video idea fits a YouTube channel's niche. Be strict.",
+        f"""Niche: {ch['niche']}\nNever allowed: {ch.get('never')}\nIdea: {idea['title']}: {idea['logline']}
+JSON: {{"fits": true or false, "reason": "..."}}""", temp=0.0)
+    log("guard", idea["title"], r.get("fits"), r.get("reason", "")[:120]); return bool(r.get("fits"))
+
+def script(ch, idea, sources):
+    src = "\n\n".join(f"[S{i + 1}] {s['title']} ({s['url']})\n{s['text'][:3500]}" for i, s in enumerate(sources)) or "none"
+    facts = ch.get("research") == "facts"
+    rule = ("Only show events, names and details that the SOURCES support. Where sources disagree, follow the oldest primary text. "
+            "Cite the source ids you used." if facts else "This is an original story: no real people, no factual claims.")
+    return ask_json("You are a film director writing a shot list for a photoreal AI short film. " + FILM_RULES.format(length=ch.get("length_s", 10)),
+        f"""Channel niche: {ch['niche']}
+Must: {ch.get('must')}\nNever: {ch.get('never')}
+Idea: {idea['title']}: {idea['logline']}
+{rule}
+SOURCES:
+{src}
+JSON: {{"title": "YouTube title, max 60 characters, curiosity hook, no clickbait lies",
+ "look": "one line of photographic style for every still (camera, lens, light, colour, era)",
+ "characters": {{"id": "full look: age, ethnicity, face, hair, build, exact costume"}},
+ "shots": [{{"name": "s1", "kind": "speech|action|quiet", "characters": ["id"], "seconds": 2.5,
+   "still": "...", "move": "... Audio: ...", "line": "exact spoken words or empty"}}],
+ "description": "2-3 sentences for the YouTube description",
+ "used_sources": ["S1"], "tags": ["..."]}}""", temp=0.8)
+
+def factcheck(ch, plan, sources):
+    if ch.get("research") != "facts": return True, "story channel"
+    src = "\n\n".join(f"[S{i + 1}] {s['title']}\n{s['text'][:3500]}" for i, s in enumerate(sources))
+    r = ask_json("You are a strict fact checker for a channel about " + ch["niche"],
+        f"""Check this film against the SOURCES. Every shown event, name, relationship and spoken line must be supported or clearly be
+dramatisation of a supported event. Nothing may contradict the sources or be off-niche.
+FILM: {plan}
+SOURCES:\n{src}
+JSON: {{"pass": true or false, "problems": ["..."]}}""", temp=0.0)
+    log("factcheck", r.get("pass"), r.get("problems")); return bool(r.get("pass")), r.get("problems")
+
+def plan_video(ch, history):
+    """Returns (plan, sources) or (None, reason)."""
+    for idea in ideas(ch, history):
+        if any(idea["title"].lower() == h["title"].lower() for h in history): continue
+        if not guard(ch, idea): continue
+        sources = research.gather(idea["title"], idea.get("search_terms", [])) if ch.get("research") == "facts" else []
+        if ch.get("research") == "facts" and len(sources) < 2: log("too few sources, next idea"); continue
+        for attempt in range(2):
+            plan = script(ch, idea, sources)
+            ok, why = factcheck(ch, plan, sources)
+            if ok and _valid(plan): plan["idea"] = idea; return plan, sources
+            log("script rejected", why)
+    return None, "no idea passed the niche guard, research and fact check"
+
+def _valid(p):
+    sh = p.get("shots") or []
+    if not (2 <= len(sh) <= 5): return False
+    chars = p.get("characters") or {}
+    return all(s.get("kind") in ("speech", "action", "quiet") and all(c in chars for c in s.get("characters", [])) for s in sh)
+
+def description(ch, plan, sources):
+    used = {u.strip("[]") for u in plan.get("used_sources", [])}
+    refs = [f"- {s['title']}: {s['url']}" for i, s in enumerate(sources) if f"S{i + 1}" in used or not used]
+    d = plan.get("description", "")
+    if refs: d += "\n\nSources:\n" + "\n".join(refs)
+    d += "\n\nMade with AI (photoreal synthetic video)." + ("\n" + ch["footer"] if ch.get("footer") else "")
+    return d[:4900]
