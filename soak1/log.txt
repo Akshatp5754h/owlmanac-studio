@@ -1,102 +1,57 @@
-bench run 9
+bench run 10
 4
                total        used        free      shared  buff/cache   available
 Mem:              15           1          12           0           2          14
 Swap:              2           0           2
 [   0.0 min] === Owlmanac: video 1
-[   0.1 min] unusual articles: 323 in the list, 322 not told yet
+[   0.0 min] unusual articles: 323 in the list, 322 not told yet
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
 [   0.1 min] writer ready: Qwen3.6-35B-A3B-UD-Q2_K_XL.gguf (2s)
-[   2.0 min] writer 114s (read 1202 new words at 27/s, wrote 563 at 8/s)
-[   2.9 min] writer 54s (read 422 new words at 25/s, wrote 320 at 9/s)
-[   2.9 min] guard The Pope Who Quit True Fits niche: real historical event (Pope Celestine V) with cinematic potential.
-[   2.9 min] guard The Emperor at Two False Violates rule: features a real living person (Puyi died in 1967, but the prompt implies contemporary
-[   2.9 min] guard The Silent Soldier False Violates rule: features a real living person (Hiroo Onoda died in 2014, but often categorized with m
-[   2.9 min] guard The Flying Tank True Fits niche: real historical invention/event (Antonov A-40) with cinematic potential.
-[   2.9 min] guard The Equator Line True Fits niche: real historical tradition/ritual (Crossing the Line ceremony) with cinematic potential.
-[   2.9 min] guard The Ghost House False Violates niche: not a specific real historical event/moment; too generic/fictional horror trope.
-[   3.0 min] research The Pope Who Quit -> ['Pope Celestine V', 'Pope Celestine III']
-[   4.3 min] writer 81s (read 2184 new words at 28/s, wrote 23 at 8/s)
-[   4.3 min] article True Pope Celestine V abdication
-[   7.2 min] writer 172s (read 1685 new words at 26/s, wrote 783 at 7/s)
-[   8.7 min] writer 91s (read 901 new words at 27/s, wrote 428 at 7/s)
-[   8.7 min] factcheck {'description': '"Pope Celestine V was the only pope to abdicate in modern history." is contradicted; the sources say: No subsequent pope has taken the name Celestine.', 's4': '"Picture: Wide shot showing Celestine in his simple white monk\'s habit standing beside Cardinal Boniface in red robes inside the castle hall. Static shot. Celest" is contradicted; the sources say: He was subsequently imprisoned by Boniface in the castle of Fumone'}
-[   9.3 min] writer 33s (read 373 new words at 25/s, wrote 130 at 7/s)
-[   9.3 min] repaired {'description': 'Pope Celestine V abdicated after five months, becoming the only pontiff to voluntarily resign his office. He was imprisoned by his successor and died in captivity.', 's4': 'picture'}
-[   9.8 min] writer 35s (read 402 new words at 25/s, wrote 148 at 8/s)
-[   9.8 min] factcheck {'description': '"Pope Celestine V abdicated after five months, becoming the only pontiff to voluntarily resign his office." is contradicted; the sources say: No subsequent pope has taken the name Celestine.'}
-[  10.1 min] writer 18s (read 216 new words at 22/s, wrote 56 at 6/s)
-[  10.1 min] repaired {'description': 'Elected after a two-year impasse, the hermit Pietro da Morrone wore the papal crown for only five months. He abdicated to return to his ascetic life, becoming the last pontiff to voluntarily resign.'}
-[  10.6 min] writer 29s (read 359 new words at 24/s, wrote 114 at 8/s)
-[  10.6 min] factcheck {'description': '"He abdicated to return to his ascetic life, becoming the last pontiff to voluntarily resign." is contradicted; the sources say: No subsequent pope has taken the name Celestine.'}
-[  10.9 min] writer 17s (read 226 new words at 23/s, wrote 58 at 8/s)
-[  10.9 min] repaired {'description': 'Elected after a two-year impasse, the hermit Pietro da Morrone wore the papal crown for only five months. He abdicated to return to his ascetic life, ending the line of popes named Celestine.'}
-[  11.4 min] writer 30s (read 363 new words at 23/s, wrote 112 at 8/s)
-[  11.4 min] factcheck passed
-[  12.4 min] writer 58s (read 478 new words at 27/s, wrote 296 at 7/s)
-[  13.0 min] writer 39s (read 314 new words at 23/s, wrote 223 at 9/s)
-[  13.4 min] writer 20s (read 393 new words at 24/s, wrote 31 at 9/s)
-[  13.4 min] lines He wore the crown but hated it all. / Five months later, he abdicated. / He chose freedom over power. | editor: Version 4 is clear, natural, and ends with a strong thematic hook.
-[  14.4 min] writer 65s (read 494 new words at 27/s, wrote 380 at 8/s)
-[  14.7 min] writer 16s (read 170 new words at 21/s, wrote 64 at 9/s)
-[  14.9 min] writer 13s (read 226 new words at 21/s, wrote 19 at 9/s)
-[  14.9 min] review 4.0 {'s2': 'it shows: Celestine frantically tries to force the papal tiara onto a wooden stool instead of his own head.; but the story is: Pietro da Morrone wore the papal crown for five months and then abdicated.'} {'hook': 3, 'clear': 4, 'ending': 6}
-[  16.5 min] writer 94s (read 2359 new words at 28/s, wrote 72 at 8/s)
-[  16.5 min] repaired {'s2': 'picture'}
-[  16.9 min] writer 28s (read 570 new words at 25/s, wrote 45 at 8/s)
-[  16.9 min] factcheck passed
-[  18.0 min] writer 66s (read 490 new words at 26/s, wrote 399 at 8/s)
-[  18.2 min] writer 9s (read 4 new words at 9/s, wrote 64 at 7/s)
-[  18.2 min] writer 3s (read 4 new words at 8/s, wrote 19 at 9/s)
-[  18.2 min] review 4.0 ok {'hook': 3, 'clear': 4, 'ending': 6}
-[  18.2 min] second choice 4.0 The Pope Who Quit: Celestine V
-[  18.3 min] research The Flying Tank -> ['Antonov A-40', 'Antonov An-124 Ruslan']
-[  19.5 min] writer 70s (read 1878 new words at 28/s, wrote 20 at 8/s)
-[  19.5 min] article True Antonov A-40 prototype test flight
-[  22.5 min] writer 182s (read 1685 new words at 27/s, wrote 859 at 7/s)
-[  24.1 min] writer 94s (read 955 new words at 27/s, wrote 446 at 8/s)
-[  24.1 min] factcheck {'description': '"The experiment failed due to extreme drag, forcing an emergency landing in the snow." is contradicted; the sources say: the TB-3 bomber had to ditch the glider during its only flight, on September 2, 1942... due to the T-60\'s extreme drag', 's1': '"A tank flew. It crashed into snow." is contradicted; the sources say: The T-60 landed in a field near the airport, and after dropping the glider wings and tail, the driver returned it to its base.', 's5': '"Too heavy. The dream ended." is contradicted; the sources say: Due to the lack of a sufficiently powerful aircraft to tow it at the required 160 km/h (99 mph), the project was abandoned.'}
-[  24.9 min] writer 53s (read 797 new words at 26/s, wrote 175 at 8/s)
-[  24.9 min] repaired {'description': 'In 1942, Soviet pilot Sergei Anokhin tested the A-40 flying tank concept using a T-60 and TB-3 bomber. The mission was aborted early due to extreme drag from the modified vehicle.', 's1': 'The tank glided smoothly through air.', 's5': 'Tow power insufficient.'}
-[  25.8 min] writer 54s (read 492 new words at 26/s, wrote 273 at 8/s)
-[  25.8 min] factcheck passed
-[  26.9 min] writer 61s (read 607 new words at 25/s, wrote 290 at 8/s)
-[  27.7 min] writer 50s (read 296 new words at 24/s, wrote 310 at 8/s)
-[  28.1 min] writer 25s (read 500 new words at 27/s, wrote 48 at 7/s)
-[  28.1 min] lines Modified tank pulled bomber down low. / Mission ended abruptly. / Glider never flew again. | editor: Version 3 is the only one that accurately reflects the historical event (drag caused abort, not crash/ditch) while maintaining natural phrasing and a strong, un
-[  28.7 min] writer 34s (read 355 new words at 25/s, wrote 157 at 8/s)
-[  28.7 min] factcheck passed
-[  29.7 min] writer 63s (read 513 new words at 27/s, wrote 354 at 8/s)
-[  30.0 min] writer 15s (read 164 new words at 20/s, wrote 58 at 9/s)
-[  30.2 min] writer 14s (read 220 new words at 20/s, wrote 27 at 9/s)
-[  30.2 min] review 3.0 ok {'hook': 3, 'clear': 4, 'ending': 2}
-[  30.2 min] second choice 3.0 The Tank That Tried to Fly: A-40 Disaster
-[  30.3 min] research The Equator Line -> ['Line-crossing ceremony']
-[  31.3 min] writer 59s (read 1617 new words at 28/s, wrote 15 at 8/s)
-[  31.3 min] article True Line-crossing ceremony
-[  34.4 min] writer 188s (read 1685 new words at 27/s, wrote 913 at 7/s)
-[  35.8 min] writer 79s (read 958 new words at 28/s, wrote 337 at 8/s)
-[  35.8 min] factcheck {'s2': '"Picture: Extreme close-up of a wooden plank tilted upward, covered in pitch and paint, with water splashing off the edge. Camera pulls back smoothly and rises f" is invented; the sources say: nothing', 's4': '"Picture: Wide shot on the lower deck at night, Captain Fitzroy stands on a raised platform holding the speaking trumpet, Sailor Griffin is blindfolded and held " is invented; the sources say: nothing'}
-[  36.6 min] writer 53s (read 881 new words at 27/s, wrote 161 at 8/s)
-[  36.6 min] repaired {'s2': 'picture', 's4': 'picture'}
-[  37.3 min] writer 40s (read 499 new words at 27/s, wrote 163 at 7/s)
-[  37.3 min] factcheck passed
-[  38.3 min] writer 58s (read 544 new words at 26/s, wrote 287 at 8/s)
-[  38.9 min] writer 39s (read 298 new words at 24/s, wrote 223 at 9/s)
-[  39.3 min] writer 21s (read 342 new words at 23/s, wrote 47 at 8/s)
-[  39.3 min] lines Darwin was tilted head over heels. / Drenched in twenty buckets. / History remembers the wetness. | editor: Version 2 uses active verbs and concrete imagery ('tilted', 'drenched') that clearly conveys the physical action of the ceremony without ambiguity, unlike the '
-[  40.5 min] writer 73s (read 530 new words at 27/s, wrote 427 at 8/s)
-[  40.7 min] writer 16s (read 166 new words at 20/s, wrote 63 at 9/s)
-[  40.9 min] writer 12s (read 212 new words at 21/s, wrote 19 at 9/s)
-[  40.9 min] review 7.2 {'s3': 'it is not a complete, correct sentence; correct would be "He was drenched in twenty buckets."'} {'hook': 8, 'clear': 7, 'ending': 6}
-[  42.1 min] writer 68s (read 1704 new words at 28/s, wrote 53 at 8/s)
-[  42.1 min] repaired {'s3': 'He was drenched in water.'}
-[  42.6 min] writer 34s (read 618 new words at 25/s, wrote 75 at 8/s)
-[  42.6 min] factcheck passed
-[  43.7 min] writer 61s (read 531 new words at 27/s, wrote 335 at 8/s)
-[  43.9 min] writer 15s (read 167 new words at 20/s, wrote 62 at 9/s)
-[  44.1 min] writer 10s (read 168 new words at 22/s, wrote 19 at 9/s)
-[  44.1 min] review 6.0 ok {'hook': 7, 'clear': 6, 'ending': 4}
-[  44.1 min] story 6.0 Darwin's Pitch Black Baptism: The Line Crossing
-[  44.1 min] best of 1 stories: 6.0 Darwin's Pitch Black Baptism: The Line Crossing
-[  44.1 min] plan Darwin's Pitch Black Baptism: The Line Crossing ['speech', 'action', 'speech', 'quiet', 'speech']
+[   1.5 min] writer 84s (read 1377 new words at 48/s, wrote 535 at 10/s)
+[   2.2 min] writer 41s (read 447 new words at 45/s, wrote 314 at 10/s)
+[   2.2 min] guard The Cheese That Started a Riot True Fits niche: historical event (cheese riot), photoreal cinematic style allowed, no forbidden content.
+[   2.2 min] guard The Lobster War False Violates 'Copying existing films' rule as it directly references the plot of Monty Python's Life of 
+[   2.2 min] guard The Pope Who Sold Heaven True Fits niche: historical event (papal corruption), photoreal cinematic style allowed, no forbidden con
+[   2.2 min] guard The Typhoon That Saved Japan True Fits niche: historical event (kamikaze typhoons), photoreal cinematic style allowed, no forbidden co
+[   2.2 min] guard The Zombie Ghost Army False Violates 'Gore, blood or graphic violence' rule due to depiction of undead/revenants causing primal 
+[   2.2 min] guard The Emperor Who Played God True Fits niche: historical figure (Elagabalus), photoreal cinematic style allowed, no forbidden content.
+[   2.2 min] research The Cheese That Started a Riot -> ['Nottingham cheese riot', '1766 food riots']
+[   2.8 min] writer 35s (read 1591 new words at 49/s, wrote 21 at 9/s)
+[   2.8 min] article True Nottingham cheese riot of 1766
+[   3.8 min] writer 61s (read 833 new words at 46/s, wrote 405 at 9/s)
+[   4.2 min] writer 23s (read 462 new words at 44/s, wrote 122 at 10/s)
+[   4.5 min] writer 21s (read 409 new words at 48/s, wrote 122 at 10/s)
+[   4.7 min] writer 12s (read 166 new words at 30/s, wrote 61 at 10/s)
+[   5.3 min] writer 32s (read 407 new words at 44/s, wrote 217 at 9/s)
+[   5.3 min] telling 9.4 strong Angry crowds surrounded the merchants. / They rolled cheese wheels through streets. / Troops restored the peace. 
+[   5.4 min] research The Pope Who Sold Heaven -> ['Pope Benedict IX', 'Pope Damasus II']
+[   6.1 min] writer 47s (read 2167 new words at 49/s, wrote 19 at 9/s)
+[   6.1 min] article False Pope Benedict IX
+[   6.2 min] research The Typhoon That Saved Japan -> ['Kamikaze (typhoon)']
+[   6.6 min] writer 25s (read 1101 new words at 49/s, wrote 28 at 10/s)
+[   6.6 min] article True Kamikaze typhoons saving Japan from Mongol invasions
+[   7.7 min] writer 61s (read 833 new words at 47/s, wrote 415 at 10/s)
+[   8.0 min] writer 21s (read 446 new words at 43/s, wrote 111 at 10/s)
+[   8.3 min] writer 19s (read 393 new words at 48/s, wrote 111 at 10/s)
+[   8.5 min] writer 11s (read 166 new words at 30/s, wrote 62 at 10/s)
+[   9.2 min] writer 40s (read 428 new words at 45/s, wrote 297 at 10/s)
+[   9.2 min] telling 7.8 strong Mongol leaders sent thousands of men to fight / Winds sank the fleet in two tries / Japan remained free 
+[   9.2 min] research The Emperor Who Played God -> ['Elagabalus', 'Elagabalus (deity)']
+[  10.0 min] writer 47s (read 2155 new words at 48/s, wrote 21 at 9/s)
+[  10.0 min] article True Roman Emperor Elagabalus
+[  11.1 min] writer 65s (read 833 new words at 45/s, wrote 428 at 9/s)
+[  11.4 min] writer 18s (read 340 new words at 40/s, wrote 100 at 10/s)
+[  11.7 min] writer 15s (read 287 new words at 44/s, wrote 91 at 10/s)
+[  11.9 min] writer 12s (read 170 new words at 31/s, wrote 65 at 10/s)
+[  12.5 min] writer 37s (read 422 new words at 43/s, wrote 255 at 9/s)
+[  12.5 min] telling 3.8 weak The youth brought a stone idol to Rome. / He demanded leaders join his strange rituals. / Guards assassinated him quickly. | wrong: Guards assassinated him quickly. (contradicted: at just 18 years of age he was assassinated... assassination plot against Elagabalus was devised by Julia Maesa and carried out by disaffected members of the Praetorian Guard)
+[  12.7 min] writer 11s (read 258 new words at 36/s, wrote 39 at 10/s)
+[  12.7 min] favourite The Cheese That Started a Riot | Cheese riot is visually absurd and instantly funny; Mongol typhoon is epic but less unique.
+[  15.3 min] writer 158s (read 2859 new words at 48/s, wrote 880 at 9/s)
+[  16.4 min] writer 66s (read 1940 new words at 49/s, wrote 254 at 9/s)
+[  16.4 min] factcheck passed
+[  17.1 min] writer 44s (read 556 new words at 45/s, wrote 317 at 10/s)
+[  17.3 min] writer 11s (read 166 new words at 30/s, wrote 61 at 10/s)
+[  17.3 min] review ok
+[  17.3 min] best of 3 stories: 9.4 Nottingham Cheese Riot of 1766
+[  17.3 min] plan Nottingham Cheese Riot of 1766 ['speech', 'action', 'speech', 'quiet', 'speech']

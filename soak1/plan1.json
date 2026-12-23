@@ -1,11 +1,12 @@
 {
  "plan": {
-  "title": "Darwin's Pitch Black Baptism: The Line Crossing",
-  "look": "Cinematic photoreal, 9:16 vertical, dramatic low-key lighting with high contrast, cool blue moonlight mixed with warm lantern glow, 1830s maritime atmosphere, shallow depth of field on faces, sharp focus on textures.",
+  "title": "Nottingham Cheese Riot of 1766",
+  "look": "18th century photoreal, oil painting texture, dramatic chiarosc lighting, vertical portrait 9:16, shallow depth of field",
   "characters": {
    "owl": "a real great horned owl with tall feathered ear tufts, large orange-amber eyes, a grey hooked beak, mottled brown, cream and black feathers, photographed like a wildlife film, no clothes, no spectacles",
-   "sailor_griffin": "Young male sailor, early 20s, pale skin, wet dark hair plastered to forehead, wearing a rough spun white linen shirt and dark trousers, expression of shock and anticipation.",
-   "captain_fitzroy": "Male captain, late 30s, sharp features, clean-shaven, wearing a formal navy blue coat with gold epaulettes, holding a speaking trumpet, stern and authoritative."
+   "merchant_1": "Lincolnshire merchant, age 40s, pale face, linen cravat, dark wool coat, holding a leather satchel",
+   "rioter_1": "Nottingham resident, age 20s, roughspun shirt, muddy trousers, pushing forward with determined expression",
+   "soldier_1": "British Light Dragoon, age 30s, blue coat with red facings, tricorn hat, holding a musket with bayonet"
   },
   "shots": [
    {
@@ -15,21 +16,21 @@
      "owl"
     ],
     "seconds": 3.2,
-    "still": "Close-up of the owl perched on the ship's rail at night, feathers ruffled by wind, eyes fixed intensely on the camera, background blurred rigging.",
-    "move": "Static shot, slight wind movement on feathers, eye blink at end.",
-    "line": "Darwin was tilted head over heels.",
+    "still": "Close-up of the owl perched on a cold, wet stone ledge at Trent Bridge, rain streaking its feathers, looking straight into the camera with intense orange eyes.",
+    "move": "Static close-up, slight wind buffeting the owl's head feathers.",
+    "line": "Angry crowds surrounded the merchants.",
     "show": 2.0
    },
    {
     "name": "s2",
     "kind": "action",
     "characters": [
-     "sailor_griffin",
-     "captain_fitzroy"
+     "merchant_1",
+     "rioter_1"
     ],
     "seconds": 4.05,
-    "still": "Close-up of Charles Darwin's face being lathered with pitch and paint, then scraped with a roughened iron hoop.",
-    "move": "Camera holds steady on the action, then tilts slightly as a signal is given and Darwin is tilted head over heels into the water.",
+    "still": "Extreme close-up of a hand gripping a leather satchel strap tightly, knuckles white with strain.",
+    "move": "Camera pulls back and rises smoothly from the grasping hand to reveal the merchant being jostled by a mob, a large cheese wheel rolling rapidly past in the foreground.",
     "line": "",
     "show": 4.05,
     "ends_on": "s4"
@@ -41,21 +42,22 @@
      "owl"
     ],
     "seconds": 2.6,
-    "still": "Close-up of the owl on the same rail, head turned slightly, watching intently.",
-    "move": "Static shot, head tilt.",
-    "line": "He was drenched in water.",
+    "still": "The owl sits on the same stone ledge, now with a blurred background of rolling cheese wheels and chaotic motion visible behind it.",
+    "move": "Static close-up, owl blinks slowly.",
+    "line": "They rolled cheese wheels through streets.",
     "show": 0
    },
    {
     "name": "s4",
     "kind": "quiet",
     "characters": [
-     "sailor_griffin",
-     "captain_fitzroy"
+     "merchant_1",
+     "rioter_1",
+     "soldier_1"
     ],
     "seconds": 2.55,
-    "still": "Wide shot on the lower deck in darkness and heat, novices ('griffins') assembled one at a time, blindfolded, surrounded by sailors with buckets thundering water. In the middle of the picture, seen full length: Male captain, late 30s, sharp features, clean-shaven, wearing a formal navy blue coat with gold epaulettes, holding a speaking trumpet, stern and authoritative.",
-    "move": "Static wide shot capturing the chaos of water flying about in every direction, drenching everyone including those being ducked.",
+    "still": "Medium shot of a British soldier standing firm on the cobblestones near Trent Bridge, surrounded by scattered cheese wheels and looted goods, looking weary. In the middle of the picture, seen full length: Lincolnshire merchant, age 40s, pale face, linen cravat, dark wool coat, holding a leather satchel In the middle of the picture, seen full length: Nottingham resident, age 20s, roughspun shirt, muddy trousers, pushing forward with determined expression",
+    "move": "Camera holds steady on the soldier as he lowers his musket slightly, looking at the devastation; the rolling cheese wheel from s2 is visible as debris in the lower frame.",
     "line": "",
     "show": 1.75
    },
@@ -66,24 +68,22 @@
      "owl"
     ],
     "seconds": 2.3,
-    "still": "Close-up of the owl on the rail, blinking slowly, background dark.",
-    "move": "Static shot.",
-    "line": "History remembers the wetness.",
+    "still": "Close-up of the owl on the stone ledge, looking solemn, rain dripping from its beak.",
+    "move": "Static close-up.",
+    "line": "Troops restored the peace.",
     "show": 2.2
    }
   ],
-  "description": "Charles Darwin's first equator crossing involved pitch and water. This photoreal film recreates the brutal 1832 HMS Beagle ceremony where novices were tilted into dark baths.",
+  "description": "In 1766, Nottinghamians revolted against high cheese prices at Goose Fair. The mob looted warehouses and rolled wheels through streets until soldiers fired to restore order.",
   "used_sources": [
    "S1"
   ],
   "tags": [
-   "HMS Beagle",
-   "Charles Darwin",
-   "Line Crossing Ceremony",
-   "Naval History",
-   "Equator Crossing",
-   "1832",
-   "Photoreal AI"
+   "Nottingham Cheese Riot",
+   "1766 riots",
+   "British history",
+   "Goose Fair",
+   "historical events"
   ],
   "connected": true,
   "aspect": "9:16",
@@ -95,20 +95,30 @@
    "voice": "a warm, deep, unhurried British male narrator's voice"
   },
   "idea": {
-   "title": "The Equator Line",
-   "logline": "Naval crew in white uniforms stand frozen as the King Neptune emerges from a giant fish tank, holding a net.",
-   "why_viral": "Surreal, theatrical imagery; universal recognition of naval traditions with a cinematic twist.",
+   "title": "The Cheese That Started a Riot",
+   "logline": "Rioters in Nottingham tried to stop merchants from taking local cheese away due to high prices, leading to violence and a soldier killing one man.",
+   "why_viral": "Absurdist historical humor; a visual of grown men rioting over dairy is instantly meme-able and confusing.",
    "search_terms": [
-    "Line-crossing ceremony"
+    "Nottingham cheese riot"
    ],
-   "event": "Line-crossing ceremony"
+   "event": "Nottingham cheese riot",
+   "lines": {
+    "s1": "Angry crowds surrounded the merchants.",
+    "s3": "They rolled cheese wheels through streets.",
+    "s5": "Troops restored the peace."
+   },
+   "points": 9.4
   },
-  "score": 6.0
+  "score": 9.4
  },
  "sources": [
   {
-   "title": "Line-crossing ceremony",
-   "url": "https://en.wikipedia.org/wiki/Line-crossing_ceremony"
+   "title": "Nottingham cheese riot",
+   "url": "https://en.wikipedia.org/wiki/Nottingham_cheese_riot"
+  },
+  {
+   "title": "1766 food riots",
+   "url": "https://en.wikipedia.org/wiki/1766_food_riots"
   }
  ]
 }
