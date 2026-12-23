@@ -1,13 +1,11 @@
 {
  "plan": {
-  "title": "The Eclipse That Stopped a War",
-  "look": "Cinematic photorealism, 6th century BC Anatolia, harsh mid-day sun turning to twilight, 85mm lens, high contrast, earthy tones of stone and wool.",
+  "title": "The King Who Ruled For 20 Minutes",
+  "look": "1830s French royal portraiture style, dramatic chiarosc lighting, muted earth tones and deep reds, 85mm lens, photoreal cinematic",
   "characters": {
    "owl": "a real great horned owl with tall feathered ear tufts, large orange-amber eyes, a grey hooked beak, mottled brown, cream and black feathers, photographed like a wildlife film, no clothes, no spectacles",
-   "medes_warrior": "Median soldier, early 30s, bronze skin, short dark hair, wearing a simple linen tunic and bronze breastplate, holding a spear with both hands.",
-   "lydian_warrior": "Lydian soldier, late 20s, olive skin, curly brown hair, wearing a scale armor cuirass over a white chiton, gripping a sword hilt.",
-   "cyaxares": "King Cyaxares of Media, 50s, stern face, beard trimmed short, wearing a royal robe and diadem, standing rigid.",
-   "alyattes": "King Alyattes of Lydia, 60s, weathered face, grey beard, wearing a heavy wool cloak and gold jewelry, looking confused."
+   "Louis_Antoine": "Male, late 40s, pale face, powdered hair, wearing blue military coat with gold epaulettes and white breeches",
+   "Marie_Therese": "Female, late 50s, severe expression, wearing dark mourning dress with high collar and white lace cap"
   },
   "shots": [
    {
@@ -17,21 +15,20 @@
      "owl"
     ],
     "seconds": 3.2,
-    "still": "Close-up of the owl perched on a rough stone ledge, orange-amber eyes staring directly into the lens, shallow depth of field blurring the background.",
-    "move": "Static shot, subtle breathing movement in feathers.",
-    "line": "The sun vanished in the middle of a fight.",
+    "still": "Close-up of owl perched on stone ledge, looking straight into camera, soft ambient light",
+    "move": "Static shot, slight eye movement",
+    "line": "He held the throne for twenty minutes",
     "show": 2.0
    },
    {
     "name": "s2",
     "kind": "action",
     "characters": [
-     "medes_warrior",
-     "lydian_warrior"
+     "Louis_Antoine"
     ],
     "seconds": 4.05,
-    "still": "Close detail of a Median soldier's hand tightening around a spear shaft, knuckles white, dust motes dancing in the air.",
-    "move": "Camera pulls back rapidly, rising upward as the sky darkens from bright blue to deep indigo, revealing the soldiers freezing in place.",
+    "still": "Extreme close-up of Louis Antoine's hand gripping a parchment document tightly, fingers white with tension",
+    "move": "Camera slowly pulls back and rises, revealing his face as he looks down at the paper with intense sorrow",
     "line": "",
     "show": 4.05,
     "ends_on": "s4"
@@ -43,22 +40,21 @@
      "owl"
     ],
     "seconds": 2.6,
-    "still": "Close-up of the owl on the same stone ledge, head tilted slightly, eyes wide and alert.",
-    "move": "Static shot, owl blinks slowly.",
-    "line": "Thales called it by name.",
+    "still": "Close-up of owl on same stone ledge, ambient light consistent",
+    "move": "Static shot",
+    "line": "He abdicated in favor of a nephew",
     "show": 0
    },
    {
     "name": "s4",
     "kind": "quiet",
     "characters": [
-     "medes_warrior",
-     "lydian_warrior",
-     "cyaxares"
+     "Louis_Antoine",
+     "Marie_Therese"
     ],
     "seconds": 2.55,
-    "still": "Wide shot of the battlefield at twilight, King Cyaxares and King Alyattes standing opposite each other in shock, soldiers lowering weapons. In the middle of the picture, seen full length: Median soldier, early 30s, bronze skin, short dark hair, wearing a simple linen tunic and bronze breastplate, holding a spear with both hands. In the middle of the picture, seen full length: Lydian soldier, late 20s, olive skin, curly brown hair, wearing a scale armor cuirass over a white chiton, gripping a sword hilt.",
-    "move": "Slow pan right from the frozen Median soldier to the two kings staring at the darkened sky, hands trembling slightly.",
+    "still": "Interior of Hartwell House, mid-1810s. Louis Antoine standing left holding a rolled parchment document, Marie Thérèse standing right in a dark high-necked dress, both looking down solemnly.",
+    "move": "Static composition showing the emotional distance between the couple.",
     "line": "",
     "show": 1.75
    },
@@ -69,24 +65,23 @@
      "owl"
     ],
     "seconds": 2.3,
-    "still": "Close-up of the owl on the stone ledge, looking directly at the camera with intense focus.",
-    "move": "Static shot.",
-    "line": "Men dropped their spears.",
+    "still": "Close-up of owl on stone ledge, looking straight into camera, soft ambient light",
+    "move": "Static shot",
+    "line": "The French Revolution won",
     "show": 2.2
    }
   ],
-  "description": "According to Herodotus, Thales predicted a solar eclipse that interrupted a battle between Medes and Lydians in 585 BC, forcing an immediate peace treaty.",
+  "description": "He held the throne for twenty minutes before abdicating. His wife remained a claimant but never exercised royal power.",
   "used_sources": [
-   "S1"
+   "S1",
+   "S2"
   ],
   "tags": [
-   "Thales",
-   "Eclipse",
-   "Ancient History",
-   "Medes",
-   "Lydians",
-   "Herodotus",
-   "585 BC",
+   "Louis Antoine",
+   "Duke of Angoulême",
+   "French History",
+   "Bourbon Restoration",
+   "Shortest Reign",
    "Owlmanac"
   ],
   "connected": true,
@@ -99,24 +94,30 @@
    "voice": "a warm, deep, unhurried British male narrator's voice"
   },
   "idea": {
-   "title": "The Eclipse Truce",
-   "logline": "Two ancient kings stare in terror as the sun vanishes mid-battle, forcing an immediate, awkward peace.",
-   "why_viral": "Visually stunning solar eclipse effect; absurdly human reaction to cosmic power.",
+   "title": "The Last 20 Minutes",
+   "logline": "Louis Antoine became King for twenty minutes before abdicating, leaving his wife as a claimant but not ruling.",
+   "why_viral": "Extreme brevity of power is historically unique and visually poignant; creates immediate curiosity about 'how short'.",
    "search_terms": [
-    "Eclipse of Thales"
+    "Louis Antoine, Duke of Angoulême"
    ],
-   "event": "Eclipse of Thales"
+   "event": "Louis Antoine, Duke of Angoulême",
+   "lines": {
+    "s1": "He held the throne for twenty minutes",
+    "s3": "He abdicated in favor of a nephew",
+    "s5": "The French Revolution won"
+   },
+   "points": 8.3
   },
-  "score": 7.2
+  "score": 8.3
  },
  "sources": [
   {
-   "title": "Eclipse of Thales",
-   "url": "https://en.wikipedia.org/wiki/Eclipse_of_Thales"
+   "title": "Louis Antoine, Duke of Angoulême",
+   "url": "https://en.wikipedia.org/wiki/Louis_Antoine%2C_Duke_of_Angoul%C3%AAme"
   },
   {
-   "title": "Assyrian eclipse",
-   "url": "https://en.wikipedia.org/wiki/Assyrian_eclipse"
+   "title": "Marie Thérèse of France",
+   "url": "https://en.wikipedia.org/wiki/Marie_Th%C3%A9r%C3%A8se_of_France"
   }
  ]
 }

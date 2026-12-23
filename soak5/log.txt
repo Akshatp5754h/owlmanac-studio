@@ -1,4 +1,4 @@
-bench run 9
+bench run 10
 4
                total        used        free      shared  buff/cache   available
 Mem:              15           1          12           0           2          14
@@ -6,68 +6,100 @@ Swap:              2           0           2
 [   0.0 min] === Owlmanac: video 1
 [   0.0 min] unusual articles: 323 in the list, 322 not told yet
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-[   1.3 min] writer ready: Qwen3.6-35B-A3B-UD-Q2_K_XL.gguf (76s)
-[   2.7 min] writer 81s (read 1329 new words at 48/s, wrote 526 at 10/s)
-[   3.2 min] writer 30s (read 430 new words at 43/s, wrote 205 at 10/s)
-[   3.2 min] guard The Eclipse Truce True Fits niche of little-known historical moments and cinematic storytelling.
-[   3.2 min] guard The Wild Beast Doodle False Focuses on a trivial anecdote rather than significant history, civilization, or legend; lacks gravit
-[   3.2 min] guard The Dancing Plague True Fits niche of historic legends and mysterious events with cinematic potential.
-[   3.2 min] guard The Pig Bristle Mission True Fits niche of little-known historical moments and inventions/voyages during wartime.
-[   3.2 min] guard The Flagstaff Betrayal True Fits niche of real historical moments involving voyages and cultural clashes.
-[   3.2 min] guard The Dazzle Illusion True Fits niche of inventions and historical tactics with visual cinematic appeal.
-[   3.2 min] research The Eclipse Truce -> ['Eclipse of Thales', 'Assyrian eclipse']
-[   4.0 min] writer 46s (read 2129 new words at 48/s, wrote 20 at 9/s)
-[   4.0 min] article True Eclipse of Thales
-[   6.3 min] writer 138s (read 1685 new words at 45/s, wrote 898 at 9/s)
-[   7.3 min] writer 58s (read 948 new words at 46/s, wrote 342 at 9/s)
-[   7.3 min] factcheck passed
-[   8.1 min] writer 52s (read 938 new words at 45/s, wrote 294 at 9/s)
-[   8.6 min] writer 30s (read 308 new words at 39/s, wrote 223 at 10/s)
-[   8.8 min] writer 11s (read 404 new words at 42/s, wrote 19 at 10/s)
-[   8.8 min] lines The sun vanished in the middle of a fight. / Thales called it by name. / Men dropped their spears. | editor: strongest hook and clear cause-effect
-[   9.4 min] writer 36s (read 723 new words at 43/s, wrote 177 at 9/s)
-[   9.4 min] factcheck passed
-[  10.1 min] writer 43s (read 562 new words at 46/s, wrote 308 at 10/s)
-[  10.3 min] writer 12s (read 170 new words at 31/s, wrote 64 at 10/s)
-[  10.5 min] writer 8s (read 215 new words at 33/s, wrote 19 at 10/s)
-[  10.5 min] review 7.2 ok {'hook': 8, 'clear': 6, 'ending': 7}
-[  10.5 min] story 7.2 The Eclipse That Stopped a War
-[  10.5 min] research The Dancing Plague -> ['Dancing plague of 1518', 'Dancing mania']
-[  11.3 min] writer 43s (read 1950 new words at 48/s, wrote 26 at 9/s)
-[  11.3 min] article True Dancing plague of 1518 in Strasbourg
-[  13.1 min] writer 112s (read 1685 new words at 45/s, wrote 675 at 9/s)
-[  14.1 min] writer 60s (read 860 new words at 45/s, wrote 385 at 9/s)
-[  14.1 min] factcheck passed
-[  14.9 min] writer 44s (read 469 new words at 44/s, wrote 318 at 9/s)
-[  15.3 min] writer 27s (read 286 new words at 37/s, wrote 193 at 10/s)
-[  15.5 min] writer 11s (read 352 new words at 40/s, wrote 27 at 10/s)
-[  15.5 min] lines One woman started dancing for days. / Hundreds joined in a frenzy. / Stress made them dance. | editor: Version 3 is concise, clear, and ends with a strong punchline.
-[  16.2 min] writer 41s (read 437 new words at 44/s, wrote 318 at 10/s)
-[  16.4 min] writer 11s (read 165 new words at 31/s, wrote 60 at 10/s)
-[  16.5 min] writer 9s (read 215 new words at 32/s, wrote 19 at 10/s)
-[  16.5 min] review 7.0 ok {'hook': 7, 'clear': 8, 'ending': 6}
-[  16.5 min] story 7.0 The Dancing Plague of 1518
-[  16.6 min] research The Pig Bristle Mission -> ['Operation Pig Bristle']
-[  17.1 min] writer 31s (read 1363 new words at 47/s, wrote 25 at 10/s)
-[  17.1 min] article False RAAF transport of pig bristles by Dakota aircraft
-[  17.2 min] research The Flagstaff Betrayal -> ['Flagstaff War', 'Russell, New Zealand']
-[  18.0 min] writer 46s (read 2106 new words at 49/s, wrote 26 at 10/s)
-[  18.0 min] article True Flagstaff War and Hōne Heke's rebellion
-[  20.4 min] writer 145s (read 1685 new words at 45/s, wrote 959 at 9/s)
-[  20.7 min] writer 19s (read 619 new words at 42/s, wrote 37 at 10/s)
-[  20.7 min] repaired {'s5': 'War began.'}
-[  21.8 min] writer 65s (read 827 new words at 44/s, wrote 429 at 9/s)
-[  21.8 min] factcheck passed
-[  22.7 min] writer 51s (read 770 new words at 44/s, wrote 309 at 9/s)
-[  23.2 min] writer 30s (read 322 new words at 39/s, wrote 223 at 10/s)
-[  23.4 min] writer 15s (read 435 new words at 44/s, wrote 50 at 10/s)
-[  23.4 min] lines He cut the pole to break their rule. / War began with this single strike. / War began. | editor: Version 5 is the only one that clearly conveys the cause-and-effect of the event without ambiguity or factual confusion. It uses strong, active verbs ('cut', 'b
-[  24.2 min] writer 48s (read 497 new words at 45/s, wrote 377 at 10/s)
-[  24.4 min] writer 11s (read 166 new words at 30/s, wrote 60 at 10/s)
-[  24.5 min] writer 9s (read 221 new words at 33/s, wrote 19 at 10/s)
-[  24.5 min] review 7.2 ok {'hook': 8, 'clear': 6, 'ending': 7}
-[  24.5 min] story 7.2 Heke Cuts the Flagstaff: The War That Started It All
-[  24.7 min] writer 12s (read 370 new words at 41/s, wrote 27 at 10/s)
-[  24.7 min] favourite The Eclipse That Stopped a War | Visually stunning, universally understandable concept, high surprise factor
-[  24.7 min] best of 3 stories: 7.2 The Eclipse That Stopped a War
-[  24.7 min] plan The Eclipse That Stopped a War ['speech', 'action', 'speech', 'quiet', 'speech']
+[   0.7 min] writer ready: Qwen3.6-35B-A3B-UD-Q2_K_XL.gguf (38s)
+[   2.7 min] writer 121s (read 1242 new words at 27/s, wrote 592 at 8/s)
+[   3.5 min] writer 48s (read 449 new words at 27/s, wrote 248 at 8/s)
+[   3.5 min] guard The Dead Man's Bite False Involves gore and graphic violence (biting face off)
+[   3.5 min] guard The Zombie Tide False Depicts real living people in a modern conflict context
+[   3.5 min] guard The Pastry War Looting False Historical inaccuracy; the Pastry War was fought in Mexico, not Paris
+[   3.5 min] guard The Stench Weapon False Depicts real living people in a modern conflict context
+[   3.5 min] guard The 25-Barrel Terror True Fits niche of historic inventions and little-known moments
+[   3.5 min] guard The Tree Guardian False Depicts real living people in a modern context
+[   3.6 min] research The 25-Barrel Terror -> ['Infernal machine (weapon)', 'Ribauldequin']
+[   4.5 min] writer 54s (read 1410 new words at 27/s, wrote 21 at 8/s)
+[   4.5 min] article True Infernal machine assassination attempt
+[   5.9 min] writer 86s (read 833 new words at 27/s, wrote 419 at 8/s)
+[   5.9 min] no telling fits its time
+[   5.9 min] unusual articles: 323 in the list, 321 not told yet
+[   8.1 min] writer 130s (read 1248 new words at 27/s, wrote 635 at 8/s)
+[   9.0 min] writer 53s (read 473 new words at 29/s, wrote 304 at 8/s)
+[   9.0 min] guard The King Who Died of Laughter False Historical inaccuracy: King Peter II did not die of laughter; he died in a plane crash.
+[   9.0 min] guard The Last 20 Minutes True Fits niche: depicts the end of Louis-Philippe's reign, a real historical moment.
+[   9.0 min] guard The Emu War Victory False Misleading premise: The Emu War was not an emu victory; it was a military withdrawal due to ineffect
+[   9.0 min] guard The Glass Delusion True Fits niche: depicts the Glass Delusion, a real historical phenomenon/legend.
+[   9.0 min] guard The Double-Barreled Cannon False Misleading premise: The Athens Cannon was not ineffective; it was a functional, albeit large, artill
+[   9.0 min] guard The King Who Was Just a Guy True Fits niche: depicts Kinjirō Ashiwara's brief recognition as Emperor, a real historical event.
+[   9.0 min] research The Last 20 Minutes -> ['Louis Antoine, Duke of Angoulême', 'Marie Thérèse of France']
+[  10.4 min] writer 83s (read 2202 new words at 28/s, wrote 23 at 8/s)
+[  10.4 min] article True Louis Antoine, Duke of Angoulême
+[  11.8 min] writer 85s (read 833 new words at 26/s, wrote 390 at 7/s)
+[  12.3 min] writer 32s (read 440 new words at 25/s, wrote 117 at 8/s)
+[  12.8 min] writer 29s (read 387 new words at 28/s, wrote 126 at 8/s)
+[  13.1 min] writer 16s (read 162 new words at 20/s, wrote 56 at 7/s)
+[  13.7 min] writer 37s (read 384 new words at 25/s, wrote 170 at 8/s)
+[  13.7 min] telling 9.4 strong He was King for twenty minutes / His wife refused to abdicate / They lost everything | wrong: His wife refused to abdicate (invented: nothing); They lost everything (invented: nothing)
+[  14.0 min] writer 15s (read 166 new words at 20/s, wrote 60 at 9/s)
+[  14.6 min] writer 41s (read 388 new words at 24/s, wrote 191 at 8/s)
+[  14.6 min] telling 8.3 strong He held the throne for twenty minutes / He abdicated in favor of a nephew / The French Revolution won 
+[  14.7 min] research The Glass Delusion -> ['Glass delusion', 'Disability in the Middle Ages']
+[  15.9 min] writer 71s (read 1899 new words at 28/s, wrote 22 at 8/s)
+[  15.9 min] article True Glass delusion in early modern Europe
+[  17.4 min] writer 89s (read 833 new words at 26/s, wrote 416 at 7/s)
+[  17.8 min] writer 28s (read 438 new words at 26/s, wrote 91 at 8/s)
+[  18.2 min] writer 26s (read 385 new words at 26/s, wrote 96 at 8/s)
+[  18.5 min] writer 15s (read 166 new words at 20/s, wrote 60 at 9/s)
+[  19.2 min] writer 44s (read 394 new words at 25/s, wrote 209 at 7/s)
+[  19.2 min] telling 6.9 strong The French king feared breaking into pieces / He wore iron rods inside his clothes / He lived a long life | wrong: He lived a long life (invented: nothing)
+[  19.5 min] writer 16s (read 168 new words at 20/s, wrote 62 at 8/s)
+[  20.2 min] writer 44s (read 396 new words at 25/s, wrote 203 at 7/s)
+[  20.2 min] telling 6.9 strong The monarch believed he would shatter like a vase / He reinforced his garments with metal wires / He survived many years | wrong: He survived many years (invented: nothing)
+[  20.5 min] writer 16s (read 168 new words at 20/s, wrote 62 at 8/s)
+[  21.1 min] writer 39s (read 396 new words at 25/s, wrote 170 at 7/s)
+[  21.1 min] telling 6.9 strong Charles VI felt he might snap like a twig / His clothing contained hidden iron bars / He outlived his fears | wrong: Charles VI felt he might snap like a twig (invented: nothing); He outlived his fears (invented: nothing)
+[  21.2 min] research The King Who Was Just a Guy -> ['Kinjirō Ashiwara', 'Chūnibyō']
+[  22.4 min] writer 72s (read 1950 new words at 28/s, wrote 22 at 8/s)
+[  22.4 min] article True Kinjirō Ashiwara
+[  23.9 min] writer 86s (read 833 new words at 27/s, wrote 404 at 7/s)
+[  24.4 min] writer 32s (read 447 new words at 25/s, wrote 120 at 8/s)
+[  24.9 min] writer 27s (read 394 new words at 28/s, wrote 110 at 8/s)
+[  25.1 min] writer 16s (read 162 new words at 20/s, wrote 57 at 7/s)
+[  25.8 min] writer 40s (read 392 new words at 25/s, wrote 191 at 8/s)
+[  25.8 min] telling 8.3 strong A patient declared himself King / The press loved his crazy stories / He remained an inmate forever | wrong: A patient declared himself King (invented: nothing)
+[  26.1 min] writer 17s (read 164 new words at 20/s, wrote 58 at 7/s)
+[  26.8 min] writer 42s (read 393 new words at 25/s, wrote 201 at 8/s)
+[  26.8 min] telling 6.7 strong An insane man claimed to be Emperor / Reporters visited him daily / He stayed until he died | wrong: Reporters visited him daily (contradicted: Newspaper reporters would visit Ashiwara when they ran out of news material)
+[  27.0 min] writer 17s (read 166 new words at 20/s, wrote 60 at 7/s)
+[  27.8 min] writer 45s (read 395 new words at 25/s, wrote 222 at 8/s)
+[  27.8 min] telling 6.1 strong He called himself Emperor in a hospital / Journalists came for his wild tales / He lived there for decades 
+[  28.1 min] writer 19s (read 243 new words at 22/s, wrote 56 at 7/s)
+[  28.1 min] favourite The Last 20 Minutes | Option 2 offers an immediate, verifiable hook (20 minutes) and a clear historical pivot (French Revolution) that is visually distinct and non-offensive. Option 
+[  32.0 min] writer 232s (read 3458 new words at 27/s, wrote 749 at 7/s)
+[  34.1 min] writer 125s (read 2491 new words at 28/s, wrote 267 at 7/s)
+[  34.1 min] factcheck {'description': '"This short film captures the fleeting moment of his reign and his wife\'s tragic claim to the throne." is contradicted; the sources say: Some popular sources identify her to be a short-reigning Queen of France in the 20-minute interval between the signatures, but scholarly sources generally consider this to be a myth'}
+[  34.4 min] writer 17s (read 300 new words at 23/s, wrote 31 at 7/s)
+[  34.4 min] repaired {'description': "Louis Antoine abdicated twenty minutes after his father's surrender. His wife's brief reign remains a historical myth."}
+[  34.9 min] writer 32s (read 355 new words at 25/s, wrote 135 at 8/s)
+[  34.9 min] factcheck passed
+[  35.9 min] writer 58s (read 432 new words at 24/s, wrote 334 at 8/s)
+[  36.1 min] writer 17s (read 166 new words at 20/s, wrote 60 at 7/s)
+[  36.1 min] review {'s3': "it shows: the owl says: He abdicated in favor of a nephew; but the story is: Louis Antoine abdicated twenty minutes after his father's surrender.", 's5': "it shows: the owl says: The French Revolution won; but the story is: Louis Antoine abdicated twenty minutes after his father's surrender."}
+[  36.6 min] writer 30s (read 368 new words at 25/s, wrote 115 at 8/s)
+[  36.6 min] repaired {'description': 'The Duke of Angoulême briefly assumed the title of King Louis XIX before abdicating in favor of his nephew Henry V. His wife remained a claimant to the throne but never exercised royal power.', 's4': 'picture'}
+[  37.3 min] writer 42s (read 438 new words at 26/s, wrote 180 at 7/s)
+[  37.3 min] factcheck {'s4': '"Picture: Wide shot of Palace of Versailles interior, Louis Antoine standing left holding parchment, Marie Thérèse standing right in black mourning dress, both l" is invented; the sources say: nothing'}
+[  37.7 min] writer 24s (read 324 new words at 24/s, wrote 82 at 8/s)
+[  37.7 min] repaired {'s4': 'picture'}
+[  38.1 min] writer 23s (read 407 new words at 25/s, wrote 45 at 6/s)
+[  38.1 min] factcheck passed
+[  39.2 min] writer 64s (read 467 new words at 26/s, wrote 373 at 8/s)
+[  39.3 min] writer 7s (read 4 new words at 8/s, wrote 60 at 8/s)
+[  39.3 min] review {'s5': 'it shows: the owl says the French Revolution won; but the story is: nothing'}
+[  39.8 min] writer 30s (read 395 new words at 25/s, wrote 110 at 8/s)
+[  39.8 min] repaired {'description': 'He held the throne for twenty minutes before abdicating. His wife remained a claimant but never exercised royal power.', 's4': 'picture'}
+[  40.5 min] writer 40s (read 418 new words at 24/s, wrote 173 at 8/s)
+[  40.5 min] factcheck passed
+[  41.4 min] writer 57s (read 448 new words at 26/s, wrote 316 at 8/s)
+[  41.6 min] writer 7s (read 4 new words at 10/s, wrote 60 at 9/s)
+[  41.6 min] review ok
+[  41.6 min] best of 4 stories: 8.3 The King Who Ruled For 20 Minutes
+[  41.6 min] plan The King Who Ruled For 20 Minutes ['speech', 'action', 'speech', 'quiet', 'speech']
