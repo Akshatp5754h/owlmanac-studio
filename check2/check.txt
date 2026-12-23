@@ -1,0 +1,72 @@
+story check 1
+fine  Jack (baboon) | supported | A Baboon Worked for the Railway for Nine Years | in his nine years of employment with the railway company
+fine  Jack (baboon) | supported | A baboon once worked for the railway. | Jack (baboon) ... worked with ... James Edwin Wide ... operate the railways signals
+fine  Jack (baboon) | supported | He was paid in coins and beer. | Jack was paid twenty cents a day, and half a bottle of beer each week
+fine  Jack (baboon) | supported | He never made a mistake. | never made a single mistake
+fine  Jack (baboon) | supported | In the 1880s a chacma baboon named Jack worked the railway signals at Uitenhage in South Africa for signalman James Wide. | Wide first encountered Jack ... in 1881 ... Jack acted as a railwayman at Uitenhage ... James Wide
+fine  Jack (baboon) | supported | He was paid twenty cents a day and half a bottle of beer a week, and is widely reported never to have made a mistake. | Jack was paid twenty cents a day, and half a bottle of beer each week ... never made a single mistake
+CLEAR Jack (baboon) | A baboon once worked for the railway. / He was paid in coins and beer. / He never made a mistake.
+fine  Sergeant Reckless | supported | The Horse Who Became a Marine Sergeant | Sergeant Reckless... held official rank in the United States military... promoted to sergeant in 1954
+fine  Sergeant Reckless | supported | This horse became a sergeant in the Marines. | promoted to corporal in 1953 and then a battlefield promotion to sergeant in 1954
+fine  Sergeant Reckless | supported | She carried shells to the front alone. | often traveled to deliver supplies to the troops on her own... carrying a total of 386 recoilless rounds
+fine  Sergeant Reckless | supported | Two wounds never stopped her. | She was wounded in combat twice... She served in numerous combat actions
+fine  Sergeant Reckless | supported | Reckless, a small Mongolian mare, carried ammunition for the US Marines in the Korean War. | mare of Mongolian horse breeding... purchased in October 1952... trained to be a pack horse... served in numerous combat actions during the Korean War, carrying supplies and ammunition
+fine  Sergeant Reckless | supported | In one day in March 1953 she made 51 trips on her own. | late March 1953... in a single day, she made 51 solo trips
+fine  Sergeant Reckless | supported | She was wounded twice and promoted to sergeant. | She was wounded in combat twice... promoted to corporal in 1953 and then a battlefield promotion to sergeant in 1954
+CLEAR Sergeant Reckless | This horse became a sergeant in the Marines. / She carried shells to the front alone. / Two wounds never stopped her.
+fine  Mary Celeste | supported | The Ship Found Sailing With Nobody Aboard | The ship was discovered adrift and deserted. The helmsman reported nobody on deck.
+fine  Mary Celeste | supported | This ship was found with nobody aboard. | The ship was discovered adrift and deserted. He could see nobody on deck.
+fine  Mary Celeste | supported | Only the lifeboat was gone. | The lifeboat missing... The cargo of alcohol was intact, and the captain's and crew's personal belongings were undisturbed.
+fine  Mary Celeste | supported | The crew was never found. | None of those who had been on board were ever seen or heard from again.
+fine  Mary Celeste | supported | On 4 December 1872 the Mary Celeste was found adrift in the Atlantic, still seaworthy and well supplied. | discovered adrift and deserted in the Atlantic Ocean off the Azores on December 4, 1872... found the Mary Celeste in a dishevelled but seaworthy condition... still amply provisioned when found.
+DOUBT Mary Celeste | invented | The lifeboat was missing, and the ten people who had been aboard were never seen again. | The lifeboat missing... None of those who had been on board were ever seen or heard from again. The sources do not specify the number of people as ten.
+CLEAR Mary Celeste | This ship was found with nobody aboard. / Only the lifeboat was gone. / The crew was never found.
+fine  Robert Smalls | supported | He Stole a Confederate Ship to Free His Family | He then piloted the ship to the Union-controlled enclave... In the process, he freed himself, his crew, and their families.
+fine  Robert Smalls | supported | An enslaved man stole a Confederate ship. | During the American Civil War, the still enslaved Smalls commandeered a Confederate transport ship... He then piloted the ship to the Union-controlled enclave
+fine  Robert Smalls | supported | He dressed up as its captain. | Smalls put on the captain's uniform and wore a straw hat similar to the captain's... Smalls copied Relyea's manners and straw hat on deck to fool Confederate onlookers
+fine  Robert Smalls | supported | His family sailed to freedom. | He sailed the Planter past... to pick up his wife and children and the families of other crewmen... In the process, he freed himself, his crew, and their families.
+fine  Robert Smalls | supported | On 13 May 1862 Robert Smalls, an enslaved pilot, put on the captain's clothes and sailed the Confederate ship Planter past the forts of Charleston to the Union fleet, with his family and crew aboard. | At about 3:00 a.m. on May 13, Smalls and seven of the eight enslaved crewmen made their previously planned escape... Smalls put on the captain's uniform... The Planter sailed past Fort Sumter at about
+fine  Robert Smalls | supported | He later became a congressman. | winning election as a Republican to the South Carolina Legislature and the United States House of Representatives
+CLEAR Robert Smalls | An enslaved man stole a Confederate ship. / He dressed up as its captain. / His family sailed to freedom.
+fine  Dancing plague of 1518 | supported | She Started Dancing and Could Not Stop | Frau Troffea began to dance fervently and uncontrollably... kept up the constant dancing for a week only stopping to sleep after which she continued.
+fine  Dancing plague of 1518 | supported | One woman began to dance and couldn't stop. | The outbreak began in July 1518 when a woman known as Frau Troffea began to dance fervently and uncontrollably... she had no musical accompaniment but simply 'began to dance'...
+fine  Dancing plague of 1518 | supported | Soon dozens were dancing with her. | within days more than thirty choreomaniacs were in motion... Soon, three dozen others joined in.
+fine  Dancing plague of 1518 | supported | Nobody knows why. | No one knew what caused this reaction... it is not known why.
+fine  Dancing plague of 1518 | supported | In July 1518 a woman began to dance in a street in Strasbourg and could not stop. | The outbreak began in July 1518 when a woman known as Frau Troffea began to dance fervently and uncontrollably in a street in Strasbourg... kept up the constant dancing for a week only stopping to睡
+fine  Dancing plague of 1518 | supported | Within weeks between 50 and 400 people were dancing. | Somewhere between 50 and 400 people took to dancing for weeks... By August, the 'dancing plague' afflicted between 50 and 400 people.
+fine  Dancing plague of 1518 | supported | The cause is still debated. | Several theories have been proposed... There is controversy concerning the number of deaths... Disagreement exists over whether people ultimately danced to death... The ergotism theory also fails to解释
+CLEAR Dancing plague of 1518 | One woman began to dance and couldn't stop. / Soon dozens were dancing with her. / Nobody knows why.
+fine  1883 eruption of Krakatoa | supported | The Loudest Sound in Recorded History | the third explosion of that day... remains the loudest-known sound in history
+fine  1883 eruption of Krakatoa | supported | A volcano made the loudest sound in history. | the volcanic island of Krakatoa... The third explosion... remains the loudest-known sound in history
+fine  1883 eruption of Krakatoa | supported | People heard it three thousand miles away. | The explosion was heard 3,110 kilometres (1,930 mi) away in Perth... and Rodrigues near Mauritius, 4,800 kilometres (3,000 mi) away
+fine  1883 eruption of Krakatoa | supported | They thought it was cannons. | where the blast was thought to have been cannon fire from a nearby ship
+fine  1883 eruption of Krakatoa | supported | On 27 August 1883 the explosion of Krakatoa was heard on Rodrigues island, 4,800 kilometres away, where people took it for cannon fire. | On 27 August... The third and largest explosion... was heard... Rodrigues near Mauritius, 4,800 km (3,000 mi) away, where the blast was thought to have been cannon fire
+fine  1883 eruption of Krakatoa | supported | It is the loudest sound known in history. | remains the loudest-known sound in history
+fine  1883 eruption of Krakatoa | supported | More than 36,000 people died. | At least 36,417 deaths are attributed to the eruption
+CLEAR 1883 eruption of Krakatoa | A volcano made the loudest sound in history. / People heard it three thousand miles away. / They thought it was cannons.
+DOUBT Year Without a Summer | invented | The Year Summer Never Came | nothing
+fine  Year Without a Summer | supported | One year, summer never came. | It is now the middle of July, and we have not yet had what could properly be called summer.
+fine  Year Without a Summer | supported | Snow fell in June. | On June 6, snow fell in Albany, New York, and Dennysville, Maine.
+fine  Year Without a Summer | supported | A volcano dimmed the sun. | The volcanic ash and gases released into the atmosphere blocked sunlight, leading to global cooling.
+fine  Year Without a Summer | supported | In April 1815 Mount Tambora erupted in what is now Indonesia. | the massive eruption of Mount Tambora in the Dutch East Indies (modern-day Indonesia) in April 1815.
+fine  Year Without a Summer | supported | Its haze cooled the world, and in 1816 snow fell in June in the north-eastern United States. | leading to global cooling. On June 6, snow fell in Albany, New York, and Dennysville, Maine.
+fine  Year Without a Summer | supported | Harvests failed in many countries. | resulting in crop failures and major food shortages across the Northern Hemisphere. ... widespread food shortages ... failed harvests in Great Britain and Ireland.
+UNCLEAR Year Without a Summer | One year, summer never came. / Snow fell in June. / A volcano dimmed the sun.
+fine  Simon (cat) | harmless | The Ship's Cat Who Won a Medal | nothing
+fine  Simon (cat) | harmless | A ship's cat won a medal for bravery. | nothing
+fine  Simon (cat) | supported | He was wounded, but kept hunting rats. | Simon survived... returned to his former duties... removing them with vigour
+fine  Simon (cat) | supported | He gave the sailors hope. | raising morale of the sailors
+fine  Simon (cat) | supported | Simon was the cat of HMS Amethyst. | Simon (cat) ... served on the Royal Navy sloop-of-war HMS Amethyst
+fine  Simon (cat) | supported | Wounded when the ship was shelled on the Yangtze in 1949, he recovered, hunted the rats on board and kept up the crew's spirits. | In 1949... Yangtze Incident... artillery shell... survived... returned to his former duties... raising the morale
+fine  Simon (cat) | supported | He received the Dickin Medal. | presented with the 'Animal Victoria Cross', the Dickin Medal
+CLEAR Simon (cat) | A ship's cat won a medal for bravery. / He was wounded, but kept hunting rats. / He gave the sailors hope.
+fine  Hanno (elephant) | harmless | The Pope Who Kept a White Elephant | nothing
+fine  Hanno (elephant) | supported | A pope once kept a white elephant. | Hanno (elephant) () Hanno (Italian: Annone; c. 1510 – 8 June 1516) was the pet white elephant given by King Manuel I of Portugal to Pope Leo X... Hanno, an Asian elephant, came to Rome in 1514
+fine  Hanno (elephant) | supported | It was a gift from a king. | Hanno (Italian: Annone; c. 1510 – 8 June 1516) was the pet white elephant given by King Manuel I of Portugal to Pope Leo X
+fine  Hanno (elephant) | supported | It became his favourite animal. | Hanno, an Asian elephant, came to Rome in 1514 with the Portuguese ambassador Tristão da Cunha and quickly became the Pope's favorite animal.
+fine  Hanno (elephant) | supported | In 1514 King Manuel I of Portugal gave Pope Leo X an Asian elephant named Hanno, said to be white. | Hanno (Italian: Annone; c. 1510 – 8 June 1516) was the pet white elephant given by King Manuel I of Portugal to Pope Leo X... Hanno, an Asian elephant, came to Rome in 1514
+fine  Hanno (elephant) | supported | It lived at the Vatican and quickly became the pope's favourite animal. | Hanno, an Asian elephant, came to Rome in 1514 with the Portuguese ambassador Tristão da Cunha and quickly became the Pope's favorite animal. ... kept initially in an enclosure in the Belvedere courty
+fine  Hanno (elephant) | supported | It died two years later with the pope at its side. | Hanno died two years later from complications of a treatment for constipation with gold-enriched laxative. ... died on 8 June 1516 with the pope by his side.
+CLEAR Hanno (elephant) | A pope once kept a white elephant. / It was a gift from a king. / It became his favourite animal.
+STORIES: 60 statements, 2 doubts
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
