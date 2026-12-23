@@ -1,4 +1,4 @@
-bench run 10
+bench run 11
 4
                total        used        free      shared  buff/cache   available
 Mem:              15           1          12           0           2          14
@@ -7,51 +7,108 @@ Swap:              2           0           2
 [   0.0 min] unusual articles: 323 in the list, 322 not told yet
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
 [   0.1 min] writer ready: Qwen3.6-35B-A3B-UD-Q2_K_XL.gguf (2s)
-[   1.5 min] writer 84s (read 1377 new words at 48/s, wrote 535 at 10/s)
-[   2.2 min] writer 41s (read 447 new words at 45/s, wrote 314 at 10/s)
-[   2.2 min] guard The Cheese That Started a Riot True Fits niche: historical event (cheese riot), photoreal cinematic style allowed, no forbidden content.
-[   2.2 min] guard The Lobster War False Violates 'Copying existing films' rule as it directly references the plot of Monty Python's Life of 
-[   2.2 min] guard The Pope Who Sold Heaven True Fits niche: historical event (papal corruption), photoreal cinematic style allowed, no forbidden con
-[   2.2 min] guard The Typhoon That Saved Japan True Fits niche: historical event (kamikaze typhoons), photoreal cinematic style allowed, no forbidden co
-[   2.2 min] guard The Zombie Ghost Army False Violates 'Gore, blood or graphic violence' rule due to depiction of undead/revenants causing primal 
-[   2.2 min] guard The Emperor Who Played God True Fits niche: historical figure (Elagabalus), photoreal cinematic style allowed, no forbidden content.
-[   2.2 min] research The Cheese That Started a Riot -> ['Nottingham cheese riot', '1766 food riots']
-[   2.8 min] writer 35s (read 1591 new words at 49/s, wrote 21 at 9/s)
-[   2.8 min] article True Nottingham cheese riot of 1766
-[   3.8 min] writer 61s (read 833 new words at 46/s, wrote 405 at 9/s)
-[   4.2 min] writer 23s (read 462 new words at 44/s, wrote 122 at 10/s)
-[   4.5 min] writer 21s (read 409 new words at 48/s, wrote 122 at 10/s)
-[   4.7 min] writer 12s (read 166 new words at 30/s, wrote 61 at 10/s)
-[   5.3 min] writer 32s (read 407 new words at 44/s, wrote 217 at 9/s)
-[   5.3 min] telling 9.4 strong Angry crowds surrounded the merchants. / They rolled cheese wheels through streets. / Troops restored the peace. 
-[   5.4 min] research The Pope Who Sold Heaven -> ['Pope Benedict IX', 'Pope Damasus II']
-[   6.1 min] writer 47s (read 2167 new words at 49/s, wrote 19 at 9/s)
-[   6.1 min] article False Pope Benedict IX
-[   6.2 min] research The Typhoon That Saved Japan -> ['Kamikaze (typhoon)']
-[   6.6 min] writer 25s (read 1101 new words at 49/s, wrote 28 at 10/s)
-[   6.6 min] article True Kamikaze typhoons saving Japan from Mongol invasions
-[   7.7 min] writer 61s (read 833 new words at 47/s, wrote 415 at 10/s)
-[   8.0 min] writer 21s (read 446 new words at 43/s, wrote 111 at 10/s)
-[   8.3 min] writer 19s (read 393 new words at 48/s, wrote 111 at 10/s)
-[   8.5 min] writer 11s (read 166 new words at 30/s, wrote 62 at 10/s)
-[   9.2 min] writer 40s (read 428 new words at 45/s, wrote 297 at 10/s)
-[   9.2 min] telling 7.8 strong Mongol leaders sent thousands of men to fight / Winds sank the fleet in two tries / Japan remained free 
-[   9.2 min] research The Emperor Who Played God -> ['Elagabalus', 'Elagabalus (deity)']
-[  10.0 min] writer 47s (read 2155 new words at 48/s, wrote 21 at 9/s)
-[  10.0 min] article True Roman Emperor Elagabalus
-[  11.1 min] writer 65s (read 833 new words at 45/s, wrote 428 at 9/s)
-[  11.4 min] writer 18s (read 340 new words at 40/s, wrote 100 at 10/s)
-[  11.7 min] writer 15s (read 287 new words at 44/s, wrote 91 at 10/s)
-[  11.9 min] writer 12s (read 170 new words at 31/s, wrote 65 at 10/s)
-[  12.5 min] writer 37s (read 422 new words at 43/s, wrote 255 at 9/s)
-[  12.5 min] telling 3.8 weak The youth brought a stone idol to Rome. / He demanded leaders join his strange rituals. / Guards assassinated him quickly. | wrong: Guards assassinated him quickly. (contradicted: at just 18 years of age he was assassinated... assassination plot against Elagabalus was devised by Julia Maesa and carried out by disaffected members of the Praetorian Guard)
-[  12.7 min] writer 11s (read 258 new words at 36/s, wrote 39 at 10/s)
-[  12.7 min] favourite The Cheese That Started a Riot | Cheese riot is visually absurd and instantly funny; Mongol typhoon is epic but less unique.
-[  15.3 min] writer 158s (read 2859 new words at 48/s, wrote 880 at 9/s)
-[  16.4 min] writer 66s (read 1940 new words at 49/s, wrote 254 at 9/s)
-[  16.4 min] factcheck passed
-[  17.1 min] writer 44s (read 556 new words at 45/s, wrote 317 at 10/s)
-[  17.3 min] writer 11s (read 166 new words at 30/s, wrote 61 at 10/s)
-[  17.3 min] review ok
-[  17.3 min] best of 3 stories: 9.4 Nottingham Cheese Riot of 1766
-[  17.3 min] plan Nottingham Cheese Riot of 1766 ['speech', 'action', 'speech', 'quiet', 'speech']
+[   1.2 min] writer 65s (read 1309 new words at 69/s, wrote 555 at 12/s)
+[   1.5 min] writer 21s (read 459 new words at 65/s, wrote 171 at 12/s)
+[   1.5 min] guard The Chicken Bomb True Historical experiment (Project Iceworm) fits niche
+[   1.5 min] guard The Ice Carrier True Historical project (Project Habakkuk) fits niche
+[   1.5 min] guard The Dead Biter False Contains gore and graphic violence
+[   1.5 min] guard The Bat Swarm True Historical experiment (Project X-1) fits niche
+[   1.5 min] guard The Flying Tank True Historical prototype (Yak-30) fits niche
+[   1.5 min] guard The Clown Riot False Mocking a profession and potentially offensive
+[   1.6 min] research The Chicken Bomb -> ['Blue Peacock']
+[   1.8 min] writer 14s (read 796 new words at 65/s, wrote 20 at 12/s)
+[   1.8 min] article False Blue Peacock nuclear project
+[   1.9 min] research The Ice Carrier -> ['Project Habakkuk', 'Pykrete']
+[   2.4 min] writer 28s (read 1967 new words at 74/s, wrote 15 at 12/s)
+[   2.4 min] article True Project Habakkuk
+[   3.2 min] writer 51s (read 929 new words at 69/s, wrote 431 at 11/s)
+[   3.5 min] writer 18s (read 254 new words at 51/s, wrote 169 at 13/s)
+[   3.8 min] writer 13s (read 379 new words at 59/s, wrote 84 at 13/s)
+[   4.0 min] writer 13s (read 326 new words at 68/s, wrote 107 at 13/s)
+[   4.1 min] writer 9s (read 167 new words at 43/s, wrote 62 at 13/s)
+[   5.1 min] writer 56s (read 2333 new words at 73/s, wrote 294 at 12/s)
+[   5.1 min] telling 5.8 weak Engineers built an aircraft carrier from ice. / The prototype melted in the water. / The project was canceled. | wrong: During World War II, British engineers tried to build a giant aircraft carrier from pykrete, a strong ice mixture, but abandoned the project when scale models proved too complex and other solutions emerged. (contradicted: The project was shelved due to rising costs, added requirements, and the availability of longer-range aircraft and escort carriers which closed the Mid-Atlantic gap); Engineers built an aircraft carrier from ice. (contradicted: The plan was shelved... the project was abandoned); The prototype melted in the water. (contradicted: Pykrete... when frozen was stronger than plain ice, was slower-melting and would not sink)
+[   5.2 min] writer 9s (read 168 new words at 44/s, wrote 63 at 13/s)
+[   5.8 min] writer 38s (read 517 new words at 69/s, wrote 362 at 12/s)
+[   5.8 min] telling 5.8 weak Inventors mixed wood and water into strong ice. / The prototype broke apart slowly. / The project ended quietly. | wrong: The prototype broke apart slowly. (contradicted: Perutz found a problem: ice flows slowly... a pykrete ship would slowly sag unless it was cooled... The work was done by conscientious objectors... They were never told what they were building.); The project ended quietly. (contradicted: After promising scale tests... the project was shelved due to rising costs, added requirements, and the availability of longer-range aircraft...)
+[   6.0 min] writer 8s (read 167 new words at 44/s, wrote 61 at 13/s)
+[   6.6 min] writer 38s (read 515 new words at 68/s, wrote 354 at 12/s)
+[   6.6 min] telling 5.0 weak War planners wanted a floating ice runway. / The material did not hold up. / The ship never sailed. | wrong: During World War II, British engineers tried to build a giant aircraft carrier from pykrete, a strong ice mixture, but abandoned the project when scale models proved too complex and other solutions emerged. (contradicted: The project was shelved due to rising costs, added requirements, and the availability of longer-range aircraft and escort carriers which closed the Mid-Atlantic gap that the project was intended to); The material did not hold up. (contradicted: Perutz found a problem: ice flows slowly... and his tests showed that a pykrete ship would slowly sag unless it was cooled to −16 °C (3 °F))
+[   6.7 min] research The Bat Swarm -> ['Bat bomb', 'Animal-borne bomb attacks']
+[   7.2 min] writer 27s (read 1963 new words at 76/s, wrote 20 at 12/s)
+[   7.2 min] article True WWII bat bomb project
+[   8.0 min] writer 48s (read 929 new words at 72/s, wrote 415 at 12/s)
+[   8.3 min] writer 23s (read 298 new words at 56/s, wrote 226 at 13/s)
+[   8.6 min] writer 14s (read 401 new words at 64/s, wrote 95 at 13/s)
+[   8.8 min] writer 11s (read 348 new words at 71/s, wrote 77 at 13/s)
+[   8.9 min] writer 8s (read 168 new words at 45/s, wrote 63 at 14/s)
+[   9.9 min] writer 63s (read 2293 new words at 73/s, wrote 378 at 12/s)
+[   9.9 min] telling 7.9 strong Dentists glued fire to sleeping bats. / The bats started a big test fire. / The plan was stopped. | wrong: A dentist invented bat bombs with fire attached, but tests failed when the bats started uncontrollable fires. (contradicted: Lytle S. Adams was a dental surgeon who conceived the idea. Tests included an incident on 15 May 1943 where armed bats were accidentally released and set fire to the test range, incinerating it. The D); Dentists glued fire to sleeping bats. (contradicted: Adams assembled workers including mammalogist Jack von Bloeker and scientist Ozro Wiswell. They attached napalm (in H-2 units) to hibernating Mexican free-tailed bats using adhesive.); The plan was stopped. (contradicted: After the setback in May 1943, the project was relegated to the Navy in August 1943 (Project X-Ray) and then passed to the Marine Corps in December 1943. Definitive tests were carried out later at Dug)
+[  10.1 min] writer 9s (read 167 new words at 43/s, wrote 62 at 13/s)
+[  10.7 min] writer 39s (read 515 new words at 69/s, wrote 366 at 12/s)
+[  10.7 min] telling 7.9 strong Soldiers tried to use bat bombs. / The bats burned their own base. / It was a total failure. | wrong: It was a total failure. (contradicted: Observers at this test offered optimistic accounts. The chief of incendiary testing at Dugway wrote: A reasonable number of destructive fires can be started... The main advantage of the units would)
+[  10.9 min] writer 8s (read 167 new words at 43/s, wrote 61 at 13/s)
+[  11.5 min] writer 35s (read 515 new words at 70/s, wrote 328 at 12/s)
+[  11.5 min] telling 7.9 strong A dentist wanted to burn Tokyo. / The fire spread out of control. / The army dropped the idea. | wrong: The army dropped the idea. (contradicted: Following this setback, the project was relegated to the Navy in August 1943... and then passed it to the Marine Corps that December. The Marine Corps moved operations... After several experiments...)
+[  11.5 min] research The Flying Tank -> ['Antonov A-40', 'Antonov An-124 Ruslan']
+[  12.0 min] writer 27s (read 1831 new words at 73/s, wrote 20 at 12/s)
+[  12.0 min] article True Antonov A-40 flying tank prototype
+[  12.8 min] writer 49s (read 929 new words at 70/s, wrote 408 at 11/s)
+[  13.3 min] writer 29s (read 327 new words at 56/s, wrote 287 at 12/s)
+[  13.5 min] writer 15s (read 431 new words at 61/s, wrote 102 at 12/s)
+[  13.7 min] writer 13s (read 378 new words at 70/s, wrote 100 at 12/s)
+[  13.9 min] writer 9s (read 168 new words at 43/s, wrote 62 at 13/s)
+[  14.9 min] writer 59s (read 2180 new words at 69/s, wrote 316 at 12/s)
+[  14.9 min] telling 8.1 strong A tank tried to glide to war. / The crew released the tank midair. / The plan fell apart. | wrong: Soviet engineers built a tank with wings to glide into battle. The tow plane had to cut it loose mid-flight because it was too heavy. (contradicted: The Antonov A-40 was a Soviet attempt to allow a tank to glide onto a battlefield... One T-60 was converted into a glider in 1942... the TB-3 bomber had to ditch the glider during its only flight, on ); The crew released the tank midair. (contradicted: the TB-3 bomber had to ditch the glider during its only flight... to avoid crashing)
+[  15.0 min] writer 9s (read 170 new words at 43/s, wrote 64 at 13/s)
+[  15.6 min] writer 36s (read 518 new words at 67/s, wrote 318 at 11/s)
+[  15.6 min] telling 7.5 strong Pilots towed a winged tank up. / The glider had to drop it. / The mission was aborted. | wrong: Soviet engineers built a tank with wings to glide into battle. The tow plane had to cut it loose mid-flight because it was too heavy. (contradicted: The sources state the TB-3 bomber had to ditch the glider during its only flight on September 2, 1942, to avoid crashing due to extreme drag, not because it was too heavy.)
+[  15.8 min] writer 9s (read 169 new words at 43/s, wrote 63 at 12/s)
+[  16.3 min] writer 34s (read 515 new words at 66/s, wrote 292 at 11/s)
+[  16.3 min] telling 6.9 strong A fighter jet pulled a flying tank. / The glider was dropped from the air. / The scheme failed completely. | wrong: A fighter jet pulled a flying tank. (contradicted: intended to be towed by a Petlyakov Pe-8 or a Tupolev TB-3. The TB-3 bomber had to ditch the glider.)
+[  16.3 min] unusual articles: 323 in the list, 318 not told yet
+[  17.5 min] writer 70s (read 1364 new words at 70/s, wrote 594 at 12/s)
+[  17.9 min] writer 22s (read 473 new words at 67/s, wrote 188 at 12/s)
+[  17.9 min] guard The Bear Who Drank Beer True Fits niche of little-known historical moments
+[  17.9 min] guard The Emperor's Fake Out False Depicts a fictional stunt rather than a real historical event
+[  17.9 min] guard The Dead Man's Secret True Fits niche of historic legends and real events (Operation Mincemeat)
+[  17.9 min] guard The War of the Words False Satirical fiction, not a real historical event
+[  17.9 min] guard The Fake Invasion Day False Depicts a film set breaking the fourth wall, not a historical event
+[  17.9 min] guard The King's Dismissal True Fits niche of historic legends (The Day the King Was Fooled)
+[  17.9 min] research The Bear Who Drank Beer -> ['Wojtek', 'Wojtek Wolski']
+[  18.5 min] writer 34s (read 2133 new words at 67/s, wrote 23 at 11/s)
+[  18.5 min] article True Wojtek the Syrian brown bear soldier
+[  19.4 min] writer 54s (read 929 new words at 64/s, wrote 436 at 11/s)
+[  19.9 min] writer 28s (read 227 new words at 57/s, wrote 293 at 12/s)
+[  20.1 min] writer 16s (read 257 new words at 48/s, wrote 132 at 12/s)
+[  20.1 min] unclear: Bear carried shells for army. / He lived happily in a zoo. / He ate in a zoo.
+[  20.2 min] research The Dead Man's Secret -> ['Operation Mincemeat', 'Felix Hagan']
+[  20.7 min] writer 31s (read 1994 new words at 69/s, wrote 20 at 12/s)
+[  20.7 min] article True Operation Mincemeat
+[  21.6 min] writer 51s (read 929 new words at 66/s, wrote 408 at 11/s)
+[  22.2 min] writer 36s (read 326 new words at 54/s, wrote 374 at 12/s)
+[  22.4 min] writer 15s (read 402 new words at 59/s, wrote 105 at 12/s)
+[  22.7 min] writer 14s (read 349 new words at 64/s, wrote 103 at 12/s)
+[  22.8 min] writer 9s (read 169 new words at 41/s, wrote 64 at 12/s)
+[  23.9 min] writer 65s (read 2288 new words at 69/s, wrote 358 at 11/s)
+[  23.9 min] telling 7.9 strong Spies planted fake orders on a corpse. / German commanders believed the false map. / Sicily was taken quickly. 
+[  24.0 min] research The King's Dismissal -> ['Wise Men of Gotham', 'Gotham, Nottinghamshire']
+[  24.5 min] writer 29s (read 1987 new words at 71/s, wrote 17 at 11/s)
+[  24.5 min] article True Wise Men of Gotham legend
+[  25.4 min] writer 53s (read 929 new words at 66/s, wrote 437 at 11/s)
+[  25.8 min] writer 24s (read 311 new words at 55/s, wrote 224 at 12/s)
+[  26.0 min] writer 16s (read 436 new words at 62/s, wrote 106 at 12/s)
+[  26.3 min] writer 12s (read 383 new words at 69/s, wrote 84 at 12/s)
+[  26.4 min] writer 9s (read 170 new words at 42/s, wrote 64 at 12/s)
+[  27.4 min] writer 62s (read 2345 new words at 68/s, wrote 309 at 11/s)
+[  27.4 min] telling 8.8 strong Locals fooled the royal messengers with tricks. / The king thought they were insane. / The village kept its peace. 
+[  27.6 min] writer 8s (read 261 new words at 49/s, wrote 36 at 12/s)
+[  27.6 min] favourite The Dead Man's Secret | Corpse deception offers higher visual shock and clearer stakes than village pranks.
+[  30.0 min] writer 144s (read 3322 new words at 68/s, wrote 996 at 10/s)
+[  31.1 min] writer 69s (read 2443 new words at 73/s, wrote 408 at 11/s)
+[  31.1 min] factcheck passed
+[  31.7 min] writer 36s (read 553 new words at 68/s, wrote 355 at 13/s)
+[  31.9 min] writer 9s (read 169 new words at 43/s, wrote 64 at 13/s)
+[  31.9 min] review ok
+[  31.9 min] best of 6 stories: 7.9 Spies Tricked Germany With a Corpse
+[  31.9 min] plan Spies Tricked Germany With a Corpse ['speech', 'action', 'speech', 'quiet', 'speech']

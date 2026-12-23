@@ -1,47 +1,51 @@
 RIGHT ok supported | Soldiers went to war against birds. | The Emu War (or Great Emu War) was a nuisance wildlife management operation undertaken by the Australian Army in late 1932.
-RIGHT bad contradicted | The army won the war in one day. | By 8 November, six days after the first engagement... The attempted cull was abandoned.
-RIGHT ok supported | The emus split up and ran. | the emus split into small, alert and highly mobile groups
-RIGHT bad contradicted | Emus killed three soldiers. | Meredith's official report noted that his men had suffered no casualties
-RIGHT ok supported | The birds won. | the attempted cull was abandoned... alternative solutions... were utilised.
-RIGHT bad contradicted | In 1945 Australia sent tanks against the emus. | The Emu War... was undertaken by the Australian Army in late 1932.
-RIGHT ok supported | Machine guns could not stop them. | both were largely ineffective... Individual emus proved surprisingly hard to kill
+RIGHT bad contradicted | The army won the war in one day. | The attacks aroused both ridicule of the military and sympathy for the emus, and eventually the attempted cull was abandoned. By 8 November, six days after the first engagement, 2,500 rounds of ammo. 
+RIGHT ok supported | The emus split up and ran. | the emus split into small, alert and highly mobile groups making the operation uneconomic. The birds split into small groups and ran so that they were difficult to target.
+RIGHT bad contradicted | Emus killed three soldiers. | Meredith's official report noted that his men had suffered no casualties, except for their dignity.
+RIGHT ok supported | The birds won. | eventually the attempted cull was abandoned. Further requests for military assistance were rejected by the government.
+RIGHT bad contradicted | In 1945 Australia sent tanks against the emus. | The Emu War ... was undertaken by the Australian Army in late 1932. ... one account estimates that it was 50 birds... Meredith even went so far as to mount one of the guns on a truck, a move that was,
+RIGHT ok supported | Machine guns could not stop them. | The machine-gunners' dreams of point-blank fire into serried masses of Emus were soon dissipated. ... the operation uneconomic. ... largely ineffective.
 RIGHT bad invented | Picture: a German general in a spiked helmet leads the charge against the emus. | nothing
 RIGHT ok harmless | Picture: a dusty Lewis gun on a wheat field, a tired Australian soldier behind it, hard morning light. | nothing
-RIGHT bad contradicted | He pressed the red button himself. | the famous red button was never made operational
-RIGHT ok supported | One man's doubt saved the world. | Petrov is often credited as having 'saved the world'
-RIGHT ok supported | The missiles were never there. | no missiles were approaching
+RIGHT bad contradicted | He pressed the red button himself. | Petrov stated the famous red button was never made operational. His sole duty was to monitor satellite surveillance and report warnings; he could not single-handedly launch missiles.
+RIGHT ok supported | One man's doubt saved the world. | His decision is credited with preventing an erroneous retaliatory nuclear attack. He correctly judged the reports to be a false alarm.
+RIGHT ok supported | The missiles were never there. | No missiles were approaching and the computer detection system was malfunctioning. The false alarm had been created by a rare alignment of sunlight on high-altitude clouds.
 RIGHT bad invented | His computer was hacked by American spies. | nothing
-RIGHT ok supported | He had minutes to decide. | given only a couple of minutes to decide
+RIGHT ok supported | He had minutes to decide. | The top leadership, given only a couple of minutes to decide... The message passed through 30 layers of verification too quickly.
 RIGHT bad invented | He was shot for disobeying orders. | nothing
-RIGHT ok supported | Sunlight on clouds fooled the satellites. | false alarm had been created by a rare alignment of sunlight on high-altitude clouds
-RIGHT bad contradicted | It happened on Christmas Eve in 1962. | On 26 September 1983
+RIGHT ok supported | Sunlight on clouds fooled the satellites. | The false alarm had been created by a rare alignment of sunlight on high-altitude clouds above North Dakota and the Molniya orbits of the satellites.
+RIGHT bad contradicted | It happened on Christmas Eve in 1962. | On 26 September 1983... during the Cold War.
 RIGHT ok supported | This ship sailed on without a soul. | discovered adrift and deserted
-RIGHT bad contradicted | They found the captain dead at the wheel. | None of those who had been on board were ever seen or heard from again
-RIGHT ok supported | Nobody was ever seen again. | None of those who had been on board were ever seen or heard from again
-RIGHT bad invented | A giant squid took the whole crew. | Hypotheses that have been advanced include ... attack by a giant squid
+RIGHT bad contradicted | They found the captain dead at the wheel. | None of those who had been on board were ever seen or heard from again.
+RIGHT ok supported | Nobody was ever seen again. | None of those who had been on board were ever seen or heard from again.
+RIGHT bad invented | A giant squid took the whole crew. | Hypotheses that have been advanced include... attack by a giant squid
 RIGHT ok supported | The lifeboat was gone. | with the lifeboat missing
 RIGHT bad contradicted | The cargo of gold had vanished. | The cargo of alcohol was intact
 RIGHT ok harmless | Would you have stepped aboard? | nothing
-RIGHT bad contradicted | The British navy found her drifting off Japan. | The Canadian brigantine Dei Gratia found the Mary Celeste ... off the Azores
+RIGHT bad contradicted | The British navy found her drifting off Japan. | The Canadian brigantine Dei Gratia found the Mary Celeste... off the Azores
 RIGHT ok supported | One woman danced, and could not stop. | a woman known as Frau Troffea began to dance fervently and uncontrollably
-RIGHT bad contradicted | Ten thousand people danced to their deaths. | Somewhere between 50 and 400 people took to dancing
-RIGHT ok supported | Soon hundreds were dancing with her. | Soon, three dozen others joined in. By August, the 'dancing plague' afflicted between 50 and 400 people.
-RIGHT bad contradicted | Doctors proved that poisoned bread was the cause. | There is no consensus among modern-day scholars as to the cause of dancing mania. Some believe the dancing could have been brought on by food poisoning caused by the toxic and psychoactive chemical of
-RIGHT ok supported | Nobody knows why. | No one knew what caused this reaction, which meant no one understood how to remedy it.
+RIGHT bad contradicted | Ten thousand people danced to their deaths. | Somewhere between 50 and 400 people took to dancing... total is unknown
+RIGHT ok supported | Soon hundreds were dancing with her. | By August, the 'dancing plague' afflicted between 50 and 400 people
+RIGHT bad contradicted | Doctors proved that poisoned bread was the cause. | There is no consensus among modern-day scholars as to the cause... Some believe... ergot poisoning
+RIGHT ok supported | Nobody knows why. | No one knew what caused this reaction... It is not known why
 RIGHT bad invented | The king of France ordered her burned. | nothing
-RIGHT ok supported | The doctors told them to keep dancing. | the council gave up authority to the physicians, who prescribed the afflicted to 'dance themselves free of it.'
-RIGHT bad contradicted | It lasted for eleven years. | occurred in Strasbourg, Alsace ... from July 1518 to September 1518.
-RIGHT ok supported | A wave of syrup crushed this city. | nearby buildings were swept off their foundations and crushed
-WRONG bad supported | Sweet poison lingered for decades. | residents reported for decades afterwards that the area still smelled of molasses
-RIGHT ok supported | It moved at thirty-five miles an hour. | estimated 35 miles per hour (56 kilometers per hour)
-RIGHT ok supported | On hot days, you could still smell it. | smelled of molasses on hot summer days
-RIGHT bad contradicted | Nobody was hurt. | killing 21 and injuring 150 people
+RIGHT ok supported | The doctors told them to keep dancing. | physicians... prescribed the afflicted to 'dance themselves free of it'
+RIGHT bad contradicted | It lasted for eleven years. | from July 1518 to September 1518
+RIGHT ok supported | A wave of syrup crushed this city. | The resultant wave of molasses rushed through the streets... nearby buildings were swept off their foundations and crushed.
+RIGHT bad contradicted | Sweet poison lingered for decades. | Molasses can be fermented to produce ethanol... residents reported for decades afterwards that the area still smelled of molasses on hot summer days.
+RIGHT ok supported | It moved at thirty-five miles an hour. | moving at 35 mph (56 km/h).
+RIGHT ok supported | On hot days, you could still smell it. | residents reported for decades afterwards that the area still smelled of molasses on hot summer days.
+RIGHT bad contradicted | Nobody was hurt. | killing 21 and injuring 150 people.
+RIGHT bad contradicted | The French Revolution won. | Sources mention the Bourbon Restoration in 1814 and Louis Antoine's service to Louis XVIII after Napoleon's defeat.
+RIGHT ok supported | He was king for twenty minutes. | [S1] states he was 'technically King of France for 20 minutes... before abdicating himself'.
+RIGHT ok supported | He never sat on the throne again. | [S1] states he abdicated in favor of his nephew Henry V. [S2] notes scholarly sources consider the 20-minute reign a myth, but confirms he served Louis XVIII and was not the reigning monarch.
+RIGHT bad contradicted | He was beheaded in Paris. | [S1] states he died on 3 June 1844. [S2] states Marie-Thérèse died in 1851. No execution is mentioned.
 WRONG bad harmless | He found peace at last. | nothing
 RIGHT ok supported | He died in prison. | He died in prison on 19 May 1296.
-RIGHT ok supported | This pope quit his job. | he abdicated
-RIGHT bad contradicted | He ruled for thirty years. | ruler of the Papal States for five months from 5 July to 13 December 1294
+RIGHT ok supported | This pope quit his job. | Celestine resigned... he abdicated.
+RIGHT bad contradicted | He ruled for thirty years. | ruler of the Papal States for five months
 RIGHT ok supported | The next pope locked him up. | He was subsequently imprisoned by Boniface in the castle of Fumone
-EXAM: errors let through 2 of 20 ['Sweet poison lingered for decades.', 'He found peace at last.']; good statements stopped 0 of 23 []
+EXAM: errors let through 1 of 22 ['He found peace at last.']; good statements stopped 0 of 25 []
 RIGHT film The Ship Without a Crew | expected fault in: none | found: none
 RIGHT film The Bear Who Joined the Army | expected fault in: none | found: none
 RIGHT film A Boy's War on Birch Bark | expected fault in: none | found: none
@@ -55,12 +59,16 @@ WRONG film The Bear Who Joined the Army | expected fault in: s3 | found: none
 RIGHT film A Boy's War on Birch Bark | expected fault in: s1 | found: {'s1': 'it is not a complete, correct sentence; correct would be "The small boy drew a war."'}
 WRONG film One Minute Before Peace | expected fault in: s5 | found: {'s3': 'it shows: the owl says: The Germans waved him back.; but the story is: Henry Gunther charged a German machine gun at 10:59 a.m. on 11 November 1918. The armistice began one minute later.', 's5': 'it is not a complete, correct sentence; correct would be "It was the peace that came too late."'}
 FILM EXAM: 2 of 12 judged wrong
-RIGHT good 7.5 True | The army sent soldiers to fight the birds. / The birds could not be beaten. / The soldiers went home.
-RIGHT good 10.0 True | The Polish army once enlisted a bear. / He carried shells under fire. / They made him a corporal.
-WRONG good 6.2 False | This ship sailed on without her crew. / Only the lifeboat was gone. / Nobody was ever found.
-RIGHT good 7.5 True | A soldier fought on for thirty years. / Nobody told him the war was over. / His old commander came himself.
-RIGHT flat 3.8 False | Darwin was tilted head over heels. / He was drenched in water. / History remembers the wetness.
-RIGHT flat 1.2 False | Antony Beevor included the tale in his book. / He cited no sources. / It remains unverified.
-RIGHT flat 2.5 False | Libya lost one tenth of its army. / Trucks brought the surprise. / They vanished in the dust.
-WRONG flat 6.2 True | Lent brought fish to the front. / The barrels were the wall. / Debate continues.
-TELLING EXAM: 2 of 8 judged wrong
+WRONG good 6.2 False clear | The army sent soldiers to fight the birds. / The birds could not be beaten. / The soldiers went home.
+RIGHT good 7.5 True clear | The Polish army once enlisted a bear. / He carried shells under fire. / They made him a corporal.
+WRONG good 6.2 False unclear | This ship sailed on without her crew. / Only the lifeboat was gone. / Nobody was ever found.
+RIGHT good 8.8 True clear | A soldier fought on for thirty years. / Nobody told him the war was over. / His old commander came himself.
+RIGHT flat 2.5 False clear | Darwin was tilted head over heels. / He was drenched in water. / History remembers the wetness.
+RIGHT flat 1.2 False clear | Antony Beevor included the tale in his book. / He cited no sources. / It remains unverified.
+WRONG flat 5.0 True clear | Libya lost one tenth of its army. / Trucks brought the surprise. / They vanished in the dust.
+RIGHT good 8.8 True clear | A teenager landed a plane in Red Square. / The army let him pass by mistake. / He went to prison.
+WRONG good 6.2 False unclear | A crowd stole a mountain of cheese. / They rolled the wheels down the street. / Soldiers had to guard it.
+WRONG flat 10.0 True clear | He held the throne for twenty minutes. / He abdicated in favor of a nephew. / The revolution won.
+RIGHT flat 2.5 False clear | Zwingli defended eating meat during Lent. / His friend was arrested for it. / The pastor won public support.
+RIGHT flat 2.5 False unclear | Lent brought fish to the front. / The barrels were the wall. / Debate continues.
+TELLING EXAM: 5 of 12 judged wrong
