@@ -1,4 +1,4 @@
-bench run 10
+bench run 11
 4
                total        used        free      shared  buff/cache   available
 Mem:              15           1          12           0           2          14
@@ -6,55 +6,56 @@ Swap:              2           0           2
 [   0.0 min] === Owlmanac: video 1
 [   0.0 min] unusual articles: 323 in the list, 322 not told yet
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-[   1.2 min] writer ready: Qwen3.6-35B-A3B-UD-Q2_K_XL.gguf (72s)
-[   2.3 min] writer 64s (read 1381 new words at 73/s, wrote 519 at 11/s)
-[   2.8 min] writer 31s (read 403 new words at 61/s, wrote 298 at 12/s)
-[   2.8 min] guard The Boy Who Was Emperor for a Day True Fits niche: historical legend (Child Emperor of Song) with cinematic potential.
-[   2.8 min] guard Jack Churchill's Last Arrow False Violates rule: 'Never allowed: Real living people' (Jack Churchill died in 2000, but the prompt impl
-[   2.8 min] guard The Castle War Alliance False Violates rule: 'Mocking a people... or copying existing films'. The SS/GI back-to-back trope is heav
-[   2.8 min] guard Yasuke the Black Samurai True Fits niche: real historical figure (Yasuke) and little-known moment.
-[   2.8 min] guard The Puckle Gun's Square Bullets True Fits niche: obscure invention (Puckle gun) with clear cinematic visual.
-[   2.8 min] guard Emo War Standoff True Fits niche: real historical event (Emu War) with cinematic potential.
-[   3.0 min] research The Boy Who Was Emperor for a Day -> ['Emperor Xiaoming of Northern Wei']
-[   3.4 min] writer 25s (read 1745 new words at 74/s, wrote 22 at 12/s)
-[   3.4 min] article True Emperor Xiaoming of Northern Wei
-[   4.2 min] writer 48s (read 833 new words at 72/s, wrote 450 at 12/s)
-[   4.2 min] no telling fits its time
-[   4.3 min] research Yasuke the Black Samurai -> ['Yasuke', "Assassin's Creed Shadows"]
-[   4.8 min] writer 29s (read 2095 new words at 76/s, wrote 23 at 11/s)
-[   4.8 min] article True Yasuke, African samurai in Sengoku Japan
-[   5.6 min] writer 48s (read 833 new words at 67/s, wrote 405 at 11/s)
-[   5.8 min] writer 16s (read 423 new words at 64/s, wrote 118 at 12/s)
-[   6.1 min] writer 15s (read 370 new words at 68/s, wrote 117 at 12/s)
-[   6.3 min] writer 12s (read 166 new words at 44/s, wrote 98 at 12/s)
-[   6.8 min] writer 28s (read 418 new words at 64/s, wrote 244 at 11/s)
-[   6.8 min] telling 8.8 strong A black man amazed a Japanese lord / He scrubbed him with soap / The man stayed as samurai | wrong: He scrubbed him with soap (invented: nothing)
-[   6.9 min] writer 9s (read 165 new words at 43/s, wrote 61 at 12/s)
-[   7.4 min] writer 30s (read 417 new words at 64/s, wrote 268 at 11/s)
-[   7.4 min] telling 8.8 strong Nobunaga saw a black warrior / He tested the dark skin / Yasuke became a samurai 
-[   7.5 min] research The Puckle Gun's Square Bullets -> ['Puckle gun', 'James Puckle']
-[   7.9 min] writer 28s (read 1971 new words at 74/s, wrote 17 at 12/s)
-[   7.9 min] article True Puckle gun invention and history
-[   8.7 min] writer 49s (read 833 new words at 67/s, wrote 422 at 12/s)
-[   9.0 min] writer 13s (read 363 new words at 60/s, wrote 88 at 13/s)
-[   9.2 min] writer 12s (read 310 new words at 67/s, wrote 89 at 13/s)
-[   9.3 min] writer 8s (read 166 new words at 44/s, wrote 60 at 13/s)
-[   9.7 min] writer 25s (read 401 new words at 65/s, wrote 224 at 12/s)
-[   9.7 min] telling 6.0 strong James Puckle built a rotating cylinder gun / He claimed square bullets caused worse wounds / The project failed completely | wrong: The project failed completely (contradicted: never achieved mass production or sales... Production was limited... purchased two guns for an unsuccessful expedition)
-[   9.8 min] writer 9s (read 169 new words at 45/s, wrote 64 at 13/s)
-[  10.2 min] writer 20s (read 404 new words at 65/s, wrote 171 at 12/s)
-[  10.2 min] telling 6.0 strong Puckle offered a tripod mounted flintlock weapon / Soldiers preferred their standard muskets instead / He stopped making the guns | wrong: James Puckle invented an early machine gun with square bullets for war, but it was too unreliable to sell. (contradicted: no surviving evidence it was used during any combat operation or war); Soldiers preferred their standard muskets instead (invented: nothing); He stopped making the guns (contradicted: never achieved mass production or sales)
-[  10.2 min] research Emo War Standoff -> []
-[  10.2 min] no article of its own, next idea
-[  12.3 min] writer 123s (read 3376 new words at 74/s, wrote 866 at 11/s)
-[  13.3 min] writer 59s (read 2525 new words at 77/s, wrote 301 at 11/s)
-[  13.3 min] factcheck {'s4': '"Picture: Wide shot of the wooden courtyard at Honnō-ji: Yasuke stands center-left in his dark kimono, Nobunaga stands right in ornate armor, both facing each ot" is contradicted; the sources say: Honnō-ji Incident... Nobunaga\'s death'}
-[  14.0 min] writer 41s (read 2333 new words at 75/s, wrote 125 at 12/s)
-[  14.0 min] repaired {'s4': 'picture'}
-[  14.2 min] writer 16s (read 578 new words at 63/s, wrote 80 at 11/s)
-[  14.2 min] factcheck passed
-[  14.8 min] writer 33s (read 556 new words at 69/s, wrote 324 at 13/s)
-[  14.9 min] writer 8s (read 165 new words at 44/s, wrote 61 at 13/s)
-[  14.9 min] review ok
-[  14.9 min] best of 3 stories: 8.8 The Samurai Who Was Black In 16th Century Japan
-[  14.9 min] plan The Samurai Who Was Black In 16th Century Japan ['speech', 'action', 'speech', 'quiet', 'speech']
+[   0.7 min] writer ready: Qwen3.6-35B-A3B-UD-Q2_K_XL.gguf (37s)
+[   2.7 min] writer 125s (read 1319 new words at 27/s, wrote 605 at 8/s)
+[   3.7 min] writer 55s (read 473 new words at 26/s, wrote 311 at 8/s)
+[   3.7 min] guard The Glass Emperor False Historical inaccuracy; the 'Glass Emperor' is a myth/legend, not a real event with an encyclopedia a
+[   3.7 min] guard The Bee-Wall False Historical inaccuracy; no such event involving bees as a military tactic occurred in WWI.
+[   3.7 min] guard The Sky Pirate True Fits niche: Zeppelin raids on merchant ships are real historical events with documented accounts.
+[   3.7 min] guard The 335-Year Silence True Fits niche: The Battle of Tien Shan (1981) is a real, little-known event with an encyclopedia articl
+[   3.7 min] guard The Flying Tank True Fits niche: The Soviet flying tank (Kh-130) is a real historical invention with documented tests and
+[   3.7 min] guard The Zombie March False Historical inaccuracy; 'zombie' soldiers are fictional tropes, not real historical events.
+[   3.7 min] research The Sky Pirate -> ['Zeppelin LZ 66', 'LZ 130 Graf Zeppelin']
+[   5.0 min] writer 76s (read 2013 new words at 28/s, wrote 25 at 8/s)
+[   5.0 min] article True Zeppelin L 23 boarding Norwegian ship Royal
+[   6.5 min] writer 92s (read 929 new words at 26/s, wrote 424 at 7/s)
+[   7.5 min] writer 60s (read 315 new words at 23/s, wrote 376 at 8/s)
+[   8.0 min] writer 31s (read 442 new words at 26/s, wrote 109 at 8/s)
+[   8.5 min] writer 26s (read 389 new words at 28/s, wrote 97 at 8/s)
+[   8.7 min] writer 16s (read 168 new words at 20/s, wrote 62 at 9/s)
+[  10.8 min] writer 125s (read 2320 new words at 27/s, wrote 309 at 8/s)
+[  10.8 min] telling 6.7 weak Zeppelin dropped bomb on empty water. / crew took over Norwegian sailing ship. / ship sailed safely to Germany. | wrong: Zeppelin dropped bomb on empty water. (contradicted: dropping a bomb right in front of it)
+[  11.1 min] writer 17s (read 167 new words at 20/s, wrote 62 at 7/s)
+[  12.1 min] writer 62s (read 515 new words at 27/s, wrote 313 at 7/s)
+[  12.1 min] telling 6.7 weak German airship boarded a Norwegian boat. / captured crew sailed it home. / later shot down by plane. | wrong: German airship boarded a Norwegian boat. (contradicted: The airship then proceeded to gently hover above one lifeboat... A swiftly selected boarding party... took over the sailing ship.)
+[  12.4 min] writer 16s (read 167 new words at 20/s, wrote 62 at 9/s)
+[  13.4 min] writer 62s (read 515 new words at 27/s, wrote 315 at 7/s)
+[  13.4 min] telling 4.4 weak Zeppelin fired bomb near merchant ship. / boarders took control of vessel. / captured ship reached port. 
+[  13.5 min] research The 335-Year Silence -> ["Three Hundred and Thirty Five Years' War"]
+[  14.5 min] writer 57s (read 1530 new words at 29/s, wrote 30 at 8/s)
+[  14.5 min] article True Three Hundred and Thirty Five Years' War between Netherlands and Isles of Scilly
+[  16.1 min] writer 98s (read 929 new words at 27/s, wrote 484 at 8/s)
+[  16.4 min] writer 18s (read 214 new words at 21/s, wrote 68 at 9/s)
+[  16.8 min] writer 25s (read 339 new words at 24/s, wrote 88 at 8/s)
+[  17.2 min] writer 25s (read 286 new words at 25/s, wrote 105 at 8/s)
+[  17.5 min] writer 16s (read 172 new words at 20/s, wrote 67 at 8/s)
+[  19.4 min] writer 114s (read 1886 new words at 28/s, wrote 349 at 8/s)
+[  19.4 min] telling 10.0 strong Dutch and English forces met off Cornwall. / A declaration of war appeared on paper. / It lasted until 1986. 
+[  19.5 min] research The Flying Tank -> ['Antonov A-40', 'Antonov An-124 Ruslan']
+[  20.6 min] writer 69s (read 1835 new words at 28/s, wrote 21 at 8/s)
+[  20.6 min] article False Antonov A-40 flying tank prototype test
+[  24.1 min] writer 210s (read 1544 new words at 27/s, wrote 1098 at 7/s)
+[  25.3 min] writer 70s (read 703 new words at 26/s, wrote 321 at 7/s)
+[  25.3 min] factcheck passed
+[  26.5 min] writer 71s (read 589 new words at 27/s, wrote 397 at 8/s)
+[  26.8 min] writer 16s (read 172 new words at 20/s, wrote 67 at 8/s)
+[  26.8 min] review {'s1': 'it shows: Owl states Dutch and English forces met off Cornwall.; but the story is: A Dutch admiral declared war on the Royalist fleet in the Isles of Scilly in 1651.', 's2': 'it shows: Lieutenant-Admiral Tromp stands sternly by railing holding a scroll, Parliamentarian sailors watch.; but the story is: A Dutch admiral declared war on the Royalist fleet in the Isles of Scilly in 1651.', 's4': 'it shows: Maarten Harpertszoon Tromp stands with Royalist commander; Royalist flag is lowered.; but the story is: A Dutch admiral declared war on the Royalist fleet in the Isles of Scilly in 1651.'}
+[  27.9 min] writer 68s (read 699 new words at 25/s, wrote 316 at 8/s)
+[  27.9 min] repaired {'s2': 'picture', 's4': 'picture', 'description': 'A Dutch admiral threatened an English royalist fleet in 1651. The fleet surrendered quickly, but no peace treaty was ever signed until 1986.'}
+[  29.0 min] writer 69s (read 707 new words at 25/s, wrote 312 at 7/s)
+[  29.0 min] factcheck passed
+[  30.2 min] writer 67s (read 598 new words at 27/s, wrote 361 at 8/s)
+[  30.3 min] writer 8s (read 4 new words at 8/s, wrote 67 at 9/s)
+[  30.3 min] review ok
+[  30.3 min] best of 2 stories: 10.0 The War That Lasted 335 Years
+[  30.3 min] plan The War That Lasted 335 Years ['speech', 'action', 'speech', 'quiet', 'speech']
