@@ -1,0 +1,60 @@
+story check 1
+fine  Alexander Selkirk | supported | He Refused to Sail, and the Ship Sank | Selkirk judged the craft unseaworthy and asked to be left there. Cinque Ports foundered near Malpelo Island.
+fine  Alexander Selkirk | supported | A sailor refused to board a rotten ship. | Selkirk judged correctly that the craft was unseaworthy and asked to be left there. He wanted to make necessary repairs before going any further.
+fine  Alexander Selkirk | supported | They left him on an empty island. | Stradling took him up on the offer and landed Selkirk on the island... on an uninhabited island in the South Pacific Ocean.
+fine  Alexander Selkirk | supported | Then the ship sank. | Cinque Ports foundered near Malpelo Island.
+fine  Alexander Selkirk | supported | In 1704 Alexander Selkirk judged that his ship, the Cinque Ports, was not seaworthy and stayed behind on an uninhabited Pacific island. | In May 1704, Stradling decided to abandon Dampier... Selkirk judged correctly that the craft was unseaworthy and asked to be left there... landed Selkirk on the island.
+fine  Alexander Selkirk | supported | The ship later foundered. | Cinque Ports foundered near Malpelo Island 400 km (250 mi) from the coast of what is now Colombia.
+fine  Alexander Selkirk | supported | He lived there alone for over four years. | spent four years and four months as a castaway (1704–1709)... After four years and four months without human company.
+CLEAR Alexander Selkirk | A sailor refused to board a rotten ship. / They left him on an empty island. / Then the ship sank.
+fine  Flannan Isles Lighthouse | supported | Three Lighthouse Keepers Vanished Without a Trace | There was no sign of any of the keepers, neither inside the lighthouse nor anywhere on the island. No bodies were ever found.
+fine  Flannan Isles Lighthouse | supported | Three lighthouse keepers vanished from their island. | The lighthouse was manned by three men... There was no sign of any of the keepers, neither inside the lighthouse nor anywhere on the island.
+fine  Flannan Isles Lighthouse | supported | The lamp was clean and ready. | A further search revealed that the lamps had been cleaned and refilled.
+fine  Flannan Isles Lighthouse | supported | Nobody ever found them. | No bodies were ever found... There was no sign of any of the keepers, neither inside the lighthouse nor anywhere on the island.
+fine  Flannan Isles Lighthouse | supported | In December 1900 the relief ship to the Flannan Isles found the lighthouse empty. | The relief vessel... did not reach the island until noon on 26 December [1900]... none of the lighthouse keepers were there to welcome them ashore.
+fine  Flannan Isles Lighthouse | supported | The lamps had been cleaned and refilled, one set of oilskins was left behind, and the three keepers were never found. | A further search revealed that the lamps had been cleaned and refilled. A set of oilskins was found... There was no sign of any of the keepers... No bodies were ever found.
+CLEAR Flannan Isles Lighthouse | Three lighthouse keepers vanished from their island. / The lamp was clean and ready. / Nobody ever found them.
+fine  Zarafa (giraffe) | supported | A Giraffe Walked Across France to Meet the King | She set out on 20 May 1827... The trip to Paris took 41 days. She was presented to the King at the chateau of Saint-Cloud in Paris on 9 July 1827
+fine  Zarafa (giraffe) | supported | A giraffe walked across France to meet the king. | She set out on 20 May 1827... The trip to Paris took 41 days. She was presented to the King at the chateau of Saint-Cloud in Paris on 9 July 1827
+DOUBT Zarafa (giraffe) | contradicted | She wore a yellow raincoat. | He ordered a two-part yellow coat to keep her warm
+DOUBT Zarafa (giraffe) | contradicted | The walk took six weeks. | The trip to Paris took 41 days.
+fine  Zarafa (giraffe) | supported | In 1827 a giraffe, a gift from Muhammad Ali of Egypt to King Charles X, walked about 900 kilometres from Marseille to Paris in 41 days, wearing a yellow coat. | She was presented to the King at the chateau of Saint-Cloud in Paris on 9 July 1827
+fine  Zarafa (giraffe) | supported | In Lyon 30,000 people came to see her. | She arrived in Lyon on 6 June, where she was greeted by an enthusiastic crowd of 30,000.
+CLEAR Zarafa (giraffe) | A giraffe walked across France to meet the king. / She wore a yellow raincoat. / The walk took six weeks.
+fine  Ada Blackjack | harmless | Left Alone in the Arctic, She Learned to Survive | nothing
+fine  Ada Blackjack | supported | This woman was left alone in the Arctic. | Blackjack was alone, except for the expedition's cat, Victoria.
+fine  Ada Blackjack | supported | Only a cat was with her. | Blackjack was alone, except for the expedition's cat, Victoria.
+fine  Ada Blackjack | supported | She hunted, and she lived. | learning to hunt foxes... Blackjack survived
+fine  Ada Blackjack | supported | Ada Blackjack, an Inupiat seamstress, was the last survivor of an expedition to Wrangel Island. | Ada Blackjack (née Delutuk)... Iñupiaq woman... hired as a cook and seamstress... Blackjack survived... The other three men were never seen again... Knight... died
+DOUBT Ada Blackjack | contradicted | In 1923 she lived there alone with the expedition's cat, Vic, and taught herself to hunt until she was rescued. | She was rescued on August 19, 1923... except for the expedition's cat, Victoria. Blackjack survived... learning to hunt foxes
+CLEAR Ada Blackjack | This woman was left alone in the Arctic. / Only a cat was with her. / She hunted, and she lived.
+fine  Terracotta Army | supported | Farmers Dug a Well and Found an Army | The Terracotta Army was discovered on 29 March 1974 by a group of farmers... who were digging a well
+fine  Terracotta Army | supported | Farmers digging a well found an army. | The Terracotta Army was discovered on 29 March 1974 by a group of farmers... who were digging a well
+fine  Terracotta Army | supported | Thousands of clay soldiers stood underground. | Estimates from 2007 were that the three pits containing the Terracotta Army hold more than 8,000 soldiers
+fine  Terracotta Army | supported | They guarded a dead emperor. | with the purpose of protecting him in his afterlife
+fine  Terracotta Army | supported | On 29 March 1974 farmers digging a well near Xi'an, China, came upon the Terracotta Army: thousands of life-size clay soldiers buried near the tomb of the first emperor, Qin Shi Huang. | The Terracotta Army was discovered on 29 March 1974 by a group of farmers... in Lintong County, outside Xi'an
+CLEAR Terracotta Army | Farmers digging a well found an army. / Thousands of clay soldiers stood underground. / They guarded a dead emperor.
+fine  Colditz Cock | supported | Prisoners Secretly Built a Plane in a Castle | The Colditz Cock was a glider built by British prisoners of war during World War II... assembled... in the lower attic above the chapel.
+fine  Colditz Cock | supported | Prisoners built a plane in a castle attic. | The glider was assembled by Goldfinch and Best... in the lower attic above the chapel.
+fine  Colditz Cock | supported | They made it from bed boards. | Over thirty ribs had to be constructed... predominantly formed from bed slats
+fine  Colditz Cock | harmless | The guards never looked up. | Since the Germans were accustomed to looking down for tunnels, not up for secret workshops, the officers felt quite safe from detection.
+fine  Colditz Cock | supported | British prisoners of war at Colditz Castle secretly built a full-size glider in an attic from bed slats, floorboards and cotton sleeping bags. | The glider constructed was a lightweight, two-seater... The wing spars were constructed from floor boards. Prison sleeping bags of blue and white checked cotton were used to skin the glider.
+fine  Colditz Cock | supported | The war ended before it could fly, but a replica flew in 2000. | The American Army liberated the prisoners on 16 April 1945... The replica is now housed on loan... test flown successfully in 2000
+CLEAR Colditz Cock | Prisoners built a plane in a castle attic. / They made it from bed boards. / The guards never looked up.
+DOUBT Cardiff Giant | contradicted | Thousands Paid to See a Fake Stone Giant | The number of visitors rose to about three to five hundred per day
+fine  Cardiff Giant | supported | Workers digging a well found a stone giant. | Newell hired Gideon Emmons and Henry Nichols, ostensibly to dig a well, and on October 16, 1869, they found the giant
+fine  Cardiff Giant | supported | Crowds paid to see it. | Newell charged each visitor 50 cents for a 15-minute session to view the giant
+fine  Cardiff Giant | supported | It was a fake. | The Cardiff Giant was one of the most famous archaeological hoaxes in American history
+fine  Cardiff Giant | supported | In October 1869 workers digging a well on a farm in Cardiff, New York, found what looked like a ten-foot petrified man. | uncovered on October 16, 1869... in Cardiff, New York... 10-foot-tall (3.0 m)... purported 'petrified man'
+fine  Cardiff Giant | supported | Crowds paid to look. | Newell charged each visitor 50 cents for a 15-minute session to view the giant
+fine  Cardiff Giant | supported | George Hull had ordered the figure carved from gypsum and buried it a year before. | Hull... hired men to quarry out a 10-foot-4.5-inch-long (3.2 m) block of gypsum... In November 1868, Hull transported the giant... On a night in late November 1868, the giant was buried... October 16,
+CLEAR Cardiff Giant | Workers digging a well found a stone giant. / Crowds paid to see it. / It was a fake.
+fine  Violet Jessop | supported | She Survived the Titanic and Its Sister Ship | She is notable for having survived the sinking of both RMS Titanic in 1912 and sister ship HMHS Britannic in 1916
+fine  Violet Jessop | supported | This woman survived the Titanic. | She is notable for having survived the sinking of both RMS Titanic in 1912
+fine  Violet Jessop | supported | Four years later, her next ship sank. | On the morning of 21 November 1916 she was aboard the hospital ship Britannic... when it sank
+fine  Violet Jessop | supported | She survived that too. | Jessop had to jump out of her lifeboat, resulting in a traumatic head injury which she survived.
+fine  Violet Jessop | supported | Stewardess and nurse Violet Jessop survived the sinking of the Titanic in 1912 and of its sister ship, the hospital ship Britannic, in 1916. | Violet Constance Jessop... was an Argentine-born Irish ocean liner stewardess and Voluntary Aid Detachment nurse... survived the sinking of both RMS Titanic in 1912 and sister ship HMHS Britannic in 1
+fine  Violet Jessop | supported | She had also been aboard the Olympic when it collided with a warship in 1911. | Jessop was aboard on 20 September 1911, when Olympic left from Southampton and collided with the British warship HMS Hawke.
+CLEAR Violet Jessop | This woman survived the Titanic. / Four years later, her next ship sank. / She survived that too.
+STORIES: 49 statements, 4 doubts
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
