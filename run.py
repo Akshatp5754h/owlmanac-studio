@@ -6,7 +6,7 @@ import sys, os, time, json, traceback, datetime, pathlib, random
 for _k, _v in json.loads(os.environ.pop("ALL_SECRETS", "{}") or "{}").items():   # GitHub secrets -> environment
     os.environ.setdefault(_k, _v)
 from studio import ROOT, WORK, log, save_json, load_json
-from studio import write, film, pick, finish, youtube, llm
+from studio import write, film, pick, finish, youtube, llm, stories
 
 def channels(only=None):
     for p in sorted((ROOT / "channels").glob("*.json")):
@@ -18,8 +18,10 @@ def one_video(slug, ch, state, dry):
     ready = ROOT / "state" / f"next_plan_{slug}.json"              # a story chosen beforehand is filmed first (once)
     if ready.exists() and not dry: d = load_json(ready); ready.unlink(); plan, sources = d["plan"], d["sources"]; log("using the prepared story")
     else:
-        try: plan, sources = write.plan_video(ch, history)
-        finally: llm.stop()
+        plan, sources = (None if os.environ.get("NO_STOCK") else stories.next_plan(slug, ch, history)) or (None, None)      # NO_STOCK: test the writer
+        if plan is None:
+            try: plan, sources = write.plan_video(ch, history)
+            finally: llm.stop()
     if plan is None: log("no video:", sources); return False
     key = f"{slug[:8]}{datetime.datetime.utcnow():%m%d%H%M}".lower().replace("_", "")
     work = WORK / slug / key; save_json(work / "plan.json", {"plan": plan, "sources": [{k: s[k] for k in ("title", "url")} for s in sources]})

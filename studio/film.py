@@ -49,7 +49,7 @@ def scene(plan, key, prefix):
         shots.append({"name": s["name"], "kind": s["kind"], "refs": s.get("characters", []), "seed": random.randint(1, 10**6),
                       "frames": _frames_ltx(s["seconds"]), "wan_frames": _frames_wan(s["seconds"]), "steps": 4,
                       "size": st, "ltx_size": lx, "wan_size": wn, "host": bool(hs), "ends_on": s.get("ends_on"), "show": s.get("show", s["seconds"]),
-                      "still": f"{s['still']} {look}", "move": mv, "line": s.get("line", ""), "seconds": s["seconds"]})
+                      "still": f"{s['still']} {look}", "move": mv, "line": s.get("line", ""), "seconds": s["seconds"], "people": s.get("people", len(s.get("characters", [])))})
         if hs:                                                 # every owl shot starts from the same picture and seed: same bird, same place, closest voice
             shots[-1]["seed"] = owl_seed
             if first: shots[-1]["still"] = ""; shots[-1]["same_as"] = first
@@ -66,7 +66,7 @@ def make(plan, key, prefix, work):
     files, _ = kaggle.fetch(f"{prefix}-stills-{key}", work / "stills", (".png",))
     if not any("still_" in f.name for f in files): raise RuntimeError(f"no stills ({st})")
     pair = next(((s["after"], s["name"]) for s in cfg["shots"] if s.get("after")), None)
-    if pair: cfg["pick"].update(best_pair(work / "stills", *pair, *[s["refs"] for n in pair for s in cfg["shots"] if s["name"] == n]))
+    if pair: cfg["pick"].update(best_pair(work / "stills", *pair, *[s["refs"] for n in pair for s in cfg["shots"] if s["name"] == n], next(s["people"] for s in cfg["shots"] if s["name"] == pair[1])))
     for s in cfg["shots"]:
         if s["name"] in cfg["pick"]: continue
         cfg["pick"][s["name"]] = cfg["pick"][s["same_as"]] if s.get("same_as") else best_still(work / "stills", s["name"], [] if s["host"] else s["refs"])

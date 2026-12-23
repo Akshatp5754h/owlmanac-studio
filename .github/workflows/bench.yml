@@ -23,6 +23,7 @@ jobs:
       - name: Plan two films
         env:
           KEEP_LLM: "1"
+          NO_STOCK: "1"
           NAME: ${{ matrix.name }}
           PYTHONUNBUFFERED: "1"
         run: |

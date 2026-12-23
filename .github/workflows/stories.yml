@@ -1,0 +1,42 @@
+name: story check
+# The writer AI checks the hand-written stories (stories/*.json) against Wikipedia. No GPU, no upload. Results: branch "bench", folders check0..check5.
+on:
+  push:
+    paths:
+      - check_now.txt
+permissions:
+  contents: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0, 1, 2, 3, 4, 5]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -q numpy opencv-python-headless pillow imageio-ffmpeg huggingface_hub
+      - name: Check
+        env:
+          PART: ${{ matrix.part }}
+          PYTHONUNBUFFERED: "1"
+        run: |
+          mkdir -p /tmp/out; echo "story check ${{ github.run_number }}" > /tmp/out/check.txt
+          if [ "$PART" = 0 ]; then python tests/test_stories.py 2>/dev/null >> /tmp/out/check.txt || true; fi
+          timeout 4800 python tests/check_stories.py $PART 6 2>/tmp/err.txt | grep -E '^(DOUBT|fine|CLEAR|UNCLEAR|ERROR|NO ARTICLE|STORIES)' >> /tmp/out/check.txt || true
+          tail -5 /tmp/err.txt >> /tmp/out/check.txt || true
+      - name: Save to branch bench
+        if: always()
+        env:
+          NAME: check${{ matrix.part }}
+        run: |
+          git config user.name studio-bot; git config user.email studio-bot@users.noreply.github.com
+          for n in 1 2 3 4 5 6; do
+            rm -rf /tmp/b; git worktree prune; git fetch -q origin bench && git worktree add -f /tmp/b origin/bench -B bench$n -q
+            (cd /tmp/b; rm -rf $NAME; mkdir -p $NAME; cp /tmp/out/* $NAME/; git add -A; git commit -qm "$NAME"; git push -q origin HEAD:bench) && break
+            git worktree remove -f /tmp/b; sleep $((RANDOM % 15 + 3))
+          done

@@ -22,7 +22,7 @@ def people(img):
     h = [float(b[3] - b[1]) for b, l, s in zip(r["boxes"], r["labels"], r["scores"]) if int(l) == 1 and s > 0.7]
     return sum(x > 0.5 * max(h) for x in h) if h else 0
 
-def _still_scores(folder, shot, chars):
+def _still_scores(folder, shot, chars, want=None):
     folder = pathlib.Path(folder); cands = sorted(folder.glob(f"still_{shot}_*.png"))
     if not cands: raise RuntimeError(f"no stills for {shot}")
     refs = [f for c in chars for f in _face_feat(cv2.imread(str(folder / f"ref_{c}.png")))[:1]]; out = {}
@@ -32,9 +32,10 @@ def _still_scores(folder, shot, chars):
             faces = _face_feat(img)
             if not faces: s -= 0.5                           # a character shot whose face is missing or tiny
             else: s += np.mean([max(fc.REC.match(r, f, cv2.FaceRecognizerSF_FR_COSINE) for f in faces) for r in refs])
-        if len(chars) == 1:                                      # run #8: one soldier in the script, two in the chosen picture
+        n = len(chars) if want is None else want
+        if chars and n in (1, 2):                                # run #8: one soldier in the script, two in the chosen picture
             try:
-                if people(img) > 1: s -= 0.4
+                if people(img) != n and (n == 2 or people(img) > 1): s -= 0.4
             except Exception as e: log("people count skipped", repr(e)[:120])
         out[p.name] = float(s)
     return out
@@ -42,9 +43,9 @@ def _still_scores(folder, shot, chars):
 def best_still(folder, shot, chars):
     sc = _still_scores(folder, shot, chars); b = max(sc, key=sc.get); log("still", shot, b, round(sc[b], 2)); return b
 
-def best_pair(folder, a, b, chars_a, chars_b):
+def best_pair(folder, a, b, chars_a, chars_b, want=None):
     """Connected scenes: picture k of b was drawn from picture k of a, so they must be chosen together."""
-    A, B = _still_scores(folder, a, chars_a), _still_scores(folder, b, chars_b); k = lambda n: n.rsplit("_", 1)[1]
+    A, B = _still_scores(folder, a, chars_a), _still_scores(folder, b, chars_b, want); k = lambda n: n.rsplit("_", 1)[1]
     best = max(((x, y) for x in A for y in B if k(x) == k(y)), key=lambda q: A[q[0]] + B[q[1]]); log("stills (connected)", best); return {a: best[0], b: best[1]}
 
 def audio16k(video):
