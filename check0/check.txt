@@ -1,0 +1,71 @@
+story check 1
+owlmanac.json 51 stories, 0 with faults
+DOUBT Christmas truce | contradicted | Enemies Stopped the War for Christmas | Hostilities continued in some sectors, while in others the sides settled on little more than arrangements to recover bodies.
+DOUBT Christmas truce | contradicted | Enemies stopped the war for Christmas. | Hostilities continued in some sectors, while in others the sides settled on little more than arrangements to recover bodies.
+fine  Christmas truce | supported | They sang and swapped small gifts. | men from both sides ventured into no man's land on Christmas Eve and Christmas Day to mingle and exchange food and souvenirs. The Germans placed candles on their trenches and on Christmas trees, then 
+DOUBT Christmas truce | contradicted | Then the fighting began again. | Hostilities continued in some sectors
+fine  Christmas truce | supported | In December 1914, along parts of the Western Front, British and German soldiers left their trenches, sang carols and exchanged small gifts. | In the week leading up to 25 December, French, German, and British soldiers crossed trenches to exchange seasonal greetings and talk. The Germans placed candles on their trenches and on Christmas t  
+DOUBT Christmas truce | contradicted | About 100,000 men took part before the war went on. | Roughly 100,000 British and German troops were involved in the informal cessations of hostility along the Western Front. Hostilities continued in some sectors
+CLEAR Christmas truce | Enemies stopped the war for Christmas. / They sang and swapped small gifts. / Then the fighting began again.
+fine  Wojtek | supported | The Polish Army Enlisted a Bear | Wojtek was officially drafted into the Polish Army as a private
+fine  Wojtek | supported | The Polish army once enlisted a bear. | Wojtek was officially drafted into the Polish Army as a private
+fine  Wojtek | supported | Soldiers say he carried their ammunition. | at least one account exists of a British soldier recalling seeing a bear carrying crates of ammunition
+fine  Wojtek | supported | They made him a corporal. | This service also earned him promotion to the rank of corporal
+fine  Wojtek | supported | Wojtek, a Syrian brown bear, was officially drafted into the Polish Army as a private in the Second World War. | Wojtek (1942 – 2 December 1963... was a Syrian brown bear... Wojtek was officially drafted into the Polish Army as a private
+fine  Wojtek | supported | Soldiers told how he carried ammunition crates at Monte Cassino, and he was promoted to corporal. | Wojtek helped his unit convey ammunition... Battle of Monte Cassino... earned him promotion to the rank of corporal
+fine  Wojtek | supported | He later lived in Edinburgh Zoo. | Wojtek was given to Edinburgh Zoo, where he spent the rest of his life
+CLEAR Wojtek | The Polish army once enlisted a bear. / Soldiers say he carried their ammunition. / They made him a corporal.
+fine  Night Witches | supported | The Women Who Glided In to Bomb the Nazis | The text describes the 588th Regiment as an all-female unit that used an attack technique involving idling engines and gliding to targets.
+fine  Night Witches | supported | These women bombed the Nazis in training planes. | The text states the Polikarpov U-2 was a '1928 design intended for use as training aircraft'.
+fine  Night Witches | supported | They glided in almost without a sound. | The text mentions gliding 'with only wind noise left to reveal their presence'.
+fine  Night Witches | supported | Germans called them Night Witches. | The text states 'German soldiers likened the sound to broomsticks and hence named the pilots Night Witches'.
+DOUBT Night Witches | contradicted | The Soviet 588th Night Bomber Regiment, all women, flew old Polikarpov training biplanes in the Second World War. | The text says the regiment was 'composed primarily of female volunteers' and flew 'Polikarpov U-2 biplanes'. However, it also notes that 'none remained all-female' because they employed male mechanics
+fine  Night Witches | supported | Near the target they idled the engine and glided in. | The text describes 'idling the engine near the target and gliding to the bomb-release point'.
+fine  Night Witches | supported | German soldiers called them the Night Witches. | The text states 'German soldiers... named the pilots Night Witches'.
+CLEAR Night Witches | These women bombed the Nazis in training planes. / They glided in almost without a sound. / Germans called them Night Witches.
+fine  Endurance (1912 ship) | supported | The Ice Crushed Their Ship, and They All Lived | Endurance became trapped in pack ice and finally sank... All of the crew survived her sinking
+fine  Endurance (1912 ship) | supported | Antarctic ice slowly crushed this explorer's ship. | the wind had completely compressed the ice... leaving Endurance icebound
+fine  Endurance (1912 ship) | supported | His men camped on the frozen sea. | The crew remained camped on the ice in the hopes that the floe would bring them closer
+fine  Endurance (1912 ship) | supported | Every one of them lived. | All of the crew survived her sinking and were eventually rescued in 1916
+fine  Endurance (1912 ship) | supported | Ernest Shackleton's ship Endurance was trapped and crushed by pack ice and sank on 21 November 1915. | Endurance became trapped in pack ice and finally sank... on 21 November 1915
+fine  Endurance (1912 ship) | supported | His men camped on the ice, crossed the sea in small boats, and the whole crew was rescued in 1916. | The crew remained camped on the ice... set off in the Endurance's three ship's boats... eventually rescued in 1916
+CLEAR Endurance (1912 ship) | Antarctic ice slowly crushed this explorer's ship. / His men camped on the frozen sea. / Every one of them lived.
+fine  Mansa Musa | harmless | The King Who Gave Away Too Much Gold | nothing
+fine  Mansa Musa | supported | One king gave away gold wherever he went. | Musa is said to have distributed gold to the poor along his route and to the cities he passed through on the way to Mecca, including Cairo and Medina
+fine  Mansa Musa | supported | Camels carried it across the desert. | the caravan included 80 camels, each said to have carried between 23–136 kg (50–300 lb) of gold dust
+fine  Mansa Musa | supported | Then gold became cheaper. | his lavish gift-giving is said to have noticeably affected the value of gold in Egypt
+fine  Mansa Musa | supported | In 1324 Mansa Musa, ruler of Mali, travelled to Mecca with an enormous caravan. | Musa went on Hajj to Mecca in 1324, traveling with an enormous entourage
+fine  Mansa Musa | supported | In Cairo he gave away so much gold that its price is said to have fallen. | Musa went on Hajj to Mecca in 1324... En route, he spent time in Cairo, where his lavish gift-giving is said to have noticeably affected the value of gold in Egypt
+CLEAR Mansa Musa | One king gave away gold wherever he went. / Camels carried it across the desert. / Then gold became cheaper.
+fine  Cher Ami | harmless | The Pigeon Who Carried Their Last Call for Help | nothing
+fine  Cher Ami | supported | A pigeon carried their last call for help. | The sources state Cher Ami delivered a message alerting American forces to the location of the Lost Battalion and was one of two remaining pigeons used by Private Omer Richards.
+fine  Cher Ami | supported | The bird was shot down once. | The sources say 'the Germans saw him rising out of the brush and opened fire. He was shot down but managed to take flight again.' It also mentions he was 'shot in the breast'. The sources do not rule出
+fine  Cher Ami | supported | It rose and flew on. | The sources state: 'He was shot down but managed to take flight again.'
+DOUBT Cher Ami | contradicted | In October 1918 an encircled American battalion sent its last pigeon for help. | The sources mention the Meuse-Argonne offensive in October 1918, the Lost Battalion being encircled ('trapped'), and Cher Ami delivering a message alerting forces to their location. However, the 'last
+fine  Cher Ami | supported | As the story is told, Cher Ami was shot down, rose again and reached the loft 25 miles away. | The sources state: 'Cher Ami landed a short distance away... He was shot down but managed to take flight again. He arrived back at his loft 25 miles (40 km) to the rear'.
+fine  Cher Ami | supported | The bird survived, badly wounded. | The sources state: 'Army medics worked to save his life. When he recovered enough to travel...'. It also notes he died later from the wound ('it was from effect of this wound that he died'), but he 'l
+CLEAR Cher Ami | A pigeon carried their last call for help. / The bird was shot down once. / It rose and flew on.
+fine  Emperor Norton | supported | A Bankrupt Man Declared Himself Emperor | Norton made a business gambit in late 1852 that played out poorly, ultimately forcing him to declare bankruptcy in 1856. Norton proclaimed himself 'Emperor of the United States' in 1859.
+fine  Emperor Norton | supported | A bankrupt man declared himself Emperor of America. | Norton proclaimed himself 'Emperor of these United States' in 1859 after declaring bankruptcy in 1856.
+fine  Emperor Norton | supported | San Francisco played along. | San Francisco merchants capitalized on Norton's notoriity... Norton received free ferry and train passage and a variety of favors... San Francisco played the game with him.
+fine  Emperor Norton | supported | Shops even took his money. | He issued currency in his name that was honored in some of the establishments he frequented... accepted from him by some restaurants in San Francisco.
+fine  Emperor Norton | supported | In 1859 the ruined merchant Joshua Norton proclaimed himself Emperor of the United States. | Joshua Abraham Norton... declare bankruptcy in 1856. In July 1859, he issued a brief manifesto... September 17, 1859, Norton hand-delivered the following letter declaring himself 'Emperor of these Un 
+fine  Emperor Norton | supported | San Francisco treated him kindly for 21 years, and some places even accepted the banknotes he issued. | Norton proclaimed himself Emperor in 1859 and died in 1880 (21 years). He was treated deferentially... honored in some of the establishments he frequented.
+CLEAR Emperor Norton | A bankrupt man declared himself Emperor of America. / San Francisco played along. / Shops even took his money.
+fine  Project Habakkuk | supported | Britain Planned a Giant Warship Made of Ice | Project Habakkuk was a plan by the British... to construct an aircraft carrier out of pykrete... The plan was to create what would have been the largest ship ever at 600 metres long
+fine  Project Habakkuk | supported | Britain planned a giant warship made of ice. | Project Habakkuk was a plan by the British... to construct an aircraft carrier out of pykrete... The plan was to create what would have been the largest ship ever at 600 metres long
+fine  Project Habakkuk | supported | They tested one on a lake. | After promising scale tests and the creation of a prototype on Patricia Lake, Jasper National Park, in Alberta, Canada
+fine  Project Habakkuk | supported | The giant was never built. | the project was shelved due to rising costs... The small prototype built in 1944 on Patricia Lake... confirmed the researchers' forecast that the full-size vessel would cost more money
+fine  Project Habakkuk | supported | In the Second World War Britain planned an aircraft carrier of pykrete, a mix of ice and wood pulp. | Project Habakkuk... was a plan by the British during the Second World War to construct an aircraft carrier out of pykrete, a mixture of wood pulp and ice
+fine  Project Habakkuk | supported | A prototype was built on Patricia Lake in Canada, but the project was shelved as costs rose. | the creation of a prototype on Patricia Lake... project was shelved due to rising costs
+CLEAR Project Habakkuk | Britain planned a giant warship made of ice. / They tested one on a lake. / The giant was never built.
+fine  Antonov A-40 | supported | Soviet Engineers Gave a Tank Wings | Antonov added a detachable cradle to a T-60 light tank bearing large wood and fabric biplane wings
+fine  Antonov A-40 | supported | Soviet engineers gave a tank wings. | Antonov added a detachable cradle to a T-60 light tank bearing large wood and fabric biplane wings
+fine  Antonov A-40 | supported | A bomber pulled it into the sky. | intended to be towed by a Petlyakov Pe-8 or a Tupolev TB-3... The tank was lightened for air use... the TB-3 bomber had to ditch the glider
+fine  Antonov A-40 | supported | It flew only once. | the TB-3 bomber had to ditch the glider during its only flight, on September 2, 1942
+fine  Antonov A-40 | supported | The Antonov A-40 was a Soviet light tank with glider wings. | Antonov added a detachable cradle to a T-60 light tank bearing large wood and fabric biplane wings
+fine  Antonov A-40 | supported | On its only flight, on 2 September 1942, the bomber that towed it had to let it go because of the drag. | the TB-3 bomber had to ditch the glider during its only flight, on September 2, 1942... due to the T-60's extreme drag
+fine  Antonov A-40 | supported | The tank reportedly glided down and drove home. | the tank reportedly glided smoothly... The T-60 landed in a field near the airport, and after dropping the glider wings and tail, the driver returned it to its base
+CLEAR Antonov A-40 | Soviet engineers gave a tank wings. / A bomber pulled it into the sky. / It flew only once.
+STORIES: 58 statements, 6 doubts
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
