@@ -59,7 +59,7 @@ for k, p in cfg['refs'].items():
     R[k].save(f'ref_{k}.png'); say('ref', k)
 for s in cfg['shots']:
     for alt in range(4):
-        im = draw(s['name'], tuple(s.get('size', (1280, 704))), [R[k] for k in s['refs']] + ([Image.open(f"still_{s['after']}_{alt}.png")] if s.get('after') else []) + ([Image.open(sorted(glob.glob('/kaggle/input/**/' + s['like'], recursive=True))[0]).convert('RGB')] if s.get('like') else []) or None, s['seed'] + 100 * alt); im.save(f"still_{s['name']}_{alt}.png"); say('still', s['name'], alt)
+        im = draw(s['name'], tuple(s.get('size', (1280, 704))), [R[k] for k in ([] if s.get('after') else s['refs'])] + ([Image.open(f"still_{s['after']}_{alt}.png")] if s.get('after') else []) + ([Image.open(sorted(glob.glob('/kaggle/input/**/' + s['like'], recursive=True))[0]).convert('RGB')] if s.get('like') else []) or None, s['seed'] + 100 * alt); im.save(f"still_{s['name']}_{alt}.png"); say('still', s['name'], alt)
 '''
 json.dump(CFG, open('/tmp/cfg.json', 'w')); open('/tmp/still.py', 'w').write(STILL)
 r = sp.Popen([sys.executable, '-u', '/tmp/still.py'], stdout=sp.PIPE, stderr=sp.STDOUT, text=True)

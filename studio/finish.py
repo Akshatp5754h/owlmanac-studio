@@ -73,8 +73,77 @@ def air(src, dst, seconds, level=-29.0):
     with wave.open(str(dst), "wb") as w: w.setnchannels(1); w.setsampwidth(2); w.setframerate(16000); w.writeframes((out * 32767).astype(np.int16).tobytes())
     return str(dst)
 
+def thicken(src, dst, ok=0.15):
+    """Adds drifting mist where the link's own smoke does not hide everything: people who are still half seen there melt or fade like ghosts (run #9).
+    The mist is made of the picture's own light and colour, so it matches snow, dust, steam or darkness."""
+    import cv2, shutil
+    from .pick import hidden
+    h, k = hidden(src)
+    if h <= ok: shutil.copy(src, dst); return h
+    c = cv2.VideoCapture(str(src)); fps = c.get(cv2.CAP_PROP_FPS); F = []
+    while True:
+        g, x = c.read()
+        if not g: break
+        F.append(x)
+    H, W = F[0].shape[:2]; rng = np.random.default_rng(7); wide = 6 + 13 * h
+    def cloud(n): return cv2.resize(cv2.GaussianBlur(rng.normal(size=(n * 2, n * 4)).astype(np.float32), (0, 0), 1.2), (W * 3, H + H // 2), interpolation=cv2.INTER_CUBIC)
+    tex = cloud(5) + 0.5 * cloud(11); tex = (tex - tex.mean()) / tex.std()
+    wr = subprocess.Popen([FF, "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}", "-r", str(fps), "-i", "-", "-c:v", "libx264", "-crf", "10", "-pix_fmt", "yuv420p", str(dst)], stdin=subprocess.PIPE)
+    small = [cv2.GaussianBlur(cv2.resize(x, (W // 8, H // 8), interpolation=cv2.INTER_AREA), (0, 0), W / 40).astype(np.float32) for x in F]
+    for i, x in enumerate(F):
+        u = max(0.0, 1 - abs(i - k) / wide)
+        if u > 0:
+            lo, hi = max(0, i - 3), min(len(F), i + 4); m = cv2.resize(np.mean(small[lo:hi], 0), (W, H), interpolation=cv2.INTER_CUBIC); dx = int(W * 0.9 + (i - k) * W * 0.03); dy = int(H * 0.2 + (i - k) * H * 0.004)
+            t = tex[dy:dy + H, dx:dx + W]; a = np.clip(1.8 * u * u * (3 - 2 * u) + 0.22 * t * (1 - u) * 2 - 0.1 * (1 - u), 0, 1)[..., None]      # comes in clouds, not as an even fade
+            x = np.clip(x * (1 - a) + m * (1 + 0.11 * t[..., None]) * a + rng.normal(size=(H, W, 1)) * 1.5 * a, 0, 255).astype(np.uint8)
+        wr.stdin.write(x.tobytes())
+    wr.stdin.close(); wr.wait(); log("mist added to the link", round(h, 2), "->", round(hidden(dst)[0], 2)); return h
+
+def shells(dst, seconds, at=0.6):
+    """Distant shell fire as sound: low thumps with a rolling rumble (synthetic)."""
+    import wave
+    R = 48000; n = int(R * seconds); t = np.arange(n) / R; rng = np.random.default_rng(4)
+    def band(x, lo, hi):
+        X = np.fft.rfft(x); q = np.fft.rfftfreq(n, 1 / R); X[(q < lo) | (q > hi)] = 0; x = np.fft.irfft(X, n); return x / np.abs(x).max()
+    def shell(s, far):
+        u = np.maximum(t - s, 0); return (band(rng.normal(size=n), 28, 160 - 60 * far) * np.exp(-u / (0.22 + 0.1 * far)) * np.minimum(u / 0.012, 1) + 0.45 * band(rng.normal(size=n), 30, 420 - 200 * far) * np.exp(-u / 1.1) * np.minimum(u / 0.12, 1)) * (1 - 0.6 * far)
+    x = 0.8 * shell(at, 0) + shell(at + 1.3, 0.8) + shell(at + 2.1, 1) + 0.05 * band(rng.normal(size=n), 40, 300) * np.minimum(t / 0.8, 1); x *= 0.75 / np.abs(x).max()
+    with wave.open(str(dst), "wb") as w: w.setnchannels(1); w.setsampwidth(2); w.setframerate(R); w.writeframes((x * 32767).astype(np.int16).tobytes())
+    return str(dst)
+
+def flash(video):
+    """The moment the picture suddenly brightens (a burst), in seconds."""
+    import cv2
+    c = cv2.VideoCapture(str(video)); m = []; fps = c.get(cv2.CAP_PROP_FPS) or 16
+    while True:
+        g, x = c.read()
+        if not g: break
+        m.append(float(cv2.resize(x, (45, 80)).mean()))
+    d = np.diff(m[:len(m) // 2]); return round((int(np.argmax(d)) + 1) / fps, 2) if len(d) and d.max() > 3 else 0.6
+
+def edit_linked(cfg, chosen, work, length):
+    """Owl, first scene, the same place later (joined by something natural that covers the picture), owl. The owl never comes between the scenes."""
+    from .pick import spoken
+    work = pathlib.Path(work); S = {s["name"]: s for s in cfg["shots"]}; f = {n: pathlib.Path(chosen[n][0]) for n in S}; end = {n: spoken(f[n]) for n in ("s1", "s3")}
+    secs = {n: S[n]["frames"] / 24 for n in S}; secs["s4"] = 3.55; mist = work / "s4_mist.mp4"; thicken(f["s4"], mist); b = {"s4": work / "s4_24.mp4"}; to24(mist, b["s4"]); show = {n: S[n]["show"] for n in S}
+    show["s5"] = round(length - show["s1"] - show["s2"] - show["s4"], 3); start = {"s1": 0.0, "s4": 0.0, **{n: round(secs[n] - show[n], 3) for n in ("s2", "s5")}}      # s2 must end on its last frame, the link starts there
+    for n in ("s1", "s2", "s4", "s5"):
+        up = work / f"{n}_up.mp4"
+        if not (up.exists() and up.stat().st_size > 10000 and not os.environ.get("REUPSCALE")): log("upscale", n, upscale(b.get(n, f[n]), up, *out_size(cfg), need=round((start[n] + show[n] + 0.8) * 24)), "frames")
+    none = work / "none.wav"; silence(none, 4); t2 = show["s1"]; t4 = t2 + show["s2"]; t5 = t4 + show["s4"]; a1 = round(min(end["s1"][1] + 0.12, 3.3), 2)
+    war = shells(work / "fx.wav", 4.5, flash(f["s4"])) if S["s4"].get("fx") == "shells" else str(none)
+    c = lambda n, audio, **k: dict({"file": str(work / f"{n}_up.mp4"), "audio": str(audio), "in": start[n], "out": round(start[n] + show[n], 3), "gain": 0, "owl": bool(S[n].get("host")), "shot": n}, **k)
+    clips = [c("s1", f["s1"], aout=a1), c("s2", f["s2"], join="into", gain=round(max(-20, min(22, -32 - loudness(f["s2"]))), 1)), c("s4", war, join="same", gain=-7 if S["s4"].get("fx") else 0), c("s5", none, join="back", shot="-")]
+    v3 = max(a1 - end["s3"][0], 0); voice = [{"file": str(f["s3"]), "at": round(v3, 2), "out": round(end["s3"][1] + 0.12, 2), "shot": "s3"}, {"file": str(f["s5"]), "at": round(t5 - start["s5"], 2), "out": round(secs["s5"], 2), "shot": "s5"}]
+    plan = {"clips": clips, "bed": air(str(f["s2"]), work / "air.wav", length), "bed_db": 0, "voice": voice, "xfade": 0.7, "length": length, "grade": "eq=contrast=1.04:saturation=1.04,vignette=PI/6,noise=alls=4:allf=t"}
+    save_json(work / "cut.json", plan); film = work / "film.mp4"
+    r = subprocess.run([sys.executable, str(ROOT / "actors" / "cut.py"), str(work / "cut.json"), str(film)], capture_output=True, text=True); log("cut", (r.stdout + r.stderr).strip()[-300:])
+    if r.returncode: raise RuntimeError("cut failed")
+    return film
+
 def edit(cfg, chosen, work, length):
     """Builds the cut plan from the chosen takes and renders the film (actors/cut.py). Returns the film path."""
+    if any(s.get("from_take") for s in cfg["shots"]): return edit_linked(cfg, chosen, work, length)
     work = pathlib.Path(work); clips = []; bed = None; t = 0; voice = []; told = cfg["shots"][0].get("host")
     for s in cfg["shots"]:
         f, _ = chosen[s["name"]]; base = f

@@ -362,6 +362,8 @@ def plan_video(ch, history, rounds=4, want=5, minutes=40):
             if plan: log("best of", len(found), "stories:", idea["points"], plan["title"]); return plan, found[idea["event"]]
     return None, "no idea passed the niche guard, research, fact check and review"
 
+# (seconds filmed, seconds on screen, kind) of the five shots of a linked film: owl, scene, owl's voice only, the same place later, owl
+LINKED = [(3.2, 2.0, "speech"), (2.7, 2.4, "quiet"), (2.6, 0, "speech"), (3.55, 3.55, "action"), (2.3, 2.05, "speech")]
 MOVE = 3.3       # seconds of the calm move inside the story: 53 Wan frames, all of them used so it arrives exactly on the next picture (film.calm)
 
 def _clean(x):
@@ -386,6 +388,13 @@ def _shape(p, length):
     show = seconds on screen; seconds = seconds filmed. The owl is filmed longer than it is shown: its voice runs on over the story picture."""
     sh = p.get("shots") or []; h = p["host"]["id"]
     if len(sh) != 5: return
+    if p.get("link"):                                            # two scenes in one place: something natural covers the picture and clears on a later moment
+        for s, (sec, show, kind) in zip(sh, LINKED): s["seconds"], s["show"], s["kind"] = sec, show, kind
+        for i, s in enumerate(sh):
+            s["name"] = f"s{i + 1}"
+            if i % 2 == 0: s["characters"] = [h]
+            else: s["line"] = ""
+        sh[3]["from_take"] = "s2"; p["connected"] = True; return
     joined = p["connected"] = p.get("connected") is not False
     if joined: story = round(length - 4.4 - MOVE, 2); show = [2.2, MOVE, 0, story, 2.2]          # owl, one unbroken story shot (filmed in two parts), owl
     else: story = round((length - 5.6) / 2, 2); show = [1.9, story, 1.6, story, 2.1]             # owl bridges two separate scenes

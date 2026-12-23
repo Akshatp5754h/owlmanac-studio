@@ -43,6 +43,22 @@ def _still_scores(folder, shot, chars, want=None):
 def best_still(folder, shot, chars, want=None):
     sc = _still_scores(folder, shot, chars, want); b = max(sc, key=sc.get); log("still", shot, b, round(sc[b], 2)); return b
 
+def best_pair(folder, a, b, chars_a, chars_b, want_a=None, want_b=None):
+    """Linked scenes: picture k of b was drawn from picture k of a, so they must be chosen together."""
+    A, B = _still_scores(folder, a, chars_a, want_a), _still_scores(folder, b, chars_b, want_b); k = lambda n: n.rsplit("_", 1)[1]
+    best = max(((x, y) for x in A for y in B if k(x) == k(y)), key=lambda q: A[q[0]] + B[q[1]]); log("stills (linked)", best); return {a: best[0], b: best[1]}
+
+def hidden(video):
+    """How much of the picture's fine detail is still seen when the smoke (or snow, steam, darkness) covers it best, and at which frame.
+    Judged by eye on run #9: clean takes 0.13, melting or ghostly people 0.30 and 0.50."""
+    c = cv2.VideoCapture(str(video)); e = []
+    while True:
+        ok, x = c.read()
+        if not ok: break
+        x = cv2.cvtColor(cv2.resize(x, (232, 416), interpolation=cv2.INTER_AREA), cv2.COLOR_BGR2GRAY).astype(np.float32); e.append((x - cv2.GaussianBlur(x, (0, 0), 3)).std())
+    if len(e) < 20: return 1.0, 0
+    k = int(np.argmin(e[4:-8])) + 4; return float(e[k] / (min(e[0], e[-1]) or 1)), k
+
 def start_crop(picture, z=0.76):
     """Where the calm story shot starts inside its end picture: (left, top, size) as shares. Keeps the faces in view, in the upper third; without faces the middle."""
     im = cv2.imread(str(picture)); h, w = im.shape[:2]; fc.DET.setInputSize((w, h)); _, F = fc.DET.detect(im); x, y = 0.5 - z / 2, 0.45 - z / 2
@@ -71,6 +87,11 @@ def heard(video, upto=None):
     if len(a) < 1600: return ""
     segs, _ = whisper().transcribe(a, vad_filter=False)
     return " ".join(s.text for s in segs if s.no_speech_prob < 0.6).strip()
+
+def spoken(video):
+    """(first, last) moment of speech in a take, in seconds."""
+    segs, _ = whisper().transcribe(audio16k(video), word_timestamps=True, vad_filter=False); w = [x for s in segs for x in s.words or []]
+    return (float(w[0].start), float(w[-1].end)) if w else (0.0, 2.0)
 
 def _words(t): return re.sub(r"[^a-z' ]", " ", t.lower()).split()
 
@@ -119,6 +140,8 @@ def score_take(video, shot):
     if shot.get("target"):
         a = arrives(video, shot["target"])
         if a < 0.85: return -1, {"p10": round(a, 2), "verdict": "MISSES THE NEXT PICTURE"}, ""
+    if shot.get("from_take"):                                   # the link: people may change behind the cover, so only the cover counts. Up to 0.55 finish.thicken can help
+        h, k = hidden(video); return (-1 if h > 0.55 else 1 - h), {"p10": round(1 - h, 2), "verdict": f"COVERED, {h:.2f} still seen at frame {k}"}, ""
     if shot.get("host"):
         c = look_steady(video); r = {"p10": round(c, 2), "verdict": "HOST OK" if c >= 0.5 else "HOST SCENE CHANGES"}
         if c < 0.5: return -1, r, ""
