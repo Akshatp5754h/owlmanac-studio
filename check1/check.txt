@@ -1,0 +1,71 @@
+story check 1
+fine  HNLMS Abraham Crijnssen (1936) | supported | A Warship Hid From the Enemy as an Island | she was heavily camouflaged with jungle foliage, giving the impression of a small island
+fine  HNLMS Abraham Crijnssen (1936) | supported | This warship pretended to be an island. | giving the impression of a small island
+fine  HNLMS Abraham Crijnssen (1936) | supported | Its crew covered it in trees. | Personnel cut down trees and branches from nearby islands, and arranged the cuttings to form a jungle canopy
+fine  HNLMS Abraham Crijnssen (1936) | supported | It escaped to Australia. | Ordered to retreat to Australia... she headed for Fremantle, Western Australia, where she arrived on 20 March 1942
+fine  HNLMS Abraham Crijnssen (1936) | supported | In 1942 the Dutch minesweeper Abraham Crijnssen was covered with trees and branches so that Japanese aircraft would take it for a small island. | To escape detection by Japanese aircraft... she was heavily camouflaged with jungle foliage
+fine  HNLMS Abraham Crijnssen (1936) | supported | It reached Fremantle, the last ship to escape from Java. | she headed for Fremantle... Abraham Crijnssen was the last vessel to successfully escape Java
+CLEAR HNLMS Abraham Crijnssen (1936) | This warship pretended to be an island. / Its crew covered it in trees. / It escaped to Australia.
+fine  Mechanical Turk | supported | The Machine That Beat Napoleon at Chess | The sources state the Turk 'won most games, including those against statesmen such as Napoleon Bonaparte'.
+fine  Mechanical Turk | supported | This machine beat Napoleon at chess. | The sources state the Turk 'won most games, including those against statesmen such as Napoleon Bonaparte'.
+fine  Mechanical Turk | supported | Its doors were opened to show gears. | The sources state 'When opened on the left, the front doors of the cabinet exposed gears and cogs resembling clockwork'.
+fine  Mechanical Turk | supported | A man was hiding inside. | The sources state 'whose pieces were in reality moved via levers and magnets by a chess master hidden in its lower cavity'.
+fine  Mechanical Turk | supported | The Mechanical Turk, built in 1770, seemed to play chess by itself and beat Napoleon Bonaparte. | The sources state it 'appeared to be able to play a strong game of chess autonomously', was 'completed in early 1770', and 'won most games, including those against statesmen such as Napoleon Bonaparte
+fine  Mechanical Turk | supported | A chess master was hidden inside the cabinet. | The sources state 'whose pieces were in reality moved via levers and magnets by a chess master hidden in its lower cavity'.
+fine  Mechanical Turk | supported | It was shown for 84 years. | The sources state 'The machine was toured and exhibited for 84 years as an automaton'.
+CLEAR Mechanical Turk | This machine beat Napoleon at chess. / Its doors were opened to show gears. / A man was hiding inside.
+DOUBT Nottingham cheese riot | contradicted | An Angry Crowd Rolled Cheese at the Mayor | The mayor... was knocked over by a rolling cheese wheel.
+fine  Nottingham cheese riot | supported | Angry crowds rolled stolen cheese down the streets. | hundreds of cheese wheels were thrown and rolled down the streets
+fine  Nottingham cheese riot | supported | One wheel knocked over the mayor. | The mayor... was knocked over by a rolling cheese wheel.
+fine  Nottingham cheese riot | supported | The army had to come. | Government troops were deployed... British Army's 1st Light Dragoons... were deployed
+fine  Nottingham cheese riot | supported | In October 1766, at Nottingham's Goose Fair, a crowd angry about high prices looted hundreds of cheese wheels and rolled them through the streets. | started on 2 October 1766... Great Cheese Riot... abnormally large quantity of cheese for sale at inflated prices... looted a large quantity of cheese
+fine  Nottingham cheese riot | supported | The mayor was knocked over by one, and troops were called. | The mayor... was knocked over by a rolling cheese wheel... Government troops were deployed
+fine  Nottingham cheese riot | supported | One man was killed. | One man was killed
+CLEAR Nottingham cheese riot | Angry crowds rolled stolen cheese down the streets. / One wheel knocked over the mayor. / The army had to come.
+fine  Lascaux | harmless | A Dog Led a Boy to an Ice Age Cave | nothing
+fine  Lascaux | supported | A boy's dog found a hidden cave. | his dog, Robot, investigated a hole left by an uprooted tree
+fine  Lascaux | supported | Its walls were covered with animals. | cave walls were covered with depictions of animals
+fine  Lascaux | supported | Ice Age people painted them. | Upper Paleolithic
+fine  Lascaux | supported | On 12 September 1940 eighteen-year-old Marcel Ravidat found the entrance to the Lascaux cave after his dog, Robot, explored a hole. | On 12 September 1940, the entrance to the Lascaux Cave was discovered on the La Rochefoucauld-Montbel lands by 18-year-old Marcel Ravidat when his dog, Robot, investigated a hole left by an uprooted
+fine  Lascaux | supported | The paintings are estimated to be 17,000 to 22,000 years old. | age of the paintings is now usually estimated at 17,000 to 22,000
+CLEAR Lascaux | A boy's dog found a hidden cave. / Its walls were covered with animals. / Ice Age people painted them.
+fine  SS Baychimo | harmless | The Ghost Ship That Sailed the Arctic for Decades | nothing
+fine  SS Baychimo | supported | An empty ship drifted through the Arctic. | Baychimo was abandoned... The crew briefly abandoned the ship... Baychimo was then abandoned.
+fine  SS Baychimo | supported | Her crew had left her behind. | the Hudson's Bay Company sent aircraft to retrieve 22 of the crew... The 15 men proceeded to track the ship down... Baychimo was then abandoned.
+fine  SS Baychimo | supported | She was seen for decades. | over the next several decades, numerous sightings were made of the ship... She was spotted numerous times over the following years.
+fine  SS Baychimo | supported | The cargo steamer Baychimo was abandoned in Arctic pack ice in 1931, but she did not sink. | Baychimo became trapped in pack ice... On October 15... Baychimo was then abandoned. Baychimo did not sink.
+fine  SS Baychimo | supported | People saw her drifting, and even boarded her, for decades. | numerous sightings were made of the ship. People managed to board her several times... over the next several decades.
+fine  SS Baychimo | supported | The last sighting was in 1969. | The last recorded sighting of Baychimo was by a group of Inuit in 1969.
+CLEAR SS Baychimo | An empty ship drifted through the Arctic. / Her crew had left her behind. / She was seen for decades.
+fine  Henry Box Brown | supported | He Mailed Himself to Freedom in a Crate | Henry 'Box' Brown ... escaped ... by arranging to have himself mailed in a wooden crate in 1849
+fine  Henry Box Brown | supported | An enslaved man mailed himself to freedom. | Henry 'Box' Brown ... was an enslaved man ... escaped ... by arranging to have himself mailed
+fine  Henry Box Brown | supported | He spent a day in a crate. | Over the next 27 hours, Brown's box was transported
+fine  Henry Box Brown | supported | Then he climbed out singing. | When Brown was released ... He sang a song modeled after Psalm 40
+fine  Henry Box Brown | supported | In 1849 Henry Brown, enslaved in Virginia, had himself shipped in a wooden crate to abolitionists in Philadelphia. | Henry 'Box' Brown (c. 1815 – June 15, 1897) was an enslaved man from Virginia who escaped ... by arranging to have himself mailed in a wooden crate in 1849 to abolitionists in Philadelphia
+fine  Henry Box Brown | supported | The journey took about 27 hours. | Over the next 27 hours, Brown's box was transported
+fine  Henry Box Brown | supported | When the box was opened he greeted the men and sang a psalm. | When Brown was released, one of the men remembered his first words as: 'How do you do, gentlemen?' He sang a song modeled after Psalm 40
+CLEAR Henry Box Brown | An enslaved man mailed himself to freedom. / He spent a day in a crate. / Then he climbed out singing.
+DOUBT Ghost Army | invented | America Fought Hitler With Rubber Tanks | nothing
+DOUBT Ghost Army | invented | America fought Hitler with rubber tanks. | nothing
+fine  Ghost Army | supported | Artists filled them with air. | Many of the men in this unit were artists... equipped with inflatable tanks... that the men would inflate
+fine  Ghost Army | supported | They faked a whole army. | mislead them as to the size and location of Allied forces... simulating a larger force
+fine  Ghost Army | supported | The 23rd Headquarters Special Troops, the Ghost Army, was a US unit with many artists. | officially known as the 23rd Headquarters Special Troops... Many were recruited from art schools
+fine  Ghost Army | supported | From 1944 it used inflatable tanks, sound trucks and fake radio traffic in more than 20 deceptions. | Activated on 20 January 1944... carried out more than 20 deception campaigns... inflatable tanks, sound trucks, fake radio transmissions
+CLEAR Ghost Army | America fought Hitler with rubber tanks. / Artists filled them with air. / They faked a whole army.
+fine  Bat bomb | supported | America Built a Bomb Full of Bats | Bat bombs were an experimental World War II weapon developed by the United States. The bomb consisted of a bomb-shaped casing with over a thousand compartments, each containing a hibernating Mexican自由
+fine  Bat bomb | supported | America built a bomb filled with bats. | Bat bombs were an experimental World War II weapon developed by the United States. The bomb consisted of a bomb-shaped casing with over a thousand compartments, each containing a hibernating Mexican自由
+fine  Bat bomb | supported | They set an American airfield on fire. | In one incident, the Carlsbad Army Airfield Auxiliary Air Base... was set on fire on 15 May 1943, when armed bats were accidentally released.
+fine  Bat bomb | supported | The plan was cancelled. | the program was canceled by Fleet Admiral Ernest J. King... More tests were scheduled for mid-1944, but the program was canceled... when he heard that it would likely not be combat ready until mid-194
+fine  Bat bomb | supported | In the Second World War the United States tested bombs that would release bats carrying small fire devices. | Bat bombs were an experimental World War II weapon developed by the United States... containing a hibernating Mexican free-tailed bat with a small, timed incendiary bomb attached.
+fine  Bat bomb | supported | In May 1943 escaped bats set the Carlsbad auxiliary airfield on fire. | In one incident, the Carlsbad Army Airfield Auxiliary Air Base... was set on fire on 15 May 1943, when armed bats were accidentally released.
+fine  Bat bomb | supported | The project was cancelled in 1944. | More tests were scheduled for mid-1944, but the program was canceled by Fleet Admiral Ernest J. King... It is thought that development of the bat bomb was moving too slowly, and was overtaken in the r
+CLEAR Bat bomb | America built a bomb filled with bats. / They set an American airfield on fire. / The plan was cancelled.
+fine  Tunguska event | harmless | The Morning the Sky Exploded Over Siberia | nothing
+fine  Tunguska event | harmless | One morning, the sky exploded over Siberia. | nothing
+fine  Tunguska event | supported | Millions of trees fell flat. | devastated nearly 2,150 km2 of forest... flattening several million trees
+fine  Tunguska event | supported | It came from space. | scientific consensus thus attributes this event to a meteor air burst... celestial body
+fine  Tunguska event | supported | On 30 June 1908 a huge explosion flattened about 2,150 square kilometres of forest near the Tunguska River in Siberia. | 30 June 1908... flattened several million trees over an area of more than 2,150 km2... near the Podkamennaya Tunguska River
+fine  Tunguska event | supported | The scientific consensus is that an object from space burst in the air above it. | scientific consensus thus attributes this event to a meteor air burst... exploded between 5–10 km in altitude
+UNCLEAR Tunguska event | One morning, the sky exploded over Siberia. / Millions of trees fell flat. / It came from space.
+STORIES: 59 statements, 3 doubts
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
