@@ -126,14 +126,8 @@ if INFO:
     if not jobs.empty(): worker(0)
 for x in SRV.values(): x.terminate()
 """)
-cells.append("""# ---- 10-second preview cut ----
-clips = [sorted(glob.glob(f"raw/{s['name']}_t1*.mp4"))[-1] for s in CFG['shots'] if glob.glob(f"raw/{s['name']}_t1*.mp4")]; print(clips)
-if clips:
-    a = []; f = ''
-    for i, c in enumerate(clips): a += ['-i', c]; f += f'[{i}:v]settb=AVTB,fps=24[v{i}];[{i}:a]aresample=48000,afade=in:d=0.04[a{i}];'
-    f += ''.join(f'[v{i}][a{i}]' for i in range(len(clips))) + f'concat=n={len(clips)}:v=1:a=1[v][a]'
-    r = sp.run(['ffmpeg', '-v', 'error', '-y'] + a + ['-filter_complex', f, '-map', '[v]', '-map', '[a]', '-t', '10', '-c:v', 'libx264', '-crf', '14', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '256k', 'preview_10s.mp4'], capture_output=True, text=True); print(r.stderr[-800:])
-json.dump(times, open('times.json', 'w'), indent=1); print(json.dumps(times, indent=1))
+# No preview film here: it pasted the raw takes with hard cuts and was mistaken for the real edit (user, 2026-12-23).
+cells.append("""json.dump(times, open('times.json', 'w'), indent=1); print(json.dumps(times, indent=1))
 """)
 for i, c in enumerate(cells): compile(c, f"cell{i}", "exec")
 print("ok", sum(s["frames"] for s in CFG["shots"]) / 24, "seconds")
