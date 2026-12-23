@@ -1,0 +1,60 @@
+story check 1
+fine  Vincenzo Peruggia | supported | A Worker Walked Out With the Mona Lisa | Peruggia entered wearing a white smock and left through a service door.
+fine  Vincenzo Peruggia | supported | A worker walked out with the Mona Lisa. | Peruggia entered wearing a white smock... Peruggia successfully left the museum.
+fine  Vincenzo Peruggia | supported | Nobody noticed until the next day. | The theft was not discovered until the following day.
+fine  Vincenzo Peruggia | supported | It was gone two years. | Perpetrated on 21 August 1911... arrested on 12 December 1913. Duration is approx 2 years and 4 months.
+fine  Vincenzo Peruggia | supported | On 21 August 1911 Vincenzo Peruggia took the Mona Lisa from the Louvre dressed as a museum worker. | entered the Louvre on Monday, 21 August 1911... wearing one of the white smocks that museum employees customarily wore.
+fine  Vincenzo Peruggia | supported | The theft was discovered the next day, and the painting was missing for more than two years. | The theft was not discovered until the following day... arrested on 12 December 1913 (approx 2 years 4 months after Aug 1911).
+CLEAR Vincenzo Peruggia | A worker walked out with the Mona Lisa. / Nobody noticed until the next day. / It was gone two years.
+fine  Florence Nightingale | supported | Florence Nightingale Kept an Owl in Her Pocket | Nightingale often carried the owl in her pocket
+fine  Florence Nightingale | supported | Florence Nightingale carried an owl in her pocket. | Nightingale often carried the owl in her pocket
+fine  Florence Nightingale | supported | She had saved it in Athens. | While in Athens, Greece, Nightingale rescued a juvenile little owl
+fine  Florence Nightingale | supported | She named the owl Athena. | she named the owl Athena
+fine  Florence Nightingale | supported | In Athens, Florence Nightingale rescued a young little owl from children who were tormenting it. | While in Athens, Greece, Nightingale rescued a juvenile little owl from a group of children who were tormenting it
+fine  Florence Nightingale | supported | She named it Athena and often carried it in her pocket. | she named the owl Athena. Nightingale often carried the owl in her pocket
+CLEAR Florence Nightingale | Florence Nightingale carried an owl in her pocket. / She had saved it in Athens. / She named the owl Athena.
+fine  Victor Lustig | supported | A Con Man Sold the Eiffel Tower | Victor Lustig... is infamous for being 'the man who sold the Eiffel Tower twice'
+fine  Victor Lustig | supported | A con man sold the Eiffel Tower. | Victor Lustig... is infamous for being 'the man who sold the Eiffel Tower twice'
+fine  Victor Lustig | supported | The buyer was too ashamed to tell. | Lustig suspected that when Poisson found out he had been conned, he would be too ashamed and embarrassed to inform the French police... His suspicions soon proved to be correct
+fine  Victor Lustig | supported | So he tried it again. | thus he decided to return to Paris later that year to pull off the scheme once more
+fine  Victor Lustig | supported | In 1925 Victor Lustig posed as a French official and sold the Eiffel Tower for scrap to a dealer named André Poisson, who was too embarrassed to go to the police. | In 1925, Lustig traveled back to France... identified himself to them as the Deputy Director-General of the Ministère de Postes et Télégraphes... found his mark in André Poisson... agreed to pay a la
+fine  Victor Lustig | supported | Lustig came back to try the trick once more. | thus he decided to return to Paris later that year to pull off the scheme once more
+UNCLEAR Victor Lustig | A con man sold the Eiffel Tower. / The buyer was too ashamed to tell. / So he tried it again.
+fine  Operation Mincemeat | supported | A Dead Man Helped Fool Hitler | Operation Mincemeat was a successful British deception operation... Forensic examination showed they had been read and Ultra decrypts of German messages showed that the Germans fell for the ruse.
+fine  Operation Mincemeat | supported | A dead man fooled Hitler. | Forensic examination showed they had been read and Ultra decrypts of German messages showed that the Germans fell for the ruse. Hitler was still convinced that an attack on the Balkans was imminent.
+DOUBT Operation Mincemeat | invented | His briefcase held fake war plans. | Two members of British intelligence... placed personal items on him identifying him as the fictitious Captain... William Martin. Correspondence between two British generals that suggested that the All
+fine  Operation Mincemeat | supported | The Germans believed it all. | Forensic examination showed they had been read and Ultra decrypts of German messages showed that the Germans fell for the ruse. German reinforcements were shifted to Greece and Sardinia.
+DOUBT Operation Mincemeat | invented | In 1943 British intelligence dressed a dead man as an officer, chained a briefcase with false plans to him and let him drift ashore in Spain. | Two members of British intelligence obtained the body of Glyndwr Michael... dressed him as an officer of the Royal Marines and placed personal items on him... placed documents on the corpse, and then
+fine  Operation Mincemeat | supported | German command was deceived about the coming invasion of Sicily. | Forensic examination showed they had been read and Ultra decrypts of German messages showed that the Germans fell for the ruse. German reinforcements were shifted to Greece and Sardinia before and
+CLEAR Operation Mincemeat | A dead man fooled Hitler. / His briefcase held fake war plans. / The Germans believed it all.
+DOUBT Antikythera mechanism | invented | Divers Found a 2,000 Year Old Computer | nothing
+fine  Antikythera mechanism | supported | Divers found a computer in an ancient ship. | The artefact was among wreckage retrieved from a shipwreck... It is the oldest known example of an analogue computer.
+fine  Antikythera mechanism | supported | It was two thousand years old. | built in the 2nd century BC
+fine  Antikythera mechanism | supported | It could predict eclipses. | It could be used to predict astronomical positions and eclipses decades in advance.
+fine  Antikythera mechanism | supported | Sponge divers found an ancient wreck off the Greek island of Antikythera. | Captain Dimitrios Kontos... and a crew of sponge divers from Symi island discovered the Antikythera wreck... off the coast of the Greek island Antikythera
+fine  Antikythera mechanism | supported | In 1901 the Antikythera mechanism was brought up: a hand-powered device with bronze gears that could predict eclipses, the oldest known analogue computer. | The mechanism was retrieved from the wreckage in 1901... It could be used to predict astronomical positions and eclipses... It is the oldest known example of an analogue computer.
+CLEAR Antikythera mechanism | Divers found a computer in an ancient ship. / It was two thousand years old. / It could predict eclipses.
+fine  Julius Caesar | supported | Pirates Once Kidnapped Julius Caesar | While travelling, he was intercepted and ransomed by pirates
+fine  Julius Caesar | supported | Pirates once kidnapped Julius Caesar. | While travelling, he was intercepted and ransomed by pirates
+fine  Julius Caesar | supported | He paid them and walked free. | he was freed after paying a ransom of fifty talents
+fine  Julius Caesar | supported | Then he hunted them down. | responded by returning with a fleet to capture and execute the pirates
+fine  Julius Caesar | supported | Ancient writers tell that pirates captured the young Julius Caesar at sea and freed him for a ransom of fifty talents. | According to Plutarch and Suetonius, he was freed after paying a ransom of fifty talents
+fine  Julius Caesar | supported | He came back with a fleet and captured them. | responded by returning with a fleet to capture and execute the pirates
+fine  Julius Caesar | supported | Parts of the story were embellished later. | a story that was later much embellished
+CLEAR Julius Caesar | Pirates once kidnapped Julius Caesar. / He paid them and walked free. / Then he hunted them down.
+fine  Hachikō | supported | The Dog Who Waited Almost Ten Years | waited for almost ten years
+fine  Hachikō | supported | His master died, but this dog kept waiting. | Ueno died... Hachikō returned to Shibuya Station almost every day
+fine  Hachikō | supported | Day after day, he met the trains. | met Ueno at Shibuya Station every day after his commute home
+fine  Hachikō | supported | He waited almost ten years. | waited for almost ten years
+fine  Hachikō | supported | Hachikō, an Akita, met his owner Professor Ueno at Shibuya Station every day. | Hachikō (mid-November 1923 – March 8, 1935) was an Akita dog... Hachikō met Ueno at Shibuya Station every day
+fine  Hachikō | supported | After Ueno died in May 1925 the dog kept coming back almost every day until his own death in March 1935. | Ueno died... May 21, 1925... Hachikō returned to Shibuya Station almost every day... until his death on March 8, 1935
+CLEAR Hachikō | His master died, but this dog kept waiting. / Day after day, he met the trains. / He waited almost ten years.
+fine  1925 serum run to Nome | supported | Sled Dogs Raced to Save a Town | The 1925 serum run to Nome... was a transport of diphtheria antitoxin by dog sled relay... saving the small town of Nome
+fine  1925 serum run to Nome | supported | Sled dogs raced to save a sick town. | The 1925 serum run to Nome... saving the small town of Nome and the surrounding communities from a developing epidemic of diphtheria.
+fine  1925 serum run to Nome | supported | They ran through storms and deadly cold. | The inscription reads... through arctic blizzards... Togo's journey, fraught with white-out storms...
+fine  1925 serum run to Nome | supported | The medicine arrived in time. | saving the small town of Nome and the surrounding communities from a developing epidemic of diphtheria.
+fine  1925 serum run to Nome | supported | In January 1925 diphtheria threatened Nome, Alaska. | By mid-January 1925, Welch officially diagnosed the first case of diphtheria... Realizing that an epidemic was imminent...
+fine  1925 serum run to Nome | supported | Twenty drivers and about 150 sled dogs carried the antitoxin 674 miles in five and a half days, through temperatures far below zero. | ...by 20 mushers and about 150 sled dogs across 674 miles (1,085 km) in 5+1⁄2 days...
+CLEAR 1925 serum run to Nome | Sled dogs raced to save a sick town. / They ran through storms and deadly cold. / The medicine arrived in time.
+STORIES: 49 statements, 3 doubts
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
