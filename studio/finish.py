@@ -55,6 +55,24 @@ def loudness(f):
     from .pick import audio16k
     a = audio16k(f); return 20 * np.log10(np.sqrt(float((a ** 2).mean())) + 1e-6) if len(a) else -120.0
 
+def air(src, dst, seconds, level=-29.0):
+    """The background under the whole film: the sound of the story shot, evened out and brought to a level one can hear, over soft moving air.
+    LTX films a quiet scene almost silently (-57 dB in run 8), and then the film sounded broken wherever the owl did not speak."""
+    import wave
+    from .pick import audio16k
+    n = int(seconds * 16000); rng = np.random.default_rng(7); db = lambda x: 20 * np.log10(np.sqrt((x ** 2).mean()) + 1e-6)
+    def band(x, lo, hi):
+        F = np.fft.rfft(x); fr = np.fft.rfftfreq(len(x), 1 / 16000); return np.fft.irfft(F * (1 / (1 + (lo / np.maximum(fr, 1)) ** 4)) * (1 / (1 + (fr / hi) ** 4)), len(x))
+    F = np.fft.rfft(rng.standard_normal(n)); fr = np.maximum(np.fft.rfftfreq(n, 1 / 16000), 20); wind = band(np.fft.irfft(F / fr ** 0.8, n), 90, 1500)
+    slow = np.interp(np.arange(n), np.linspace(0, n, 9), rng.uniform(0.55, 1.0, 9)); wind *= slow; out = wind * 10 ** ((level - 3 - db(wind)) / 20)
+    a = audio16k(src) if src else np.zeros(0)
+    if len(a) > 8000 and db(a) > -65:
+        a = np.concatenate([a, a[::-1]]); a = band(np.tile(a, n // len(a) + 1)[:n], 90, 3500); w = 4000      # there and back again, so the loop has no seam
+        env = np.sqrt(np.convolve(a ** 2, np.ones(w) / w, "same")) + 1e-5; a = a / np.maximum(env, env.mean() * 0.3); out += a * 10 ** ((level - 3 - db(a)) / 20)
+    out = np.clip(out, -0.3, 0.3)
+    with wave.open(str(dst), "wb") as w: w.setnchannels(1); w.setsampwidth(2); w.setframerate(16000); w.writeframes((out * 32767).astype(np.int16).tobytes())
+    return str(dst)
+
 def edit(cfg, chosen, work, length):
     """Builds the cut plan from the chosen takes and renders the film (actors/cut.py). Returns the film path."""
     work = pathlib.Path(work); clips = []; bed = None; t = 0; voice = []; told = cfg["shots"][0].get("host")
@@ -79,7 +97,8 @@ def edit(cfg, chosen, work, length):
     if voice and clips[-1].get("owl"):                             # the middle line ends just before the owl is back and speaks again
         end = t - (clips[-1]["out"] - clips[-1]["in"]); first = clips[0].get("aout", clips[0]["out"])
         for v in voice: v["at"] = round(max(first + 0.1, end - v["out"] - 0.05), 2); v["out"] = round(min(v["out"], end - v["at"]), 2)
-    plan = {"clips": clips, "bed": bed, "bed_db": -13 if cfg["shots"][0].get("host") else -14, "bed_even": bool(cfg["shots"][0].get("host")), "voice": voice, "xfade": 0.7 if told else 0, "length": length,
+    if told: under = air(clips[bed]["audio"] if bed is not None else None, work / "air.wav", length)
+    plan = {"clips": clips, "bed": under if told else bed, "bed_db": 0 if told else -14, "voice": voice, "xfade": 0.7 if told else 0, "length": length,
             "grade": "eq=contrast=1.04:saturation=1.04,vignette=PI/6,noise=alls=4:allf=t"}
     save_json(work / "cut.json", plan); film = work / "film.mp4"
     r = subprocess.run([sys.executable, str(ROOT / "actors" / "cut.py"), str(work / "cut.json"), str(film)], capture_output=True, text=True)
@@ -102,7 +121,8 @@ def captions(film, cfg, dst):
         if lines.get(name):
             a = audio16k(snd)[:int(upto * 16000)]
             segs, _ = whisper().transcribe(a, word_timestamps=True, vad_filter=False)
-            ws += [(at + w.start, at + w.end, w.word.strip().upper()) for sg in segs if sg.no_speech_prob <= 0.6 for w in sg.words or []]
+            got = [(at + w.start, at + w.end) for sg in segs if sg.no_speech_prob <= 0.6 for w in sg.words or []]; say = lines[name].split(); m = len(got)
+            if m: ws += [(got[i][0], got[i][1], x.upper()) for i, x in enumerate(say)] if m == len(say) else spread(got[0][0], got[-1][1], say)      # times from what is heard, words from the script
     ends = [min(w[1] + 0.15, n[0]) for w, n in zip(ws, ws[1:])] + [w[1] + 0.15 for w in ws[-1:]]   # one word on screen at a time
     ev = [f"Dialogue: 0,{_ts(w[0])},{_ts(e)},W,,0,0,0,,{w[2]}" for w, e in zip(ws, ends)]
     W, H = out_size(cfg); size, low = (112, 560) if H > W else (86, 120)      # Shorts: stay above the title and buttons YouTube draws over the video
@@ -114,6 +134,10 @@ def captions(film, cfg, dst):
     sub = str(ass).replace("\\", "/").replace(":", "\\:")
     run(["-i", str(film), "-vf", f"ass='{sub}'", "-c:v", "libx264", "-crf", "16", "-preset", "slow", "-c:a", "copy", "-movflags", "+faststart", str(dst)])
     return dst
+
+def spread(a, b, say):
+    """The words of a line shared out over its time, longer words longer (when a different number of words was heard)."""
+    n = [len(x) + 2 for x in say]; at = [a + (b - a) * sum(n[:i]) / sum(n) for i in range(len(n) + 1)]; return [(at[i], at[i + 1], x.upper()) for i, x in enumerate(say)]
 
 def _ts(t): return f"{int(t // 3600)}:{int(t % 3600 // 60):02d}:{t % 60:05.2f}"
 

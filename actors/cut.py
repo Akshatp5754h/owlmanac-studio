@@ -86,8 +86,8 @@ for q, v in enumerate(plan.get("voice", [])):                  # the storyteller
     args += ["-i", v["file"]]; k = len([a for a in args if a == "-i"]) - 1
     f.append(f"[{k}:a]atrim=0:{v['out']},asetpts=PTS-STARTPTS,aresample=48000,aformat=channel_layouts=stereo,afade=t=in:d=0.04,afade=t=out:st={v['out'] - 0.1:.3f}:d=0.1,adelay={int(v['at'] * 1000)}|{int(v['at'] * 1000)}[vo{q}]"); amix.append(f"[vo{q}]")
 if plan.get("bed") is not None:
-    k = plan["bed"]; args += ["-stream_loop", "-1", "-i", clips[k].get("audio", clips[k]["file"])]
-    f.append(f"[{len([a for a in args if a == '-i']) - 1}:a]aresample=48000,aformat=channel_layouts=stereo,atrim=0:{total},{'dynaudnorm=f=150:g=5:m=30,' if plan.get('bed_even') else ''}volume={plan.get('bed_db', -14)}dB,lowpass=f=1800,afade=t=in:d=0.3[bed]"); amix.append("[bed]")
+    k = plan["bed"]; args += ["-stream_loop", "-1", "-i", k if isinstance(k, str) else clips[k].get("audio", clips[k]["file"])]      # a file of its own, or the sound of one clip
+    f.append(f"[{len([a for a in args if a == '-i']) - 1}:a]aresample=48000,aformat=channel_layouts=stereo,atrim=0:{total},{'dynaudnorm=f=150:g=5:m=30,' if plan.get('bed_even') else ''}volume={plan.get('bed_db', -14)}dB,{'' if isinstance(k, str) else 'lowpass=f=1800,'}afade=t=in:d=0.3[bed]"); amix.append("[bed]")
 if X and n > 1:
     joined = str(Path(out).with_suffix(".joined.mp4")); join_pictures(clips, joined, X); args += ["-i", joined]; pic = len([a for a in args if a == "-i"]) - 1
     f = [x for x in f if ":v]trim" not in x]; f.append(f"[{pic}:v]setsar=1,format=yuv420p[vc]")
