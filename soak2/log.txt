@@ -1,4 +1,4 @@
-bench run 10
+bench run 11
 4
                total        used        free      shared  buff/cache   available
 Mem:              15           1          12           0           2          14
@@ -6,62 +6,66 @@ Swap:              2           0           2
 [   0.0 min] === Owlmanac: video 1
 [   0.0 min] unusual articles: 323 in the list, 322 not told yet
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-[   1.2 min] writer ready: Qwen3.6-35B-A3B-UD-Q2_K_XL.gguf (68s)
-[   3.1 min] writer 115s (read 1225 new words at 42/s, wrote 546 at 6/s)
-[   4.0 min] writer 54s (read 411 new words at 38/s, wrote 275 at 6/s)
-[   4.0 min] guard The Glass King False The 'Glass King' is a myth/fictional event, not a real historical moment with an encyclopedia articl
-[   4.0 min] guard The Dead Men's Charge False Depicts zombies/undead, which violates the 'Real living people' and factual history constraints; it 
-[   4.0 min] guard The Pig War Stare True The Pig War is a real historical event with documented encyclopedia articles.
-[   4.0 min] guard The Dancing Plague True The Dancing Plague of 1518 is a well-documented historical event with encyclopedia entries.
-[   4.0 min] guard The Fake Taiwanese Emperor True Refers to the 'Fake Taiwanese Emperor' (likely the Swami or similar impostors), which is a real hist
-[   4.0 min] guard The War Pigeon's Last Flight False The glowing message tube is a cinematic fantasy element; while war pigeons were real, this specific 
-[   4.1 min] research The Pig War Stare -> ['Pig War (1859)']
-[   4.8 min] writer 41s (read 1606 new words at 43/s, wrote 23 at 6/s)
-[   4.8 min] article True Pig War (1859)
-[   6.2 min] writer 87s (read 833 new words at 41/s, wrote 412 at 6/s)
-[   6.7 min] writer 26s (read 455 new words at 38/s, wrote 90 at 7/s)
-[   7.1 min] writer 26s (read 402 new words at 44/s, wrote 107 at 6/s)
-[   7.3 min] writer 15s (read 165 new words at 27/s, wrote 60 at 7/s)
-[   8.0 min] writer 40s (read 405 new words at 40/s, wrote 187 at 6/s)
-[   8.0 min] telling 10.0 strong Two armies faced each other over a dead pig / Soldiers refused to shoot anyone / They left without fighting | wrong: Two armies faced each other over a dead pig (invented: nothing); Soldiers refused to shoot anyone (invented: nothing); They left without fighting (invented: nothing)
-[   8.3 min] writer 15s (read 166 new words at 28/s, wrote 60 at 7/s)
-[   9.0 min] writer 43s (read 406 new words at 39/s, wrote 203 at 6/s)
-[   9.0 min] telling 8.3 strong US troops and British ships met on an island / A gunshot killed only a pig / No humans were harmed | wrong: US troops and British ships met on an island (invented: nothing)
-[   9.2 min] writer 15s (read 166 new words at 27/s, wrote 60 at 7/s)
-[   9.9 min] writer 39s (read 406 new words at 40/s, wrote 185 at 6/s)
-[   9.9 min] telling 8.3 strong Generals placed soldiers on San Juan Island / A single pig caused the tension / The conflict ended without war | wrong: Generals placed soldiers on San Juan Island (invented: nothing)
-[   9.9 min] research The Dancing Plague -> ['Dancing plague of 1518', 'Dancing mania']
-[  10.7 min] writer 46s (read 1903 new words at 45/s, wrote 22 at 6/s)
-[  10.7 min] article True Dancing plague of 1518 in Strasbourg
-[  12.1 min] writer 82s (read 833 new words at 40/s, wrote 377 at 6/s)
-[  12.5 min] writer 24s (read 376 new words at 37/s, wrote 90 at 7/s)
-[  12.9 min] writer 24s (read 323 new words at 42/s, wrote 110 at 7/s)
-[  13.1 min] writer 15s (read 164 new words at 27/s, wrote 59 at 7/s)
-[  13.7 min] writer 36s (read 381 new words at 39/s, wrote 163 at 6/s)
-[  13.7 min] telling 7.5 strong Stress caused people to dance hard / Doctors ordered them to dance more / The outbreak ended in September 
-[  13.8 min] research The Fake Taiwanese Emperor -> ['George Psalmanazar', 'Universal History (Sale et al)']
-[  14.7 min] writer 50s (read 2003 new words at 44/s, wrote 28 at 6/s)
-[  14.7 min] article True George Psalmanazar's imposture and fabricated Formosan culture
-[  16.2 min] writer 91s (read 833 new words at 40/s, wrote 422 at 6/s)
-[  16.6 min] writer 27s (read 361 new words at 36/s, wrote 112 at 6/s)
-[  17.1 min] writer 25s (read 308 new words at 40/s, wrote 108 at 6/s)
-[  17.3 min] writer 16s (read 167 new words at 27/s, wrote 62 at 6/s)
-[  18.2 min] writer 55s (read 417 new words at 39/s, wrote 256 at 6/s)
-[  18.2 min] telling 9.0 strong A man said he came from Taiwan island / He taught them fake customs and rites / Society cheered the exotic stranger 
-[  18.5 min] writer 17s (read 232 new words at 30/s, wrote 56 at 6/s)
-[  18.5 min] favourite The Dancing Plague | Dancing plague is visually absurd and instantly understandable as a bizarre historical event, whereas the Taiwan impostor requires complex context to grasp the 
-[  22.3 min] writer 226s (read 3207 new words at 41/s, wrote 828 at 6/s)
-[  23.8 min] writer 90s (read 2305 new words at 43/s, wrote 222 at 6/s)
-[  23.8 min] factcheck passed
-[  24.8 min] writer 61s (read 527 new words at 40/s, wrote 310 at 7/s)
-[  25.0 min] writer 15s (read 164 new words at 26/s, wrote 59 at 7/s)
-[  25.0 min] review {'s3': 'it shows: owl narrator states doctors ordered them to dance more; but the story is: nothing', 's5': 'it shows: owl narrator states outbreak ended in September; but the story is: nothing'}
-[  26.4 min] writer 80s (read 2159 new words at 43/s, wrote 181 at 6/s)
-[  26.4 min] repaired {'description': 'In 1518 Strasbourg, doctors ordered the afflicted to dance themselves free of the plague, sparking an epidemic where hundreds joined in until exhaustion. The outbreak subsided in September after the remaining dancers sought absolution.', 's4': 'picture'}
-[  27.1 min] writer 45s (read 601 new words at 37/s, wrote 175 at 6/s)
-[  27.1 min] factcheck passed
-[  28.1 min] writer 59s (read 531 new words at 40/s, wrote 295 at 6/s)
-[  28.3 min] writer 9s (read 4 new words at 12/s, wrote 59 at 7/s)
-[  28.3 min] review ok
-[  28.3 min] best of 3 stories: 7.5 Strasbourg Plague: Dancing to Death
-[  28.3 min] plan Strasbourg Plague: Dancing to Death ['speech', 'action', 'speech', 'quiet', 'speech']
+[   0.7 min] writer ready: Qwen3.6-35B-A3B-UD-Q2_K_XL.gguf (37s)
+[   2.5 min] writer 109s (read 1297 new words at 28/s, wrote 484 at 8/s)
+[   3.3 min] writer 48s (read 401 new words at 24/s, wrote 258 at 8/s)
+[   3.3 min] guard The Horse With The Rank True Fits niche of historical moments and legends; no policy violations.
+[   3.3 min] guard The War For Cheese True Historical event (War for Cheese); fits niche of little-known moments.
+[   3.3 min] guard The Donkey War True Historical legend/event; fits niche of lost or obscure history.
+[   3.3 min] guard The Glass Noble True Historical anecdote/legend; fits niche of historic moments.
+[   3.3 min] guard The Fake Taiwanese Man True Historical event involving exploration/maps; fits niche of voyages and legends.
+[   3.3 min] guard The War Pigeon True Historical use of animals in war; fits niche of real historical moments.
+[   3.3 min] research The Horse With The Rank -> ['Sergeant Reckless', 'Sergeant Siwash']
+[   4.6 min] writer 79s (read 2080 new words at 28/s, wrote 26 at 8/s)
+[   4.6 min] article False Sergeant Reckless, a decorated warhorse
+[   4.7 min] research The War For Cheese -> ['Nottingham cheese riot', '1766 food riots']
+[   5.6 min] writer 57s (read 1536 new words at 29/s, wrote 25 at 8/s)
+[   5.6 min] article True Nottingham cheese riot of 1766
+[   7.2 min] writer 95s (read 929 new words at 27/s, wrote 455 at 7/s)
+[   8.0 min] writer 45s (read 263 new words at 25/s, wrote 271 at 8/s)
+[   8.8 min] writer 49s (read 290 new words at 23/s, wrote 289 at 8/s)
+[   9.3 min] writer 29s (read 415 new words at 25/s, wrote 109 at 8/s)
+[   9.7 min] writer 26s (read 362 new words at 26/s, wrote 102 at 8/s)
+[  10.0 min] writer 15s (read 165 new words at 20/s, wrote 60 at 8/s)
+[  11.9 min] writer 113s (read 1885 new words at 28/s, wrote 328 at 7/s)
+[  11.9 min] telling 5.0 weak Townspeople chased merchants away. / The army killed one man. / Rioters blocked roads. 
+[  12.0 min] research The Donkey War -> ['War of the Donkey']
+[  12.4 min] writer 24s (read 582 new words at 27/s, wrote 21 at 8/s)
+[  12.4 min] article False War of the Donkey (1286)
+[  12.4 min] research The Glass Noble -> ['Glass delusion', 'Disability in the Middle Ages']
+[  13.6 min] writer 71s (read 1876 new words at 27/s, wrote 18 at 8/s)
+[  13.6 min] article False Glass delusion
+[  13.7 min] research The Fake Taiwanese Man -> ['George Psalmanazar', 'Universal History (Sale et al)']
+[  14.9 min] writer 75s (read 1994 new words at 28/s, wrote 28 at 8/s)
+[  14.9 min] article True George Psalmanazar's imposture and fabricated Formosa descriptions
+[  16.5 min] writer 97s (read 929 new words at 27/s, wrote 447 at 7/s)
+[  17.4 min] writer 55s (read 346 new words at 24/s, wrote 338 at 8/s)
+[  18.0 min] writer 33s (read 473 new words at 25/s, wrote 119 at 8/s)
+[  18.5 min] writer 29s (read 420 new words at 28/s, wrote 121 at 8/s)
+[  18.8 min] writer 18s (read 175 new words at 18/s, wrote 69 at 8/s)
+[  21.1 min] writer 143s (read 2373 new words at 28/s, wrote 414 at 7/s)
+[  21.1 min] telling 8.9 strong A French man posed as a Formosan heathen. / He wrote books about cannibalism and gods. / His fabricated world fooled Europe. 
+[  21.2 min] research The War Pigeon -> ['War pigeon', 'Homing pigeon']
+[  22.4 min] writer 70s (read 1896 new words at 28/s, wrote 17 at 8/s)
+[  22.4 min] article False War pigeons in military history
+[  25.3 min] writer 177s (read 1542 new words at 26/s, wrote 824 at 7/s)
+[  26.7 min] writer 85s (read 673 new words at 24/s, wrote 417 at 7/s)
+[  26.7 min] factcheck {'description': '"The owl reveals how one man\'s lie became scholarly fact." is invented; the sources say: nothing', 's2': '"Picture: Close detail of Psalmanazar\'s hand gripping a quill tightly over a sheet of parchment with dense, alien script, candlelight casting long shadows. Camer" is invented; the sources say: nothing', 's4': '"Picture: Medium shot of Psalmanazar standing in front of a large map of Formosa and a group of seated London gentlemen in wigs and waistcoats, pointing to an il" is invented; the sources say: nothing'}
+[  27.6 min] writer 52s (read 582 new words at 25/s, wrote 207 at 7/s)
+[  27.6 min] repaired {'description': 'George Psalmanazar convinced 18th-century London he was the first native of Formosa. He invented a language and bizarre customs to sell his fake history.', 's2': 'picture', 's4': 'picture'}
+[  28.0 min] writer 23s (read 295 new words at 23/s, wrote 83 at 8/s)
+[  28.0 min] repaired {'s2': 'picture'}
+[  29.1 min] writer 69s (read 545 new words at 25/s, wrote 340 at 7/s)
+[  29.1 min] factcheck passed
+[  30.2 min] writer 65s (read 480 new words at 26/s, wrote 366 at 8/s)
+[  30.5 min] writer 18s (read 175 new words at 20/s, wrote 69 at 7/s)
+[  30.5 min] review {'s1': 'it shows: the owl says a French man posed as a Formosan heathen; but the story is: George Psalmanazar convinced 18th-century London he was the first native of Formosa'}
+[  31.1 min] writer 33s (read 384 new words at 25/s, wrote 136 at 8/s)
+[  31.1 min] repaired {'description': 'A French impostor convinced Londoners he was from Taiwan by inventing a fake language and bizarre customs. His detailed books fooled scholars for decades until the truth came out.', 's4': 'picture'}
+[  32.0 min] writer 55s (read 504 new words at 27/s, wrote 263 at 7/s)
+[  32.0 min] factcheck passed
+[  33.0 min] writer 59s (read 501 new words at 27/s, wrote 314 at 8/s)
+[  33.1 min] writer 8s (read 4 new words at 10/s, wrote 69 at 8/s)
+[  33.1 min] review ok
+[  33.1 min] best of 2 stories: 8.9 The Man Who Invented Taiwan
+[  33.1 min] plan The Man Who Invented Taiwan ['speech', 'action', 'speech', 'quiet', 'speech']

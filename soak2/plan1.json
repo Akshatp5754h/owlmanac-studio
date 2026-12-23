@@ -1,11 +1,10 @@
 {
  "plan": {
-  "title": "Strasbourg Plague: Dancing to Death",
-  "look": "16th-century photorealistic, candlelit warm tones, high contrast chiaroscuro, 50mm lens for intimacy, vertical 9:16 portrait framing.",
+  "title": "The Man Who Invented Taiwan",
+  "look": "18th-century London studio, warm candlelight, oil painting realism, 9:16 vertical portrait, shallow depth of field",
   "characters": {
    "owl": "a real great horned owl with tall feathered ear tufts, large orange-amber eyes, a grey hooked beak, mottled brown, cream and black feathers, photographed like a wildlife film, no clothes, no spectacles",
-   "dancer_m": "40s male, pale skin, linen tunic, rough trousers, bare feet, arms thrashing violently.",
-   "dancer_f": "30s female, pale skin, wool dress, bodice, hair pinned back, eyes vacant and expressionless."
+   "psalmanazar": "George Psalmanazar, adult male, pale European skin, sharp features, dark hair, wearing a fabricated exotic tunic with gold trim, false headdress, holding a quill and parchment"
   },
   "shots": [
    {
@@ -15,20 +14,20 @@
      "owl"
     ],
     "seconds": 3.2,
-    "still": "Close-up of the Owlmanac owl perched on a rough stone ledge in Strasbourg, night setting with cool moonlight and warm candle glow from below, looking straight into camera.",
-    "move": "Static shot, slight head tilt of the owl as it begins to speak.",
-    "line": "Stress caused people to dance hard",
+    "still": "Extreme close-up of the Owlmanac owl perched on an open, leather-bound book with gold leaf edges, looking straight into the camera, soft rim light highlighting feather texture, 85mm lens.",
+    "move": "Static shot, slight head tilt towards camera as eye blinks slowly.",
+    "line": "A French man posed as a Formosan heathen.",
     "show": 2.0
    },
    {
     "name": "s2",
     "kind": "action",
     "characters": [
-     "dancer_f"
+     "psalmanazar"
     ],
     "seconds": 4.05,
-    "still": "Extreme close-up of a woman's bare feet stomping rapidly on narrow cobblestones, kicking up dust.",
-    "move": "Slow vertical pull-back and rise from the feet to reveal her upper body, showing her arms thrashing violently and sweat soaking her clothes as she spins in place.",
+    "still": "Close detail of a printed page from 'An Historical and Geographical Description of Formosa', showing dense, fabricated text and a title in an invented script, resting on a wooden desk.",
+    "move": "Camera pulls back smoothly from the close detail of the page to reveal the wide picture of s4.",
     "line": "",
     "show": 4.05,
     "ends_on": "s4"
@@ -40,21 +39,20 @@
      "owl"
     ],
     "seconds": 2.6,
-    "still": "Close-up of the Owlmanac owl perched on the same stone ledge in Strasbourg, night setting, looking straight into camera.",
-    "move": "Static shot, owl blinks slowly while delivering the line.",
-    "line": "Doctors ordered them to dance more",
+    "still": "Close-up of the Owlmanac owl perched on a ship's rail outside, wind ruffling feathers, background blurred London street, natural overcast light.",
+    "move": "Static shot, owl stares intently at camera.",
+    "line": "He wrote books about cannibalism and gods.",
     "show": 0
    },
    {
     "name": "s4",
     "kind": "quiet",
     "characters": [
-     "dancer_f",
-     "dancer_m"
+     "psalmanazar"
     ],
     "seconds": 2.55,
-    "still": "Medium wide shot of the narrow cobbled street outside a half-timbered home, showing a woman and man dancing in a trance-like state with vacant eyes, illuminated by flickering torchlight. In the middle of the picture, seen full length: 30s female, pale skin, wool dress, bodice, hair pinned back, eyes vacant and expressionless.",
-    "move": "Static camera observing the scene as their movements slow from frantic thrashing to exhausted swaying, capturing the eerie stillness of the crowd's fear.",
+    "still": "Medium shot of George Psalmanazar, a man with an otherworldly appearance, standing before a small group of London gentlemen in wigs, holding open a book titled 'An Historical and Geographical Description of Formosa'.",
+    "move": "Static camera captures Psalmanazar gesturing animatedly with the book while the gentlemen lean in, captivated by his lecture on Formosan culture.",
     "line": "",
     "show": 1.75
    },
@@ -65,23 +63,25 @@
      "owl"
     ],
     "seconds": 2.3,
-    "still": "Close-up of the Owlmanac owl perched on the same stone ledge in Strasbourg, night setting, looking straight into camera.",
-    "move": "Static shot, owl looks directly at viewer with a solemn expression.",
-    "line": "The outbreak ended in September",
+    "still": "Close-up of the Owlmanac owl perched on a stone ledge, looking directly into the camera, cool moonlight, sharp focus on eyes.",
+    "move": "Static shot.",
+    "line": "His fabricated world fooled Europe.",
     "show": 2.2
    }
   ],
-  "description": "In 1518 Strasbourg, doctors ordered the afflicted to dance themselves free of the plague, sparking an epidemic where hundreds joined in until exhaustion. The outbreak subsided in September after the remaining dancers sought absolution.",
+  "description": "A French impostor convinced Londoners he was from Taiwan by inventing a fake language and bizarre customs. His detailed books fooled scholars for decades until the truth came out.",
   "used_sources": [
    "S1",
    "S2"
   ],
   "tags": [
-   "Dancing Plague 1518",
-   "Strasbourg History",
-   "Mass Hysteria",
-   "Medieval Europe",
-   "Owlmanac"
+   "George Psalmanazar",
+   "Formosa impostor",
+   "18th century history",
+   "Famous frauds",
+   "Fake language",
+   "Owlmanac",
+   "Historical mystery"
   ],
   "connected": true,
   "aspect": "9:16",
@@ -93,30 +93,30 @@
    "voice": "a warm, deep, unhurried British male narrator's voice"
   },
   "idea": {
-   "title": "The Dancing Plague",
-   "logline": "people in Strasbourg danced uncontrollably until the epidemic ended.",
-   "why_viral": "Uncanny valley effect; visually hypnotic and bizarre, prompting shares due to the 'what is happening' factor.",
+   "title": "The Fake Taiwanese Man",
+   "logline": "A French impostor convinced Londoners he was from Taiwan by inventing a fake language and bizarre customs. His detailed books fooled scholars for decades until the truth came out.",
+   "why_viral": "The audacity of the scam and the exotic setting create intrigue and disbelief.",
    "search_terms": [
-    "Dancing plague of 1518"
+    "George Psalmanazar"
    ],
-   "event": "Dancing plague of 1518",
+   "event": "George Psalmanazar",
    "lines": {
-    "s1": "Stress caused people to dance hard",
-    "s3": "Doctors ordered them to dance more",
-    "s5": "The outbreak ended in September"
+    "s1": "A French man posed as a Formosan heathen.",
+    "s3": "He wrote books about cannibalism and gods.",
+    "s5": "His fabricated world fooled Europe."
    },
-   "points": 7.5
+   "points": 8.9
   },
-  "score": 7.5
+  "score": 8.9
  },
  "sources": [
   {
-   "title": "Dancing plague of 1518",
-   "url": "https://en.wikipedia.org/wiki/Dancing_plague_of_1518"
+   "title": "George Psalmanazar",
+   "url": "https://en.wikipedia.org/wiki/George_Psalmanazar"
   },
   {
-   "title": "Dancing mania",
-   "url": "https://en.wikipedia.org/wiki/Dancing_mania"
+   "title": "Universal History (Sale et al)",
+   "url": "https://en.wikipedia.org/wiki/Universal_History_%28Sale_et_al%29"
   }
  ]
 }
