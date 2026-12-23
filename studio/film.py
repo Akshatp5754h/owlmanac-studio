@@ -3,7 +3,7 @@ speech/quiet shots with LTX-2.5 (picture + sound), action shots with Wan 2.2 (pi
 import random, pathlib, re
 from . import ROOT, log, save_json
 from . import kaggle
-from .pick import best_still, best_pair
+from .pick import best_still, start_crop
 
 SAME = "Every face stays exactly the same person throughout, realistic skin, anatomically correct hands."
 SAME_HOST = "It stays exactly the same bird throughout, natural feathers, realistic bird anatomy."
@@ -38,6 +38,15 @@ def ltx_move(s, host=None):
         audio = f"{audio + '. ' if audio else ''}No speech, no music."
     return f"{pic} {SAME_HOST if host else SAME} Audio: {audio}"
 
+def calm(end):
+    """The first story shot. It starts INSIDE the picture of the second one (a slightly tighter view) and the camera glides back a little.
+    Until run #9 it started on a tiny detail and pulled back about 7 times in 4 s: Wan had to invent nearly everything on the way, so things
+    morphed, and the user said viewers would scroll away (2026-12-23)."""
+    what = re.sub(r"^\s*[\w ]*\b(shot|view)( in the same place)?\s*:\s*", "", end["still"], flags=re.I).strip(); what = what[:1].upper() + what[1:]
+    return (f"One calm continuous live-action shot without a cut. The camera glides back very slowly and steadily. {what} "
+            "Everybody stays in place with small natural movements: they breathe, blink and look at each other or at what is happening. "
+            "The same people, faces, clothes and things throughout, nothing appears or changes shape.")
+
 def scene(plan, key, prefix):
     look = plan["look"] + ", photorealistic live-action film still, natural skin texture, subtle film grain, realistic, not an illustration, not CGI"
     refs = {c: f"Neutral character portrait, head and shoulders, facing camera, plain dark backdrop, soft key light. {d}. Photorealistic, natural skin texture, 85mm lens."
@@ -54,7 +63,9 @@ def scene(plan, key, prefix):
             shots[-1]["seed"] = owl_seed
             if first: shots[-1]["still"] = ""; shots[-1]["same_as"] = first
             else: first = s["name"]
-    if host and plan.get("connected") and len(shots) == 5: shots[3]["after"] = shots[1]["name"]     # drawn from that picture: same place and light
+    for s in shots:
+        if s.get("ends_on"):                                   # no picture of its own: film.make cuts its start out of the picture it ends on
+            e = next(x for x in plan["shots"] if x["name"] == s["ends_on"]); s["still"] = ""; s["move"] = calm(e); s["crop"] = [0.12, 0.08, 0.76]
     imgs = {h["id"]: h["image"] for h in [plan.get("host")] if h and h.get("image")}   # brand owl picture, not a drawn one
     return {"key": key, "prefix": prefix, "takes": TAKES, "aspect": plan.get("aspect", "16:9"), "refs": refs, "ref_images": imgs, "shots": shots, "pick": {}}
 
@@ -65,11 +76,10 @@ def make(plan, key, prefix, work):
     st = kaggle.wait([f"{prefix}-stills-{key}"], limit_min=60)
     files, _ = kaggle.fetch(f"{prefix}-stills-{key}", work / "stills", (".png",))
     if not any("still_" in f.name for f in files): raise RuntimeError(f"no stills ({st})")
-    pair = next(((s["after"], s["name"]) for s in cfg["shots"] if s.get("after")), None)
-    if pair: cfg["pick"].update(best_pair(work / "stills", *pair, *[s["refs"] for n in pair for s in cfg["shots"] if s["name"] == n], next(s["people"] for s in cfg["shots"] if s["name"] == pair[1])))
-    for s in cfg["shots"]:
-        if s["name"] in cfg["pick"]: continue
-        cfg["pick"][s["name"]] = cfg["pick"][s["same_as"]] if s.get("same_as") else best_still(work / "stills", s["name"], [] if s["host"] else s["refs"])
+    for s in sorted(cfg["shots"], key=lambda s: bool(s.get("crop"))):      # a shot that starts inside another picture comes after it
+        if s.get("crop"): e = cfg["pick"][s["name"]] = cfg["pick"][s["ends_on"]]; s["crop"] = start_crop(work / "stills" / e); log("starts inside", e, s["crop"])
+        elif s.get("same_as"): cfg["pick"][s["name"]] = cfg["pick"][s["same_as"]]
+        else: cfg["pick"][s["name"]] = best_still(work / "stills", s["name"], [] if s["host"] else s["refs"], None if s["host"] else s["people"])
     arrival(cfg, work); save_json(work / "scene.json", cfg)
     return cfg, shoot(cfg, cfg["shots"], key, prefix, work)
 

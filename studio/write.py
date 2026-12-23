@@ -362,7 +362,7 @@ def plan_video(ch, history, rounds=4, want=5, minutes=40):
             if plan: log("best of", len(found), "stories:", idea["points"], plan["title"]); return plan, found[idea["event"]]
     return None, "no idea passed the niche guard, research, fact check and review"
 
-MOVE = 4.05      # seconds of the camera move inside the story: 65 Wan frames (3 s was too rushed for a real move), all of them used so it arrives exactly on the next picture
+MOVE = 3.3       # seconds of the calm move inside the story: 53 Wan frames, all of them used so it arrives exactly on the next picture (film.calm)
 
 def _clean(x):
     """Quote marks around a line and notes to the crew are not part of the film."""
@@ -387,7 +387,7 @@ def _shape(p, length):
     sh = p.get("shots") or []; h = p["host"]["id"]
     if len(sh) != 5: return
     joined = p["connected"] = p.get("connected") is not False
-    if joined: story = round(length - 4.2 - MOVE, 2); show = [2.0, MOVE, 0, story, 2.2]          # owl, one unbroken story shot (filmed in two parts), owl
+    if joined: story = round(length - 4.4 - MOVE, 2); show = [2.2, MOVE, 0, story, 2.2]          # owl, one unbroken story shot (filmed in two parts), owl
     else: story = round((length - 5.6) / 2, 2); show = [1.9, story, 1.6, story, 2.1]             # owl bridges two separate scenes
     for i, s in enumerate(sh):
         s["name"] = f"s{i + 1}"; s["show"] = show[i]

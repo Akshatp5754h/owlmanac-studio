@@ -40,13 +40,17 @@ def _still_scores(folder, shot, chars, want=None):
         out[p.name] = float(s)
     return out
 
-def best_still(folder, shot, chars):
-    sc = _still_scores(folder, shot, chars); b = max(sc, key=sc.get); log("still", shot, b, round(sc[b], 2)); return b
+def best_still(folder, shot, chars, want=None):
+    sc = _still_scores(folder, shot, chars, want); b = max(sc, key=sc.get); log("still", shot, b, round(sc[b], 2)); return b
 
-def best_pair(folder, a, b, chars_a, chars_b, want=None):
-    """Connected scenes: picture k of b was drawn from picture k of a, so they must be chosen together."""
-    A, B = _still_scores(folder, a, chars_a), _still_scores(folder, b, chars_b, want); k = lambda n: n.rsplit("_", 1)[1]
-    best = max(((x, y) for x in A for y in B if k(x) == k(y)), key=lambda q: A[q[0]] + B[q[1]]); log("stills (connected)", best); return {a: best[0], b: best[1]}
+def start_crop(picture, z=0.76):
+    """Where the calm story shot starts inside its end picture: (left, top, size) as shares. Keeps the faces in view, in the upper third; without faces the middle."""
+    im = cv2.imread(str(picture)); h, w = im.shape[:2]; fc.DET.setInputSize((w, h)); _, F = fc.DET.detect(im); x, y = 0.5 - z / 2, 0.45 - z / 2
+    F = [f for f in (F if F is not None else []) if f[14] > 0.7]
+    if len(F):
+        big = max(f[3] for f in F); F = [f for f in F if f[3] > 0.5 * big]
+        x = (min(f[0] for f in F) + max(f[0] + f[2] for f in F)) / 2 / w - z / 2; y = min(f[1] + f[3] / 2 for f in F) / h - 0.25 * z
+    return [round(float(min(max(v, 0), 1 - z)), 3) for v in (x, y)] + [z]
 
 def audio16k(video):
     """Mono 16 kHz float audio via ffmpeg (avoids PyAV version clashes inside faster-whisper)."""
@@ -143,7 +147,7 @@ def best_takes(cfg, takes):
         for f in takes.get(s["name"], []):
             sc, r, said = score_take(f, s); log("take", f.name, round(sc, 2), r.get("verdict"), repr(said)[:60])
             if sc >= 0: L.append([sc, f, r])
-        if L and s["kind"] == "quiet" and not s.get("line"):       # a face that clearly holds (0.65) is good enough: then the take in which something happens wins
+        if L and (s["kind"] == "quiet" or s.get("crop")) and not s.get("line"):       # a face that clearly holds (0.65) is good enough: then the take in which something happens wins
             m = [acting(x[1]) for x in L]
             for x, y in zip(L, m): x[0] = min(x[0], 0.65) + 0.4 * y / (max(m) or 1)
             log("acting", s["name"], {x[1].name[:5]: (round(y, 1), round(x[0], 2)) for x, y in zip(L, m)})

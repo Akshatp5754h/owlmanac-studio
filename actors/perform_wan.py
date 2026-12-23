@@ -1,4 +1,4 @@
-﻿"""Research: Wan 2.2 I2V A14B (GGUF Q4 + 4-step Lightning LoRA) films the same stills as LTX, for a side-by-side realism test.
+"""Research: Wan 2.2 I2V A14B (GGUF Q4 + 4-step Lightning LoRA) films the same stills as LTX, for a side-by-side realism test.
 No sound (Wan makes none). perform_wan.py <scene> [--push]. Notebook: owlmanac-wan-<key>. Output raw/<shot>_t<take>_*.mp4 at 16 fps."""
 import importlib.util, json, os, re, sys, urllib.request
 _here = os.path.dirname(os.path.abspath(__file__)); USER = os.environ.get("KAGGLE_USER", "akshatgogari")
@@ -45,8 +45,21 @@ open('/tmp/dl.py', 'w').write(DL); dl = sp.Popen([sys.executable, '/tmp/dl.py'],
 cells.append("""PICK = CFG['pick']
 found = {Path(p).name: p for p in glob.glob('/kaggle/input/**/still_*.png', recursive=True)}
 for s in CFG['shots']:
-    n = s['name']; a = PICK[n]; shutil.copy(found[a if isinstance(a, str) else f'still_{n}_{a}.png'], f'start_{n}.png')
+    n = s['name']
     if s.get('ends_on'): e = PICK[s['ends_on']]; shutil.copy(found[e if isinstance(e, str) else f"still_{s['ends_on']}_{e}.png"], f'start_{n}_end.png')   # the picture this shot must arrive at
+    if s.get('start_frame'):                                 # carries on from the last frame of a filmed take: [file name, frame number]
+        import cv2
+        v = cv2.VideoCapture(glob.glob('/kaggle/input/**/' + s['start_frame'][0], recursive=True)[0]); fr = None
+        for _ in range(s['start_frame'][1] + 1):
+            got, x = v.read()
+            if not got: break
+            fr = x
+        cv2.imwrite(f'start_{n}.png', fr)
+    elif s.get('crop'):                                        # starts INSIDE that picture (left, top, size as shares): same people and things, so nothing has to morph
+        from PIL import Image
+        im = Image.open(f'start_{n}_end.png').convert('RGB'); x, y, z = s['crop']; iw, ih = im.size
+        im.crop((round(x * iw), round(y * ih), round((x + z) * iw), round((y + z) * ih))).resize((iw, ih), Image.LANCZOS).save(f'start_{n}.png')
+    else: a = PICK[n]; shutil.copy(found[a if isinstance(a, str) else f'still_{n}_{a}.png'], f'start_{n}.png')
 while dl.poll() is None: time.sleep(20)
 print('download exit', dl.returncode, open('/tmp/dl.log').read()[-1500:]); lap('downloads', t_dl)
 """)

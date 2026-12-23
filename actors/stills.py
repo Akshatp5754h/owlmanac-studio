@@ -59,7 +59,7 @@ for k, p in cfg['refs'].items():
     R[k].save(f'ref_{k}.png'); say('ref', k)
 for s in cfg['shots']:
     for alt in range(4):
-        im = draw(s['name'], tuple(s.get('size', (1280, 704))), [R[k] for k in s['refs']] + ([Image.open(f"still_{s['after']}_{alt}.png")] if s.get('after') else []) or None, s['seed'] + 100 * alt); im.save(f"still_{s['name']}_{alt}.png"); say('still', s['name'], alt)
+        im = draw(s['name'], tuple(s.get('size', (1280, 704))), [R[k] for k in s['refs']] + ([Image.open(f"still_{s['after']}_{alt}.png")] if s.get('after') else []) + ([Image.open(sorted(glob.glob('/kaggle/input/**/' + s['like'], recursive=True))[0]).convert('RGB')] if s.get('like') else []) or None, s['seed'] + 100 * alt); im.save(f"still_{s['name']}_{alt}.png"); say('still', s['name'], alt)
 '''
 json.dump(CFG, open('/tmp/cfg.json', 'w')); open('/tmp/still.py', 'w').write(STILL)
 r = sp.Popen([sys.executable, '-u', '/tmp/still.py'], stdout=sp.PIPE, stderr=sp.STDOUT, text=True)
@@ -75,7 +75,7 @@ if "--push" in sys.argv:
           "cells": [{"cell_type": "code", "metadata": {}, "execution_count": None, "outputs": [], "source": c} for c in cells]}
     body = {"slug": f"{USER}/{PREFIX}-stills-{KEY}", "newTitle": f"{PREFIX}-stills-{KEY}", "text": json.dumps(nb), "language": "python", "kernelType": "notebook",
             "isPrivate": True, "enableGpu": True, "enableTpu": False, "enableInternet": True, "datasetDataSources": ["akshatgogari/yta-flux2-klein"] if USER == "akshatgogari" else [],
-            "competitionDataSources": [], "kernelDataSources": [], "modelDataSources": [], "categoryIds": [], "machineShape": "NvidiaTeslaT4"}
+            "competitionDataSources": [], "kernelDataSources": CFG.get("stills_from") or [], "modelDataSources": [], "categoryIds": [], "machineShape": "NvidiaTeslaT4"}
     tok = open(os.path.expanduser(os.path.join("~", ".kaggle", "access_token"))).read().strip()
     req = urllib.request.Request("https://www.kaggle.com/api/v1/kernels/push", data=json.dumps(body).encode(),
                                  headers={"Authorization": "Bearer " + tok, "Content-Type": "application/json"})
