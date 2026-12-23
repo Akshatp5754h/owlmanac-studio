@@ -1,4 +1,4 @@
-bench run 10
+bench run 11
 4
                total        used        free      shared  buff/cache   available
 Mem:              15           1          12           0           2          14
@@ -6,100 +6,102 @@ Swap:              2           0           2
 [   0.0 min] === Owlmanac: video 1
 [   0.0 min] unusual articles: 323 in the list, 322 not told yet
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-[   0.7 min] writer ready: Qwen3.6-35B-A3B-UD-Q2_K_XL.gguf (38s)
-[   2.7 min] writer 121s (read 1242 new words at 27/s, wrote 592 at 8/s)
-[   3.5 min] writer 48s (read 449 new words at 27/s, wrote 248 at 8/s)
-[   3.5 min] guard The Dead Man's Bite False Involves gore and graphic violence (biting face off)
-[   3.5 min] guard The Zombie Tide False Depicts real living people in a modern conflict context
-[   3.5 min] guard The Pastry War Looting False Historical inaccuracy; the Pastry War was fought in Mexico, not Paris
-[   3.5 min] guard The Stench Weapon False Depicts real living people in a modern conflict context
-[   3.5 min] guard The 25-Barrel Terror True Fits niche of historic inventions and little-known moments
-[   3.5 min] guard The Tree Guardian False Depicts real living people in a modern context
-[   3.6 min] research The 25-Barrel Terror -> ['Infernal machine (weapon)', 'Ribauldequin']
-[   4.5 min] writer 54s (read 1410 new words at 27/s, wrote 21 at 8/s)
-[   4.5 min] article True Infernal machine assassination attempt
-[   5.9 min] writer 86s (read 833 new words at 27/s, wrote 419 at 8/s)
-[   5.9 min] no telling fits its time
-[   5.9 min] unusual articles: 323 in the list, 321 not told yet
-[   8.1 min] writer 130s (read 1248 new words at 27/s, wrote 635 at 8/s)
-[   9.0 min] writer 53s (read 473 new words at 29/s, wrote 304 at 8/s)
-[   9.0 min] guard The King Who Died of Laughter False Historical inaccuracy: King Peter II did not die of laughter; he died in a plane crash.
-[   9.0 min] guard The Last 20 Minutes True Fits niche: depicts the end of Louis-Philippe's reign, a real historical moment.
-[   9.0 min] guard The Emu War Victory False Misleading premise: The Emu War was not an emu victory; it was a military withdrawal due to ineffect
-[   9.0 min] guard The Glass Delusion True Fits niche: depicts the Glass Delusion, a real historical phenomenon/legend.
-[   9.0 min] guard The Double-Barreled Cannon False Misleading premise: The Athens Cannon was not ineffective; it was a functional, albeit large, artill
-[   9.0 min] guard The King Who Was Just a Guy True Fits niche: depicts Kinjirō Ashiwara's brief recognition as Emperor, a real historical event.
-[   9.0 min] research The Last 20 Minutes -> ['Louis Antoine, Duke of Angoulême', 'Marie Thérèse of France']
-[  10.4 min] writer 83s (read 2202 new words at 28/s, wrote 23 at 8/s)
-[  10.4 min] article True Louis Antoine, Duke of Angoulême
-[  11.8 min] writer 85s (read 833 new words at 26/s, wrote 390 at 7/s)
-[  12.3 min] writer 32s (read 440 new words at 25/s, wrote 117 at 8/s)
-[  12.8 min] writer 29s (read 387 new words at 28/s, wrote 126 at 8/s)
-[  13.1 min] writer 16s (read 162 new words at 20/s, wrote 56 at 7/s)
-[  13.7 min] writer 37s (read 384 new words at 25/s, wrote 170 at 8/s)
-[  13.7 min] telling 9.4 strong He was King for twenty minutes / His wife refused to abdicate / They lost everything | wrong: His wife refused to abdicate (invented: nothing); They lost everything (invented: nothing)
-[  14.0 min] writer 15s (read 166 new words at 20/s, wrote 60 at 9/s)
-[  14.6 min] writer 41s (read 388 new words at 24/s, wrote 191 at 8/s)
-[  14.6 min] telling 8.3 strong He held the throne for twenty minutes / He abdicated in favor of a nephew / The French Revolution won 
-[  14.7 min] research The Glass Delusion -> ['Glass delusion', 'Disability in the Middle Ages']
-[  15.9 min] writer 71s (read 1899 new words at 28/s, wrote 22 at 8/s)
-[  15.9 min] article True Glass delusion in early modern Europe
-[  17.4 min] writer 89s (read 833 new words at 26/s, wrote 416 at 7/s)
-[  17.8 min] writer 28s (read 438 new words at 26/s, wrote 91 at 8/s)
-[  18.2 min] writer 26s (read 385 new words at 26/s, wrote 96 at 8/s)
-[  18.5 min] writer 15s (read 166 new words at 20/s, wrote 60 at 9/s)
-[  19.2 min] writer 44s (read 394 new words at 25/s, wrote 209 at 7/s)
-[  19.2 min] telling 6.9 strong The French king feared breaking into pieces / He wore iron rods inside his clothes / He lived a long life | wrong: He lived a long life (invented: nothing)
-[  19.5 min] writer 16s (read 168 new words at 20/s, wrote 62 at 8/s)
-[  20.2 min] writer 44s (read 396 new words at 25/s, wrote 203 at 7/s)
-[  20.2 min] telling 6.9 strong The monarch believed he would shatter like a vase / He reinforced his garments with metal wires / He survived many years | wrong: He survived many years (invented: nothing)
-[  20.5 min] writer 16s (read 168 new words at 20/s, wrote 62 at 8/s)
-[  21.1 min] writer 39s (read 396 new words at 25/s, wrote 170 at 7/s)
-[  21.1 min] telling 6.9 strong Charles VI felt he might snap like a twig / His clothing contained hidden iron bars / He outlived his fears | wrong: Charles VI felt he might snap like a twig (invented: nothing); He outlived his fears (invented: nothing)
-[  21.2 min] research The King Who Was Just a Guy -> ['Kinjirō Ashiwara', 'Chūnibyō']
-[  22.4 min] writer 72s (read 1950 new words at 28/s, wrote 22 at 8/s)
-[  22.4 min] article True Kinjirō Ashiwara
-[  23.9 min] writer 86s (read 833 new words at 27/s, wrote 404 at 7/s)
-[  24.4 min] writer 32s (read 447 new words at 25/s, wrote 120 at 8/s)
-[  24.9 min] writer 27s (read 394 new words at 28/s, wrote 110 at 8/s)
-[  25.1 min] writer 16s (read 162 new words at 20/s, wrote 57 at 7/s)
-[  25.8 min] writer 40s (read 392 new words at 25/s, wrote 191 at 8/s)
-[  25.8 min] telling 8.3 strong A patient declared himself King / The press loved his crazy stories / He remained an inmate forever | wrong: A patient declared himself King (invented: nothing)
-[  26.1 min] writer 17s (read 164 new words at 20/s, wrote 58 at 7/s)
-[  26.8 min] writer 42s (read 393 new words at 25/s, wrote 201 at 8/s)
-[  26.8 min] telling 6.7 strong An insane man claimed to be Emperor / Reporters visited him daily / He stayed until he died | wrong: Reporters visited him daily (contradicted: Newspaper reporters would visit Ashiwara when they ran out of news material)
-[  27.0 min] writer 17s (read 166 new words at 20/s, wrote 60 at 7/s)
-[  27.8 min] writer 45s (read 395 new words at 25/s, wrote 222 at 8/s)
-[  27.8 min] telling 6.1 strong He called himself Emperor in a hospital / Journalists came for his wild tales / He lived there for decades 
-[  28.1 min] writer 19s (read 243 new words at 22/s, wrote 56 at 7/s)
-[  28.1 min] favourite The Last 20 Minutes | Option 2 offers an immediate, verifiable hook (20 minutes) and a clear historical pivot (French Revolution) that is visually distinct and non-offensive. Option 
-[  32.0 min] writer 232s (read 3458 new words at 27/s, wrote 749 at 7/s)
-[  34.1 min] writer 125s (read 2491 new words at 28/s, wrote 267 at 7/s)
-[  34.1 min] factcheck {'description': '"This short film captures the fleeting moment of his reign and his wife\'s tragic claim to the throne." is contradicted; the sources say: Some popular sources identify her to be a short-reigning Queen of France in the 20-minute interval between the signatures, but scholarly sources generally consider this to be a myth'}
-[  34.4 min] writer 17s (read 300 new words at 23/s, wrote 31 at 7/s)
-[  34.4 min] repaired {'description': "Louis Antoine abdicated twenty minutes after his father's surrender. His wife's brief reign remains a historical myth."}
-[  34.9 min] writer 32s (read 355 new words at 25/s, wrote 135 at 8/s)
-[  34.9 min] factcheck passed
-[  35.9 min] writer 58s (read 432 new words at 24/s, wrote 334 at 8/s)
-[  36.1 min] writer 17s (read 166 new words at 20/s, wrote 60 at 7/s)
-[  36.1 min] review {'s3': "it shows: the owl says: He abdicated in favor of a nephew; but the story is: Louis Antoine abdicated twenty minutes after his father's surrender.", 's5': "it shows: the owl says: The French Revolution won; but the story is: Louis Antoine abdicated twenty minutes after his father's surrender."}
-[  36.6 min] writer 30s (read 368 new words at 25/s, wrote 115 at 8/s)
-[  36.6 min] repaired {'description': 'The Duke of Angoulême briefly assumed the title of King Louis XIX before abdicating in favor of his nephew Henry V. His wife remained a claimant to the throne but never exercised royal power.', 's4': 'picture'}
-[  37.3 min] writer 42s (read 438 new words at 26/s, wrote 180 at 7/s)
-[  37.3 min] factcheck {'s4': '"Picture: Wide shot of Palace of Versailles interior, Louis Antoine standing left holding parchment, Marie Thérèse standing right in black mourning dress, both l" is invented; the sources say: nothing'}
-[  37.7 min] writer 24s (read 324 new words at 24/s, wrote 82 at 8/s)
-[  37.7 min] repaired {'s4': 'picture'}
-[  38.1 min] writer 23s (read 407 new words at 25/s, wrote 45 at 6/s)
-[  38.1 min] factcheck passed
-[  39.2 min] writer 64s (read 467 new words at 26/s, wrote 373 at 8/s)
-[  39.3 min] writer 7s (read 4 new words at 8/s, wrote 60 at 8/s)
-[  39.3 min] review {'s5': 'it shows: the owl says the French Revolution won; but the story is: nothing'}
-[  39.8 min] writer 30s (read 395 new words at 25/s, wrote 110 at 8/s)
-[  39.8 min] repaired {'description': 'He held the throne for twenty minutes before abdicating. His wife remained a claimant but never exercised royal power.', 's4': 'picture'}
-[  40.5 min] writer 40s (read 418 new words at 24/s, wrote 173 at 8/s)
-[  40.5 min] factcheck passed
-[  41.4 min] writer 57s (read 448 new words at 26/s, wrote 316 at 8/s)
-[  41.6 min] writer 7s (read 4 new words at 10/s, wrote 60 at 9/s)
-[  41.6 min] review ok
-[  41.6 min] best of 4 stories: 8.3 The King Who Ruled For 20 Minutes
-[  41.6 min] plan The King Who Ruled For 20 Minutes ['speech', 'action', 'speech', 'quiet', 'speech']
+[   0.7 min] writer ready: Qwen3.6-35B-A3B-UD-Q2_K_XL.gguf (39s)
+[   2.7 min] writer 120s (read 1244 new words at 27/s, wrote 564 at 8/s)
+[   3.5 min] writer 49s (read 468 new words at 25/s, wrote 245 at 8/s)
+[   3.5 min] guard The Emperor Who Didn't Exist True Fits niche of little-known historical moments and lost figures.
+[   3.5 min] guard The War of the Bucket True Fits niche of obscure historical events and legends.
+[   3.5 min] guard The Ghostly Archer False Depicts supernatural ghosts rather than a real historical event.
+[   3.5 min] guard The Dead Man's Bite True Fits niche of historic legends and strange occurrences.
+[   3.5 min] guard The Penguin General False Involves animals in human roles, not a real historical event.
+[   3.5 min] guard The Brick That Sank a Ship True Fits niche of WWI history and lesser-known wartime anecdotes.
+[   3.6 min] research The Emperor Who Didn't Exist -> ['Silbannacus']
+[   4.8 min] writer 70s (read 1815 new words at 27/s, wrote 22 at 7/s)
+[   4.8 min] article True Silbannacus Roman usurper
+[   6.3 min] writer 93s (read 929 new words at 26/s, wrote 420 at 7/s)
+[   6.8 min] writer 27s (read 238 new words at 21/s, wrote 128 at 8/s)
+[   7.2 min] writer 27s (read 363 new words at 23/s, wrote 95 at 8/s)
+[   7.6 min] writer 25s (read 310 new words at 26/s, wrote 103 at 8/s)
+[   7.9 min] writer 18s (read 172 new words at 20/s, wrote 66 at 7/s)
+[  10.0 min] writer 121s (read 2099 new words at 28/s, wrote 321 at 7/s)
+[  10.0 min] telling 4.0 weak Silbannacus hid from history with only coins. / Scientists matched the design to known dates. / He was never truly erased. 
+[  10.0 min] research The War of the Bucket -> []
+[  10.0 min] no article of its own, next idea
+[  10.1 min] research The Dead Man's Bite -> ['Máel Brigte of Moray']
+[  10.7 min] writer 37s (read 947 new words at 28/s, wrote 25 at 8/s)
+[  10.7 min] article True Máel Brigte and Sigurd the Mighty
+[  12.3 min] writer 95s (read 929 new words at 27/s, wrote 453 at 7/s)
+[  13.2 min] writer 52s (read 314 new words at 23/s, wrote 299 at 8/s)
+[  13.7 min] writer 30s (read 439 new words at 26/s, wrote 107 at 8/s)
+[  14.2 min] writer 28s (read 386 new words at 26/s, wrote 107 at 8/s)
+[  14.4 min] writer 16s (read 170 new words at 20/s, wrote 64 at 8/s)
+[  15.9 min] writer 87s (read 1314 new words at 27/s, wrote 279 at 7/s)
+[  15.9 min] telling 9.4 strong An earl mocked a fallen enemy. / The corpse scratched his leg with teeth. / Sigurd died from the wound. | wrong: An earl mocked a fallen enemy. (invented: nothing)
+[  16.2 min] writer 17s (read 171 new words at 20/s, wrote 65 at 8/s)
+[  17.3 min] writer 65s (read 517 new words at 27/s, wrote 338 at 7/s)
+[  17.3 min] telling 8.1 strong An earl rode past a dead body. / A tooth scratch caused a deadly infection. / Sigurd died from the bite. | wrong: Sigurd died from the bite. (contradicted: Máel Brigte's buck-tooth scratched his leg. The leg became inflamed and infected, and as a result Sigurd died.)
+[  17.5 min] writer 17s (read 172 new words at 20/s, wrote 67 at 8/s)
+[  18.6 min] writer 64s (read 518 new words at 26/s, wrote 326 at 7/s)
+[  18.6 min] telling 7.5 strong A Pictish nobleman fought an invading earl. / His teeth scratched the earl after death. / The infection killed him. | wrong: Earl Sigurd killed Pictish nobleman Máel Brigte. When Sigurd rode past the body, Máel’s bucktooth scratched his leg, causing an infection that killed him. (contradicted: Máel Brigte was defeated and killed in a fierce fight where Sigurd brought 80 men against Máel’s 40. Sigurd had enemies' heads strapped to saddles. As Sigurd rode home, Máel Brigte's buck-tooth (on a骆)
+[  18.7 min] research The Brick That Sank a Ship -> ['Millwall brick', 'Yob (slang)']
+[  19.7 min] writer 60s (read 1559 new words at 28/s, wrote 29 at 8/s)
+[  19.7 min] article False improvised weapon made of rolled newspaper used by football hooligans
+[  19.7 min] unusual articles: 323 in the list, 319 not told yet
+[  21.6 min] writer 117s (read 1300 new words at 27/s, wrote 500 at 7/s)
+[  22.4 min] writer 47s (read 407 new words at 24/s, wrote 242 at 8/s)
+[  22.4 min] guard The Bear Soldier False Animals are not real historical events with encyclopedia articles
+[  22.4 min] guard The Sky Pirate False Zeppelins did not carry pirates; this is fictional
+[  22.4 min] guard The Flying Tank False Flying tanks are fictional and not real historical events
+[  22.4 min] guard The Cheese Riot False No historical record of a cheese riot exists; likely fictional
+[  22.4 min] guard The Zombie Battle False Zombies are fictional; real soldiers do not fight zombies
+[  22.4 min] guard The Football War False Football explosions are fictional and violate safety guidelines
+[  22.4 min] unusual articles: 323 in the list, 319 not told yet
+[  24.6 min] writer 129s (read 1371 new words at 27/s, wrote 575 at 7/s)
+[  25.4 min] writer 51s (read 411 new words at 27/s, wrote 275 at 8/s)
+[  25.4 min] guard The War of the Donkey True Fits niche of little-known historical events; no policy violations.
+[  25.4 min] guard The Dreadnought Hoax True Fits niche of historical legends/events; no policy violations.
+[  25.4 min] guard Yasuke False Violates policy: 'Stories whose attraction is somebody's skin colour'.
+[  25.4 min] guard Violet Jessop True Fits niche of real historical figures/events; no policy violations.
+[  25.4 min] guard Corporal Jackie False Violates policy: 'Real living people' (Jackie was alive until 1999, often treated as living in moder
+[  25.4 min] guard The Battle of Tanga True Fits niche of little-known historical events; no policy violations.
+[  25.5 min] research The War of the Donkey -> ['War of the Donkey']
+[  26.0 min] writer 28s (read 635 new words at 25/s, wrote 21 at 8/s)
+[  26.0 min] article True War of the Donkey (1286)
+[  27.5 min] writer 93s (read 929 new words at 28/s, wrote 453 at 8/s)
+[  28.4 min] writer 50s (read 246 new words at 24/s, wrote 308 at 8/s)
+[  29.3 min] writer 54s (read 345 new words at 24/s, wrote 313 at 8/s)
+[  29.8 min] writer 32s (read 472 new words at 26/s, wrote 110 at 8/s)
+[  30.3 min] writer 30s (read 419 new words at 27/s, wrote 113 at 8/s)
+[  30.6 min] writer 16s (read 169 new words at 20/s, wrote 64 at 8/s)
+[  31.9 min] writer 77s (read 932 new words at 27/s, wrote 317 at 7/s)
+[  31.9 min] telling 8.3 strong A stolen donkey started a noble war. / Sailors forced the attackers to leave. / The beast was dead. 
+[  32.0 min] research The Dreadnought Hoax -> ['Dreadnought hoax', 'Bunga bunga']
+[  33.2 min] writer 72s (read 1976 new words at 28/s, wrote 16 at 7/s)
+[  33.2 min] article False Dreadnought hoax
+[  33.3 min] research Violet Jessop -> ['Violet Jessop', 'Thomas Andrews']
+[  34.6 min] writer 78s (read 2077 new words at 28/s, wrote 26 at 7/s)
+[  34.6 min] article True Violet Jessop's survival on Titanic and Britannic
+[  36.2 min] writer 101s (read 929 new words at 26/s, wrote 460 at 7/s)
+[  37.1 min] writer 50s (read 313 new words at 24/s, wrote 286 at 8/s)
+[  37.6 min] writer 31s (read 438 new words at 25/s, wrote 109 at 8/s)
+[  38.1 min] writer 29s (read 385 new words at 27/s, wrote 109 at 7/s)
+[  38.4 min] writer 16s (read 170 new words at 20/s, wrote 64 at 8/s)
+[  40.4 min] writer 126s (read 2442 new words at 27/s, wrote 256 at 7/s)
+[  40.4 min] telling 8.1 strong A stewardess survived three ship disasters. / She lived through the Titanic sinking. / She outlived all three ships. | wrong: A stewardess survived three ship disasters. (invented: nothing); She outlived all three ships. (invented: nothing)
+[  40.7 min] writer 16s (read 170 new words at 20/s, wrote 64 at 8/s)
+[  41.9 min] writer 70s (read 516 new words at 25/s, wrote 350 at 7/s)
+[  41.9 min] telling 7.5 strong An Irish nurse escaped three water tragedies. / She jumped from a sinking hospital ship. / She lived to be eighty-three. 
+[  42.2 min] writer 17s (read 261 new words at 22/s, wrote 44 at 8/s)
+[  42.2 min] favourite Violet Jessop | Violet Jessop offers a dramatic human survival narrative with high visual potential and universal appeal, whereas the donkey war is abstract and less visually '
+[  46.0 min] writer 229s (read 1539 new words at 26/s, wrote 1140 at 7/s)
+[  47.5 min] writer 93s (read 745 new words at 25/s, wrote 442 at 7/s)
+[  47.5 min] factcheck {'s4': '"Picture: Wide shot from the deck of HMHS Britannic in the Aegean Sea, showing Violet Jessop (age 29, wearing VAD nurse uniform) mid-air, jumping away from a lif" is contradicted; the sources say: On the morning of 21 November 1916 she was aboard the hospital ship Britannic... Jessop had to jump out of her lifeboat, resulting in a traumatic head injury'}
+[  48.3 min] writer 48s (read 538 new words at 24/s, wrote 187 at 7/s)
+[  48.3 min] repaired {'s4': 'picture'}
+[  49.1 min] writer 44s (read 563 new words at 25/s, wrote 147 at 7/s)
+[  49.1 min] factcheck passed
+[  50.4 min] writer 79s (read 682 new words at 26/s, wrote 406 at 8/s)
+[  50.7 min] writer 16s (read 170 new words at 20/s, wrote 64 at 8/s)
+[  50.7 min] review ok
+[  50.7 min] best of 4 stories: 7.5 The Nurse Who Survived Three Ship Disasters
+[  50.7 min] plan The Nurse Who Survived Three Ship Disasters ['speech', 'action', 'speech', 'quiet', 'speech']

@@ -1,11 +1,11 @@
 {
  "plan": {
-  "title": "The King Who Ruled For 20 Minutes",
-  "look": "1830s French royal portraiture style, dramatic chiarosc lighting, muted earth tones and deep reds, 85mm lens, photoreal cinematic",
+  "title": "The Nurse Who Survived Three Ship Disasters",
+  "look": "Vertical 9:16, photorealistic film still, 1912-1916 era, natural lighting, soft focus background, muted colour palette of navy blues, whites, and greys.",
   "characters": {
    "owl": "a real great horned owl with tall feathered ear tufts, large orange-amber eyes, a grey hooked beak, mottled brown, cream and black feathers, photographed like a wildlife film, no clothes, no spectacles",
-   "Louis_Antoine": "Male, late 40s, pale face, powdered hair, wearing blue military coat with gold epaulettes and white breeches",
-   "Marie_Therese": "Female, late 50s, severe expression, wearing dark mourning dress with high collar and white lace cap"
+   "Violet_Jessop": "Irish woman, age 24 in 1912, pale complexion, dark hair pinned up tightly in a severe bun, wearing a White Star Line stewardess uniform: white cotton blouse with high collar, dark navy wool skirt, black apron. In 1916 scene: Voluntary Aid Detachment nurse uniform: white linen dress with red cross armband, white cap.",
+   "James_Paul_Moody": "British man, age 30s, short cropped dark hair, clean shaven, wearing a White Star Line crewman's uniform: dark blue jacket with brass buttons, white trousers."
   },
   "shots": [
    {
@@ -15,20 +15,21 @@
      "owl"
     ],
     "seconds": 3.2,
-    "still": "Close-up of owl perched on stone ledge, looking straight into camera, soft ambient light",
-    "move": "Static shot, slight eye movement",
-    "line": "He held the throne for twenty minutes",
+    "still": "Close-up portrait of the Owlmanac owl sitting on a weathered ship's rail at night, moonlight illuminating its orange-amber eyes, dark stormy sea blurred in background.",
+    "move": "The owl blinks slowly, looking straight into the camera, wind ruffling its mottled feathers slightly. Camera holds steady.",
+    "line": "An Irish nurse escaped three water tragedies.",
     "show": 2.0
    },
    {
     "name": "s2",
     "kind": "action",
     "characters": [
-     "Louis_Antoine"
+     "Violet_Jessop",
+     "James_Paul_Moody"
     ],
     "seconds": 4.05,
-    "still": "Extreme close-up of Louis Antoine's hand gripping a parchment document tightly, fingers white with tension",
-    "move": "Camera slowly pulls back and rises, revealing his face as he looks down at the paper with intense sorrow",
+    "still": "Extreme close-up of a trembling female hand (Violet) gripping the rough hemp rope of a lifeboat davit on the deck of RMS Titanic.",
+    "move": "The camera pulls back and rises rapidly along the rope, revealing the hand is Violet's, then pans to James Paul Moody standing beside her in the freezing night air, holding a crying infant. The camera continues to pull back slightly to show them near the edge of the sinking ship as water laps nearby.",
     "line": "",
     "show": 4.05,
     "ends_on": "s4"
@@ -40,21 +41,21 @@
      "owl"
     ],
     "seconds": 2.6,
-    "still": "Close-up of owl on same stone ledge, ambient light consistent",
-    "move": "Static shot",
-    "line": "He abdicated in favor of a nephew",
+    "still": "Close-up portrait of the Owlmanac owl sitting on a stone ledge in foggy grey daylight, looking solemn into the camera.",
+    "move": "The owl tilts its head slightly, eyes sharp and focused. Camera holds steady.",
+    "line": "She jumped from a sinking hospital ship.",
     "show": 0
    },
    {
     "name": "s4",
     "kind": "quiet",
     "characters": [
-     "Louis_Antoine",
-     "Marie_Therese"
+     "Violet_Jessop",
+     "James_Paul_Moody"
     ],
     "seconds": 2.55,
-    "still": "Interior of Hartwell House, mid-1810s. Louis Antoine standing left holding a rolled parchment document, Marie Thérèse standing right in a dark high-necked dress, both looking down solemnly.",
-    "move": "Static composition showing the emotional distance between the couple.",
+    "still": "Medium shot from the deck of HMHS Britannic in the Aegean Sea, showing Violet Jessop (age 29, wearing VAD nurse uniform) standing on the edge of a lifeboat as the ship lists heavily. In the background, the massive hull is sinking, with churning propellers visible in the water. Foreground: Violet Jessop, looking terrified but focused, preparing to jump. Side character: A male crew member (age 30s, short cropped dark hair, clean shaven, wearing White Star Line uniform) stands nearby, gesturing urgently. In the middle of the picture, seen full length: British man, age 30s, short cropped dark hair, clean shaven, wearing a White Star Line crewman's uniform: dark blue jacket with brass buttons, white trousers.",
+    "move": "The camera follows Jessop as she leaps from the lifeboat into the churning sea, avoiding the dangerous propellers. She lands in the water with a splash, the shot holding on the violent turbulence and the sinking ship behind her.",
     "line": "",
     "show": 1.75
    },
@@ -65,23 +66,22 @@
      "owl"
     ],
     "seconds": 2.3,
-    "still": "Close-up of owl on stone ledge, looking straight into camera, soft ambient light",
-    "move": "Static shot",
-    "line": "The French Revolution won",
+    "still": "Close-up portrait of the Owlmanac owl sitting on a ship's rail at dusk, golden hour light hitting its feathers, looking directly at the camera.",
+    "move": "The owl turns its head slightly to look away, then back, ending the scene.",
+    "line": "She lived to be eighty-three.",
     "show": 2.2
    }
   ],
-  "description": "He held the throne for twenty minutes before abdicating. His wife remained a claimant but never exercised royal power.",
+  "description": "Violet Jessop, known as 'Miss Unsinkable', survived the collisions of the Olympic, the sinking of the Titanic, and the disaster of the Britannic. This film captures her extraordinary resilience through three historic maritime events.",
   "used_sources": [
-   "S1",
-   "S2"
+   "S1"
   ],
   "tags": [
-   "Louis Antoine",
-   "Duke of Angoulême",
-   "French History",
-   "Bourbon Restoration",
-   "Shortest Reign",
+   "Violet Jessop",
+   "Titanic Survivor",
+   "Britannic Sinking",
+   "Miss Unsinkable",
+   "Historical Stories",
    "Owlmanac"
   ],
   "connected": true,
@@ -94,30 +94,30 @@
    "voice": "a warm, deep, unhurried British male narrator's voice"
   },
   "idea": {
-   "title": "The Last 20 Minutes",
-   "logline": "Louis Antoine became King for twenty minutes before abdicating, leaving his wife as a claimant but not ruling.",
-   "why_viral": "Extreme brevity of power is historically unique and visually poignant; creates immediate curiosity about 'how short'.",
+   "title": "Violet Jessop",
+   "logline": "Violet Jessop served on the Olympic during a collision, survived the sinking of the Titanic, and escaped the disaster of the Britannic, earning her the nickname Miss Unsinkable.",
+   "why_viral": "The 'surviving three disasters' hook is strong; the visual of surviving both Titanic and Britannic is a unique trivia",
    "search_terms": [
-    "Louis Antoine, Duke of Angoulême"
+    "Violet Jessop"
    ],
-   "event": "Louis Antoine, Duke of Angoulême",
+   "event": "Violet Jessop",
    "lines": {
-    "s1": "He held the throne for twenty minutes",
-    "s3": "He abdicated in favor of a nephew",
-    "s5": "The French Revolution won"
+    "s1": "An Irish nurse escaped three water tragedies.",
+    "s3": "She jumped from a sinking hospital ship.",
+    "s5": "She lived to be eighty-three."
    },
-   "points": 8.3
+   "points": 7.5
   },
-  "score": 8.3
+  "score": 7.5
  },
  "sources": [
   {
-   "title": "Louis Antoine, Duke of Angoulême",
-   "url": "https://en.wikipedia.org/wiki/Louis_Antoine%2C_Duke_of_Angoul%C3%AAme"
+   "title": "Violet Jessop",
+   "url": "https://en.wikipedia.org/wiki/Violet_Jessop"
   },
   {
-   "title": "Marie Thérèse of France",
-   "url": "https://en.wikipedia.org/wiki/Marie_Th%C3%A9r%C3%A8se_of_France"
+   "title": "Thomas Andrews",
+   "url": "https://en.wikipedia.org/wiki/Thomas_Andrews"
   }
  ]
 }
