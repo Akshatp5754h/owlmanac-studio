@@ -1,12 +1,11 @@
 {
  "plan": {
-  "title": "Teen Pilot Lands in Red Square",
-  "look": "Photorealistic 1987 film stock, vertical 9:16, desaturated greens and greys, high contrast shadows, slight grain.",
+  "title": "The Oldest Customer Complaint Ever Found",
+  "look": "Photorealistic vertical portrait (9:16), warm ancient clay tones, soft diffuse daylight, shallow depth of field, 85mm lens simulation.",
   "characters": {
    "owl": "a real great horned owl with tall feathered ear tufts, large orange-amber eyes, a grey hooked beak, mottled brown, cream and black feathers, photographed like a wildlife film, no clothes, no spectacles",
-   "pilot": "Mathias Rust, 18 years old, slender build, short blonde hair, wearing a white short-sleeved shirt and dark trousers.",
-   "soldier": "Soviet officer, 40s, clean-shaven, wearing a khaki field uniform with peaked cap.",
-   "bystander": "Elderly Russian woman, 60s, wearing a dark wool coat and headscarf."
+   "nanni": "Mesopotamian merchant in his 40s, clean-shaven, wearing a white woolen kaunakes kilt with dark fringes, barefoot, intense expression.",
+   "servant": "Young male worker, wearing a simple linen loincloth, carrying copper ingots."
   },
   "shots": [
    {
@@ -16,20 +15,20 @@
      "owl"
     ],
     "seconds": 3.2,
-    "still": "Close-up portrait of the owl perched on a rough stone ledge, looking straight into the camera, soft daylight, shallow depth of field.",
-    "move": "Static shot, slight wind ruffle on feathers.",
-    "line": "Mathias Rust flew his small plane east",
+    "still": "Close-up of the great horned owl perched on a rough stone ledge in an ancient courtyard, looking straight into the camera with intense amber eyes.",
+    "move": "Static shot, slight head tilt. Audio: 'Nanni sent messengers to return his deposit.'",
+    "line": "Nanni sent messengers to return his deposit.",
     "show": 2.0
    },
    {
     "name": "s2",
     "kind": "action",
     "characters": [
-     "pilot"
+     "servant"
     ],
     "seconds": 4.05,
-    "still": "Close-up of the pilot's hand gripping a metal control yoke, knuckles white, background blurred cockpit instruments.",
-    "move": "Camera pulls back slowly and rises, revealing the pilot's tense face as he steers, continuing to pull back until it frames the entire aircraft on the bridge.",
+    "still": "Extreme close-up of a rough hand holding a dull, pitted copper ingot, showing poor quality.",
+    "move": "Camera pulls back slowly and rises, revealing the servant standing awkwardly in an ancient courtyard, holding the bad copper while looking downcast. The camera movement continues smoothly to reveal the wider scene for s4.",
     "line": "",
     "show": 4.05,
     "ends_on": "s4"
@@ -41,22 +40,21 @@
      "owl"
     ],
     "seconds": 2.6,
-    "still": "Close-up portrait of the owl perched on the same stone ledge as s1, looking straight into the camera.",
-    "move": "Static shot.",
-    "line": "Controllers mistook him for a friendly craft",
+    "still": "Close-up of the great horned owl perched on a ship's rail in a dimly lit storage area, looking straight into the camera.",
+    "move": "Static shot. Audio: 'The merchant treated them rudely.'",
+    "line": "The merchant treated them rudely.",
     "show": 0
    },
    {
     "name": "s4",
     "kind": "quiet",
     "characters": [
-     "pilot",
-     "soldier",
-     "bystander"
+     "servant",
+     "nanni"
     ],
     "seconds": 2.55,
-    "still": "The pilot stands near the wing of his white Reims Cessna F172P on the Bolshoy Moskvoretsky Bridge, St. Basil's Cathedral visible in the background; a Soviet officer approaches from the left and a bystander looks on from the right.",
-    "move": "Static wide shot, the pilot looks up with surprise as the officer gestures for him to stop, the bystander points silently.",
+    "still": "Wide shot of the ancient courtyard showing Nanni standing firmly beside a stack of copper ingots, with the servant nearby.",
+    "move": "Static shot focusing on Nanni's stern face and crossed arms as he refuses the transaction. The large, dull copper ingots are prominent in the foreground. Audio: 'He refused the refund.'",
     "line": "",
     "show": 1.75
    },
@@ -67,25 +65,23 @@
      "owl"
     ],
     "seconds": 2.3,
-    "still": "Close-up portrait of the owl perched on the same stone ledge as s1 and s3, looking straight into the camera.",
-    "move": "Static shot.",
-    "line": "He landed safely in Moscow",
+    "still": "Close-up of the great horned owl perched on a stone ledge in an ancient courtyard, looking straight into the camera.",
+    "move": "Static shot. Audio: 'He refused the refund.'",
+    "line": "He refused the refund.",
     "show": 2.2
    }
   ],
-  "description": "In 1987, teenage pilot Mathias Rust bypassed Soviet air defenses and landed his Cessna on a bridge near Red Square. This rare footage captures the moment he exited his plane amid shocked onlookers.",
+  "description": "This film recounts the story of Ea-nāṣir, the copper merchant who received the oldest known customer complaint in history. Witness the ancient dispute over poor-quality copper ingots that led to a famous Akkadian clay tablet.",
   "used_sources": [
-   "S1",
-   "S2"
+   "S1"
   ],
   "tags": [
-   "Mathias Rust",
-   "Soviet Union",
-   "Red Square",
-   "1987",
-   "Cold War",
-   "Aviation History",
-   "Owlmanac"
+   "Ea-nasir",
+   "ancient history",
+   "customer complaint",
+   "British Museum",
+   "Mesopotamia",
+   "cuneiform"
   ],
   "connected": true,
   "aspect": "9:16",
@@ -97,30 +93,26 @@
    "voice": "a warm, deep, unhurried British male narrator's voice"
   },
   "idea": {
-   "title": "The Bridge Landing",
-   "logline": "Mathias Rust, an inexperienced pilot, bypassed Soviet air defenses and landed his plane in central Moscow, shocking the military.",
-   "why_viral": "Sheer audacity and tension; a civilian landing in the heart of enemy capital is a visual paradox that demands an ending.",
+   "title": "The Copper Gripe",
+   "logline": "Nanni was angry about poor quality copper. He wrote a complaint tablet that is now famous.",
+   "why_viral": "Visual absurdity of ancient people complaining about quality; highly relatable 'customer service' angle bridges 3000BC/2",
    "search_terms": [
-    "Mathias Rust"
+    "Complaint tablet to Ea-nāṣir"
    ],
-   "event": "Mathias Rust",
+   "event": "Complaint tablet to Ea-nāṣir",
    "lines": {
-    "s1": "Mathias Rust flew his small plane east",
-    "s3": "Controllers mistook him for a friendly craft",
-    "s5": "He landed safely in Moscow"
+    "s1": "Nanni sent messengers to return his deposit.",
+    "s3": "The merchant treated them rudely.",
+    "s5": "He refused the refund."
    },
-   "points": 10.0
+   "points": 7.9
   },
-  "score": 10.0
+  "score": 7.9
  },
  "sources": [
   {
-   "title": "Mathias Rust",
-   "url": "https://en.wikipedia.org/wiki/Mathias_Rust"
-  },
-  {
-   "title": "Bolshoy Moskvoretsky Bridge",
-   "url": "https://en.wikipedia.org/wiki/Bolshoy_Moskvoretsky_Bridge"
+   "title": "Complaint tablet to Ea-nāṣir",
+   "url": "https://en.wikipedia.org/wiki/Complaint_tablet_to_Ea-n%C4%81%E1%B9%A3ir"
   }
  ]
 }

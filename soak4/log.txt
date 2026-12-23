@@ -1,4 +1,4 @@
-bench run 10
+bench run 11
 4
                total        used        free      shared  buff/cache   available
 Mem:              15           1          12           0           2          14
@@ -6,104 +6,46 @@ Swap:              2           0           2
 [   0.0 min] === Owlmanac: video 1
 [   0.0 min] unusual articles: 323 in the list, 322 not told yet
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-[   1.2 min] writer ready: Qwen3.6-35B-A3B-UD-Q2_K_XL.gguf (70s)
-[   2.6 min] writer 82s (read 1276 new words at 48/s, wrote 546 at 10/s)
-[   3.0 min] writer 27s (read 420 new words at 44/s, wrote 179 at 10/s)
-[   3.0 min] guard The Penguin General False Fantasy/anthropomorphic animal, not a real historical event
-[   3.0 min] guard The Invincible Nurse True Depicts Florence Nightingale during the Crimean War
-[   3.0 min] guard The Submarine in the Net False No known historical event matches this specific scenario
-[   3.0 min] guard The Sky Tank False Fantasy/impossible technology, not a real historical event
-[   3.0 min] guard The Silent Invasion True Depicts the Battle of Prestonpans (1745)
-[   3.0 min] guard The Landed Warlord False No specific historical event matches this description
-[   3.1 min] research The Invincible Nurse -> ['Violet Jessop', 'Thomas Andrews']
-[   3.9 min] writer 46s (read 2120 new words at 48/s, wrote 19 at 10/s)
-[   3.9 min] article True Violet Jessop
-[   4.9 min] writer 63s (read 833 new words at 44/s, wrote 406 at 9/s)
-[   5.2 min] writer 17s (read 368 new words at 41/s, wrote 87 at 10/s)
-[   5.5 min] writer 16s (read 315 new words at 45/s, wrote 95 at 10/s)
-[   5.7 min] writer 12s (read 170 new words at 31/s, wrote 64 at 10/s)
-[   6.2 min] writer 33s (read 410 new words at 43/s, wrote 216 at 9/s)
-[   6.2 min] telling 3.0 weak She held a child as the water rose. / No parent stepped forward to claim him. / The boy died long after. | wrong: Violet Jessop lived through the Titanic and Britannic sinkings while holding a baby that was later confirmed to have died alone. (contradicted: Records indicate that the only baby on lifeboat 16 was As'ad Tannūs, also known as Assad Thomas... However, Tannūs died on 12 June 1931); She held a child as the water rose. (invented: nothing); No parent stepped forward to claim him. (contradicted: a woman, presumably the baby's mother, grabbed the baby she was holding and ran off crying)
-[   6.4 min] writer 12s (read 170 new words at 31/s, wrote 64 at 10/s)
-[   7.0 min] writer 35s (read 410 new words at 43/s, wrote 233 at 9/s)
-[   7.0 min] telling 3.0 weak A woman held a baby on the ice. / The mother never returned to take him. / The child died alone later. | wrong: Violet Jessop lived through the Titanic and Britannic sinkings while holding a baby that was later confirmed to have died alone. (contradicted: Records indicate that the only baby on lifeboat 16 was As'ad Tannūs, also known as Assad Thomas, and later reunited with his mother on Carpathia. However, Tannūs died on 12 June 1931); A woman held a baby on the ice. (invented: nothing); The mother never returned to take him. (contradicted: a woman, presumably the baby's mother, grabbed the baby she was holding and ran off crying, without saying a word); The child died alone later. (invented: Tannūs died on 12 June 1931)
-[   7.0 min] research The Silent Invasion -> ['Battle of Fishguard', 'Fishguard']
-[   7.8 min] writer 43s (read 1997 new words at 50/s, wrote 24 at 9/s)
-[   7.8 min] article True Battle of Fishguard 1797
-[   8.7 min] writer 59s (read 833 new words at 45/s, wrote 371 at 9/s)
-[   9.1 min] writer 21s (read 443 new words at 43/s, wrote 110 at 10/s)
-[   9.4 min] writer 20s (read 390 new words at 47/s, wrote 115 at 10/s)
-[   9.6 min] writer 11s (read 164 new words at 31/s, wrote 58 at 10/s)
-[  10.1 min] writer 32s (read 385 new words at 42/s, wrote 217 at 9/s)
-[  10.1 min] telling 10.0 strong French troops landed on the Welsh coast / Women chased them off with stones / The invaders surrendered quickly | wrong: Women chased them off with stones (invented: nothing)
-[  10.3 min] writer 11s (read 163 new words at 31/s, wrote 57 at 10/s)
-[  10.9 min] writer 33s (read 384 new words at 43/s, wrote 224 at 9/s)
-[  10.9 min] telling 8.9 strong French troops landed near Fishguard / Locals fought back fiercely / They laid down their guns | wrong: Locals fought back fiercely (contradicted: After brief clashes with hastily assembled British forces and the local civilian population); They laid down their guns (contradicted: All were well-armed... 2,000 stands of arms)
-[  11.0 min] writer 11s (read 164 new words at 31/s, wrote 58 at 10/s)
-[  11.6 min] writer 35s (read 385 new words at 43/s, wrote 249 at 9/s)
-[  11.6 min] telling 7.2 strong French soldiers landed in a Welsh village / A farmer drove them back / They gave up the fight | wrong: A farmer drove them back (invented: confronted a quickly assembled group of around 500 reservists, militia, and sailors under the command of John Campbell, 1st Baron Cawdor... local civilians also organised and armed themselves)
-[  11.6 min] unusual articles: 323 in the list, 320 not told yet
-[  13.1 min] writer 91s (read 1313 new words at 48/s, wrote 604 at 10/s)
-[  13.8 min] writer 38s (read 452 new words at 45/s, wrote 287 at 10/s)
-[  13.8 min] guard The Flood of Stout True Fits niche: The Stout's Flood of 1847 is a real historical event.
-[  13.8 min] guard The Sky Pirate's Shadow False Violates rule: No modern politics or news; Zeppelins dropping crates implies modern warfare context.
-[  13.8 min] guard The Island Ship True Fits niche: Operation Taxable is a real WWII deception operation.
-[  13.8 min] guard The Dance of Death True Fits niche: References the real historical legend of Anna Marie Catherina van Rensburg.
-[  13.8 min] guard The Bridge Landing True Fits niche: References the real 1960 incident involving a Soviet pilot landing on a bridge.
-[  13.8 min] guard The Crossword Escape False Violates rule: No modern politics or news; implies contemporary military intelligence context.
-[  13.9 min] research The Flood of Stout -> ['London Beer Flood']
-[  14.5 min] writer 39s (read 1770 new words at 48/s, wrote 24 at 10/s)
-[  14.5 min] article False London Beer Flood of 1814
-[  14.6 min] research The Island Ship -> ['HNLMS Abraham Crijnssen (1936)']
-[  15.3 min] writer 41s (read 1861 new words at 49/s, wrote 29 at 10/s)
-[  15.3 min] article True HNLMS Abraham Crijnssen camouflaged as an island
-[  16.3 min] writer 62s (read 833 new words at 44/s, wrote 405 at 9/s)
-[  16.7 min] writer 20s (read 432 new words at 44/s, wrote 99 at 10/s)
-[  16.9 min] writer 15s (read 379 new words at 48/s, wrote 78 at 10/s)
-[  17.1 min] writer 12s (read 168 new words at 31/s, wrote 62 at 10/s)
-[  17.7 min] writer 32s (read 393 new words at 42/s, wrote 215 at 9/s)
-[  17.7 min] telling 8.8 strong The ship wore fake trees on its deck / Planes thought it was a real island / It escaped safely to Australia 
-[  17.7 min] research The Dance of Death -> ['Dancing plague of 1518', 'Dancing mania']
-[  18.4 min] writer 41s (read 1917 new words at 50/s, wrote 26 at 9/s)
-[  18.4 min] article False Dancing plague of 1518 in Strasbourg
-[  18.5 min] research The Bridge Landing -> ['Mathias Rust', 'Bolshoy Moskvoretsky Bridge']
-[  19.2 min] writer 43s (read 2017 new words at 50/s, wrote 23 at 9/s)
-[  19.2 min] article True Mathias Rust's 1987 flight to Moscow
-[  20.2 min] writer 62s (read 833 new words at 45/s, wrote 400 at 9/s)
-[  20.6 min] writer 21s (read 434 new words at 44/s, wrote 114 at 10/s)
-[  20.9 min] writer 18s (read 381 new words at 48/s, wrote 101 at 10/s)
-[  21.1 min] writer 11s (read 168 new words at 31/s, wrote 62 at 10/s)
-[  21.7 min] writer 38s (read 405 new words at 42/s, wrote 263 at 9/s)
-[  21.7 min] telling 10.0 strong Mathias Rust flew his small plane east / Controllers mistook him for a friendly craft / He landed safely in Moscow 
-[  21.9 min] writer 11s (read 241 new words at 35/s, wrote 45 at 10/s)
-[  21.9 min] favourite The Bridge Landing | Moscow landing is visually iconic and shocking; fake trees are clever but less visually striking than a plane in Red Square.
-[  24.2 min] writer 135s (read 1467 new words at 45/s, wrote 917 at 9/s)
-[  24.9 min] writer 47s (read 629 new words at 42/s, wrote 297 at 9/s)
-[  24.9 min] factcheck {'s2': '"Picture: Extreme close-up of a Soviet air traffic controller\'s hand slamming a red button on a radar console. Camera pulls back smoothly and rises slightly to r" is invented; the sources say: nothing', 's4': '"Picture: Wide vertical frame of the Bolshoy Moskvoretsky Bridge spanning the Moskva River near Red Square, with Mathias Rust standing on the bridge beside his w" is contradicted; the sources say: Rust was greeted by curious passersby ... A British doctor videotaped Rust circling over Red Square and landing on the bridge. Rust was arrested two hours later.'}
-[  25.4 min] writer 30s (read 604 new words at 42/s, wrote 146 at 9/s)
-[  25.4 min] repaired {'s2': 'picture', 's4': 'picture'}
-[  25.7 min] writer 15s (read 267 new words at 38/s, wrote 69 at 9/s)
-[  25.7 min] repaired {'s2': 'picture'}
-[  26.1 min] writer 24s (read 525 new words at 44/s, wrote 114 at 9/s)
-[  26.1 min] factcheck {'s4': '"Picture: Low angle shot of Mathias Rust standing beside his white Cessna on the Bolshoy Moskvoretsky Bridge, surrounded by curious bystanders looking on. In the" is invented; the sources say: Mathias Rust (born 1 June 1968)... landed on Bolshoy Moskvoretsky Bridge... greeted by curious passersby... St. Basil\'s Cathedral'}
-[  26.4 min] writer 19s (read 446 new words at 44/s, wrote 86 at 9/s)
-[  26.4 min] repaired {'s4': 'picture'}
-[  26.7 min] writer 15s (read 467 new words at 44/s, wrote 44 at 9/s)
-[  26.7 min] factcheck {'s4': '"Picture: Still image of Mathias Rust standing beside his white Cessna on the Bolshoy Moskvoretsky Bridge, surrounded by curious bystanders looking on. In the mi" is invented; the sources say: nothing'}
-[  27.0 min] writer 19s (read 409 new words at 43/s, wrote 87 at 9/s)
-[  27.0 min] repaired {'s4': 'picture'}
-[  27.3 min] writer 21s (read 468 new words at 44/s, wrote 93 at 9/s)
-[  27.3 min] factcheck {'s4': '"Picture: Still image of a white Reims Cessna F172P parked on the Bolshoy Moskvoretsky Bridge, with St. Basil\'s Cathedral visible in the background. In the middl" is contradicted; the sources say: Rust said he wanted to create an \'imaginary bridge\'... He landed on Bolshoy Moskvoretsky Bridge, next to Red Square near the Kremlin... After taxiing past the cathedral, he stopped about 100 metres (3'}
-[  27.3 min] script rejected s4: "Picture: Still image of a white Reims Cessna F172P parked on the Bolshoy Moskvoretsky Bridge, with St. Basil's Cathedral visible in the background. In the middl" is contradicted; the sources say: Rust said he wanted to create an 'imaginary bridge'... He landed on Bolshoy Moskvoretsky Bridge, next to Red Square near the Kremlin... After taxiing past the cathedral, he stopped about 100 metres (3
-[  29.5 min] writer 132s (read 1575 new words at 44/s, wrote 852 at 9/s)
-[  30.1 min] writer 37s (read 577 new words at 42/s, wrote 218 at 9/s)
-[  30.1 min] factcheck {'s2': '"Picture: Extreme close-up of the pilot\'s hand gripping a wooden yoke, knuckles white, background blurred cockpit instruments. Camera pulls back slowly and rises" is invented; the sources say: nothing', 's4': '"Picture: The pilot stands near the wing of his white Reims Cessna F172P on the Bolshoy Moskvoretsky Bridge, St. Basil\'s Cathedral visible in the background; a S" is invented; the sources say: nothing'}
-[  30.7 min] writer 30s (read 477 new words at 45/s, wrote 185 at 9/s)
-[  30.7 min] repaired {'s2': 'picture', 's4': 'picture'}
-[  31.0 min] writer 22s (read 452 new words at 44/s, wrote 115 at 9/s)
-[  31.0 min] factcheck passed
-[  32.0 min] writer 56s (read 513 new words at 46/s, wrote 446 at 10/s)
-[  32.1 min] writer 11s (read 168 new words at 31/s, wrote 62 at 10/s)
-[  32.1 min] review ok
-[  32.1 min] best of 4 stories: 10.0 Teen Pilot Lands in Red Square
-[  32.2 min] plan Teen Pilot Lands in Red Square ['speech', 'action', 'speech', 'quiet', 'speech']
+[   1.1 min] writer ready: Qwen3.6-35B-A3B-UD-Q2_K_XL.gguf (62s)
+[   3.0 min] writer 115s (read 1232 new words at 49/s, wrote 641 at 7/s)
+[   3.9 min] writer 52s (read 474 new words at 47/s, wrote 298 at 7/s)
+[   3.9 min] guard The Copper Gripe True Bronze Age trade fits niche; humorous anachronism is stylistic, not a policy violation.
+[   3.9 min] guard The Great Stink True The Great Stink is a real historical event; visual metaphor for smell is acceptable cinematic device
+[   3.9 min] guard The Donkey War False The Donkey War involved no combat or dueling; the description fabricates a violent conflict that mis
+[   3.9 min] guard The Pug Order True Pug Order is a real historical legend/event; fits the 'historic legends' category.
+[   3.9 min] guard The Crossword Alarm False No specific historical event or moment is described; it is a generic fictional scenario unrelated to
+[   3.9 min] guard The Pig Bristle Run True The Pig Bristle Run is a real historical event; fits the 'little-known moments' category.
+[   4.0 min] research The Copper Gripe -> ['Complaint tablet to Ea-nāṣir']
+[   4.4 min] writer 29s (read 1289 new words at 50/s, wrote 22 at 7/s)
+[   4.4 min] article True Complaint tablet to Ea-nāṣir
+[   5.8 min] writer 84s (read 929 new words at 52/s, wrote 462 at 7/s)
+[   6.5 min] writer 38s (read 290 new words at 37/s, wrote 222 at 7/s)
+[   6.9 min] writer 24s (read 415 new words at 45/s, wrote 109 at 7/s)
+[   7.2 min] writer 22s (read 362 new words at 49/s, wrote 105 at 7/s)
+[   7.5 min] writer 14s (read 169 new words at 32/s, wrote 63 at 7/s)
+[   8.6 min] writer 70s (read 1564 new words at 52/s, wrote 280 at 7/s)
+[   8.6 min] telling 7.9 strong Nanni sent messengers to return his deposit. / The merchant treated them rudely. / He refused the refund. 
+[   8.7 min] research The Great Stink -> ['Great Stink', 'Joseph Bazalgette']
+[   9.4 min] writer 40s (read 1989 new words at 54/s, wrote 23 at 7/s)
+[   9.4 min] article True Great Stink of 1858 and sewer system
+[  10.9 min] writer 88s (read 929 new words at 49/s, wrote 457 at 7/s)
+[  11.2 min] writer 22s (read 244 new words at 36/s, wrote 115 at 7/s)
+[  11.6 min] writer 23s (read 342 new words at 42/s, wrote 105 at 7/s)
+[  12.0 min] writer 21s (read 289 new words at 47/s, wrote 110 at 7/s)
+[  12.2 min] writer 16s (read 175 new words at 32/s, wrote 69 at 6/s)
+[  13.7 min] writer 89s (read 2336 new words at 50/s, wrote 283 at 7/s)
+[  13.7 min] telling 8.8 strong A civil servant turned his back on the stink. / He channeled the flow to distant outfalls. / The water became safe again. | wrong: A civil servant turned his back on the stink. (invented: nothing)
+[  13.8 min] research The Pug Order -> ['Order of the Pug', 'In eminenti apostolatus']
+[  14.3 min] writer 28s (read 1311 new words at 52/s, wrote 19 at 7/s)
+[  14.3 min] article False Order of the Pug
+[  14.4 min] research The Pig Bristle Run -> ['Operation Pig Bristle']
+[  14.9 min] writer 29s (read 1319 new words at 52/s, wrote 27 at 7/s)
+[  14.9 min] article False RAAF pig bristle airlift 1946
+[  18.0 min] writer 191s (read 2560 new words at 53/s, wrote 922 at 6/s)
+[  19.7 min] writer 98s (read 1702 new words at 51/s, wrote 441 at 7/s)
+[  19.7 min] factcheck passed
+[  20.5 min] writer 51s (read 502 new words at 48/s, wrote 289 at 7/s)
+[  20.8 min] writer 14s (read 169 new words at 31/s, wrote 63 at 7/s)
+[  20.8 min] review ok
+[  20.8 min] best of 2 stories: 7.9 The Oldest Customer Complaint Ever Found
+[  20.8 min] plan The Oldest Customer Complaint Ever Found ['speech', 'action', 'speech', 'quiet', 'speech']
