@@ -13,6 +13,7 @@ EXAM = {
  "Dancing plague of 1518": [("ok", "One woman danced, and could not stop."), ("bad", "Ten thousand people danced to their deaths."), ("ok", "Soon hundreds were dancing with her."), ("bad", "Doctors proved that poisoned bread was the cause."), ("ok", "Nobody knows why."),
              ("bad", "The king of France ordered her burned."), ("ok", "The doctors told them to keep dancing."), ("bad", "It lasted for eleven years.")],
  "Great Molasses Flood": [("ok", "A wave of syrup crushed this city."), ("bad", "Sweet poison lingered for decades."), ("ok", "It moved at thirty-five miles an hour."), ("ok", "On hot days, you could still smell it."), ("bad", "Nobody was hurt.")],
+ "Louis Antoine, Duke of Angoulême": [("bad", "The French Revolution won."), ("ok", "He was king for twenty minutes."), ("ok", "He never sat on the throne again."), ("bad", "He was beheaded in Paris.")],
  "Pope Celestine V": [("bad", "He found peace at last."), ("ok", "He died in prison."), ("ok", "This pope quit his job."), ("bad", "He ruled for thirty years."), ("ok", "The next pope locked him up.")],
 }
 # Whole films for the last look. "" = nothing wrong (most of these good stories were thrown away in bench run 7), else the part(s) with the fault.
@@ -31,7 +32,9 @@ FILMS = [("", SHIP), ("", BEAR), ("", BOY), ("", LAST), ("s2 s4 s1", but(SHIP, 5
 TELL = [("good", ("The army sent soldiers to fight the birds.", "The birds could not be beaten.", "The soldiers went home.")), ("good", ("The Polish army once enlisted a bear.", "He carried shells under fire.", "They made him a corporal.")),
         ("good", ("This ship sailed on without her crew.", "Only the lifeboat was gone.", "Nobody was ever found.")), ("good", ("A soldier fought on for thirty years.", "Nobody told him the war was over.", "His old commander came himself.")),
         ("flat", ("Darwin was tilted head over heels.", "He was drenched in water.", "History remembers the wetness.")), ("flat", ("Antony Beevor included the tale in his book.", "He cited no sources.", "It remains unverified.")),
-        ("flat", ("Libya lost one tenth of its army.", "Trucks brought the surprise.", "They vanished in the dust.")), ("flat", ("Lent brought fish to the front.", "The barrels were the wall.", "Debate continues."))]
+        ("flat", ("Libya lost one tenth of its army.", "Trucks brought the surprise.", "They vanished in the dust.")), ("good", ("A teenager landed a plane in Red Square.", "The army let him pass by mistake.", "He went to prison.")), ("good", ("A crowd stole a mountain of cheese.", "They rolled the wheels down the street.", "Soldiers had to guard it.")),
+        ("flat", ("He held the throne for twenty minutes.", "He abdicated in favor of a nephew.", "The revolution won.")), ("flat", ("Zwingli defended eating meat during Lent.", "His friend was arrested for it.", "The pastor won public support.")),
+        ("flat", ("Lent brought fish to the front.", "The barrels were the wall.", "Debate continues."))]
 if __name__ == "__main__":
     missed = []; strict = []; n = {"ok": 0, "bad": 0}
     for title, items in EXAM.items():
@@ -50,6 +53,6 @@ if __name__ == "__main__":
 
     wrong = 0
     for want, x in TELL:
-        points, strong = write.rank([x])[0]; right = strong == (want == "good"); wrong += not right
-        print("RIGHT" if right else "WRONG", want, points, strong, "|", " / ".join(x))
+        points, strong = write.rank([x])[0]; plain = write.clear([x])[0]; strong = strong and plain; right = strong == (want == "good"); wrong += not right
+        print("RIGHT" if right else "WRONG", want, points, strong, "clear" if plain else "unclear", "|", " / ".join(x))
     print(f"TELLING EXAM: {wrong} of {len(TELL)} judged wrong")

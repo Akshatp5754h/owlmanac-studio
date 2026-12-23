@@ -92,7 +92,7 @@ def script(ch, idea, sources, problem=None):
                  f"Set \"connected\": true when s4 continues the scene of s2. Choose an event where it can. Only if s4 absolutely must be another place or time, set \"connected\": false (then the owl is shown in s3 to bridge them).\n"
                  f"s2 is kind \"action\", s4 is kind \"quiet\". The three lines, read one after another, must tell one clear true story.")
     if h and idea.get("lines"): rule += ("\nThe three spoken lines are finished, copy them exactly: " + ", ".join(f'{k} "{v}"' for k, v in idea["lines"].items()) +
-                                         ". s2 and s4 must SHOW what these lines tell, at its most striking moment, with the people or animals they speak of.")
+                                         ". s2 and s4 must SHOW what these lines tell, at its most striking moment. The surprising thing itself (the birds, the plane, the cheese) is LARGE and in front in s4, never small in the background. Name the exact kind of clothes, tools, weapons and vehicles of that year and country, because the picture AI draws modern ones when it is not told.")
     if ch.get("aspect") == "9:16": rule += "\nThe film is VERTICAL (9:16, for phones): every still is a tall portrait framing with the subject large and centred."
     if problem: rule += f"\nYour last version was rejected, fix this: {problem}"
     return ask_json(DESK, _sources(sources) + "TASK: write the shot list for a photoreal AI short film from the sources above.\n" + FILM_RULES.format(shots="Exactly 5 shots, as described below." if h else f"3 or 4 shots, total {ch.get('length_s', 10)} seconds, each shot 2.0-3.5 s.") +
@@ -122,16 +122,16 @@ def _statements(plan):
 
 def check(statements, sources, film=""):
     """The fact check itself. Returns [(verdict, evidence)] for the statements, in order. The evidence is asked first: a verdict without it was guesswork."""
-    n = len(statements); item = _obj(nr={"type": "integer"}, evidence={"type": "string", "maxLength": 200}, verdict={"type": "string", "enum": ["supported", "harmless", "contradicted", "invented"]})
+    n = len(statements); item = _obj(nr={"type": "integer"}, believes={"type": "string", "maxLength": 110}, evidence={"type": "string", "maxLength": 200}, verdict={"type": "string", "enum": ["supported", "harmless", "contradicted", "invented"]})
     r = ask_json(DESK, _sources(sources) + f"""TASK: check the statements of a short film against the sources above. The film: {film}
 STATEMENTS:
 """ + "\n".join(f"{i + 1}. {x}" for i, x in enumerate(statements)) + """
-For each statement first give the evidence: the few words of the sources about it (or "nothing"). Then the verdict:
+For each statement first write what somebody who knows nothing about it will believe after hearing it, in plain words, with images of speech and well-known names taken the way people take them ("the French Revolution" is the one of 1789; "sweet poison" is something that poisons people; "at last he found peace" is a happy end). For a picture: what it shows. Then the evidence: the few words of the sources about that (or "nothing"). Then the verdict on what they will believe:
 "supported": the sources say this, in any words, also when it is shortened, rounded or simplified.
 "harmless": it claims no fact: a feeling, a question, a general remark, an image of speech that leaves a true impression. For a "Picture": staging the sources do not mention (faces, clothes, weather, light, camera, gestures, an ordinary unnamed person).
 "contradicted": the sources say something different: another number, date, place, person, cause or outcome, a certainty where the sources say it is unknown or disputed, or an image of speech that leaves a false impression (calling a thing poison that harmed nobody by poison, a happy end for someone who died in prison).
 "invented": a definite historical fact that is not in the sources.
-JSON: {"checks": [{"nr": 1, "evidence": "...", "verdict": "..."}]}""", temp=0.0, max_tokens=150 + 110 * n, schema=_obj(checks=_arr(item, n, n)))
+JSON: {"checks": [{"nr": 1, "believes": "...", "evidence": "...", "verdict": "..."}]}""", temp=0.0, max_tokens=150 + 145 * n, schema=_obj(checks=_arr(item, n, n)))
     return [(c["verdict"], c["evidence"]) for c in r["checks"]]
 
 def factcheck(ch, plan, sources, only=None):
@@ -206,7 +206,7 @@ FLAT = [("A writer put the tale in his book.", "He cited no sources.", "It remai
 
 def english(lines):
     """{part: line} with broken sentences corrected. A line is broken when a careful speaker would have to change it."""
-    keys = list(lines)
+    lines = {k: v if v[-1:] in ".!?" else v + "." for k, v in lines.items()}; keys = list(lines)
     r = ask_json("You correct English. You change as little as possible.", "\n".join(f"{k}: {v}" for k, v in lines.items()) + """
 Write each line again as one complete, correct English sentence with a subject and a verb. If it already is one, repeat it exactly, word for word; do not improve the style. Add a missing "a", "the" or verb, correct a wrong verb form, and turn a fragment such as "The king who never ruled." into a sentence.
 JSON: {"lines": [{"part": "s1", "correct": "..."}]}""", temp=0.0, max_tokens=60 * len(keys) + 60, schema=_obj(lines=_arr(_obj(part={"type": "string", "enum": keys}, correct={"type": "string", "maxLength": 100}), len(keys), len(keys))))
@@ -227,23 +227,38 @@ JSON: {"why_best": "a few words", "why_worst": "a few words", "order": [3, 1, 2]
         for pos, i in enumerate(seen): place[order[i]] += pos
     k = len(sets); return [(round(10 * (1 - place[i] / (2 * (n - 1))), 1), place[i] < place[k + 1]) for i in range(k)]
 
+def clear(sets):
+    """[True or False] for sets of three lines: does a stranger know who it is about and what happened?"""
+    n = len(sets)
+    r = ask_json("You know nothing about history. You hear three lines of a very short film, once, and say what you understood. You are honest when you do not know.", "\n".join(f"{i + 1}. " + " / ".join(x) for i, x in enumerate(sets)) + """
+For each version: "who": what kind of person, animal or thing it is about, using only what the lines say. If they only say "he", "she" or "they", or a name without saying what that is, write "unknown". "happened": what happened and how it ended, in a few words, or "unclear" if you would have to guess. "clear": true only if you know both.
+JSON: {"versions": [{"nr": 1, "who": "...", "happened": "...", "clear": true}]}""", temp=0.0, max_tokens=100 + 90 * n, schema=_obj(versions=_arr(_obj(nr={"type": "integer"}, who={"type": "string", "maxLength": 80}, happened={"type": "string", "maxLength": 130}, clear=YES), n, n)))
+    return [v["clear"] and not re.search(r"\bunknown\b", v["who"], re.I) and not re.search(r"\bunclear\b", v["happened"], re.I) for v in r["versions"]]
+
 def tell(ch, idea, sources):
     """The story in three spoken lines, before any picture exists: they decide whether people keep watching. Returns (points, strong) and puts "lines" and a true "logline" into the idea, or None."""
     line = {"type": "string", "maxLength": 70}; fact = {"type": "string", "maxLength": 180}
     r = ask_json(DESK, _sources(sources) + f"""TASK: find the story in the sources above and tell it in three spoken lines for a 10 second film. A colleague's first idea, which may be wrong: {idea['title']}: {idea['logline']}
-First write down, only from the sources: "who": the person, animal or thing it is about, in words a stranger understands (a pope, a bear, two armies). "surprise": the one thing about it nobody would expect. "then": what happened next. "outcome": how it ended. "truth": the whole story in one or two plain sentences.
+First write down, only from the sources: "who": the person, animal or thing it is about, in words a stranger understands (a pope, a bear, two armies). "surprise": the one thing about it nobody would expect. "headline": who did what surprising thing, one plain sentence of 5 to 8 words that a child would repeat to a friend. "then": what happened next. "outcome": how it ended. "truth": the whole story in one or two plain sentences.
 Then 6 different sets of the three lines:
-s1, 5 to 8 words: who it is and the surprising thing. s3, 4 to 6 words: what happened next, it changes the situation. s5, 3 to 5 words: the outcome.
+s1, 5 to 8 words: like the headline, who it is and the surprising thing itself, not the beginning of the story ("A teenager landed a plane in Red Square.", not "Mathias Rust flew his small plane east."). Say what the person is (a king, a pilot, a farmer): never only "he", never only a name that most people do not know. s3, 4 to 6 words: what happened next, it changes the situation. s5, 3 to 5 words: the outcome.
 Say it the way you would tell a friend: simple words, whole sentences with a subject and a verb. Somebody who knows nothing must understand it, so say who and what before you say "he" or "they". Plain facts people can picture. Never the same fact twice, no dates, no riddles, no metaphors, no big empty words (legend, silence, destiny), nothing about history, records, books or sources.
 Three tellings of other stories that worked:
 "{' / '.join(GOOD)}"
 "Australia sent soldiers to fight the birds. / The birds could not be beaten. / The army went home."
 "This ship sailed on without her crew. / Only the lifeboat was gone. / Nobody was ever found."
-JSON: {{"who": "...", "surprise": "...", "then": "...", "outcome": "...", "truth": "...", "sets": [{{"s1": "...", "s3": "...", "s5": "..."}}]}}""", temp=0.8, max_tokens=1400,
-        schema=_obj(who=fact, surprise=fact, then=fact, outcome=fact, truth={"type": "string", "maxLength": 320}, sets=_arr(_obj(**{k: line for k in LINES}), 6, 6)))
+JSON: {{"who": "...", "surprise": "...", "headline": "...", "then": "...", "outcome": "...", "truth": "...", "sets": [{{"s1": "...", "s3": "...", "s5": "..."}}]}}""", temp=0.8, max_tokens=1400,
+        schema=_obj(who=fact, surprise=fact, headline=line, then=fact, outcome=fact, truth={"type": "string", "maxLength": 320}, sets=_arr(_obj(**{k: line for k in LINES}), 6, 6)))
     fits = lambda x: all(LINES[k][0] <= len(x[k].split()) <= LINES[k][1] for k in LINES)
     sets = [x for x in ({k: _clean(v) for k, v in s.items()} for s in r["sets"]) if fits(x)]
+    if not sets:                                                 # too long: say them shorter instead of losing the idea
+        r = ask_json(DESK, "Make these spoken lines shorter without losing who and what. Whole simple sentences. s1 at most 8 words, s3 at most 6 words, s5 at most 4 words.\n" + "\n".join(f"{i + 1}. {x['s1']} / {x['s3']} / {x['s5']}" for i, x in enumerate(r["sets"])) + '\nJSON: {"sets": [{"s1": "...", "s3": "...", "s5": "..."}]}', temp=0.4, max_tokens=700,
+                     schema=_obj(sets=_arr(_obj(**{k: line for k in LINES}), 6, 6))) | {"truth": r["truth"]}
+        sets = [x for x in ({k: _clean(v) for k, v in s.items()} for s in r["sets"]) if fits(x)]
     if not sets: log("no telling fits its time"); return None
+    known = clear([tuple(x[k] for k in LINES) for x in sets])
+    if not any(known): log("unclear:", " / ".join(sets[0].values())); return None
+    sets = [x for x, ok in zip(sets, known) if ok]
     points = rank([tuple(x[k] for k in LINES) for x in sets], r["truth"])
     for (score, strong), x in sorted(zip(points, sets), key=lambda y: -y[0][0])[:3]:
         x = english(x)
@@ -268,7 +283,7 @@ For every part: "shows": who or what is in it and what happens, a few words. "st
 "opposite": it cannot be true together with the story or another part: another kind of person or animal in the main role, people where there are none, alive where someone died, the wrong winner.
 JSON: {"parts": [{"part": "s1", "shows": "...", "story": "...", "verdict": "fits"}]}""", temp=0.0, max_tokens=130 * len(sh) + 100, schema=_obj(parts=_arr(item, len(sh), len(sh))))
     for x in r["parts"]:
-        if x["verdict"] == "opposite": bad[x["part"]] = f"it shows: {x['shows']}; but the story is: {x['story']}"
+        if x["verdict"] == "opposite" and not re.match(r"\W*(nothing|none|not mentioned|n/a)\b", x["story"], re.I): bad[x["part"]] = f"it shows: {x['shows']}; but the story is: {x['story']}"
     talk = [s for s in sh if s.get("line")]
     if talk:                                                     # a line is broken when a careful speaker would have to change it
         new = english({s["name"]: s["line"] for s in talk})
