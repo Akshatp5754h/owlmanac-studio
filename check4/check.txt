@@ -1,0 +1,62 @@
+story check 1
+fine  Stanislav Petrov | supported | One Officer Refused to Believe the Missiles | Petrov correctly judged the reports to be a false alarm. His subsequent decision to disobey orders... is credited with having prevented an erroneous retaliatory nuclear attack.
+fine  Stanislav Petrov | supported | A Soviet officer saw five missiles coming. | the Soviet nuclear early warning system Oko reported the launch of one intercontinental ballistic missile with four more missiles behind it from the United States.
+fine  Stanislav Petrov | supported | He decided it was a mistake. | Petrov correctly judged the reports to be a false alarm. Petrov declared the system's indication a false alarm.
+fine  Stanislav Petrov | supported | He was right. | Later, it was apparent that he was right: no missiles were approaching and the computer detection system was malfunctioning.
+fine  Stanislav Petrov | supported | On 26 September 1983 a Soviet early warning system reported five American missiles. | On 26 September 1983... the Soviet nuclear early warning system Oko reported the launch of one intercontinental ballistic missile with four more missiles behind it from the United States.
+fine  Stanislav Petrov | supported | Duty officer Stanislav Petrov judged it a false alarm. | Petrov was the duty officer... Petrov correctly judged the reports to be a false alarm.
+fine  Stanislav Petrov | supported | It was later found that sunlight on high clouds had fooled the satellites. | the false alarm had been created by a rare alignment of sunlight on high-altitude clouds above North Dakota and the Molniya orbits of the satellites
+CLEAR Stanislav Petrov | A Soviet officer saw five missiles coming. / He decided it was a mistake. / He was right.
+fine  Vasa (ship) | harmless | The Great Warship That Sank on Its First Trip | nothing
+fine  Vasa (ship) | supported | Sweden's great warship sank on its first trip. | The ship sank after sailing roughly 1,300 m (1,400 yd) into her maiden voyage on 10 August 1628.
+fine  Vasa (ship) | supported | A gust of wind was enough. | Vasa however, was dangerously unstable... sank only a few minutes after encountering a wind stronger than a breeze.
+DOUBT Vasa (ship) | contradicted | It hadn't sailed a mile. | The ship sank after sailing roughly 1,300 m (1,400 yd) into her maiden voyage on 10 August 1628.
+fine  Vasa (ship) | supported | The Swedish warship Vasa sank in Stockholm on 10 August 1628 after sailing about 1,300 metres on her maiden voyage. | The ship sank after sailing roughly 1,300 m (1,400 yd) into her maiden voyage on 10 August 1628.
+fine  Vasa (ship) | supported | She was raised in 1961, largely intact, and now stands in a museum. | The ship was salvaged with a largely intact hull in 1961... moved permanently to the Vasa Museum in the Royal National City Park in Stockholm.
+CLEAR Vasa (ship) | Sweden's great warship sank on its first trip. / A gust of wind was enough. / It hadn't sailed a mile.
+fine  Carrington Event | supported | The Night So Bright That Miners Made Breakfast | The aurora borealis over the Rocky Mountains in the United States was so bright that the glow awakened gold miners, who were reported to have begun to prepare breakfast because they thought it was
+fine  Carrington Event | supported | The night glowed so bright that miners made breakfast. | The aurora borealis over the Rocky Mountains in the United States was so bright that the glow awakened gold miners, who were reported to have begun to prepare breakfast
+fine  Carrington Event | supported | They thought it was morning. | The aurora borealis over the Rocky Mountains in the United States was so bright that the glow awakened gold miners, who were reported to have begun to prepare breakfast because they thought it was
+fine  Carrington Event | supported | It was a solar storm. | The Carrington Event was the most intense geomagnetic storm in recorded history... The geomagnetic storm was most likely the result of a coronal mass ejection (CME) from the Sun
+fine  Carrington Event | supported | The solar storm of 1 and 2 September 1859, the Carrington Event, lit the sky around the world. | On 1 and 2 September 1859, one of the largest geomagnetic storms... occurred... Auroras were seen around the world in the northern and southern
+fine  Carrington Event | supported | In the Rocky Mountains gold miners woke up and began to make breakfast. | The aurora borealis over the Rocky Mountains in the United States was so bright that the glow awakened gold miners, who were reported to have begun to prepare breakfast
+fine  Carrington Event | supported | Telegraph lines threw sparks. | Telegraph pylons threw sparks. Some operators were able to continue to send and receive messages despite having disconnected their power
+CLEAR Carrington Event | The night glowed so bright that miners made breakfast. / They thought it was morning. / It was a solar storm.
+DOUBT Montgolfier brothers | invented | A Sheep Flew Before Any Human Did | nothing
+fine  Montgolfier brothers | supported | A sheep flew before any human did. | On 19 September 1783... first living beings... a sheep... Since the animals survived, the king allowed flights with humans. Étienne Montgolfier was the first human to lift off... On 21 November 1783, 
+fine  Montgolfier brothers | supported | A duck and a rooster came along. | a sheep called Montauciel... a duck and a rooster.
+fine  Montgolfier brothers | supported | They all landed safely. | The craft landed safely after flying.
+fine  Montgolfier brothers | supported | On 19 September 1783 the Montgolfier brothers sent a sheep, a duck and a rooster into the air at Versailles, before King Louis XVI. | On 19 September 1783... demonstration was performed at the royal palace in Versailles... sheep called Montauciel... a duck and a rooster.
+fine  Montgolfier brothers | supported | The flight lasted about eight minutes and landed safely. | The flight lasted approximately eight minutes... The craft landed safely after flying.
+CLEAR Montgolfier brothers | A sheep flew before any human did. / A duck and a rooster came along. / They all landed safely.
+fine  Poon Lim | supported | He Lived Alone on a Raft for 133 Days | survived a record 133 days alone on a life raft
+fine  Poon Lim | supported | A sailor lived alone on a raft for months. | survived a record 133 days alone on a life raft
+fine  Poon Lim | supported | He caught fish, birds and rain. | resorted to fishing, catching seabirds, and rainwater collection
+fine  Poon Lim | supported | Fishermen found him alive. | three Brazilian fishermen rescued Poon
+fine  Poon Lim | supported | After his ship was torpedoed in November 1942, Chinese steward Poon Lim survived 133 days alone on a wooden raft in the South Atlantic by fishing, catching birds and collecting rain. | sank on 23 November 1942... survived a record 133 days alone on a life raft... Chinese seafarer... wooden raft
+fine  Poon Lim | supported | Brazilian fishermen rescued him. | three Brazilian fishermen rescued Poon
+CLEAR Poon Lim | A sailor lived alone on a raft for months. / He caught fish, birds and rain. / Fishermen found him alive.
+fine  Juana Maria | supported | She Spent 18 Years Alone on an Island | The sources state she lived alone from 1835 until her removal in 1853 (18 years). One source notes she 'has been some 18 to 20 years alone'.
+fine  Juana Maria | supported | One woman spent eighteen years alone on an island. | The sources confirm Juana Maria lived alone on San Nicolas Island from 1835 to 1853, a period of 18 years.
+fine  Juana Maria | supported | Her hut was made of whale bones. | The sources describe her hut as 'partially constructed of whale bones' and mention the discovery of a 'whale-bone hut'.
+DOUBT Juana Maria | contradicted | A hunter finally found her. | The sources state that George Nidever, a 'fur trapper', launched expeditions. On his third attempt, 'one of Nidever's men, Carl Dittman, discovered human footprints'. While Dittman found the traces, N
+fine  Juana Maria | supported | The woman known as Juana Maria, last of the Nicoleño people, lived alone on San Nicolas Island from 1835 to 1853, in a hut partly made of whale bones. | The sources state she was the 'last surviving member of her tribe, the Nicoleño', lived alone on San Nicolas Island from 1835 until 1853, and her hut was 'partially constructed of whale bones'.
+DOUBT Juana Maria | contradicted | She was found by the party of George Nidever, a fur trapper. | The sources state George Nidever was a 'Santa Barbara fur trapper' who launched expeditions. However, it was 'one of Nidever's men, Carl Dittman', who discovered the footprints leading to her. Nidever
+CLEAR Juana Maria | One woman spent eighteen years alone on an island. / Her hut was made of whale bones. / A hunter finally found her.
+fine  Derinkuyu underground city | harmless | He Broke a Wall and Found a Lost City | nothing
+fine  Derinkuyu underground city | supported | Behind his basement wall, a man found a city. | found a mysterious room behind it... Further digging revealed an access to the tunnel network
+fine  Derinkuyu underground city | harmless | It reached deep under the ground. | extending to a depth of approximately 85 metres
+fine  Derinkuyu underground city | harmless | Thousands once hid there. | large enough to have housed as many as 20,000 people
+fine  Derinkuyu underground city | supported | In 1963 a man renovating his home in Derinkuyu, Turkey, knocked through a wall and found a hidden room. | rediscovered after 1963... resident... knocking through a basement wall and found a mysterious room
+fine  Derinkuyu underground city | supported | It led to an underground city about 85 metres deep, large enough for as many as 20,000 people. | depth of approximately 85 metres... housed as many as 20,000 people
+CLEAR Derinkuyu underground city | Behind his basement wall, a man found a city. / It reached deep under the ground. / Thousands once hid there.
+fine  London Beer Flood | supported | A Wave of Beer Burst Through London | The resulting wave of porter destroyed the back wall of the brewery and swept into an area of slum dwellings... Eight people were killed
+fine  London Beer Flood | supported | A wave of beer burst through London. | The resulting wave of porter destroyed the back wall of the brewery and swept into an area of slum dwellings known as the St Giles rookery.
+fine  London Beer Flood | supported | It broke down the brewery wall. | The force of the liquid destroyed the rear wall of the brewery
+fine  London Beer Flood | supported | The court blamed nobody. | The coroner's inquest returned a verdict that the eight had lost their lives 'casually, accidentally and by misfortune'.
+fine  London Beer Flood | supported | On 17 October 1814 a giant vat burst at the Horse Shoe Brewery in London. | The London Beer Flood was an accident at Meux & Co's Horse Shoe Brewery, London, on 17 October 1814... one of the 22-foot-tall (6.7 m) wooden vats of fermenting porter burst.
+fine  London Beer Flood | supported | The wave of beer broke the back wall and flooded nearby homes, killing eight people. | The resulting wave of porter destroyed the back wall of the brewery and swept into an area of slum dwellings... Eight people were killed
+fine  London Beer Flood | supported | The inquest found that nobody was to blame. | The coroner's inquest returned a verdict that the eight had lost their lives 'casually, accidentally and by misfortune'.
+CLEAR London Beer Flood | A wave of beer burst through London. / It broke down the brewery wall. / The court blamed nobody.
+STORIES: 51 statements, 4 doubts
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
