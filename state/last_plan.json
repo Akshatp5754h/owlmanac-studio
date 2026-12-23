@@ -1,10 +1,20 @@
 {
- "title": "Australia Lost a War to Birds",
- "look": "1932 Western Australia, colour film photograph, harsh midday sun, dusty earth tones, 35mm lens",
+ "title": "Enemies Stopped Fighting for Christmas",
+ "look": "December 1914, Western Front, muted colour film photograph, cold blue dusk with warm candlelight, 35mm lens",
  "characters": {
   "owl": "a real great horned owl with tall feathered ear tufts, large orange-amber eyes, a grey hooked beak, mottled brown, cream and black feathers, photographed like a wildlife film, no clothes, no spectacles",
-  "soldier": "Australian soldier, 30s, tanned clean-shaven face, brown hair, khaki wool army uniform, slouch hat, brown leather boots"
+  "soldier": "British soldier of 1914, 20s, clean-shaven pale face, light brown hair, long khaki wool greatcoat, khaki peaked cloth cap, brown leather belt"
  },
+ "connected": true,
+ "description": "In December 1914, along parts of the Western Front, British and German soldiers left their trenches, sang carols and exchanged small gifts. About 100,000 men took part before the war went on.",
+ "tags": [
+  "christmas truce",
+  "world war 1",
+  "1914"
+ ],
+ "used_sources": [
+  "S1"
+ ],
  "shots": [
   {
    "name": "s1",
@@ -13,9 +23,9 @@
     "owl"
    ],
    "seconds": 3.2,
-   "still": "Close-up portrait of the owl perched on a weathered wooden fence post, looking straight into the camera, dry golden wheat field and blue sky softly blurred behind it, hard sunlight.",
+   "line": "Enemies stopped fighting for Christmas.",
    "move": "The camera is almost still.",
-   "line": "Australia once lost a war to birds.",
+   "still": "Close-up portrait of the owl perched on a frosty wooden trench post, looking straight into the camera, both eyes clearly lit, a snowy First World War field at dusk with tiny candle lights far behind it, cold blue light, the background softly blurred.",
    "show": 2.0
   },
   {
@@ -25,9 +35,9 @@
     "soldier"
    ],
    "seconds": 4.05,
-   "still": "Extreme close-up of a soldier's dusty brown leather boot standing on dry cracked earth and wheat stubble, the wheel of an old 1930s truck beside it.",
-   "move": "One smooth continuous camera move without a cut: the camera rises from the boot along the khaki uniform and pulls back, until the whole soldier is seen standing still beside the old truck with the machine gun in his arms, a flock of tall emus behind him in the dry wheat field.",
    "line": "",
+   "still": "Extreme close-up of a soldier's hand in a grey knitted fingerless glove holding a small lit white candle, frost on the wool sleeve of a khaki greatcoat.",
+   "move": "One smooth continuous camera move without a cut: the camera rises from the candle along the khaki sleeve and pulls back until the whole British soldier is seen standing in the snow, facing a German soldier in a grey greatcoat, with a small candle-lit fir tree between them. Only the camera travels, everybody stays in place and moves only a little.",
    "show": 4.05,
    "ends_on": "s4"
   },
@@ -38,9 +48,9 @@
     "owl"
    ],
    "seconds": 2.6,
-   "still": "Close-up portrait of the owl perched on a weathered wooden fence post, looking straight into the camera, dry golden wheat field and blue sky softly blurred behind it, hard sunlight.",
+   "line": "They sang and swapped small gifts.",
    "move": "The camera is almost still.",
-   "line": "Even machine guns failed.",
+   "still": "Close-up portrait of the owl perched on a frosty wooden trench post, looking straight into the camera, both eyes clearly lit, a snowy First World War field at dusk with tiny candle lights far behind it, cold blue light, the background softly blurred.",
    "show": 0
   },
   {
@@ -50,10 +60,11 @@
     "soldier"
    ],
    "seconds": 2.55,
-   "still": "Wide vertical shot in the same place: the soldier stands beside the same old 1930s truck, seen full length from the front, a machine gun in his arms, his boots on the cracked earth in the lower part of the picture, a flock of tall emus standing in the dry wheat field behind him, all looking at him.",
-   "move": "The soldier slowly lowers the gun and lets out a tired breath, while the emus behind him calmly walk on. The camera is still. Audio: dry wind over the field, soft footsteps of big birds, a low emu drumming call.",
    "line": "",
-   "show": 1.75
+   "still": "Tall shot in the same place: the British soldier with the lit candle in his hand stands on the left, a German soldier of 1914 in a long field-grey greatcoat and round grey cloth cap stands on the right, a small fir tree with lit candles large between them on the snow, barbed wire and dark trenches behind.",
+   "move": "The German soldier slowly holds out a small wrapped gift and the British soldier smiles. The camera is still. Audio: soft wind over snow, distant men humming a slow carol without words, a quiet laugh.",
+   "show": 1.75,
+   "people": 2
   },
   {
    "name": "s5",
@@ -62,25 +73,12 @@
     "owl"
    ],
    "seconds": 2.3,
-   "still": "Close-up portrait of the owl perched on a weathered wooden fence post, looking straight into the camera, dry golden wheat field and blue sky softly blurred behind it, hard sunlight.",
+   "line": "Then the fighting began again.",
    "move": "The camera is almost still.",
-   "line": "The birds won.",
+   "still": "Close-up portrait of the owl perched on a frosty wooden trench post, looking straight into the camera, both eyes clearly lit, a snowy First World War field at dusk with tiny candle lights far behind it, cold blue light, the background softly blurred.",
    "show": 2.2
   }
  ],
- "description": "In 1932, Australian soldiers with machine guns were sent to stop some 20,000 emus from ruining the wheat farms of Western Australia. The emus split up and ran, and the army gave up.",
- "used_sources": [
-  "S1"
- ],
- "tags": [
-  "Emu War",
-  "Australian History",
-  "Great Emu War",
-  "1930s Australia",
-  "Military Failure",
-  "Owlmanac"
- ],
- "connected": true,
  "aspect": "9:16",
  "host": {
   "id": "owl",
@@ -90,13 +88,12 @@
   "voice": "a warm, deep, unhurried British male narrator's voice"
  },
  "idea": {
-  "title": "The Great Emu War",
-  "logline": "Soldiers with rifles chase emus across the Australian outback, losing the battle to the birds.",
-  "why_viral": "Absurd historical conflict where humans are defeated by animals, providing dark humor and shock value.",
-  "search_terms": [
-   "Great Emu War"
-  ],
-  "event": "Emu War"
- },
- "score": 8.0
+  "title": "Enemies Stopped Fighting for Christmas",
+  "event": "Christmas truce",
+  "lines": {
+   "s1": "Enemies stopped fighting for Christmas.",
+   "s3": "They sang and swapped small gifts.",
+   "s5": "Then the fighting began again."
+  }
+ }
 }
