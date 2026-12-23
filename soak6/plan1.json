@@ -1,12 +1,13 @@
 {
  "plan": {
-  "title": "Zwingli's Sausage Rebellion in Zurich",
-  "look": "16th century photorealism, candlelit interior, warm amber and deep shadow tones, 85mm lens portrait.",
+  "title": "The Pope Who Sold His Throne",
+  "look": "Photorealistic 9:16 vertical portrait, 105mm lens, natural daylight, muted earth tones of 11th century Rome, sharp focus on subjects.",
   "characters": {
-   "owl": "a real great horned owl with tall feathered ear tufts, large orange-amber eyes, a grey hooked beak, mottled brown, cream and black feathers, photographed like a wildlife film, no clothes, no spectacles",
-   "froschauer": "Christoph Froschauer, 40s, clean-shaven, wearing a dark wool tunic and cap, exhausted expression.",
-   "zwingli": "Huldrych Zwingli, 30s, clean-shaven, wearing black clerical robes with a white collar.",
-   "workers": "Swiss workers, rough linen shirts and breeches, tired and huddled."
+   "id_owl": "Great horned owl, tall feathered ear tufts, large orange-amber eyes, grey hooked beak, mottled brown and cream feathers, perched on stone.",
+   "benedict": "Theophylact of Tusculum, approx age 20, pale skin, no facial hair, short dark hair, wearing a white linen alb with a gold-embroidered chasuble and a papal tiara.",
+   "clement": "A German cleric, approx age 40, clean-shaven, wearing a heavy black wool monk's habit and a simple pectoral cross.",
+   "henry_soldier": "German soldier, approx age 30, wearing a chainmail hauberk over a padded gambeson and a conical iron helmet with a nasal guard.",
+   "owl": "a real great horned owl with tall feathered ear tufts, large orange-amber eyes, a grey hooked beak, mottled brown, cream and black feathers, photographed like a wildlife film, no clothes, no spectacles"
   },
   "shots": [
    {
@@ -16,21 +17,20 @@
      "owl"
     ],
     "seconds": 3.2,
-    "still": "Close-up of the owl perched on a stone ledge at dusk, looking directly into the camera with intense orange-amber eyes.",
-    "move": "Static shot, slight breathing movement from the owl.",
-    "line": "Zwingli defended eating meat during Lent",
+    "still": "Close-up of the owl perched on a rough stone ledge in shadow, looking straight into the camera, soft ambient light.",
+    "move": "Static shot, slight head tilt as the owl blinks slowly.",
+    "line": "A pope bought back his own job.",
     "show": 2.0
    },
    {
     "name": "s2",
     "kind": "action",
     "characters": [
-     "froschauer",
-     "workers"
+     "benedict"
     ],
     "seconds": 4.05,
-    "still": "Extreme close-up of a hand holding a sharp smoked hard sausage, smoke rising.",
-    "move": "Camera pulls back smoothly and rises, revealing Christoph Froschauer standing exhausted next to his workers at a table, the sausage still visible in the foreground.",
+    "still": "Close-up of Benedict IX's face, aged about 20, looking weary as he consults his godfather Gregory VI.",
+    "move": "Camera pulls back and rises to reveal the wider scene of the resignation.",
     "line": "",
     "show": 4.05,
     "ends_on": "s4"
@@ -42,22 +42,21 @@
      "owl"
     ],
     "seconds": 2.6,
-    "still": "Close-up of the owl perched on a stone ledge at dusk, looking directly into the camera with intense orange-amber eyes.",
-    "move": "Static shot, slight head tilt.",
-    "line": "His friend was arrested for it",
+    "still": "Close-up of the owl in the same stone ledge setting, lighting matches the previous shot.",
+    "move": "Static shot, owl looks slightly to the side then back.",
+    "line": "He ruled briefly a third time.",
     "show": 0
    },
    {
     "name": "s4",
     "kind": "quiet",
     "characters": [
-     "froschauer",
-     "workers",
-     "zwingli"
+     "benedict",
+     "henry_soldier"
     ],
     "seconds": 2.55,
-    "still": "Static wide shot of a modest dining hall interior. In the center, Christoph Froschauer and several dignitaries sit at a long wooden table. On the table are slices of sharp smoked hard sausage and Swiss Fasnachtskiechli. In the middle of the picture, seen full length: Swiss workers, rough linen shirts and breeches, tired and huddled.",
-    "move": "Subtle pan across the table showing the food and the faces of the guests, including Zwingli, who is present but not eating.",
+    "still": "Benedict IX seated on the papal throne in the Lateran Palace, wearing full vestments, looking defiant as German soldiers surround him.",
+    "move": "Camera pushes in slowly on Benedict's face as he is gently but firmly escorted from the palace by German troops, his expression resigned.",
     "line": "",
     "show": 1.75
    },
@@ -68,22 +67,22 @@
      "owl"
     ],
     "seconds": 2.3,
-    "still": "Close-up of the owl perched on a stone ledge at dusk, looking directly into the camera with intense orange-amber eyes.",
-    "move": "Static shot, slight eye blink.",
-    "line": "The pastor won public support",
+    "still": "Close-up of the owl on the stone ledge, same lighting and composition as s1.",
+    "move": "Static shot, owl blinks slowly.",
+    "line": "Imperial armies removed him.",
     "show": 2.2
    }
   ],
-  "description": "In 1522, Ulrich Zwingli defended eating sausages during Lent to show fasting is voluntary, which sparked the Swiss Reformation. His friend Christoph Froschauer faced arrest, but the pastor avoided punishment.",
+  "description": "The youngest pontiff sold his throne for cash, seized it back twice, and faced imperial exile. Benedict IX's scandalous reign ended when German troops removed him from power.",
   "used_sources": [
    "S1"
   ],
   "tags": [
-   "Swiss Reformation",
-   "Zurich History",
-   "Ulrich Zwingli",
-   "16th Century",
-   "Historical Events"
+   "Pope Benedict IX",
+   "History",
+   "Merged Papacy",
+   "Medieval Rome",
+   "Owlmanac"
   ],
   "connected": true,
   "aspect": "9:16",
@@ -95,17 +94,17 @@
    "voice": "a warm, deep, unhurried British male narrator's voice"
   },
   "idea": {
-   "title": "The Sausage Schism",
-   "logline": "Zwingli defended eating sausages during Lent in 1522 to show fasting is voluntary, which sparked the Swiss Reformation.",
-   "why_viral": "Religious tension mixed with mundane food; relatable holiday diet struggles amplified to historical extremes.",
+   "title": "The Pope Who Sold His Throne",
+   "logline": "Pope Benedict IX sold the papacy for money, took it back, but was eventually forced out by imperial forces.",
+   "why_viral": "Shock value: seeing the highest religious authority treated as a transactional business is instantly arresting and defy.",
    "search_terms": [
-    "Affair of the Sausages"
+    "Pope Benedict IX"
    ],
-   "event": "Affair of the Sausages",
+   "event": "Pope Benedict IX",
    "lines": {
-    "s1": "Zwingli defended eating meat during Lent",
-    "s3": "His friend was arrested for it",
-    "s5": "The pastor won public support"
+    "s1": "A pope bought back his own job.",
+    "s3": "He ruled briefly a third time.",
+    "s5": "Imperial armies removed him."
    },
    "points": 8.3
   },
@@ -113,12 +112,12 @@
  },
  "sources": [
   {
-   "title": "Affair of the Sausages",
-   "url": "https://en.wikipedia.org/wiki/Affair_of_the_Sausages"
+   "title": "Pope Benedict IX",
+   "url": "https://en.wikipedia.org/wiki/Pope_Benedict_IX"
   },
   {
-   "title": "Zollikon",
-   "url": "https://en.wikipedia.org/wiki/Zollikon"
+   "title": "Pope Damasus II",
+   "url": "https://en.wikipedia.org/wiki/Pope_Damasus_II"
   }
  ]
 }

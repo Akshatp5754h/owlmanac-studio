@@ -1,72 +1,97 @@
-bench run 10
+bench run 11
 4
                total        used        free      shared  buff/cache   available
 Mem:              15           1          12           0           2          14
 Swap:              2           0           2
 [   0.0 min] === Owlmanac: video 1
 [   0.0 min] unusual articles: 323 in the list, 322 not told yet
-[   1.3 min] writer ready: Qwen3.6-35B-A3B-UD-Q2_K_XL.gguf (74s)
-[   2.8 min] writer 89s (read 1315 new words at 47/s, wrote 594 at 10/s)
-[   3.2 min] writer 25s (read 446 new words at 44/s, wrote 156 at 10/s)
-[   3.2 min] guard The Donkey King False Absurd and historically implausible scenario
-[   3.2 min] guard The Immortal Biter False Involves supernatural/magical elements
-[   3.2 min] guard The Sausage Schism True Plausible historical anecdote fitting niche
-[   3.2 min] guard The Pacifist War False Historically inaccurate and absurd
-[   3.2 min] guard The Donkey's Revenge False Absurd and historically implausible scenario
-[   3.2 min] guard The Latrine Trap True Plausible historical anecdote fitting niche
-[   3.3 min] research The Sausage Schism -> ['Affair of the Sausages', 'Zollikon']
-[   3.8 min] writer 34s (read 1517 new words at 48/s, wrote 22 at 10/s)
-[   3.8 min] article True Affair of the Sausages
-[   4.9 min] writer 65s (read 833 new words at 45/s, wrote 437 at 9/s)
-[   5.3 min] writer 22s (read 455 new words at 44/s, wrote 114 at 10/s)
-[   5.5 min] writer 16s (read 402 new words at 48/s, wrote 80 at 10/s)
-[   5.7 min] writer 11s (read 164 new words at 30/s, wrote 58 at 10/s)
-[   6.3 min] writer 33s (read 407 new words at 43/s, wrote 225 at 10/s)
-[   6.3 min] telling 10.0 strong The pastor ate sausage with workers / He called it Christian freedom / It sparked the Swiss Reformation | wrong: The pastor ate sausage with workers (contradicted: Though he himself did not eat the sausages)
-[   6.5 min] writer 11s (read 165 new words at 30/s, wrote 59 at 10/s)
-[   7.1 min] writer 38s (read 408 new words at 43/s, wrote 269 at 10/s)
-[   7.1 min] telling 8.3 strong The pastor ate sausage on fast day / He said the Bible permits it / It started a new church | wrong: The pastor ate sausage on fast day (contradicted: Though he himself did not eat the sausages); It started a new church (contradicted: sparked the Reformation in Zürich... considered to be of similar importance for Switzerland as Martin Luther's 95 theses in Wittenberg for the German Reformation.)
-[   7.3 min] writer 11s (read 166 new words at 30/s, wrote 60 at 10/s)
-[   7.9 min] writer 35s (read 409 new words at 43/s, wrote 243 at 9/s)
-[   7.9 min] telling 8.3 strong Zwingli defended eating meat during Lent / His friend was arrested for it / The pastor won public support 
-[   7.9 min] research The Latrine Trap -> ['Erfurt latrine disaster', 'Erfurt Cathedral']
-[   8.5 min] writer 32s (read 1480 new words at 50/s, wrote 27 at 10/s)
-[   8.5 min] article False Erfurt latrine disaster of 1184
-[  10.6 min] writer 128s (read 1471 new words at 46/s, wrote 879 at 9/s)
-[  11.3 min] writer 42s (read 588 new words at 43/s, wrote 272 at 10/s)
-[  11.3 min] factcheck {'description': '"This film captures the moment Christoph Froschauer was arrested for breaking the fast, while Zwingli stood firm." is contradicted; the sources say: led to Froschauer being arrested. Even though Zwingli was at this supper, he was not arrested.', 's4': '"Picture: Medium shot of Christoph Froschauer being led away by guards, while Huldrych Zwingli stands nearby in black robes, watching with calm resolve. In the m" is contradicted; the sources say: Froschauer being arrested... Zwingli was at this supper, he was not arrested.'}
-[  11.7 min] writer 25s (read 431 new words at 45/s, wrote 151 at 9/s)
-[  11.7 min] repaired {'description': 'In 1522, Ulrich Zwingli defended eating sausages during Lent to challenge fasting regulations. His host Christoph Froschauer faced arrest, but the pastor avoided punishment.', 's4': 'picture'}
-[  12.2 min] writer 26s (read 429 new words at 45/s, wrote 154 at 10/s)
-[  12.2 min] factcheck {'s4': '"Picture: Medium shot of Christoph Froschauer being led away by guards, while Huldrych Zwingli stands nearby in black robes, watching with calm resolve. In the m" is invented; the sources say: nothing'}
-[  12.5 min] writer 19s (read 326 new words at 41/s, wrote 110 at 10/s)
-[  12.5 min] repaired {'s4': 'picture'}
-[  12.8 min] writer 17s (read 388 new words at 44/s, wrote 74 at 10/s)
-[  12.8 min] factcheck passed
-[  13.6 min] writer 53s (read 501 new words at 45/s, wrote 415 at 10/s)
-[  13.8 min] writer 11s (read 166 new words at 31/s, wrote 60 at 10/s)
-[  13.8 min] review {'s3': 'it shows: the owl says: His friend was arrested for it; but the story is: His host Christoph Froschauer faced arrest, but the pastor avoided punishment.'}
-[  14.2 min] writer 26s (read 390 new words at 43/s, wrote 160 at 9/s)
-[  14.2 min] repaired {'description': 'In 1522, Ulrich Zwingli defended eating sausages during Lent to show fasting is voluntary, sparking the Swiss Reformation. His host Christoph Froschauer faced arrest, but the pastor avoided punishment.', 's4': 'picture'}
-[  14.7 min] writer 28s (read 445 new words at 45/s, wrote 170 at 9/s)
-[  14.7 min] factcheck {'s4': '"Picture: Medium shot of Christoph Froschauer standing in his printing shop, holding a stack of paper, looking distressed while Huldrych Zwingli stands nearby in" is invented; the sources say: nothing'}
-[  15.0 min] writer 15s (read 332 new words at 41/s, wrote 67 at 10/s)
-[  15.0 min] repaired {'s4': 'picture'}
-[  15.3 min] writer 18s (read 378 new words at 43/s, wrote 91 at 9/s)
-[  15.3 min] factcheck passed
-[  15.9 min] writer 40s (read 491 new words at 45/s, wrote 296 at 10/s)
-[  16.0 min] writer 6s (read 4 new words at 12/s, wrote 60 at 10/s)
-[  16.0 min] review {'s1': 'it shows: the owl says: Zwingli defended eating meat during Lent; but the story is: nothing', 's3': 'it shows: the owl says: His friend was arrested for it; but the story is: nothing'}
-[  16.4 min] writer 24s (read 384 new words at 43/s, wrote 145 at 10/s)
-[  16.4 min] repaired {'description': 'In 1522, Ulrich Zwingli defended eating sausages during Lent to show fasting is voluntary, which sparked the Swiss Reformation. His friend Christoph Froschauer faced arrest, but the pastor avoided punishment.', 's4': 'picture'}
-[  16.9 min] writer 27s (read 431 new words at 44/s, wrote 167 at 10/s)
-[  16.9 min] factcheck {'s4': '"Picture: Medium shot of Christoph Froschauer standing in his printing shop, holding a stack of paper. In the middle of the picture, seen full length: Swiss work" is invented; the sources say: nothing'}
-[  17.2 min] writer 18s (read 317 new words at 41/s, wrote 104 at 10/s)
-[  17.2 min] repaired {'s4': 'picture'}
-[  17.5 min] writer 19s (read 416 new words at 45/s, wrote 91 at 9/s)
-[  17.5 min] factcheck passed
-[  18.2 min] writer 42s (read 529 new words at 45/s, wrote 309 at 10/s)
-[  18.3 min] writer 6s (read 4 new words at 12/s, wrote 60 at 10/s)
-[  18.3 min] review ok
-[  18.3 min] best of 1 stories: 8.3 Zwingli's Sausage Rebellion in Zurich
-[  18.3 min] plan Zwingli's Sausage Rebellion in Zurich ['speech', 'action', 'speech', 'quiet', 'speech']
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[   1.1 min] writer ready: Qwen3.6-35B-A3B-UD-Q2_K_XL.gguf (61s)
+[   3.0 min] writer 117s (read 1314 new words at 48/s, wrote 620 at 7/s)
+[   3.8 min] writer 47s (read 494 new words at 41/s, wrote 250 at 7/s)
+[   3.8 min] guard The Emperor Who Ate Peacock True Fits niche of historical legends and fits allowed topics
+[   3.8 min] guard The Horse Who Saved Lives False Violates rule against real living people (Korean War veterans)
+[   3.8 min] guard The War Over a Tart True Fits niche of little-known historical moments and fits allowed topics
+[   3.8 min] guard The Australian War Birds Won True Fits niche of historic legends and fits allowed topics
+[   3.8 min] guard The Penguin's Promotion False Violates rule against copying existing characters (Sergeant Stubby)
+[   3.8 min] guard The Fake Taiwanese Man True Fits niche of historic legends and fits allowed topics
+[   3.8 min] research The Emperor Who Ate Peacock -> ['Elagabalus', 'Elagabalus (deity)']
+[   4.6 min] writer 47s (read 2211 new words at 49/s, wrote 17 at 7/s)
+[   4.6 min] article False Emperor Elagabalus
+[   4.7 min] research The War Over a Tart -> ['Pastry War', 'Centralist Republic of Mexico']
+[   5.2 min] writer 31s (read 1469 new words at 52/s, wrote 18 at 7/s)
+[   5.2 min] article False Pastry War between France and Mexico
+[   5.3 min] research The Australian War Birds Won -> ['Roman von Ungern-Sternberg', 'Otto Reinhold Ludwig von Ungern-Sternberg']
+[   6.1 min] writer 45s (read 2110 new words at 51/s, wrote 24 at 7/s)
+[   6.1 min] article False Baron Roman von Ungern-Sternberg
+[   6.1 min] research The Fake Taiwanese Man -> ['George Psalmanazar', 'Universal History (Sale et al)']
+[   6.8 min] writer 42s (read 2018 new words at 52/s, wrote 22 at 7/s)
+[   6.8 min] article True George Psalmanazar impostor
+[   8.2 min] writer 83s (read 929 new words at 47/s, wrote 423 at 7/s)
+[   9.0 min] writer 49s (read 322 new words at 41/s, wrote 299 at 7/s)
+[   9.4 min] writer 23s (read 380 new words at 42/s, wrote 104 at 7/s)
+[   9.8 min] writer 21s (read 327 new words at 47/s, wrote 103 at 7/s)
+[  10.0 min] writer 14s (read 167 new words at 31/s, wrote 62 at 7/s)
+[  11.6 min] writer 95s (read 2341 new words at 49/s, wrote 319 at 7/s)
+[  11.6 min] telling 4.2 weak A man invented a fake island culture. / Scholars believed his made-up stories. / His lie was exposed. | wrong: A man invented a fake island culture. (contradicted: Formosa (today Taiwan)... completely fabricated... fictitious customs)
+[  11.8 min] writer 14s (read 168 new words at 31/s, wrote 62 at 7/s)
+[  12.8 min] writer 61s (read 517 new words at 47/s, wrote 335 at 7/s)
+[  12.8 min] telling 3.3 weak A con artist sold fake Formorian tales. / His invented alphabet became real to others. / The deception ended. 
+[  12.8 min] unusual articles: 323 in the list, 318 not told yet
+[  14.7 min] writer 115s (read 1338 new words at 50/s, wrote 612 at 7/s)
+[  15.6 min] writer 49s (read 471 new words at 47/s, wrote 284 at 7/s)
+[  15.6 min] guard The Pope Who Sold His Throne True Fits niche: real historical event (Papal election of Benedict IX) with no policy violations.
+[  15.6 min] guard The Square-Bulleted Gun True Fits niche: real historical invention (Square-bulleted gun) with no policy violations.
+[  15.6 min] guard The Only Broken Conclave False Violates policy: Gore, blood or graphic violence (visible bone cracking).
+[  15.6 min] guard The One-Star Review of Rome True Fits niche: real historical concept (Roman reviews) with no policy violations.
+[  15.6 min] guard The War Plan Red False Violates policy: News, current events or modern politics (WWII era strategic planning).
+[  15.6 min] guard The Drunk Titanic Survivor True Fits niche: real historical event (Titanic survivor Charles Joughin) with no policy violations.
+[  15.6 min] research The Pope Who Sold His Throne -> ['Pope Benedict IX', 'Pope Damasus II']
+[  16.4 min] writer 48s (read 2213 new words at 49/s, wrote 24 at 7/s)
+[  16.4 min] article True Pope Benedict IX's papacy and sale of the papacy
+[  17.8 min] writer 80s (read 929 new words at 48/s, wrote 401 at 7/s)
+[  18.6 min] writer 52s (read 320 new words at 41/s, wrote 323 at 7/s)
+[  19.1 min] writer 26s (read 447 new words at 45/s, wrote 117 at 7/s)
+[  19.5 min] writer 23s (read 394 new words at 51/s, wrote 109 at 7/s)
+[  19.7 min] writer 14s (read 167 new words at 31/s, wrote 62 at 7/s)
+[  21.4 min] writer 104s (read 2494 new words at 51/s, wrote 368 at 7/s)
+[  21.4 min] telling 8.3 strong A pope bought back his own job. / He ruled briefly a third time. / Imperial armies removed him. 
+[  21.5 min] research The Square-Bulleted Gun -> ['Puckle gun', 'James Puckle']
+[  22.1 min] writer 40s (read 1976 new words at 52/s, wrote 17 at 7/s)
+[  22.1 min] article True Puckle gun invention and history
+[  23.5 min] writer 81s (read 929 new words at 48/s, wrote 418 at 7/s)
+[  24.2 min] writer 43s (read 308 new words at 39/s, wrote 258 at 7/s)
+[  24.7 min] writer 26s (read 409 new words at 44/s, wrote 125 at 7/s)
+[  25.0 min] writer 19s (read 356 new words at 49/s, wrote 91 at 7/s)
+[  25.2 min] writer 14s (read 170 new words at 31/s, wrote 64 at 7/s)
+[  26.8 min] writer 96s (read 2319 new words at 49/s, wrote 328 at 7/s)
+[  26.8 min] telling 7.1 strong The inventor aimed his square bullet gun at Turks. / The army refused to buy it. / The guns never saw battle. 
+[  26.9 min] research The One-Star Review of Rome -> ['Complaint tablet to Ea-nāṣir']
+[  27.4 min] writer 28s (read 1234 new words at 50/s, wrote 26 at 7/s)
+[  27.4 min] article False Complaint tablet to Ea-nāṣir
+[  27.4 min] research The Drunk Titanic Survivor -> ['Charles Joughin', 'Titanic Collapsible Boat B']
+[  28.2 min] writer 45s (read 2103 new words at 50/s, wrote 24 at 7/s)
+[  28.2 min] article False Charles Joughin's survival on the Titanic
+[  28.4 min] writer 13s (read 246 new words at 36/s, wrote 45 at 7/s)
+[  28.4 min] favourite The Pope Who Sold His Throne | Pope selling his own job is instantly shocking and absurdly clear, while square bullets require more cognitive load to visualize.
+[  31.9 min] writer 207s (read 3534 new words at 49/s, wrote 837 at 6/s)
+[  33.7 min] writer 113s (read 2615 new words at 50/s, wrote 397 at 6/s)
+[  33.7 min] factcheck {'s2': '"Picture: Extreme close-up of a heavy gold ring on Benedict\'s hand pushing a silver coin into the palm of a gloved servant. Camera pulls back and rises smoothly " is invented; the sources say: nothing', 's4': '"Picture: Wide shot of the Lateran Palace courtyard, Benedict stands defiantly in white silk and gold, flanked by German soldiers in chainmail and iron helmets. " is invented; the sources say: nothing'}
+[  34.9 min] writer 69s (read 2473 new words at 51/s, wrote 136 at 7/s)
+[  34.9 min] repaired {'s2': 'picture', 's4': 'picture'}
+[  35.2 min] writer 18s (read 357 new words at 42/s, wrote 61 at 7/s)
+[  35.2 min] repaired {'s2': 'picture'}
+[  35.9 min] writer 43s (read 558 new words at 43/s, wrote 201 at 7/s)
+[  35.9 min] factcheck passed
+[  36.9 min] writer 57s (read 454 new words at 45/s, wrote 335 at 7/s)
+[  37.1 min] writer 14s (read 167 new words at 31/s, wrote 62 at 7/s)
+[  37.1 min] review {'s3': "it shows: the owl says: 'He ruled briefly a third time.'; but the story is: bought his seat back twice before Emperor Henry III forced his removal"}
+[  37.5 min] writer 27s (read 373 new words at 43/s, wrote 122 at 7/s)
+[  37.5 min] repaired {'description': "The youngest pontiff sold his throne for cash, seized it back twice, and faced imperial exile. Benedict IX's scandalous reign ended when German troops removed him from power.", 's4': 'picture'}
+[  38.6 min] writer 62s (read 513 new words at 46/s, wrote 333 at 7/s)
+[  38.6 min] factcheck passed
+[  39.4 min] writer 52s (read 455 new words at 45/s, wrote 302 at 7/s)
+[  39.6 min] writer 9s (read 4 new words at 13/s, wrote 62 at 7/s)
+[  39.6 min] review ok
+[  39.6 min] best of 3 stories: 8.3 The Pope Who Sold His Throne
+[  39.6 min] plan The Pope Who Sold His Throne ['speech', 'action', 'speech', 'quiet', 'speech']
